@@ -1,0 +1,60 @@
+# Local data, models, caches, and environments
+/datasets/
+/models/
+/checkpoints/
+/cache/
+/.venv/
+/venv/
+/env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Large model and array artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.npy
+*.npz
+*.mp4
+*.avi
+
+# Local machine configuration and credentials
+/env.sh
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Logs and temporary files
+/logs/
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+runs/
+events.out.tfevents.*
+
+# Preserve small experiment evidence in Git. Raw arrays and logs remain local.
+/outputs/**
+!/outputs/**/
+!/outputs/**/config.json
+!/outputs/**/environment_report.json
+!/outputs/**/checks.json
+!/outputs/**/metrics.json
+!/outputs/**/results.json
+!/outputs/**/scene_gt.json
+!/outputs/**/report.md
+!/outputs/**/sampling_sensitivity.png
+!/outputs/**/depth_preview.png
+!/outputs/**/frame_000.png

@@ -1,0 +1,48 @@
+{
+    "free_position": {
+        "position": [
+            1.0,
+            0,
+            0.85
+        ],
+        "clearance": 2.6,
+        "status": "FREE"
+    },
+    "wall_contact": {
+        "position": [
+            3.6,
+            0,
+            0.85
+        ],
+        "clearance": -1.1102230246251565e-16,
+        "status": "CONTACT"
+    },
+    "inside_wall": {
+        "position": [
+            4.0,
+            0,
+            0.85
+        ],
+        "clearance": -0.3999999999999999,
+        "status": "PENETRATION"
+    },
+    "past_wall": {
+        "position": [
+            5.0,
+            0,
+            0.85
+        ],
+        "clearance": 0.5999999999999999,
+        "status": "FREE"
+    },
+    "forward_path": {
+        "sample_count": 201,
+        "min_clearance": -0.3999999999999999,
+        "status": "PENETRATION"
+    },
+    "detour_path": {
+        "sample_count": 327,
+        "min_clearance": 0.6499999999999999,
+        "status": "FREE"
+    }
+}

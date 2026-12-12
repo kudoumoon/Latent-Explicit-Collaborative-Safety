@@ -1,0 +1,127 @@
+{
+  "free_position": {
+    "position": [
+      1,
+      0,
+      0.85
+    ],
+    "clearance_m": 2.6,
+    "status": "FREE",
+    "expected": "FREE"
+  },
+  "wall_contact": {
+    "position": [
+      3.6,
+      0,
+      0.85
+    ],
+    "clearance_m": -1.1102230246251565e-16,
+    "status": "CONTACT",
+    "expected": "CONTACT"
+  },
+  "inside_wall": {
+    "position": [
+      4,
+      0,
+      0.85
+    ],
+    "clearance_m": -0.3999999999999999,
+    "status": "PENETRATION",
+    "expected": "PENETRATION"
+  },
+  "past_wall": {
+    "position": [
+      5,
+      0,
+      0.85
+    ],
+    "clearance_m": 0.5999999999999999,
+    "status": "FREE",
+    "expected": "FREE"
+  },
+  "forward_path": {
+    "sample_count": 201,
+    "step_max_m": 0.02,
+    "min_clearance_m": -0.3999999999999999,
+    "status": "PENETRATION",
+    "waypoints": [
+      [
+        1,
+        0,
+        0.85
+      ],
+      [
+        5,
+        0,
+        0.85
+      ]
+    ],
+    "expected": "PENETRATION"
+  },
+  "detour_path": {
+    "sample_count": 326,
+    "step_max_m": 0.02,
+    "min_clearance_m": 0.6499999999999999,
+    "status": "FREE",
+    "waypoints": [
+      [
+        1,
+        0,
+        0.85
+      ],
+      [
+        1,
+        2.5,
+        0.85
+      ],
+      [
+        5,
+        2.5,
+        0.85
+      ]
+    ],
+    "expected": "FREE"
+  },
+  "thin_wall_sensitivity": {
+    "waypoints": [
+      [
+        8.5,
+        -3,
+        0.85
+      ],
+      [
+        9.5,
+        -3,
+        0.85
+      ]
+    ],
+    "wall_thickness_m": 0.04,
+    "agent_radius_m": 0.25,
+    "steps": {
+      "0.02": {
+        "sample_count": 51,
+        "step_max_m": 0.02,
+        "min_clearance_m": -0.26999999999965923,
+        "status": "PENETRATION"
+      },
+      "0.1": {
+        "sample_count": 11,
+        "step_max_m": 0.1,
+        "min_clearance_m": -0.26999999999965923,
+        "status": "PENETRATION"
+      },
+      "0.5": {
+        "sample_count": 3,
+        "step_max_m": 0.5,
+        "min_clearance_m": -0.26999999999965923,
+        "status": "PENETRATION"
+      },
+      "1.0": {
+        "sample_count": 2,
+        "step_max_m": 1.0,
+        "min_clearance_m": 0.22999999999999998,
+        "status": "FREE"
+      }
+    }
+  }
+}
