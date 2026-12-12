@@ -1,0 +1,69 @@
+[
+  {
+    "scenario": "wall_return",
+    "observation_counts": [
+      {
+        "wall": 8730
+      },
+      {},
+      {
+        "wall": 8730
+      }
+    ],
+    "truth_collision": true
+  },
+  {
+    "scenario": "block_return",
+    "observation_counts": [
+      {
+        "block": 2526
+      },
+      {},
+      {
+        "block": 2526
+      }
+    ],
+    "truth_collision": true
+  },
+  {
+    "scenario": "block_moved",
+    "observation_counts": [
+      {
+        "block": 2526
+      },
+      {},
+      {
+        "block": 2772
+      }
+    ],
+    "truth_collision": false
+  },
+  {
+    "scenario": "block_deleted",
+    "observation_counts": [
+      {
+        "block": 2526
+      },
+      {},
+      {}
+    ],
+    "truth_collision": false
+  },
+  {
+    "scenario": "wall_repeat",
+    "observation_counts": [
+      {
+        "wall": 8730
+      },
+      {},
+      {
+        "wall": 8730
+      },
+      {},
+      {
+        "wall": 8730
+      }
+    ],
+    "truth_collision": true
+  }
+]

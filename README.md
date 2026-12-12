@@ -1,10 +1,11 @@
 # World Model Safety
 
-This repository investigates safety verification for long-running interactive video world models. The research question is whether an external explicit geometry record and, in later stages, internal DiT features can help assess candidate actions while preserving physical consistency. E1 currently validates a static PyBullet scene, camera rendering, and geometric collision queries. It does not evaluate learned reconstruction, world memory, or a video generator.
+This repository investigates safety verification for long-running interactive video world models. The research question is whether an external explicit geometry record and, in later stages, internal DiT features can help assess candidate actions while preserving physical consistency. E1 validates a static PyBullet scene. E1.5 studies RGB-D surface observations and camera-centered selection. E1.6 evaluates predicted candidate trajectories against observed surface envelopes. E2 compares three memory policies. These controlled experiments do not evaluate learned reconstruction or a video generator.
 
 ## Repository layout
 
 - `experiments/E1_static_physics_world/` contains the E1 runner and archived initial script.
+- `experiments/E1_5_spatial_perception/`, `experiments/E1_6_trajectory_verification/`, and `experiments/E2_spatial_memory/` contain stage runners. Shared modules are in `src/wms/`.
 - `src/` is reserved for reusable code; `configs/` for future experiment configurations.
 - `scripts/` contains environment activation; `docs/` contains research review notes.
 - `outputs/` contains run-specific artifacts. Small configurations, metrics, reports, and selected visual evidence are tracked. Large arrays and logs stay local.
@@ -17,9 +18,12 @@ The project has been tested in the `wm_safety` Conda environment with Python 3.1
 ```bash
 source scripts/activate_wm_safety.sh
 python experiments/E1_static_physics_world/run_e1.py --step 0.02
+python experiments/E1_5_spatial_perception/run.py
+python experiments/E1_6_trajectory_verification/run.py
+python experiments/E2_spatial_memory/run.py
 ```
 
-Each run creates a unique directory under `outputs/E1_static_physics_world/`. Review `report.md`, `checks.json`, `metrics.json`, `collision/results.json`, and `environment_report.json` together. Ground truth in `geometry/scene_gt.json` must remain separate from future observation-derived geometry. E1 uses CPU and PyBullet TinyRenderer.
+Each run creates a unique directory under `outputs/<experiment>/`. Review `report.md`, `metrics.json`, `results.csv` where present, and `environment_report.json` together. E1 also writes `checks.json` and `collision/results.json`. Simulator ground truth remains separate from observation-derived geometry. All current stages use CPU and PyBullet TinyRenderer.
 
 ## Version and experiment records
 

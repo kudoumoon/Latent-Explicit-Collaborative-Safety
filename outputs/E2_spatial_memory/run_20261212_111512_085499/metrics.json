@@ -1,0 +1,48 @@
+{
+  "summary": {
+    "full_eviction": {
+      "false_safe_rate": 0.0,
+      "false_positive_rate": 0.0,
+      "closed_loop_collision_rate": 0.0,
+      "relocalization_rate": 0.0,
+      "memory_after_leave_bytes_mean": 0.0,
+      "update_latency_ms_mean": 0.6552219390869141,
+      "retrieval_latency_ms_mean": 0.0015631318092346191,
+      "geometry_center_error_m_mean": 0.13977645335084127
+    },
+    "full_retention": {
+      "false_safe_rate": 0.0,
+      "false_positive_rate": 0.5,
+      "closed_loop_collision_rate": 0.0,
+      "relocalization_rate": 0.8,
+      "memory_after_leave_bytes_mean": 120182.4,
+      "update_latency_ms_mean": 0.7721677422523499,
+      "retrieval_latency_ms_mean": 0.0011824071407318115,
+      "geometry_center_error_m_mean": 0.13977645335084127
+    },
+    "lightweight_archive": {
+      "false_safe_rate": 0.0,
+      "false_positive_rate": 0.0,
+      "closed_loop_collision_rate": 0.0,
+      "relocalization_rate": 0.8,
+      "memory_after_leave_bytes_mean": 68.6,
+      "update_latency_ms_mean": 0.9716726839542389,
+      "retrieval_latency_ms_mean": 0.0011809170246124268,
+      "geometry_center_error_m_mean": 0.13977645335084127
+    }
+  },
+  "scenario_count": 5,
+  "growth_steps": 6,
+  "growth_final_bytes": {
+    "full_eviction": 178560,
+    "full_retention": 293160,
+    "lightweight_archive": 178704
+  },
+  "checks": {
+    "all_scenarios_matched": true,
+    "delete_ground_truth_safe": true,
+    "archive_not_used_as_live_geometry": true,
+    "growth_observed_six_markers": true,
+    "retention_keeps_more_on_leave": true
+  }
+}
