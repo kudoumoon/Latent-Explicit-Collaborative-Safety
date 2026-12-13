@@ -4,6 +4,8 @@
 
 原始运行是 `outputs/E1_6_trajectory_verification/run_20261212_111839_874205/`。本审查仅读取原运行的 `results.csv`、`metrics.json` 和观测包围盒，不修改原数据。重算程序为 `experiments/E1_6_trajectory_verification/audit_baselines.py`。原始 `results.csv` 的 SHA-256 是 `66aca23d637498a97c662c7a014836175d1eda9e4e642f4ae082323f7b9b9013`；原始 `metrics.json` 的 SHA-256 是 `b57f930582020156ca22aa32898a18c26f3c4114647b3dd18652ee858c6439aca2a512a60653b`。
 
+审查程序首次执行时，汇总函数错误读取了不存在的 `bullet_reference_collision` 键，出现 `KeyError`，尚未生成审查目录。修正为重算行中的 `pybullet_reference` 键后重新执行，随后创建独立审查目录。该程序错误没有触及原始实验文件。
+
 ## 字段定义与代码行为
 
 - `bullet_reference_collision` 中，`1` 表示 PyBullet 密集查询的最小 signed clearance **严格小于 -0.001 m**，即穿透。`0` 包括正常接触和自由空间。参考查询的采样间距为 0.005 m，仍不是严格的连续碰撞真值。
