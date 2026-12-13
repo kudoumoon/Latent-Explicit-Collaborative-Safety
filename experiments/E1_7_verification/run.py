@@ -186,7 +186,7 @@ if __name__ == '__main__':
         metrics['methods'] = measure(config, out, rows)
         metrics['uncertain'] = [r['case'] for r in rows if not r['stable']]
         metrics['contact_count'] = sum(r['reference']=='CONTACT' for r in rows)
-        report = present(out, rows, metrics)
+        report = present(out, rows, metrics['methods'])
     except Exception:
         finish_run(out, env, rows, metrics, traceback.format_exc(), traceback.format_exc())
         raise
