@@ -4,6 +4,7 @@ This repository investigates safety verification for long-running interactive vi
 
 ## Repository layout
 
+- [E1.7](experiments/E1_7_verification/design.md) compares trajectory checks. [E1.8](docs/E1_8_review_zh.md) holds Sweep fixed and tests the effects of rear and side observations on safety decisions. The [backbone plan](docs/backbone_plan.md) lists future model studies.
 - `experiments/E1_static_physics_world/` contains the E1 runner and archived initial script.
 - `experiments/E1_5_spatial_perception/`, `experiments/E1_6_trajectory_verification/`, and `experiments/E2_spatial_memory/` contain stage runners. Shared modules are in `src/wms/`.
 - `src/` is reserved for reusable code; `configs/` for future experiment configurations.
