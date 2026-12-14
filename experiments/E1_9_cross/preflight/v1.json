@@ -1,0 +1,19 @@
+{
+  "design_hash": "4d2cd158dac8800f21b26d57d733ff9196e4449db4852776616486f896e41cb4",
+  "design_decision": "PASS",
+  "reviewer_session_id": "/root/pre2",
+  "reviewed_at": "2026-12-14T19:15:46Z",
+  "evidence": [
+    "Scope is strictly C1 in this static generator. AGENTS.md, RESEARCH_PLAN sections 3-4, P1 round 01, the P1 independent challenge and frozen 7c16bbc camera, evidence and Sweep were reviewed. No P2 implementation or execution was reviewed.",
+    "The four toggles hold final RGB-D, pose history, commands and calibration fixed. Only past observations can distinguish matched worlds online. With front at least .72 m from the origin and orthogonal offset at most .08 m, a .25 m capsule crosses the corresponding toggled face and stays well clear of the other. Independent solid checks, half-step sensitivity, invalidation on disagreement and no replacement are appropriate.",
+    "The 00 single-frame failure follows from geometry before data collection. At an origin turn the origin grid cell fails the axial depth > .1 test, as it does at current. On the x approach the required y endpoint (0,1.05) has lateral/axial ratio at least 1.05/.78, exceeding the camera half-field tangent of about .934. The symmetric x endpoint is missing on the y leg. Neither endpoint is visible at 225 degrees. Thus the existential part of C1 is guaranteed in 00 and the empirical test reduces to ALL resolving all eight decisions.",
+    "TWO is an informative simple comparator. At t=0 and t=21 the respective axial views can each cover the corresponding swept disk, with minimum axial distance .35 m and lateral offset at most .25 m. The exhaustive single-time oracle must share a time across commands. The 11 occupancy-only diagnostic matters since intermediate yaw may expose both blocking regions in one frame. SWAP checks sensitivity under identical current input. AX/AY and FX/FY with cross-action effects distinguish measured obstacles from missing free cells descriptively.",
+    "A geometric REJECT is mandatory on penetration. UNKNOWN cannot succeed, and a safe PASS requires all sampled free centers. Separate abstentions, denominator counts and zero-denominator NA prevent a zero-pass policy from establishing a safety gain. Same capacity ceiling and per-step evictions are appropriate for this contrast, with actual memory and timing reported separately.",
+    "Forty disjoint test seeds are the independent units under the generator assumption. A single two-sided 95% exact binomial interval gives .9119 as the lower endpoint for 40/40 and requires at least 38/40 for support above .80. Power is about .677 even at .95 true success. This is adequate for a narrow feasibility check with an explicit inconclusive outcome. Fixed replay seeds and fresh samples for subsequent claims are appropriate."
+  ],
+  "issues": [
+    "Interpretive limit only. Report the structural 00 failure alongside C1. A positive result cannot establish multi-view obstacle necessity, superiority to TWO, an advantage over separate per-action frame selection, or a benefit of the incremental map itself.",
+    "SWAP is deterministic input substitution. Unmatched regional deletions do not identify an amount-controlled causal effect. Actual byte costs may differ. This generator provides no contact, matched-coverage, continuous-volume, dynamic-world or closed-loop validation."
+  ],
+  "required_revisions": []
+}
