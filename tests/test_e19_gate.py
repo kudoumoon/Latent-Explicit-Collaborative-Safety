@@ -27,7 +27,9 @@ class AdmissionTests(unittest.TestCase):
         self.design = {"design_decision": "PASS", "design_hash": gate.sha(b"example"),
                        "reviewer_session_id": self.roles["design"]}
         self.files = {"design.md": b"example", gate.DESIGN_REVIEW: self.design,
-                      "code/" + self.source: b"# example", "checks.json": {"complete": True},
+                      "code/" + self.source: b"# example", "checks.json": dict(
+                          complete=True, unique=True, order_invariant=True, current_matched=True,
+                          n_rows=2560, n_episodes=128, frames=4096),
                       "metrics.json": {"hypotheses": {"H1": {"outcome": "SUPPORTED"},
                                                       "H2": {"outcome": "REFUTED"}}}}
         for name in ("results.csv", "execution.csv", "config.json", "input_manifest.json",
@@ -75,6 +77,31 @@ class AdmissionTests(unittest.TestCase):
     def test_valid(self):
         self.seal()
         self.assertEqual(self.check("H1")["status"], "PASS")
+
+    def test_wrong_scope(self):
+        self.files["checks.json"]["frames"] -= 1
+        self.seal()
+        with self.assertRaisesRegex(ValueError, "scope"):
+            self.check()
+
+    def test_cross_profile(self):
+        exp, doc, entry, _, totals = gate.PROFILES["E19-P2"]
+        self.files[doc] = self.files.pop(gate.DESIGN_REVIEW)
+        self.files[f"code/{exp}/{entry}"] = self.files.pop("code/" + self.source)
+        self.files["metrics.json"]["hypotheses"] = {"C1": {"outcome": "SUPPORTED"}}
+        self.files["checks.json"].update(zip(("n_rows", "n_episodes", "frames"), totals))
+        write(self.root / exp / entry, b"# example")
+        write(self.root / exp / "design.md", b"example")
+        write(self.root / exp / "preflight/v1.json", self.design)
+        gate.git(self.root, "add", "experiments")
+        gate.git(self.root, "-c", "user.name=fixture", "-c", "user.email=test@example.invalid",
+                 "-c", "commit.gpgsign=false", "commit", "-qm", "cross fixture")
+        self.identity.update(experiment_id="E19-P2",
+                             reviewed_commit=gate.git(self.root, "rev-parse", "HEAD").decode().strip())
+        self.review.update(self.identity, supported_claims=["C1"])
+        self.seal()
+        self.assertEqual(self.check("C1")["status"], "PASS")
+        self.assertEqual(self.check("H1")["status"], "HOLD")
 
     def test_missing(self):
         del self.decisions[gate.REPORT]

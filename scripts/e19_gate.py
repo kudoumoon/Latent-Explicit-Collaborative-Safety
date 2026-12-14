@@ -1,4 +1,4 @@
-"""Read-only E19-P1 admission check. The caller supplies independently trusted pins."""
+"""Read-only E19-P1 and E19-P2 admission check. The caller supplies independently trusted pins."""
 
 import argparse
 import hashlib
@@ -17,7 +17,12 @@ REPRO = "reproduction/decision.json"
 REVIEW = "reviews/round_01/review_decision.json"
 REPORT = "reviews/round_01/ICML_REVIEW.md"
 ROLES = {"author", "design", "audit", "reproduction", "review"}
-CLAIMS = {"H1", "H2"}
+PROFILES = {
+    "E19-P1": (EXPERIMENT, DESIGN_REVIEW, "probe.py", {"H1", "H2"}, (2560, 128, 4096)),
+    "E19-P2": ("experiments/E1_9_cross", "design_review/v1.json", "cross.py",
+               {"C1"}, (16640, 160, 6880)),
+}
+CLAIMS = set.union(*(profile[3] for profile in PROFILES.values()))
 
 
 def require(condition, message):
@@ -52,10 +57,11 @@ def git(root, *args):
                           stdout=subprocess.PIPE, stderr=subprocess.PIPE).stdout
 
 
-def check_files(run, files, pinned, commit, root):
+def check_files(run, files, pinned, commit, root, profile):
+    experiment, design_review, entry, _, _ = profile
     require(isinstance(files, dict) and isinstance(pinned, dict), "Expected digest maps")
-    required = {"design.md", DESIGN_REVIEW, "checks.json", "metrics.json",
-                f"code/{EXPERIMENT}/probe.py", "results.csv", "execution.csv", "config.json",
+    required = {"design.md", design_review, "checks.json", "metrics.json",
+                f"code/{experiment}/{entry}", "results.csv", "execution.csv", "config.json",
                 "input_manifest.json", "environment_report.json", "clusters.csv", "report.md"}
     require(required <= files.keys(), "Missing snapshot evidence")
     require({AUDIT, REPRO, REVIEW, REPORT} <= pinned.keys(), "Missing independent pins")
@@ -70,8 +76,8 @@ def check_files(run, files, pinned, commit, root):
             actual.add(path.relative_to(run).as_posix())
     require(actual == expected | {MANIFEST}, f"Unmatched files: {actual ^ (expected | {MANIFEST})}")
 
-    originals = {"design.md": f"{EXPERIMENT}/design.md",
-                 DESIGN_REVIEW: f"{EXPERIMENT}/preflight/v2.json"}
+    originals = {"design.md": f"{experiment}/design.md",
+                 design_review: f"{experiment}/preflight/{Path(design_review).name}"}
     documents = {}
     for name, digest in {**files, **pinned}.items():
         path = run / name
@@ -79,7 +85,7 @@ def check_files(run, files, pinned, commit, root):
             source = originals.get(name, name.removeprefix("code/"))
             require(sha(git(root, "cat-file", "blob", f"{commit}:{source}")) == digest,
                     f"Source mismatch: {name}")
-        if name in {"checks.json", "metrics.json", DESIGN_REVIEW, AUDIT, REPRO, REVIEW, REPORT}:
+        if name in {"checks.json", "metrics.json", design_review, AUDIT, REPRO, REVIEW, REPORT}:
             data = path.read_bytes()
             require(sha(data) == digest, f"Digest mismatch: {name}")
             if name == REPORT:
@@ -108,18 +114,25 @@ def check(run, pins_path, claim=None, root=ROOT):
     snapshot = sha(raw)
     require(snapshot == pins["snapshot_hash"], "Snapshot changed")
     manifest = parse(raw)
-    require(manifest["experiment_id"] == "E19-P1" and manifest["run_id"] == run.name
+    require(manifest["experiment_id"] in PROFILES and manifest["run_id"] == run.name
             and manifest["author_session_id"] == roles["author"], "Invalid run identity")
     commit = manifest["reviewed_commit"]
     require(isinstance(commit, str) and re.fullmatch("[0-9a-f]{40}", commit)
             and git(root, "rev-parse", "--verify", commit + "^{commit}").decode().strip() == commit,
             "Invalid reviewed commit")
-    docs = check_files(run, manifest["files"], pins["files"], commit, root)
-    design = docs[DESIGN_REVIEW]
+    profile = PROFILES[manifest["experiment_id"]]
+    _, design_review, _, claims, totals = profile
+    docs = check_files(run, manifest["files"], pins["files"], commit, root, profile)
+    design = docs[design_review]
     require(design["design_decision"] == "PASS" and design["reviewer_session_id"] == roles["design"]
             and design["design_hash"] == manifest["design_hash"] == manifest["files"]["design.md"],
             "Design approval mismatch")
     require(docs["checks.json"]["complete"] is True, "Incomplete run")
+    checks = docs["checks.json"]
+    require(all(checks[k] is True for k in ("unique", "order_invariant", "current_matched"))
+            and tuple(checks[k] for k in ("n_rows", "n_episodes", "frames")) == totals,
+            "Evidence scope mismatch")
+    require(set(docs["metrics.json"]["hypotheses"]) == claims, "Hypothesis mismatch")
     for role, path in (("audit", AUDIT), ("reproduction", REPRO)):
         decision = docs[path]
         require(decision["status"] == "PASS" and decision["session_id"] == roles[role]
@@ -141,16 +154,18 @@ def check(run, pins_path, claim=None, root=ROOT):
         require(field in review and review[field] is not None, f"Missing review field {field}")
     require(review["summary"] and review["evidence_references"], "No review evidence")
     supported = review["supported_claims"]
-    require(isinstance(supported, list) and set(supported) <= CLAIMS
+    require(isinstance(supported, list) and set(supported) <= claims
             and len(set(supported)) == len(supported), "Invalid supported claims")
     admitted = []
-    for key in sorted(CLAIMS):
+    for key in sorted(claims):
         outcome = docs["metrics.json"]["hypotheses"][key]["outcome"]
         require(outcome in {"SUPPORT", "SUPPORTED", "REFUTE", "REFUTED", "INCONCLUSIVE"},
                 f"Invalid outcome: {key}")
         if key in supported and outcome in {"SUPPORT", "SUPPORTED"}:
             admitted.append(key)
-    return {"status": "PASS" if claim is None or claim in admitted else "HOLD",
+    allowed = claim is None or claim in admitted
+    return {"status": "PASS" if allowed else "HOLD",
+            "reason": "Verified evidence" if allowed else f"No reviewed positive support for {claim}",
             "evidence": "PASS", "admitted_claims": admitted, "snapshot_hash": snapshot}
 
 
