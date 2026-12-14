@@ -49,7 +49,7 @@ def score(rows,actions,seeds):
           outcome='SUPPORTED' if lo>.80 else 'REFUTED' if hi<.80 else 'INCONCLUSIVE')),policies={},
           clusters_with_joint_single={b:sum(bool(x[b+'_hits']) for x in reports)
                                        for b in ('00','01','10','11')})
-    for name in POLICIES+SINGLES:
+    for name in list(POLICIES)+SINGLES:
         sub=[r for r in rows if r['policy']==name]
         bad=sum(x['reference']=='PENETRATION' for x in sub)
         yes=sum(x['decision']=='PASS' for x in sub)
