@@ -56,3 +56,18 @@ class ReportingTests(unittest.TestCase):
         self.assertEqual(stats['contact_free_disagreements'], [3])
         self.assertEqual(stats['contact_hits'], 1)
         self.assertEqual(stats['correct_three'], 2)
+
+
+class DiagnosticTests(unittest.TestCase):
+    def test_gap_requires_an_explicit_continuity_assumption(self):
+        from experiments.E1_8_observation_coverage.diagnose import hypotheses
+        views = dict(F=([0, .1], [0, .9]), R=([1, .1], [1, .9]),
+                     L=([.1, 0], [.9, 0]), H=([.1, 1], [.9, 1]))
+        observed = {'marker': {key: dict(lower=a, upper=b) for key, (a, b) in views.items()}}
+        measured, assumed = hypotheses(observed)
+        cmd = ([1.15, 1.15, .85], 0, 0, 0, 1)
+        self.assertEqual(state(sweep_gap(cmd, .25, measured)), 'FREE')
+        self.assertEqual(state(sweep_gap(cmd, .25, assumed)), 'PENETRATION')
+        del observed['marker']['H']
+        with self.assertRaises(KeyError):
+            hypotheses(observed)
