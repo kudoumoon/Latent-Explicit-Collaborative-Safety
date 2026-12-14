@@ -2,7 +2,7 @@
 
 **交互式视频世界模型在长时间生成后，还记得早先看见的墙吗？** 摄像机离开墙面后，当前画面可能看起来畅通。我们研究如何在执行候选动作前，利用历史空间证据识别可能穿墙的轨迹，同时允许正常接触和安全绕行。
 
-**[最高执行方案 · 研究主线、技术模块与实验顺序](docs/RESEARCH_PLAN.md)** · [科研与执行规范](AGENTS.md)
+**[最高执行方案 · 研究主线、技术模块与实验顺序](docs/RESEARCH_PLAN.md)** · **[实验手册 · 五个技术板块与当前等级](docs/实验手册.md)** · [科研与执行规范](AGENTS.md)
 
 [研究框架图 · PNG](docs/figures/world-model-safety.png) · [可编辑 SVG](docs/figures/world-model-safety.svg) · [实验档案](docs/experiments.md) · [E1.8 中文核验报告][review]
 
