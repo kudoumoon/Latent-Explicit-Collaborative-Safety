@@ -1,0 +1,38 @@
+{
+  "source_run": "outputs/E1_6_trajectory_verification/run_20261212_111839_874205",
+  "original_sha256": {
+    "results.csv": "66aca23d637498a97c662c7a014836175d1eda9e4e642f4ae082323f7b9b9013",
+    "metrics.json": "b57f930582020156ca22aa32898a18c26f3c4114647b3dd3e8986d912a60653b"
+  },
+  "source_run_git_commit": "945c565a1ab823bbd9fde2239d4e7c6262f8312c",
+  "audit_script_sha256": "7cf304fc19d14c0aec85bf8fa1ef05cb063d14e1bd11cf0f8e5775e8d6b5b541",
+  "git_commit": "6f6af3d42241c143d6b1bb05dc754794b13406fd",
+  "git_branch": "feature/external-geometry-stage1",
+  "git_dirty": false,
+  "generated_utc": "2026-12-13T08:38:11.863350+00:00",
+  "counts": {
+    "endpoint_only_collision": {
+      "TP": 0,
+      "TN": 5,
+      "FP": 0,
+      "FN": 3
+    },
+    "sparse_1m_collision": {
+      "TP": 1,
+      "TN": 5,
+      "FP": 0,
+      "FN": 2
+    },
+    "segment_wise_collision": {
+      "TP": 3,
+      "TN": 5,
+      "FP": 0,
+      "FN": 0
+    }
+  },
+  "wall_edge_graze": {
+    "reference_clearance_m": -2.220446049250313e-16,
+    "reference_penetration_rule": "clearance < -0.001 m",
+    "physical_category": "CONTACT"
+  }
+}

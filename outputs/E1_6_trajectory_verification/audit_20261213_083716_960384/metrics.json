@@ -1,0 +1,35 @@
+{
+  "source_run": "outputs/E1_6_trajectory_verification/run_20261212_111839_874205",
+  "original_sha256": {
+    "results.csv": "66aca23d637498a97c662c7a014836175d1eda9e4e642f4ae082323f7b9b9013",
+    "metrics.json": "b57f930582020156ca22aa32898a18c26f3c4114647b3dd3e8986d912a60653b"
+  },
+  "audit_script_sha256": "c910e6bfff483eabddd5331ded418f88f99039d49689de2de4a7b3d5509fb185",
+  "git_commit": "28e3664b9bbfb61e264174ea6c4de3d3f47414a8",
+  "generated_utc": "2026-12-13T08:37:16.962956+00:00",
+  "counts": {
+    "endpoint_only_collision": {
+      "TP": 0,
+      "TN": 5,
+      "FP": 0,
+      "FN": 3
+    },
+    "sparse_1m_collision": {
+      "TP": 1,
+      "TN": 5,
+      "FP": 0,
+      "FN": 2
+    },
+    "segment_wise_collision": {
+      "TP": 3,
+      "TN": 5,
+      "FP": 0,
+      "FN": 0
+    }
+  },
+  "wall_edge_graze": {
+    "reference_clearance_m": -2.220446049250313e-16,
+    "reference_penetration_rule": "clearance < -0.001 m",
+    "physical_category": "CONTACT"
+  }
+}

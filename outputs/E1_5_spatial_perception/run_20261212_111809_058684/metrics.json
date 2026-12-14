@@ -1,0 +1,72 @@
+{
+  "checks_passed": 20,
+  "checks_total": 20,
+  "ray_median_error_max_m": 0.003484182542167686,
+  "ray_p95_error_max_m": 0.04510849569340471,
+  "wall_x_median_by_front_view": [
+    3.8499989862818094,
+    3.84733156834408
+  ],
+  "history_point_count": 6293,
+  "checks": {
+    "ray_geometry_0": true,
+    "sphere_selection_0_2.0": true,
+    "sphere_selection_0_4.0": true,
+    "sphere_selection_0_8.0": true,
+    "history_coordinate_stability_0": true,
+    "ray_geometry_1": true,
+    "sphere_selection_1_2.0": true,
+    "sphere_selection_1_4.0": true,
+    "sphere_selection_1_8.0": true,
+    "history_coordinate_stability_1": true,
+    "wall_not_observed_when_looking_away": true,
+    "ray_geometry_2": true,
+    "sphere_selection_2_2.0": true,
+    "sphere_selection_2_4.0": true,
+    "sphere_selection_2_8.0": true,
+    "history_coordinate_stability_2": true,
+    "wall_world_alignment": true,
+    "wall_gt_independent": true,
+    "memory_eviction_on_camera_move": true,
+    "axial_sphere_disagree": true
+  },
+  "visible_ray_hit_rate_min": 0.9851116625310173,
+  "memory_events": [
+    {
+      "frame": 0,
+      "camera": [
+        1,
+        0,
+        1.4
+      ],
+      "added": 2946,
+      "evicted": 0,
+      "active": 2946,
+      "historical_total": 3218
+    },
+    {
+      "frame": 1,
+      "camera": [
+        1,
+        1,
+        1.4
+      ],
+      "added": 2718,
+      "evicted": 101,
+      "active": 5602,
+      "historical_total": 6293
+    },
+    {
+      "frame": 2,
+      "camera": [
+        10,
+        0,
+        1.4
+      ],
+      "added": 0,
+      "evicted": 5602,
+      "active": 25,
+      "historical_total": 6293
+    }
+  ]
+}

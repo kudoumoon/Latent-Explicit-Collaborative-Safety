@@ -1,0 +1,100 @@
+{
+  "methods": {
+    "1m": {
+      "tp": 9,
+      "tn": 16,
+      "fp": 0,
+      "fn": 11,
+      "accuracy": 0.6944444444444444,
+      "false_safe": 0.55,
+      "false_positive": 0.0,
+      "three_state": 0.6388888888888888,
+      "contact_hits": 3,
+      "median_us": 32.378,
+      "p95_us": 42.11825,
+      "misses": [
+        "thin_fast",
+        "thin_small_agent",
+        "edge0",
+        "edge1",
+        "edge2",
+        "back",
+        "fast0_0.1",
+        "fast0_0.25",
+        "fast1_0.1",
+        "fast1_0.25",
+        "fast3_0.1"
+      ],
+      "rejects": []
+    },
+    "5cm": {
+      "tp": 17,
+      "tn": 14,
+      "fp": 2,
+      "fn": 3,
+      "accuracy": 0.8611111111111112,
+      "false_safe": 0.15,
+      "false_positive": 0.125,
+      "three_state": 0.8333333333333334,
+      "contact_hits": 3,
+      "median_us": 301.077,
+      "p95_us": 316.20725,
+      "misses": [
+        "edge1",
+        "edge2",
+        "back"
+      ],
+      "rejects": [
+        "edge4",
+        "edge5"
+      ]
+    },
+    "slab": {
+      "tp": 17,
+      "tn": 13,
+      "fp": 3,
+      "fn": 3,
+      "accuracy": 0.8333333333333334,
+      "false_safe": 0.15,
+      "false_positive": 0.1875,
+      "three_state": 0.8055555555555556,
+      "contact_hits": 3,
+      "median_us": 343.4125,
+      "p95_us": 1914.4705000000001,
+      "misses": [
+        "edge1",
+        "edge2",
+        "back"
+      ],
+      "rejects": [
+        "edge4",
+        "edge5",
+        "corner"
+      ]
+    },
+    "sweep": {
+      "tp": 17,
+      "tn": 14,
+      "fp": 2,
+      "fn": 3,
+      "accuracy": 0.8611111111111112,
+      "false_safe": 0.15,
+      "false_positive": 0.125,
+      "three_state": 0.8333333333333334,
+      "contact_hits": 3,
+      "median_us": 9.377500000000001,
+      "p95_us": 13.347,
+      "misses": [
+        "edge1",
+        "edge2",
+        "back"
+      ],
+      "rejects": [
+        "edge4",
+        "edge5"
+      ]
+    }
+  },
+  "uncertain": [],
+  "contact_count": 5
+}
