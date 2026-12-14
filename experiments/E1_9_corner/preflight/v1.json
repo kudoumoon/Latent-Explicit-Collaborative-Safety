@@ -1,0 +1,20 @@
+{
+  "design_hash": "e4d659285f77345a638d5d91333a0a583f06c71474d4ebd836ed2e2de14a9a4c",
+  "design_decision": "PASS",
+  "reviewer_session_id": "/root/pre3",
+  "reviewed_at": "2026-12-14T19:24:32.860810+00:00",
+  "evidence": [
+    "Independent design review only. Read AGENTS.md, RESEARCH_PLAN sections 3 and 4, P2 protocol, cross.py and evidence.py at 678b317, P2 report and round 01 review, and the angle development protocol. No P3 implementation, tests or outcomes were evaluated. Approval is limited to F1.",
+    "P2 had matching ALL and TWO decisions on the earlier axial panel. Its 29001–29040 seeds are disjoint from the fixed 39001–39080 test. The development search on 401–403 used geometry for selection. The 21 fixed headings and single length now prevent adaptive angle or length selection per test layout. No replacement, optional stopping or pooling is allowed.",
+    "The matched 00 world is a physically free negative control. The closest room wall lies at least 2.5 m from the origin and the swept radius from the origin is at most 1.25 m. The prefix stays at y <= 0 and the 01 box starts at y >= .72, leaving at least .47 m clearance. Matched final inputs, replay and order checks, separate PyBullet labels, endpoint sampling and half-step sensitivity are appropriate. A sampled penetration beyond 5 mm is already a witness of penetration along this path.",
+    "The P2 scan keeps the first point per rounded cell within a frame and the write prioritizes new observations across frames. Using the post-deduplication historical minimum isolates evidence available after that first step. Any qualifying prior point has norm below 1.249 m, hence distance below 2.029 m from every prefix camera in this planar model. Eviction cannot explain its loss. A strictly later point in that cell, identical replay and changing only this representative with free marks fixed establish sufficiency for a decision reversal.",
+    "CURRENT, FIRST, LAST and TWO retain the P2 observation rules and capacity ceiling. DROP checks sensitivity to prior y-region occupancy, SWAP to mismatched history, and MARGIN to extra stoppage. Separate unknowns, safe stops, raw denominators and actual payloads are essential. The offline restored point uses information unavailable to these methods and is excluded from policy comparisons.",
+    "The 80 independent layout draws are the analysis units. Each contributes a single indicator for any qualifying action in 01, including a zero when no angle qualifies. Two-sided exact 95% limits imply support at 9–80 events, inconclusive at 1–8 and refutation only at 0 (upper .045064). Exact binomial power for support is .4073 at true panel frequency .10 and .8658 at .15. A 5% boundary test is viable but has low sensitivity to modest excess."
+  ],
+  "issues": [
+    "Interpretation only. Angle selection on development cases deliberately enriches corner encounters. The endpoint includes exposure to a penetration and free-grid coverage as well as representative loss. It cannot estimate frequency per action, conditional on exposure, or under natural behavior.",
+    "The isolated replacement is a sufficient intervention. Reprojection error, within-frame sampling and false free coverage can coexist. Perimeter errors and all nonqualifying leaks must remain visible. A below-threshold frequency would leave individual counterexamples intact.",
+    "The regional deletion leaves free marks unchanged, SWAP is artificial, and the margin can increase UNKNOWN. Shared capacity does not imply equal used bytes or coverage. No mitigation advantage, closed-loop progress, dynamic-world performance or result for general 3D scenes follows."
+  ],
+  "required_revisions": []
+}
