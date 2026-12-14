@@ -1,30 +1,98 @@
 # World Model Safety
 
-This repository investigates safety verification for long-running interactive video world models. The research question is whether an external explicit geometry record and, in later stages, internal DiT features can help assess candidate actions while preserving physical consistency. E1 currently validates a static PyBullet scene, camera rendering, and geometric collision queries. It does not evaluate learned reconstruction, world memory, or a video generator.
+**交互式视频世界模型在长时间生成后，还记得早先看见的墙吗？** 摄像机离开墙面后，当前画面可能看起来畅通。我们研究如何在执行候选动作前，利用历史空间证据识别可能穿墙的轨迹，同时允许正常接触和安全绕行。
 
-## Repository layout
+[研究框架图 · PNG](docs/figures/world-model-safety.png) · [可编辑 SVG](docs/figures/world-model-safety.svg) · [实验档案](docs/experiments.md) · [E1.8 中文核验报告][review] · [科研规范](AGENTS.md)
 
-- `experiments/E1_static_physics_world/` contains the E1 runner and archived initial script.
-- `src/` is reserved for reusable code; `configs/` for future experiment configurations.
-- `scripts/` contains environment activation; `docs/` contains research review notes.
-- `outputs/` contains run-specific artifacts. Small configurations, metrics, reports, and selected visual evidence are tracked. Large arrays and logs stay local.
-- `checkpoints/` and `logs/` are local artifact directories.
+## 研究框架
 
-## Environment and E1 run
+**已核验的几何基线。** 相机视锥体决定可见表面。RGB-D、内参与位姿将这些表面还原到世界坐标，再按相机中心的欧氏距离筛选。对每个候选动作，[解析 Sweep](src/wms/sweep.py) 沿直线或圆弧求定高胶囊的水平截面与有限墙面之间的最小间距。PyBullet 独立提供评估标签，真实物体坐标不进入观测验证器。
 
-The project has been tested in the `wm_safety` Conda environment with Python 3.10, PyBullet 3.2.7, OpenCV 4.11.0, NumPy 1.26.4, and Matplotlib 3.10.9. The existing `scripts/activate_wm_safety.sh` uses machine-specific Conda paths and proxy settings. Review it before sourcing on another host. The local `env.sh` is excluded from Git.
+**待验证的协同假设。** 同一候选动作可能关联两类证据，一类来自显式三维空间记忆，另一类来自 DiT 的历史中间隐藏特征。计划比较无安全模块、仅几何、仅隐式和融合四组，联合考察漏放、误拒和任务进度。当前实验没有接入视频生成主干，也没有验证长期生成一致性。[主干模型计划][proposal]
+
+## 已核验实验
+
+| 阶段 | 在固定场景中观察到什么 | 核验入口 |
+|---|---|---|
+| [E1 · 静态物理世界](outputs/E1_static_physics_world/run_20261212_104746_860447/report.md) | 17 项检查通过。1 m 采样漏掉了 4 cm 薄墙。 | [检查表](outputs/E1_static_physics_world/run_20261212_104746_860447/checks.json) · [碰撞距离](outputs/E1_static_physics_world/run_20261212_104746_860447/collision/results.json) · [采样图](outputs/E1_static_physics_world/run_20261212_104746_860447/collision/sampling_sensitivity.png) |
+| [E1.5 · 空间感知](outputs/E1_5_spatial_perception/run_20261212_111809_058684/report.md) | 首帧半径 4 m 时球内保留 2,946 点，轴向阈值多保留 165 个球外点。 | [逐帧数据](outputs/E1_5_spatial_perception/run_20261212_111809_058684/results.csv) · [记忆更新](outputs/E1_5_spatial_perception/run_20261212_111809_058684/visualizations/memory_events.json) · [筛选图](outputs/E1_5_spatial_perception/run_20261212_111809_058684/visualizations/selection.png) |
+| [E1.6 · 轨迹与字段复核](outputs/E1_6_trajectory_verification/audit_20261213_083811_862615/review_zh.md) | 8 例中有 3 例穿透。仅终点、1 m 采样、逐段相交分别漏掉 3、2、0 例。 | [原始表](outputs/E1_6_trajectory_verification/run_20261212_111839_874205/results.csv) · [重算表](outputs/E1_6_trajectory_verification/audit_20261213_083811_862615/comparison.csv) · [采样位置](outputs/E1_6_trajectory_verification/audit_20261213_083811_862615/sample_positions.json) · [对比图](outputs/E1_6_trajectory_verification/audit_20261213_083811_862615/comparison.png) |
+| [E1.7 · Sweep 选型](outputs/E1_7_verification/run_20261213_122213_686999/review_zh.md) | 36 例中 Sweep 与 5 cm 采样逐例同判。CPU 查询中位耗时分别约 9.20 和 297.96 µs。 | [实验设计](experiments/E1_7_verification/design.md) · [逐例判定](outputs/E1_7_verification/run_20261213_122213_686999/results.csv) · [指标](outputs/E1_7_verification/run_20261213_122213_686999/metrics.json) · [对比图](outputs/E1_7_verification/run_20261213_122213_686999/visualizations/comparison.png) |
+
+E1.7 采用 ±1 mm 接触带。仅 `PENETRATION` 拒绝，`CONTACT` 和 `FREE` 允许。Sweep 漏放 **3/20** 条穿透轨迹，误拒 **2/16** 条非穿透轨迹。两个墙边漏放和一个背面漏放促成了下一组观测对照。上述时延只包含单次验证，不含感知与建图。
+
+## E1.8 核验入口
+
+[先读中文审查报告][review] · [查看全部实验代码][code] · [固定提交 be85fa5](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/commit/be85fa57e3389d260d0c414a4027c8cf4b5793b9)
+
+本节链接固定到 E1.8 的独立版本，供研究人员核验。中心机位下，四面观测加边界裁剪（Clip）在原 36 例中三态全部正确，在新增 50 例中仍漏放 **6/20** 条穿透轨迹，其中 5 条被判为接触，1 条被判为自由。三个机位复用同一批路径。
+
+| 核验内容 | 直接打开 |
+|---|---|
+| 实验规则与实现 | [预定方案][design] · [运行脚本][run] · [观测面与裁剪][faces] · [指标与绘图][summary] · [测试][test] |
+| 主实验 | [运行目录][primary] · [统计报告][report] · [逐例间距 CSV][csv] · [指标与错误清单][stats] |
+| 复现条件 | [配置及输入哈希][config] · [环境与代码版本][env] · [离线场景真值][scene] |
+| 实测表面范围 | [中心机位][center] · [负向偏移][minus] · [正向偏移][plus] |
+| 主实验图片 | [漏放与误拒对比][compare] · [逐案例分歧图][different] |
+| 墙角事后诊断 | [诊断说明][post-report] · [逐例标记 CSV][post-csv] · [汇总指标][post-stats] · [墙角缺口图][corner] |
+| 诊断复现 | [诊断目录][post] · [分析脚本][diagnose] · [输入配置][post-config] · [环境][post-env] |
+| 首次启动失败 | [原因及错误摘录][fail] · [当次配置][fail-config] |
+
+事后诊断提出了矩形连续性假设，复用了主实验样本。标记为待核验的动作仍按原判定计分。E2 的独立记忆策略研究可查阅[阶段记录](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/4c61509f6f34d1242844be951f2a7f4c6230418a/docs/external_geometry_stage1_review.md)和[各次运行](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/4c61509f6f34d1242844be951f2a7f4c6230418a/outputs/E2_spatial_memory)。E1.8 和 E2 的实现暂留各自研究分支。
+
+## 复现与核验
+
+在仓库根目录使用 Python 3.10 和 [固定依赖](requirements.txt)。几何基线在 CPU 上运行，使用 PyBullet TinyRenderer，无需下载模型或数据集。已有 `wm_safety` 环境可直接运行测试。新环境可按以下方式准备。
 
 ```bash
-source scripts/activate_wm_safety.sh
-python experiments/E1_static_physics_world/run_e1.py --step 0.02
+python3.10 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+PYTHONPATH=src python -m unittest discover -s tests -v
+sha256sum --check --quiet docs/results.sha256
 ```
 
-Each run creates a unique directory under `outputs/E1_static_physics_world/`. Review `report.md`, `checks.json`, `metrics.json`, `collision/results.json`, and `environment_report.json` together. Ground truth in `geometry/scene_gt.json` must remain separate from future observation-derived geometry. E1 uses CPU and PyBullet TinyRenderer.
+下列命令各自独立。运行前检查版本及未提交改动。E1.6 复核程序读取已归档的固定运行。旧版记录器在系统装有不可执行的 `nvidia-smi` 占位文件时会中止，详见[启动失败记录][fail]。
 
-## Version and experiment records
+```bash
+git status --short --branch
+git rev-parse HEAD
+python experiments/E1_static_physics_world/run_e1.py --step 0.02
+python experiments/E1_5_spatial_perception/run.py
+python experiments/E1_6_trajectory_verification/run.py
+python experiments/E1_6_trajectory_verification/audit_baselines.py
+python experiments/E1_7_verification/run.py
+```
 
-Use `main` for reviewed stable code. Develop later stages on branches such as `feature/e1.5`, `feature/e1.6`, and `feature/e2-memory`. Merge after researcher review. Use concise commit subjects with `init:`, `exp:`, `fix:`, or `docs:`. Create milestone tags only after reviewing the corresponding commit. Do not treat a tag as evidence that an experiment passed.
+[共享模块](src/wms/)提供相机、几何和运动计算。[实验脚本](experiments/)按阶段组织，[测试](tests/)覆盖几何不变量。每次运行写入 [outputs/](outputs/) 下的独立目录。保留失败记录、配置、版本、指标和图表。大数组、逐次计时和原始日志按 [.gitignore](.gitignore) 保留在实验机，迁移时需单独备份。方法变更先在研究分支审查，获认可后再进入 `main`。
 
-Before each important experiment, check `git status --short --branch` and `git rev-parse HEAD`. The E1 runner records the actual commit, branch, dirty state, source SHA-256, configuration, seed, versions, command, and UTC start/end times. A dirty worktree is recorded explicitly. Preserve all failed runs. Check ignored local artifacts before moving hosts, since Git does not transfer raw depth arrays or logs.
-
-The project follows the experimental authenticity rules in `AGENTS.md`. Results, including failures and negative findings, must be reported from actual runs.
+[review]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/docs/E1_8_review_zh.md
+[design]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/experiments/E1_8_observation_coverage/design.md
+[code]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/be85fa57e3389d260d0c414a4027c8cf4b5793b9/experiments/E1_8_observation_coverage
+[run]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/experiments/E1_8_observation_coverage/run.py
+[faces]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/src/wms/observed_faces.py
+[summary]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/experiments/E1_8_observation_coverage/reporting.py
+[test]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/tests/test_observed_faces.py
+[primary]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074932_347426
+[post]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_corner_diagnostic/run_20261214_075144_041861
+[diagnose]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/experiments/E1_8_observation_coverage/diagnose.py
+[proposal]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/docs/backbone_plan.md
+[fail]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074844_553403/report.md
+[fail-config]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074844_553403/config.json
+[scene]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074932_347426/scene_gt.json
+[compare]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074932_347426/visualizations/comparison.png
+[different]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074932_347426/visualizations/disagreements.png
+[corner]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_corner_diagnostic/run_20261214_075144_041861/visualizations/corner.png
+[center]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074932_347426/visualizations/center_observations.json
+[minus]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074932_347426/visualizations/minus_observations.json
+[plus]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074932_347426/visualizations/plus_observations.json
+[config]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074932_347426/config.json
+[env]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074932_347426/environment_report.json
+[report]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074932_347426/report.md
+[csv]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074932_347426/results.csv
+[stats]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074932_347426/metrics.json
+[post-config]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_corner_diagnostic/run_20261214_075144_041861/config.json
+[post-env]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_corner_diagnostic/run_20261214_075144_041861/environment_report.json
+[post-report]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_corner_diagnostic/run_20261214_075144_041861/report.md
+[post-csv]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_corner_diagnostic/run_20261214_075144_041861/results.csv
+[post-stats]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_corner_diagnostic/run_20261214_075144_041861/metrics.json

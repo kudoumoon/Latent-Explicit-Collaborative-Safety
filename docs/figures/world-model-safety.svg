@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">World Model Safety | Action-conditioned safety verification</title>
+  <desc id="desc">RGB-D surfaces in world coordinates and a candidate trajectory enter the analytic Sweep baseline. The planned branch would use the same action to read historical DiT hidden features and combine latent risk with geometric evidence. PyBullet supplies independent reference labels only during evaluation.</desc>
+  <defs>
+    <style>
+      text{font-family:"DejaVu Sans",Arial,sans-serif;fill:#142e44}
+      .eyebrow{font-size:16px;font-weight:bold;letter-spacing:2px}
+      .head{font-size:42px;letter-spacing:-1.45px;font-weight:bold}
+      .label{font-size:23px;font-weight:bold;letter-spacing:-.45px}
+      .body{font-size:18px;fill:#40566c}
+      .micro{font-size:15px;font-weight:bold;letter-spacing:.6px}
+      .green{fill:#006d69}
+      .purple{fill:#654698}
+      .panel{fill:white;stroke:#91c5bf;stroke-width:2}
+      .future{fill:#fcfbff;stroke:#a995cc;stroke-width:2;stroke-dasharray:8 5}
+      .edge{fill:none;stroke:#147b75;stroke-width:3;marker-end:url(#arrow)}
+      .plan{fill:none;stroke:#7251a3;stroke-width:3;stroke-dasharray:7 5;marker-end:url(#dashed)}
+      .thin{fill:none;stroke:#567489;stroke-width:2.3;stroke-linejoin:round;stroke-linecap:round}
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8Z" fill="#147b75"/></marker>
+    <marker id="dashed" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8Z" fill="#7251a3"/></marker>
+    <pattern id="dots" width="13" height="12" patternUnits="userSpaceOnUse"><circle cx="4" cy="5" r="2.4" fill="#078077"/></pattern>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18V0H18" stroke="#dbe8eb" stroke-width="1.4" fill="none"/></pattern>
+    <g id="tokens"><rect width="35" height="38" rx="6" fill="#ece6f7" stroke="#9276c1" stroke-width="1.5"/><path d="M9 28V19M17 28V10M25 28V15" fill="none" stroke="#8663b5" stroke-width="4" stroke-linecap="round"/></g>
+  </defs>
+  <rect width="1600" height="1000" fill="#f5f8fa"/>
+  <path d="M54 29H79V54H54Z" fill="#14344a"/><path d="M67 42H92V67H67Z" fill="#11837c"/><path d="M67 42H79V54H67Z" fill="#a0e5d4"/>
+  <text x="111" y="54" class="eyebrow">WORLD MODEL SAFETY</text>
+  <text x="52" y="116" class="head">Action-conditioned safety verification</text>
+  <path d="M1020 47H1072" class="edge"/><text x="1085" y="54" class="body">Geometry baseline</text>
+  <path d="M1300 47H1352" class="plan"/><text x="1365" y="54" class="body">Planned research</text>
+  <text x="52" y="166" class="eyebrow green">01   /   EXPLICIT GEOMETRY</text>
+  <text x="1548" y="166" text-anchor="end" class="body">Controlled scenes  ·  Known pose  ·  Level motion</text>
+  <!-- Observed surfaces, selection and continuous trajectory verification -->
+  <rect x="52" y="187" width="336" height="247" rx="17" class="panel"/>
+  <rect x="438" y="187" width="336" height="247" rx="17" class="panel"/>
+  <rect x="824" y="187" width="336" height="247" rx="17" class="panel"/>
+  <rect x="1210" y="187" width="338" height="247" rx="17" class="panel"/>
+  <path d="M395 311H430" class="edge"/><path d="M781 311H816" class="edge"/><path d="M1167 311H1202" class="edge"/>
+  <g transform="translate(52 187)">
+    <path d="M88 72L235 14V129Z" fill="#d7f2eb"/>
+    <path d="M88 72L235 14M88 72L235 129M88 72H235" stroke="#229286" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+    <rect x="50" y="55" width="36" height="34" rx="6" fill="#163a51"/><path d="M84 64L103 54V90L84 80Z" fill="#163a51"/>
+    <path d="M218 33L256 22V116L218 127Z" fill="#adc1cc"/><path d="M218 33V127" stroke="#097a72" stroke-width="7"/>
+    <path d="M273 41V115" stroke="#9fb1be" stroke-width="4" stroke-dasharray="5 6"/>
+    <text x="22" y="165" class="label">RGB-D observation</text>
+    <text x="22" y="197" class="body">Camera pose + intrinsics</text>
+    <text x="22" y="222" class="body">Visible surfaces only</text>
+  </g>
+  <g transform="translate(438 187)">
+    <circle cx="168" cy="72" r="57" fill="#e4f6f2" stroke="#1b9285" stroke-width="2.5"/>
+    <ellipse cx="168" cy="72" rx="57" ry="19" fill="none" stroke="#74b7af" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <path d="M179 29L213 51V98L179 119Z" fill="url(#dots)"/>
+    <path d="M168 72L129 32" stroke="#056f6a" stroke-width="2"/>
+    <text x="137" y="68" class="micro green">R</text><circle cx="168" cy="72" r="5.5" fill="#17384d"/>
+    <path d="M251 51H288M251 64H288M251 77H288M251 90H288" stroke="#a9b7c1" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 11"/>
+    <text x="22" y="165" class="label">3D spatial memory</text>
+    <text x="22" y="197" class="body">Backproject axial depth</text>
+    <text x="22" y="222" class="body">Retain points within radius R</text>
+  </g>
+  <g transform="translate(824 187)">
+    <rect x="28" y="15" width="280" height="115" fill="url(#grid)"/>
+    <path d="M61 104A192 192 0 0 1 264 48" stroke="#abe1d8" stroke-width="43" stroke-linecap="round" fill="none"/>
+    <path d="M61 104A192 192 0 0 1 264 48" stroke="#086e68" stroke-width="2.6" stroke-dasharray="7 5" fill="none"/>
+    <circle cx="61" cy="104" r="21.5" stroke="#0a7a72" stroke-width="2.5" fill="#e5f6f2"/>
+    <circle cx="61" cy="104" r="4" fill="#0a7a72"/>
+    <rect x="208" y="48" width="16" height="79" rx="2" fill="#183f55"/>
+    <circle cx="216" cy="48" r="7" fill="#cb593e" stroke="#fff" stroke-width="2"/>
+    <text x="22" y="165" class="label">Analytic Sweep</text>
+    <text x="22" y="197" class="body">Sweep a disk along the path</text>
+    <text x="22" y="222" class="body">Gap to observed wall faces</text>
+  </g>
+  <g transform="translate(1210 187)">
+    <path d="M35 44H104M135 44H204M235 44H304" stroke="#1f4154" stroke-width="6"/>
+    <circle cx="69" cy="80" r="20" fill="#ceede6" stroke="#0b8077" stroke-width="2.5"/>
+    <circle cx="169" cy="64" r="20" fill="#ffe9c7" stroke="#b67919" stroke-width="2.5"/>
+    <circle cx="269" cy="53" r="20" fill="#f5b5a6" fill-opacity=".85" stroke="#bc5238" stroke-width="2.5"/>
+    <text x="69" y="125" font-size="15" text-anchor="middle" class="green">Free</text>
+    <text x="169" y="125" font-size="15" text-anchor="middle">Contact</text>
+    <text x="269" y="125" font-size="15" text-anchor="middle">Penetration</text>
+    <text x="22" y="165" class="label">Geometric state</text>
+    <text x="22" y="197" class="body">Contact band  ±1 mm</text>
+    <text x="22" y="222" class="body">Reject only penetration</text>
+  </g>
+  <!-- A shared action connects the evidence paths -->
+  <path d="M992 473V442" class="edge"/>
+  <rect x="438" y="473" width="722" height="76" rx="14" fill="#15374c"/>
+  <text x="466" y="519" style="font-weight:bold;font-size:22px;fill:#fff">Candidate action</text>
+  <path d="M699 490V532" stroke="#6e8b9c" stroke-width="1.5"/>
+  <text x="723" y="518" style="font-size:18px;fill:#def1f6">Pose, speed, yaw rate, duration, radius</text>
+  <path d="M606 549V603" class="plan"/>
+  <path d="M1380 434V603" class="plan"/>
+  <text x="52" y="588" class="eyebrow purple">02   /   LATENT HISTORY</text>
+  <text x="1159" y="587" class="body" text-anchor="end">Proposed evidence path  ·  Not yet evaluated</text>
+  <rect x="52" y="612" width="336" height="188" rx="17" class="future"/>
+  <rect x="438" y="612" width="336" height="188" rx="17" class="future"/>
+  <rect x="824" y="612" width="336" height="188" rx="17" class="future"/>
+  <rect x="1210" y="612" width="338" height="188" rx="17" class="future"/>
+  <path d="M395 706H430" class="plan"/><path d="M781 706H816" class="plan"/><path d="M1167 706H1202" class="plan"/>
+  <g transform="translate(52 612)">
+    <use xlink:href="#tokens" x="70" y="24"/><use xlink:href="#tokens" x="119" y="24"/><use xlink:href="#tokens" x="168" y="24"/><use xlink:href="#tokens" x="217" y="24"/>
+    <path d="M70 73H252" stroke="#ac9acd" stroke-width="2"/>
+    <text x="22" y="109" class="label">DiT history</text>
+    <text x="22" y="140" class="body">Intermediate hidden states</text>
+    <text x="22" y="165" class="body">from earlier interactions</text>
+  </g>
+  <g transform="translate(438 612)">
+    <path d="M71 28L168 70 119 28M168 28V70L217 28M168 70L265 28" stroke="#c3b6db" fill="none" stroke-width="2"/>
+    <path d="M119 28L168 70 217 28" stroke="#7954aa" fill="none" stroke-width="3"/>
+    <g fill="#c8bcdf"><circle cx="71" cy="28" r="7"/><circle cx="168" cy="28" r="7"/><circle cx="265" cy="28" r="7"/></g>
+    <g fill="#7052a1"><circle cx="119" cy="28" r="9"/><circle cx="217" cy="28" r="9"/><circle cx="168" cy="70" r="9"/></g>
+    <text x="22" y="109" class="label">Evidence retrieval</text>
+    <text x="22" y="140" class="body">Identify historical features</text>
+    <text x="22" y="165" class="body">relevant to this motion</text>
+  </g>
+  <g transform="translate(824 612)">
+    <rect x="68" y="38" width="200" height="15" rx="7.5" fill="#e4d9f3"/>
+    <path d="M177 21V71" stroke="#6b4c9c" stroke-width="3"/>
+    <circle cx="177" cy="45.5" r="10" fill="#7152a4" stroke="#fff" stroke-width="2"/>
+    <text x="22" y="109" class="label">Latent risk</text>
+    <text x="22" y="140" class="body">Estimate action risk from</text>
+    <text x="22" y="165" class="body">the retrieved context</text>
+  </g>
+  <g transform="translate(1210 612)">
+    <path d="M91 29H118L158 48H237" stroke="#087b76" stroke-width="4" fill="none"/>
+    <path d="M91 67H118L158 48H237" stroke="#7251a3" stroke-width="4" fill="none"/>
+    <circle cx="91" cy="29" r="8" fill="#087b76"/><circle cx="91" cy="67" r="8" fill="#7251a3"/>
+    <circle cx="158" cy="48" r="10" fill="#17384d"/><path d="M224 37L240 48L224 59" fill="none" stroke="#17384d" stroke-width="4"/>
+    <text x="22" y="109" class="label">Dual-world fusion</text>
+    <text x="22" y="140" class="body">Combine both signals for</text>
+    <text x="22" y="165" class="body">a candidate safety decision</text>
+  </g>
+  <!-- No return arrow from the simulator reference -->
+  <rect x="52" y="845" width="1496" height="110" rx="14" fill="#e5edf1"/>
+  <text x="78" y="885" class="eyebrow">OFFLINE EVALUATION</text>
+  <text x="78" y="919" class="body">Reference only</text>
+  <path d="M338 863V936" stroke="#bdcdd6" stroke-width="2"/>
+  <text x="370" y="885" class="label">PyBullet reference</text>
+  <text x="370" y="919" class="body">Dense queries along the same paths</text>
+  <text x="803" y="885" class="label">Compare labels</text>
+  <text x="803" y="919" class="body">Misses, false rejections, contact</text>
+  <text x="1190" y="885" class="label">Measure cost</text>
+  <text x="1190" y="919" class="body">Median and p95 CPU latency</text>
+</svg>
