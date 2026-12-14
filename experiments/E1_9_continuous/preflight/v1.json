@@ -1,0 +1,25 @@
+{
+  "design_decision": "REVISE",
+  "design_hash": "31ff8203b37dc88df0019a76a459455f539dcb1144c31f7bef29566cc0c4a097",
+  "reviewer_session_id": "/root/design",
+  "reviewed_at": "2026-12-14T19:02:48Z",
+  "issues": [
+    "KEY at t=11 plus current has a guaranteed free-space coverage hole. Calling it a strong keyframe comparison would confound temporal accumulation with keyframe pose.",
+    "The matched-input rule can be read as applying to the entire RGB-D stream. Matching historical frames would eliminate the intervention.",
+    "H1 could count a surviving point unrelated to the rejection or an UNKNOWN stop. H2 does not explicitly define the reversal or the status required for a blocked rejection. SWAP is an input substitution identity under exact current matching and deterministic readout.",
+    "The probe addresses a short static turn only. It cannot complete the broader revisit, visibility coverage and drift tests of research plan section 4."
+  ],
+  "evidence": [
+    "v1 Frozen generator and split and Bounded evidence and interventions. Every candidate sweeps the grid center (0,0), 0.15 m from its start. That center has axial depth zero at t=11 and negative depth at t=31. Neither clears the 0.1 m near plane. KEY therefore cannot pass even the obstacle-free case. At t=0 the camera starts 1.1 m upstream with at most 0.4 m lateral offset, giving a simple alternative with a view of the swept region.",
+    "v1 Frozen generator and split. A target front is visible before the turn in one member only. The two current views should match exactly. Online exclusion of labels, future and pair identity, isolated interventions and immutable queries are appropriate.",
+    "v1 Estimands and rules. Multiple retained points can overlap the sweep. A paired swap substitutes precisely the opposite history when current input is identical. This checks plumbing and sensitivity to history but adds no independent statistical replication.",
+    "The two prespecified exact intervals with 64 independent paired layouts and multiplicity correction are appropriate for feasibility. The all-success lower limit is 0.0125^(1/64), approximately 0.934. Power near the thresholds is limited as disclosed. The 512 candidate rows are dependent. Keep the one-use test split, fixed audit rerenders, no replacement and no post-test tuning.",
+    "RESEARCH_PLAN sections 3 and 4 require separating lack of evidence from penetration and keeping physical truth offline. The registered comparison with CURRENT tests resolution of abstention, with no matched-coverage, closed-loop or leak-rate improvement inference."
+  ],
+  "required_revisions": [
+    "Replace KEY with t=0 plus current under identical rules, or add that comparator and label t=11 as a blind-zone control. Freeze any changed policy counts and replay requirements before test access.",
+    "Limit exact RGB-D matching to t=31. Match pose trajectory, calibration and candidate inputs across members. Allow historical observations to differ. Keep pair construction and SWAP outside the online policy.",
+    "Define H1 by an explicitly retained pre-turn sample with its own measured penetrating swept gap and offline target attribution. Freeze the step cutoff and threshold. Require a geometric PENETRATION rejection for the blocked member and a supported pass for the free member. Specify the corresponding opposite outputs for SWAP and distinguish UNKNOWN from rejection. Treat SWAP as a consistency check.",
+    "Keep the conclusion scoped to this finite probe and state which stage-one measurements are deferred."
+  ]
+}

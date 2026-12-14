@@ -1,0 +1,121 @@
+"""Run from repo root with PYTHONPATH=src. Formal test split is single-use."""
+import datetime
+import hashlib
+import json
+import os
+import platform
+import resource
+import shutil
+import subprocess
+import sys
+import time
+import traceback
+from pathlib import Path
+
+import numpy as np
+
+from probe import CFG, HERE, pair, params, write_csv
+from statistics_p1 import summarize
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def dump(path, obj):
+    path.write_text(json.dumps(obj, indent=2, allow_nan=False)+'\n')
+
+
+def git(*args):
+    return subprocess.check_output(['git', *args], text=True).strip()
+
+
+def now():
+    return datetime.datetime.now(datetime.timezone.utc).isoformat()
+
+
+def preflight():
+    if not __debug__:
+        raise RuntimeError('assertions required')
+    review = HERE/'preflight/v2.json'
+    decision = json.loads(review.read_text())
+    assert decision['design_hash']==sha(HERE/'design.md')==sha(HERE/'preflight/v2.md')
+    assert decision['design_decision']=='PASS' and decision['reviewer_session_id']=='/root/design'
+    assert sha(review)==(HERE/'review.pin').read_text().strip()
+    assert CFG['test']==[19001,19064] and CFG['dev']==[11,12,13]
+    assert not git('diff','HEAD','--',str(HERE),'src','tests/test_evidence.py')
+    assert not git('ls-files','--others','--exclude-standard',str(HERE),'src')
+    assert git('merge-base','--is-ancestor','4173feb7','HEAD')==''
+    assert git('rev-parse','4173feb7:src/wms/sweep.py')==git('rev-parse','HEAD:src/wms/sweep.py')
+    assert git('rev-parse','4173feb7:src/wms/camera.py')==git('rev-parse','HEAD:src/wms/camera.py')
+
+
+def main(mode):
+    preflight()
+    assert mode in ['dev','test','replicate']
+    commit = git('rev-parse','HEAD')
+    root = Path('outputs')/('E1_9_continuous' if mode=='test' else 'E1_9_'+mode)
+    root.mkdir(exist_ok=True, parents=True)
+    if mode=='test':
+        dev = Path(sys.argv[2])
+        assert dev.parent==Path('outputs/E1_9_dev')
+        assert json.loads((dev/'checks.json').read_text())['complete']
+        assert json.loads((dev/'environment_report.json').read_text())['commit']==commit
+        assert json.loads((dev/'input_manifest.json').read_text())['seeds']==CFG['dev']
+        with (root/'P1.started').open('x') as f:
+            print(now(),commit,file=f)
+    out = root/datetime.datetime.now(datetime.timezone.utc).strftime('run_%Y%m%d_%H%M%S_%f')
+    out.mkdir()
+    print(out,flush=True)
+    t0 = time.monotonic()
+    env = dict(start=now(),mode=mode,commit=commit,branch=git('branch','--show-current'),
+               status=git('status','-sb'),host=platform.node(),os=platform.platform(),
+               python=sys.version,pid=os.getpid(),cwd=os.getcwd(),hardware='CPU',weights=None,
+               packages=subprocess.check_output([sys.executable,'-m','pip','freeze'],text=True).splitlines())
+    dump(out/'environment_report.json',env)
+    (out/'logs').mkdir()
+    (out/'commands.txt').write_text('PYTHONPATH=src OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python '+' '.join(sys.argv)+'\n')
+    try:
+        seeds = list(range(19001,19065)) if mode=='test' else CFG[mode]
+        for fname in ('design.md','config.json'):
+            shutil.copy(HERE/fname,out)
+        shutil.copytree(HERE/'preflight',out/'design_review')
+        code = out/'code'
+        code.mkdir()
+        files = subprocess.check_output(['git','archive',commit,'src','tests/test_evidence.py',
+                    'experiments/E1_9_continuous','requirements.txt','AGENTS.md','docs/RESEARCH_PLAN.md'])
+        subprocess.run(['tar','-xf','-','-C',code],input=files,check=True)
+        dump(out/'input_manifest.json',dict(seeds=seeds,layouts=[params(i) for i in seeds],
+                                         source='generated at run time',mode=mode))
+        rows, actions = [], []
+        raw = out/'raw'
+        raw.mkdir()
+        with (out/'logs/progress.log').open('x') as log:
+            for seed in seeds:
+                candidates, true = pair(seed,raw)
+                rows.extend(candidates)
+                actions.extend(true)
+                print(now(),seed,len(rows),resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,file=log,flush=True)
+        write_csv(out/'results.csv',rows)
+        write_csv(out/'execution.csv',actions)
+        metrics, flags = summarize(rows,actions,seeds)
+        write_csv(out/'clusters.csv',flags)
+        events = [x for f in raw.glob('*/events.json') for x in json.loads(f.read_text())]
+        assert len(events)==64*len(seeds)
+        metrics['timing_us_p50_p95'] = {k:np.percentile([e[k]/1000 for e in events if e[k] is not None],
+                                          [50,95]).tolist() for k in ('render_ns','sense_ns','write_ns')}
+        metrics['peak_payload_history']=max(e['counts']['bytes'] for e in events)
+        dump(out/'metrics.json',metrics)
+        dump(out/'checks.json',dict(complete=True,n_rows=len(rows),n_episodes=len(actions),
+            frames=len(events),unique=True,order_invariant=True,current_matched=True))
+        print(metrics['hypotheses'],flush=True)
+    except BaseException:
+        (out/'logs/failure.log').write_text(traceback.format_exc())
+        raise
+    finally:
+        env.update(end=now(),duration=time.monotonic()-t0,peak_rss_KiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+        dump(out/'environment_report.json',env)
+
+
+if __name__=='__main__':
+    main(sys.argv[1])

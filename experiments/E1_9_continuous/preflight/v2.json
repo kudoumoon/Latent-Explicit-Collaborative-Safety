@@ -1,0 +1,15 @@
+{
+  "design_decision": "PASS",
+  "design_hash": "73b4452d3645ab106e6301a1c9f2944f48b3224ff81738de3b11ba879cce5262",
+  "reviewer_session_id": "/root/design",
+  "reviewed_at": "2026-12-14T19:03:22Z",
+  "issues": [],
+  "evidence": [
+    "Frozen generator and split and binding clarifications restrict matched imagery to t=31, match the full camera trajectory and commands, and isolate pairing and SWAP from online calls. Labels and target-plane attribution are reserved for offline assessment.",
+    "KEY uses t=0 plus current. Even with the maximum lateral offset the original blind cell at (0,0) has axial distance 1.1 m and lateral distance at most 0.4 m, within the stated field of view. All five policies share the same evidence test and budget. The KEY contrast remains descriptive.",
+    "Binding clarifications require the surviving t<=11 witness to penetrate on its own sweep below -1 mm. UNKNOWN is separated from geometric REJECT. H2 fixes both SWAP statuses and requires zero dangerous passes across all eight HISTORY candidates. SWAP is a consistency check only.",
+    "Prespecified paired-layout estimands and two exact 97.5% intervals permit support, refutation or inconclusive results at the stated thresholds. With 64 independent pairs the all-success lower bound is approximately 0.934. Precision is adequate for a feasibility probe with limited power near the thresholds. Frames and candidates add no independent replicates.",
+    "Dev and test seeds are disjoint. Test once, retain failures, use fixed replay checks and prohibit reuse as fresh tests. The decision covers only this static generator and short turn. It does not establish superiority to KEY, a continuous safety certificate, or completion of the full continuous accumulation stage."
+  ],
+  "required_revisions": []
+}
