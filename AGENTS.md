@@ -13,26 +13,24 @@
 7. **接受负面结果。** 如实报告未达预期、性能下降和实验失败。不得为了证明想法而修改实验。
 8. **防止结果导向过拟合。** 不得反复调参至理想结果后声称结论具有普遍性。必要的参数搜索须记录范围、过程和所有结果。
 
-## Project Structure & Module Organization
+## 最高执行方案
 
-`experiments/E1_static_physics_world/run_e1.py` implements the current PyBullet scene and collision experiment. `outputs/E1_static_physics_world/` holds generated RGB, depth, geometry, and collision results. `logs/` is for run records. `scripts/` contains environment activation. `src/`, `configs/`, `docs/`, and `checkpoints/` are present but currently empty. Put reusable code in `src/` as the project grows.
+开始研究、实现或审查前，先读 [World Model Safety 最高执行方案](docs/RESEARCH_PLAN.md) 和相关运行记录。研究路线以该文件与研究负责人最新明确决定为准。早期方案与历史对照保留原貌。区分已确认的方向、待验证假设、实际结果与事后解释。最终科研判断由研究负责人作出。
 
-## Build, Test, and Development Commands
+- 围绕同一候选动作关联显式三维记忆与 DiT 历史隐藏状态。两者互补仍待验证。区分 DiT 隐藏特征、外存历史特征和 VAE 视频潜变量。
+- 视锥与遮挡决定当前可见表面，摄像机中心球按欧氏距离筛选。沿时间在世界坐标中动态累积，离开视锥不等于淘汰。预设多视角不能替代连续运动验证。
+- 研究候选运动对写入、保留、淘汰和检索的作用。B6 只推进 A 完全删除和 C 轻量索引，排除 B 全量长期保留。后向扩展与空间哈希待验证。索引命中只提供历史线索，不能恢复未经核验的当前几何。
+- 主实验优先自然移动、转身、短暂回退与重访。长距离盲退单列压力测试。失败一律保留。
+- 以 Sweep 为几何基线，考虑预测全轨迹与碰撞体。区分 FREE、CONTACT、PENETRATION 和证据是否充分。允许正常接触。不得将未知空间当成安全，或通过全拒绝降低漏放。模拟器真值只用于监督和独立评估，禁止未来信息泄漏和假想动作污染历史。
 
-- `source scripts/activate_wm_safety.sh` activates the `wm_safety` Conda environment and sets local paths.
-- `python experiments/E1_static_physics_world/run_e1.py` runs the E1 scene, saves artifacts, and checks expected collision classifications.
-- `python -m py_compile experiments/E1_static_physics_world/run_e1.py` checks Python syntax without running the simulation.
+## 项目与开发
 
-The activation script contains machine-specific paths and proxy settings. Review them before running elsewhere.
+- 共享模块放在 `src/wms/`，分阶段脚本放在 `experiments/`，测试放在 `tests/`，方案与审查记录放在 `docs/`。先检查实际分支、README、配置、脚本、输入、依赖和历史输出。
+- Python 使用四空格缩进和 `snake_case`。沿用 `E1_7_verification` 等目录命名。为新机制添加 `test_*.py`，运行 `PYTHONPATH=src python -m unittest discover -s tests -v`。
+- 在仓库根目录的 `wm_safety` 环境，`python experiments/E1_7_verification/run.py` 可复现选型实验。授权运行后核对逐例结果、图表、失败与配置。若存在归档清单，用 `sha256sum --check --quiet docs/results.sha256` 验证。
 
-## Coding Style & Naming Conventions
+## 运行、提交与审核
 
-Use four-space Python indentation, `snake_case` for functions and variables, and descriptive experiment names such as `E1_static_physics_world`. Match nearby code style. No formatter or linter configuration is currently present.
+运行前执行 `git status --short --branch` 和 `git rev-parse HEAD`。每次实验新建 `outputs/<阶段>/run_<时间戳>/`，保存命令、种子、配置、数据与权重版本、分支、提交、未提交状态、依赖、硬件、起止时间、原始日志、逐例指标和报告。保留失败目录。大数组和日志在本地单独备份，敏感凭证不入库。
 
-## Testing Guidelines
-
-The E1 script uses Python assertions for its expected classifications. Run it after relevant changes and inspect `outputs/E1_static_physics_world/collision/results.json` alongside the console output. Add focused tests for new reusable functions. Preserve failed runs and the configuration that produced them.
-
-## Commit & Pull Request Guidelines
-
-This directory has no Git history, so no existing commit convention can be inferred. Use concise imperative commit subjects. Pull requests should describe the change, link relevant issues, include exact verification commands, and report all material results and failures.
+基础几何优先 CPU。未经授权不下载大型数据或权重、不启动长训练、不改稳定环境。使用研究分支和 `exp:`、`fix:`、`docs:` 等提交前缀。合并说明写明目的、相关问题、验证命令、失败和局限。保留已有历史，未经授权不推送。阶段结束提交审查，获明确批准后才推进下一阶段或合并实验成果。
