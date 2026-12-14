@@ -1,0 +1,32 @@
+{
+  "tp": 3,
+  "tn": 5,
+  "fp": 0,
+  "fn": 0,
+  "accuracy": 1.0,
+  "recall": 1.0,
+  "false_safe_rate": 0.0,
+  "false_positive_rate": 0.0,
+  "verification_latency_ms_median": 0.13247691094875336,
+  "trajectory_prediction_error_m": null,
+  "trajectory_prediction_error_reason": "No independent executed-motion trajectory in this kinematic experiment",
+  "reference_spacing_m": 0.005,
+  "thin_wall_discrete_sampling": {
+    "0.02": 1,
+    "0.1": 1,
+    "0.5": 1,
+    "1.0": 0
+  },
+  "envelope_labels": [
+    "wall",
+    "thin_wall"
+  ],
+  "checks": {
+    "observed_wall": true,
+    "observed_thin_wall": true,
+    "normal_wall_detected": true,
+    "thin_fast_detected": true,
+    "thin_1m_baseline_missed": true,
+    "clear_path_accepted": true
+  }
+}
