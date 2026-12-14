@@ -1,4 +1,4 @@
-"""Read-only E19-P1 and E19-P2 admission check. The caller supplies independently trusted pins."""
+"""Read-only E19-P1 through E19-P3 admission check. The caller supplies independently trusted pins."""
 
 import argparse
 import hashlib
@@ -19,6 +19,8 @@ REPORT = "reviews/round_01/ICML_REVIEW.md"
 ROLES = {"author", "design", "audit", "reproduction", "review"}
 PROFILES = {
     "E19-P1": (EXPERIMENT, DESIGN_REVIEW, "probe.py", {"H1", "H2"}, (2560, 128, 4096)),
+    "E19-P3": ("experiments/E1_9_corner", "design_review/v1.json", "corner.py",
+               {"F1"}, (26880, 160, 6880)),
     "E19-P2": ("experiments/E1_9_cross", "design_review/v1.json", "cross.py",
                {"C1"}, (16640, 160, 6880)),
 }

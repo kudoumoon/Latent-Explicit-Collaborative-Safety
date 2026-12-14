@@ -85,10 +85,16 @@ class AdmissionTests(unittest.TestCase):
             self.check()
 
     def test_cross_profile(self):
-        exp, doc, entry, _, totals = gate.PROFILES["E19-P2"]
+        self.check_profile("E19-P2", "C1")
+
+    def test_corner_profile(self):
+        self.check_profile("E19-P3", "F1")
+
+    def check_profile(self, experiment_id, claim):
+        exp, doc, entry, _, totals = gate.PROFILES[experiment_id]
         self.files[doc] = self.files.pop(gate.DESIGN_REVIEW)
         self.files[f"code/{exp}/{entry}"] = self.files.pop("code/" + self.source)
-        self.files["metrics.json"]["hypotheses"] = {"C1": {"outcome": "SUPPORTED"}}
+        self.files["metrics.json"]["hypotheses"] = {claim: {"outcome": "SUPPORTED"}}
         self.files["checks.json"].update(zip(("n_rows", "n_episodes", "frames"), totals))
         write(self.root / exp / entry, b"# example")
         write(self.root / exp / "design.md", b"example")
@@ -96,11 +102,11 @@ class AdmissionTests(unittest.TestCase):
         gate.git(self.root, "add", "experiments")
         gate.git(self.root, "-c", "user.name=fixture", "-c", "user.email=test@example.invalid",
                  "-c", "commit.gpgsign=false", "commit", "-qm", "cross fixture")
-        self.identity.update(experiment_id="E19-P2",
+        self.identity.update(experiment_id=experiment_id,
                              reviewed_commit=gate.git(self.root, "rev-parse", "HEAD").decode().strip())
-        self.review.update(self.identity, supported_claims=["C1"])
+        self.review.update(self.identity, supported_claims=[claim])
         self.seal()
-        self.assertEqual(self.check("C1")["status"], "PASS")
+        self.assertEqual(self.check(claim)["status"], "PASS")
         self.assertEqual(self.check("H1")["status"], "HOLD")
 
     def test_missing(self):
