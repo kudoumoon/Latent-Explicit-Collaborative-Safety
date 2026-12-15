@@ -186,7 +186,12 @@ def main(mode,development):
             full={(r['episode'],r['angle']):r['decision'] for r in csv.DictReader(f) if r['policy']=='ALL'}
         save(out/'comparator.json',dict(d03=sha(original),d07=sha(Path(REF))))
         assert len(archived)==len(rows)
-        for a,b in zip(archived,rows):
+        def key(row):
+            return tuple(str(row[k]) for k in ('episode','hint','angle','t','policy'))
+        prior={key(r):r for r in archived}
+        assert len(prior)==len(rows) and set(prior)=={key(r) for r in rows}
+        for b in rows:
+            a=prior[key(b)]
             assert a['full']==full[a['episode'],a['angle']]
             b=dict(b,full=full[b['episode'],str(b['angle'])])
             for k,v in strip_times(a).items():
