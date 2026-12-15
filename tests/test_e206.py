@@ -57,3 +57,12 @@ class Range(unittest.TestCase):
         for rule,limit,expected in [('oldest',2,[0]),('spread',2,[1]),('spread',1,[])]:
             np.testing.assert_array_equal(extras(a,b,np.zeros(2),rule,limit),expected)
         self.assertFalse(len(extras(a,b,np.array([3.,0]),'oldest',2)))
+
+    def test_spare_replay(self):
+        from spare import replay
+        i = np.flatnonzero((field.GRID==[1.5,0]).all(axis=1))
+        scans = [field.Scan(i,i,field.GRID[i]+t*.01,np.zeros(2),t) for t in range(2)]
+        for rule,n in [('last',0),('oldest',1),('spread',1)]:
+            _,history = replay(scans,rule)
+            self.assertEqual(history[-1]['spare'],n)
+            self.assertEqual(history[-1]['payload'],40+28*n)

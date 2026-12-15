@@ -54,13 +54,14 @@ def replay(scans,rule):
             assert not n or np.shares_memory(shared,getattr(out,key))
         assert m.free is out.free and m.ft is out.ft
         combined = out
+        spare_count = len(idx)
         del idx
         ns = perf_counter_ns()-start
         payload = sum(x.nbytes for x in vars(combined).values())
         assert payload<=20544 and len(combined.cells)<=48
         assert len(set(combined.cells.tolist()))==len(m.cells)
         history.append(dict(t=s.tick,rule=rule,primary=m.digest(),snapshot=combined.digest(),
-                            ns=ns,payload=payload,spare=len(idx),surface=len(combined.cells)))
+                            ns=ns,payload=payload,spare=spare_count,surface=len(combined.cells)))
     before = combined.digest()
     answers = {a:query(combined,a) for a in D}
     assert answers=={a:query(combined,a) for a in reversed(D)} and before==combined.digest()
