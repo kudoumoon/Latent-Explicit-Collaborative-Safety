@@ -1,0 +1,113 @@
+{
+  "experiment_id": "E2.09-V",
+  "run_id": "run_20261215_201505_275972",
+  "reviewed_commit": "8a45354641a9d0307b7bdc427f0e179c261bf049",
+  "design_hash": "a7327c82952628d49ce38942720b66fe0cb2c5a467f3e31179ba96a3d83d88ce",
+  "status": "PASS",
+  "session_id": "/root/v1_replica",
+  "snapshot_hash": "d1f229cdb9604277950a3c990607010603b66a62ae7b373a44d7a36266970f4b",
+  "summary": "复现通过。理想输入下有临界危险挽回，联合扰动下新增 16 次正常接触误停，冻结组合命题 EXTRA 被推翻。",
+  "evidence": [
+    "重跑前后核对 626 项封存 SHA-256。32 个代码文件与固定提交 8a45354 的 Git 对象和隔离副本一致。准备期间分支前进到 0499594，使用封存副本，在隔离代码根仅执行一次 replicate。",
+    "三簇 24 段实际相机前缀、729 帧，未执行候选。72 个原始文件字节一致，其中 24 份场景 JSON 含 714 个标签、714 个候选、1848 条提示。按类型、形状和字节核对 RGB、掩码、深度、内参和位姿共 120 个堆叠数组，另核对 102 个见证数组。分别从两份原始记录重建两种条件的传感器与路径，48 对输入摘要均与 execution.csv 一致。",
+    "逐行逐字段对照 execution、results、events、visits、clusters。仅排除 query_ns、prune_ns、update_ns、temp_bytes，其余字段含更新状态摘要无差异。",
+    "独立脚本不调用实验统计或判定函数。全量 CSV 对照原始 5712 个候选标签与 5832 帧，逐键核验 102816 次判断和 104976 次更新，复算 864 行簇表。2 条件 × 9 臂 × 3 分层的计数、率、三态混淆、间隙分位及资源统计与归档一致。用高精度求和复算间隙均值的最大绝对差为 5.56×10⁻¹⁷ 米以内。初次复算采用 p×0.01 转换百分位，查询 P95 出现浮点舍入差，改用 p/100 核对一致，未改变统计定义。",
+    "按种子 280913 从 24 簇配对抽取 5000 次，以抽中次数乘各簇分子与分母再求比，核对 2 条件 × 8 对比 × 3 分层 × 4 指标的 192 组变化、区间和零分母计数，均一致。clean 常规临界漏放由 55/172 降为 35/172，10 簇共 20 次挽回全转为 REJECT，新增为零。主差 −11.63 个百分点，95% 区间 [−19.44, −5.81]。",
+    "全量 clean 危险漏放 55→35 /1791，安全误停 2549→2549 /3921。全量 perturbed 危险漏放 58→45 /1791，安全误停 2628→2644 /3921。两条件皆无新增危险漏放，有扰动时 8 簇 16 次新增误停全部为 overhead 接触转拒绝。符合 REFUTED 条件。"
+  ],
+  "replication": {
+    "command": "PYTHONPATH=src OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -B experiments/E2_09_verify/supervise.py replicate",
+    "seeds": [
+      209101,
+      209112,
+      209124
+    ],
+    "id": "run_20261215_201832_054140",
+    "workers": 3,
+    "supervisor_group_peak_kib": 336280,
+    "supervisor_seconds": 24.889330940321088,
+    "outer_monitor": {
+      "exit": 0,
+      "elapsed": 24.97944638505578,
+      "peak_kib": 346200,
+      "cpu": [
+        28,
+        29,
+        30
+      ]
+    },
+    "comparison": {
+      "identical_files": 72,
+      "metadata": 24,
+      "label_entries": 714,
+      "queries": 714,
+      "offers": 1848,
+      "sensor_arrays": 120,
+      "witness_arrays": 102,
+      "execution_rows": 24,
+      "execution_fields": 9,
+      "frames": 729,
+      "validated_hash_pairs": 48,
+      "results_rows": 12852,
+      "results_fields": 22,
+      "events_rows": 13122,
+      "events_fields": 31,
+      "visits_rows": 270,
+      "visits_fields": 12,
+      "clusters_rows": 108,
+      "clusters_fields": 11,
+      "discrepancies": 0
+    },
+    "omitted_fields": {
+      "events": [
+        "update_ns",
+        "temp_bytes"
+      ],
+      "results": [
+        "query_ns",
+        "prune_ns"
+      ]
+    }
+  },
+  "independent_recalculation": {
+    "rows": 102816,
+    "updates": 104976,
+    "clusters_rows": 864,
+    "arm_summaries": 54,
+    "paired_intervals": 192,
+    "hypotheses": {
+      "EXTRA": {
+        "primary": {
+          "den": 172,
+          "contributing_seeds": 24,
+          "fewer_than_20": false,
+          "zero_denominator": 0,
+          "delta": -0.11627906976744186,
+          "ci95": [
+            -0.19444444444444445,
+            -0.05813953488372093
+          ],
+          "recovered": 20,
+          "added": 0,
+          "recovered_to_unknown": 0
+        },
+        "added": {
+          "clean_arms": {
+            "miss": 0,
+            "false_stop": 0
+          },
+          "perturbed_arms": {
+            "miss": 0,
+            "false_stop": 16
+          }
+        },
+        "outcome": "REFUTED"
+      }
+    }
+  },
+  "limitations": [
+    "仅三簇重新生成输入与预测。其余 21 簇仅核验已有文件和复算统计。联合扰动数组从原始数据和冻结扰动规则重建，通过输入摘要核验，未单独落盘。",
+    "按约 0.15 秒外部采样监控 6 GiB，另有原守护进程。瞬时峰值可能漏采，共享页可能重复计数。计时及临时内存开销只复核归档统计，未要求跨运行相等。",
+    "复现使用相同仿真器、几何标签实现与预定轨迹族。不能凭此证明物理真值独立正确、选远机制独有收益、实际碰撞减少或跨分布安全。"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "experiment_id": "E2.09-V",
+  "run_id": "run_20261215_201505_275972",
+  "reviewed_commit": "8a45354641a9d0307b7bdc427f0e179c261bf049",
+  "design_hash": "a7327c82952628d49ce38942720b66fe0cb2c5a467f3e31179ba96a3d83d88ce",
+  "snapshot_hash": "d1f229cdb9604277950a3c990607010603b66a62ae7b373a44d7a36266970f4b",
+  "reviewer_session_id": "/root/v1_final",
+  "reviewed_at": "2026-12-15T20:24:48+00:00",
+  "summary": "阶段证据 PASS，组合命题 EXTRA 为 REFUTED。相同 41,280 B 逻辑上限下，clean 常规临界危险中 spread 相对 base 从 55/172 漏放降到 35/172，差 −11.63 个百分点，配对布局 95% 区间 [−19.44, −5.81]。联合扰动下全量挽回 13 次漏放，却在 8 簇新增 16 次正常接触误拒。按冻结规则保留 base 作只读工程参照，未证明最优或可用于干预。",
+  "strengths": [
+    "预审 v1 指出的副点上限和监护入口已在 v2 落实。626 项摘要与 29 项冻结源码摘要吻合，24 个预定布局均交付。负结果、对照与失败样本可逐例核查。",
+    "共用传感器及动作，参考盒子与预测分离，先写当前历史再只读查询，逆序与剪枝有断言。按布局配对重采样，计入 UNKNOWN 造成的误停，保留接触和压力分层。",
+    "独立审计与预定三簇复现均通过。209124 的误拒及 209102 的相邻动作取舍可从归档深度、位姿、盒子和见证点直接核对。"
+  ],
+  "weaknesses": [
+    "24 簇对应固定脚本家族。20 次主挽回只涉及 10 簇的 line_b，16 次新增误拒均为 overhead 的 line_a。重复帧与相同见证不能视为独立事件。联合扰动按簇共享方向，无法拆分误差来源。",
+    "比较的是整套槽位分配和选点策略。oldest 在扰动下也挽回 13 次且只新增 8 次误停。辅助臂、索引重见和候选排序不足以确立独有机制或外推收益。",
+    "稀疏空闲格与表面采样不能保证连续安全。clean base 对安全候选误停 2549/3921，全部为 UNKNOWN，接触识别仅 6/144。候选均未执行，暂不支持动作干预。"
+  ],
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    "报告首段的 172 是常规临界危险候选总数，漏放为 55 和 35。静态返回索引命中 247 次限 clean，扰动为 333 次。",
+    "报告中预审首轮的相对路径指向工作树，独立快照可改引 code/experiments/E2_09_verify/preflight/v1.json。后续引用宜标明 verify_memory.py 复算分臂与配对统计，未校验全部原始来源或假设判定。"
+  ],
+  "evidence_references": [
+    "snapshot_manifest.json, design.md, config.json, input_manifest.json, sources.json, code/experiments/E2_09_verify/preflight/v1.json, design_review/v2.json",
+    "code/experiments/E2_09_verify/run.py:40–121, supervise.py:9–50, logs/test.log, environment_report.json, resources.json, commands.txt, checks.json",
+    "code/experiments/E2_08_memory/scenes.py:46–121,140–199,255–304, evaluate.py:15–97,147–193, metrics.py:138–231",
+    "code/src/wms/spatial.py:210–240,265–309,337–413, code/scripts/verify_memory.py",
+    "raw/209124/overhead.json and .npz, raw/209102/overhead.json and .npz, raw/209102/low.json and .npz, raw/209101/low.json, results.csv, events.csv, execution.csv, clusters.csv, visits.csv",
+    "report.md, tables.md, metrics.json, integrity_audit/decision.json, reproduction/decision.json",
+    "docs/E2_06_sources.md (repository), https://icml.cc/Conferences/2026/ReviewerInstructions"
+  ],
+  "dimension_scores": {
+    "soundness": 3,
+    "presentation": 3,
+    "significance": 3,
+    "originality": 2
+  },
+  "reproducibility_status": "PASS",
+  "scientific_integrity_status": "PASS",
+  "required_revisions": [],
+  "supported_claims": [],
+  "unsupported_claims": [
+    "EXTRA"
+  ],
+  "review_decision": "PASS",
+  "confidence": 4
+}
