@@ -1,0 +1,59 @@
+{
+  "experiment_id": "E2.06-R1",
+  "run_id": "run_20261215_165134_727985",
+  "reviewed_commit": "a38cfa4f18204cfc055d6a9984cbb1de17e050cc",
+  "design_hash": "e61603b6ff6730fe25e91246975276d08a6c9576b767c7822d1e90d1102ef2ef",
+  "snapshot_hash": "4c218f466756bd165b6bf59c9db48750eeea90262494b9290f540039ff63c526",
+  "reviewer_session_id": "/root/range_review",
+  "reviewed_at": "2026-12-15T16:59:37.991552+00:00",
+  "summary": "提前转头时，按错误提示少记一些观测，后来会失去哪些可走动作？60 个新布局中，56 个满足 RANGE，反向 0 个。共用大球多放行 1,325 次安全候选，也多放行 11 次危险候选。保留大球与固定正前延伸作参照。通过仅限本次人工错向压力测试的局部事件频率。",
+  "strengths": [
+    "实验充分性。预注册仅检验 RANGE。每布局早转的两种门宽、两种提示、13 个角度组成 52 个配对。WIDE 相对 H_WRITE 净增至少 4 次安全放行且新增危险放行为零才命中。独立单位取布局。复算 56/60，反向 0/60，双侧 95% Clopper–Pearson 区间 [83.80%, 98.15%]，两端对应二项尾概率均为 0.025。下界超过预设的 10%。这批数据足以判定该主张。",
+    "配对与完整性。两策略共用观测、保留范围、容量、排序和查询。逐时写入只接收当步扫描和已存状态。查询反序重查，快照保持不变。另建物理实例生成离散参考。240 条前缀的采样间隙均为正，末端候选执行数为零。每个布局的四个末帧逐字段摘要一致。13 策略的全量结果保留未知、无表面和失败。",
+    "鲁棒性。早转时 WIDE 与 H_WRITE 分别放行 1,344/1,344 与 19/1,344 个安全候选，漏放 12/1,776 与 1/1,776 个危险候选。按勘误，右 −60° 净增安全放行 662 次并新增漏放 5 次，左 +60° 对应 663 和 6。早转共同漏放 1 次，挽回 0 次。晚转两者均放行全部 1,344 个安全候选，均漏放 8/1,776。早转只看末帧时 3,120/3,120 均未知。结果依赖早期观测机会。",
+    "成功例。206101_early_narrow，提示 −60°，动作 −5°。物理余量 +8.30 mm，WIDE 和 H_WRITE 的表面余量都为 +13.41 mm。前者足迹无缺格而放行，后者缺 40 格而暂缓。配对可直接定位这次判决差异。"
+  ],
+  "weaknesses": [
+    "失败例。早转新增漏放在 206104、206114、206122、206134 分别有 2、3、2、4 次。206134_early_narrow 的 −60° 提示、−10° 候选，参考间隙 −11.39 mm，两策略却都估为 +5.79 mm。H_WRITE 缺 52 格而暂缓，WIDE 无缺格而误放。12 次早转漏放中 6 次被判接触、6 次被判自由。接触容差解释不了后一类。两个时段各仅 4 条真接触，无法评估广泛接触表现。",
+    "归因与外推。门、候选和容量排序都朝向 +x。改变写入形状也改变输入量。H_KEEP 与 H_WRITE 在 6,240 次判决上相同，仅限制保留也可造成相同结果。若后续需分离方向效应，最低成本的对照是固定 W 保留，在独立布局比较 F/F/W 和 H/H/W，记录实际流量，并让门偏离 +x。若匹配后差距消失，应优先考虑可见覆盖与输入量的解释。此项不影响本轮预注册判定。",
+    "效率。WIDE、FORWARD、H_WRITE 持久数组峰值均为 20,208 B，上限 20,544 B。合并峰值分别为 35,896、24,520、24,136 B，更新中位数 0.805、0.693、0.635 ms。FORWARD 与 WIDE 在 6,240 次判决上一致，累计输入 68,167,944 对 125,585,536 B，少 45.72%。共同容量上限没有消除流量差异。计时未覆盖采集和感知，数组成本不含全部临时分配，无法推出端到端提速或总内存节省。",
+    "意义与原创性。局部反例能指导写入策略取舍。公开阅读记录已有局部范围管理和写入、保留分开处理的先例。本阶段贡献在于配对检验这项取舍。单一静态门族、理想位姿、水平中心行、固定候选及人工提示限制了对自然运动、三维长期记忆和世界模型安全的参考价值。"
+  ],
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    "封存报告的方位文字颠倒，docs/E2_06_correction.md 已按符号更正。原始配对表及主统计无误。引用时应同时给出带符号方向。",
+    "设计中“排除仅一个边缘方向的翻转”的解释过强。同一角度可在两个门宽和两个提示下出现四次。预审和报告已明确这一限制，判定沿用原定组合计数。",
+    "完整重走 dev 需要旧 D01 的 results.csv 和 Git 历史，单独复制 code/ 无法满足这两项依赖。预设 replicate 路径独立可用。正式 checks.json 的 d01_matched=false 是模式标志，实际开发核验见 development.json。"
+  ],
+  "evidence_references": [
+    "design.md「判定和停止」、config.json、design_review/v1.json 的 issues 与 reasons、input_manifest.json、development.json、checks.json、commands.txt、environment_report.json、run.log。",
+    "code/experiments/E2_06_range/field.py 第 20–69、72–122、125–184 行。run.py 的 preflight、provenance、main。开发依赖路径为 outputs/E2_06_D01/run_20261215_164630_447503/results.csv。",
+    "code/src/wms/evidence.py 的 sense 和 Memory.write，code/experiments/E2_05_keep/stream.py 的 compact，E2_05_write/door.py 的 query 和 Door，E1_9_continuous/probe.py 的 Room.gap，E2_05_write/score.py 的 interval 和 measures。",
+    "raw/*/frames.npz、labels.npz、predictions.json，execution.csv、events.csv、results.csv。成功与失败例分别按 206101_early_narrow/−60/−5 和 206134_early_narrow/−60/−10 查找。",
+    "clusters.csv 的 event、reverse 和 early_H_WRITE 分组列，cross.csv 的 WIDE 与 H_WRITE 早转行，metrics.json 的 hypotheses.RANGE 和各策略成本，report.md 及仓库 docs/E2_06_correction.md、docs/E2_06_sources.md。",
+    "snapshot_manifest.json、integrity_audit/decision.json 和 reproduction/decision.json。后两份判决及方位勘误在清单外，分别核对判决引用的快照哈希与勘误对应的原表。"
+  ],
+  "dimension_scores": {
+    "soundness": 3,
+    "presentation": 3,
+    "significance": 2,
+    "originality": 2
+  },
+  "reproducibility_status": "PASS",
+  "scientific_integrity_status": "PASS",
+  "reproducibility_evidence": "本评审只读复核归档，未重跑模拟器。逐例核对 81,120 条预测和离散真值、274 个交叉计数组合、布局主配对、区间及 92,640 条更新的容量与成本。独立复现记录显示预设的 206101、206130、206160 共 192 帧和 4,056 条结果非计时内容匹配，全部 60 个布局另经归档复算。未验证跨环境或时延稳定性。",
+  "scientific_integrity_evidence": "清单及 1,006 个文件哈希全部匹配，设计与配置哈希符合预审。启动日志有 60 个布局和完成标记。预审、正式运行、独立复现和审计顺序可追溯。未发现丢弃失败、事后改阈值、假想候选写回或未来标签泄漏。判断限于可见材料。",
+  "required_revisions": [],
+  "supported_claims": [
+    "RANGE"
+  ],
+  "unsupported_claims": [
+    "总体危险漏放无损或闭环碰撞减少",
+    "大球最优、方向写入普遍有害或方向角度可独立归因",
+    "自然场景中的命中频率、跨场景鲁棒性或显隐协同收益",
+    "相同实际流量下占优、系统总内存节省或端到端提速"
+  ],
+  "review_decision": "PASS",
+  "confidence": 4
+}
