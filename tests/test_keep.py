@@ -43,3 +43,25 @@ class OnlineTests(unittest.TestCase):
         m.cells,m.ot = np.array([3,5]),np.array([0,1])
         m2 = compact(m,np.array([1.,0.]),np.array([0.,1.]),[0],'UNION',(0,1))
         self.assertEqual(m2.cells[0],5)
+
+
+class ArchiveTests(unittest.TestCase):
+    def test_index(self):
+        from archive import update, hint, assess
+        from stream import FOOT
+        index = np.empty((0,2),np.uint16)
+        m = Memory()
+        m.xy,m.ot = np.array([[.9,.22]]),np.array([7],np.int32)
+        first = update(index,m,7)
+        m.xy[:] = 3.
+        self.assertTrue(hint(first,0))
+        self.assertFalse(hint(first,-30))
+        fresh = Memory()
+        fresh.free = FOOT[0].copy()
+        self.assertEqual(assess(fresh,first,0,'C12')['decision'],'UNKNOWN')
+        self.assertEqual(assess(fresh,index,0,'C12')['decision'],'PASS')
+        m.xy = np.array([[i*.1,.3] for i in range(35)])
+        m.ot = np.full(35,8)
+        nxt = update(first,m,8)
+        self.assertEqual(nxt.nbytes,112)
+        self.assertTrue(np.all(nxt[:,1]==8))
