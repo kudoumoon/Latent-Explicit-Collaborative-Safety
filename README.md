@@ -4,9 +4,20 @@
 
 我们研究怎样把少量空间记录和视频模型内部保留的历史信息一起用来判断动作风险。目前先在仿真里验证空间记录能帮上什么忙。
 
+## 板块二 · 已提交负责人审定
+
+**[一页结论和成功、失败案例](docs/E2_memory_v1.md)**。建议仅冻结工程基线。先按实际相机观察保存附近表面和空闲格，等动作到来再查整段身体会经过哪里。补旧点会挽回擦边证据，也可能拦下正常接触。当前不接管真实动作。
+
+[选型表](docs/E2_memory_decisions.md) · [代码](src/wms/spatial.py) · [默认配置](configs/memory_v1/base.json) · [DiT 只读接口](docs/E2_memory_DiT.md) · [完整复现方法](docs/E2_reproduction.md)
+
+```bash
+PYTHONPATH=src python scripts/memory_replay.py configs/memory_v1/base.json
+python scripts/show_memory_case.py
+```
+
 ## 最近的实验进展
 
-- **[E2.10 · 实时知道方向，比固定照顾七条路线更好吗？](outputs/E2_10_action/run_20261215_202526_629748/report.md)** 常规安全动作比固定七路线多误停 133 次。独立复核中。
+- **[E2.10 · 实时知道方向，比固定照顾七条路线更好吗？](outputs/E2_10_action/run_20261215_202526_629748/report.md)** 常规安全动作比固定七路线多误停 133 次。[独立审稿通过](outputs/E2_10_action/run_20261215_202526_629748/reviews/round_01/ICML_REVIEW.md) · [范围说明](docs/E2_10_notes.md)。
 
 
 - **[E2.09 · 多记一个旧点，减少漏放也会误拦正常接触](outputs/E2_09_verify/run_20261215_201505_275972/report.md)** 理想输入挽回 20 次，扰动下新增 16 次误停。[证据通过，组合假设被推翻](outputs/E2_09_verify/run_20261215_201505_275972/reviews/round_01/ICML_REVIEW.md) · [8 毫米反例](docs/E2_09_notes.md)。
@@ -16,7 +27,7 @@
 
 - **[E2.07 · 三维记忆最小回放](outputs/E2_07_interface/run_20261215_195255_api/report.md)** 单片段接口已复核。运行 `PYTHONPATH=src python scripts/memory_replay.py`。
 
-**[E2.06 · 相机看过的东西，先记哪些？](docs/E2_06_selection.md)** 建议先让写入和保留共用基础球。每格先留最新点，有剩余位置再补一个与它相距较远的旧点。这个选择还要经受方向变化和容量紧张的考验。
+**[E2.06 · 历史写入建议](docs/E2_06_selection.md)** 当时建议先让写入和保留共用基础球。每格先留最新点，有剩余位置再补一个与它相距较远的旧点。这个选择还要经受方向变化和容量紧张的考验。
 
 - **[E2.06-R2 · 多存一个点，真的能少漏放吗？](outputs/E2_06_R2/run_20261215_170408_613572/report.md)** 擦边危险漏放从 163/400 降至 124/400，仍有明显风险。[独立评审通过](outputs/E2_06_R2/run_20261215_170408_613572/reviews/round_01/ICML_REVIEW.md)，仅支持局部挽回。
 - **[E2.06-R1 · 方向猜错，能否补救？](outputs/E2_06_R1/run_20261215_165134_727985/report.md)** 提前转头时大球多放行 1325 次安全候选，也多漏放 11 次。已复现，[方位勘误](docs/E2_06_correction.md)，[独立评审通过](outputs/E2_06_R1/run_20261215_165134_727985/reviews/round_01/ICML_REVIEW.md)，仅支持预设局部机会。

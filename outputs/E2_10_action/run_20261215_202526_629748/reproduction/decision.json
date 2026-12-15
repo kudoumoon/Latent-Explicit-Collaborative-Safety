@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "session_id": "/root/action_replica",
+  "snapshot_hash": "feed9066a089c2ca74fcdc66c070f8f134d520e6b50f64ec020b600f21b05586",
+  "experiment_id": "E2.10-D",
+  "run_id": "run_20261215_202526_629748",
+  "reviewed_commit": "17d73e23d1b4e1da467ea13b3ad1153dc63c1181",
+  "summary": "预注册三簇的重跑结果与封存数据一致。独立复算全部布局簇，ADAPT 仍为 REFUTED。PASS 仅指可复现性。",
+  "scope": {
+    "snapshot_files_verified": 629,
+    "code_files_checked_against_commit": 35,
+    "replication": {
+      "command": "PYTHONPATH=src OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -B experiments/E2_10_action/supervise.py replicate",
+      "isolated_copy": "snapshot code",
+      "runs": 1,
+      "seeds": [
+        210201,
+        210212,
+        210224
+      ],
+      "workers": 3,
+      "elapsed_seconds": 31.411467,
+      "group_peak_sampled_kib": 334508,
+      "run_id": "run_20261215_202900_045761",
+      "exit_code": 0,
+      "matched": {
+        "scenes": 24,
+        "frames": 729,
+        "sensor_arrays": 120,
+        "witness_arrays": 102,
+        "npz_sha256": 48,
+        "json_sha256": 24,
+        "physical_reference_labels": 714,
+        "queried_proposals": 612,
+        "input_and_ranking_hashes": 288,
+        "execution_rows": 24,
+        "events_including_snapshot_hash": 14580,
+        "results": 12240,
+        "visits": 300,
+        "clusters": 120
+      },
+      "excluded_columns": [
+        "update_ns",
+        "query_ns",
+        "prune_ns",
+        "temp_bytes"
+      ],
+      "deterministic_mismatches": 0
+    },
+    "recalculation": {
+      "method": "独立读取封存 CSV 与原始元数据，按布局、场景、时刻、候选配对。校对参考值、侧向序列、更新键、分簇计数、混淆矩阵和九项比例。将 5000 次抽样转成布局权重，先汇总计数再求比，以 2.5% 和 97.5% 分位数复算区间。没有调用实验的统计函数。",
+      "layouts": 24,
+      "frames": 5832,
+      "execution_rows": 192,
+      "events": 116640,
+      "results": 97920,
+      "clusters": 960,
+      "groups": 60,
+      "paired_entries": {
+        "active_vs": 192,
+        "paired": 192
+      },
+      "bootstrap_seed": 280913,
+      "resamples": 5000,
+      "mismatches": 0
+    }
+  },
+  "findings": {
+    "primary": "clean, 41280 B, normal",
+    "safe": 2996,
+    "false_stops": {
+      "base": 1741,
+      "axis": 1304,
+      "fan": 1284,
+      "active": 1417,
+      "opposite": 1486
+    },
+    "hazards": 1468,
+    "misses_each": 39,
+    "active_minus_control_percentage_points_and_ci95": {
+      "base": [
+        -10.814419,
+        -12.004073,
+        -9.662459
+      ],
+      "axis": [
+        3.771696,
+        2.595192,
+        4.929132
+      ],
+      "fan": [
+        4.439252,
+        3.302182,
+        5.576035
+      ],
+      "opposite": [
+        -2.303071,
+        -3.364738,
+        -1.259757
+      ]
+    },
+    "overall_41280B": {
+      "safe_each": 3242,
+      "hazards_each": 1654,
+      "clean": {
+        "misses_each": 39,
+        "new_misses_vs_each_control": 0,
+        "stop_count_delta": {
+          "base": -358,
+          "axis": 127,
+          "fan": 147
+        }
+      },
+      "perturbed": {
+        "misses_each": 58,
+        "new_misses_vs_each_control": 0,
+        "stop_count_delta": {
+          "base": -420,
+          "axis": 85,
+          "fan": 85
+        }
+      }
+    },
+    "ADAPT": "REFUTED",
+    "reason": "axis、fan 的主区间下端均高于零。常规预算下两种输入的全量误停计数也均超过这两个对照。opposite 仅为敏感性对照。"
+  },
+  "limitations": [
+    "同机、同软件环境，仅重建预注册三簇。其余 21 簇仅复算封存表并核对元数据。未启动 test。",
+    "排除接口计时与临时分配。进程组 RSS 为抽样峰值。",
+    "原始物理标签由相同模拟器和参考实现重建。未用另一物理参考验证正确性。所有候选均为反事实判断，实际执行数为零。"
+  ]
+}

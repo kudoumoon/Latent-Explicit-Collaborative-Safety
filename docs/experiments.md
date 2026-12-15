@@ -1,5 +1,7 @@
 # 实验档案
 
+[板块二审定建议](E2_memory_v1.md) · [技术选择和证据范围](E2_memory_decisions.md) · [复算方法](E2_reproduction.md)
+
 [E2.08 · 三维开发筛选](../outputs/E2_08_screen/run_20261215_200410_766536/report.md) · [设计和对照](../experiments/E2_08_memory/screen.md)
 
 [返回项目首页](../README.md) · [校验清单](results.sha256) · [原始研究分支快照](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/6bc89b0b039dbb58da42a239570581167c61e344)
@@ -26,7 +28,7 @@
 | [E2.07](../outputs/E2_07_attribution/run_20261215_195540_diag/report.md) | 接口与旧数据归因 | 124 次漏放里 90 次原始中心行不足 |
 | [E2.08](../outputs/E2_08_screen/run_20261215_200410_766536/report.md) | 三维开发筛选 | 20 组，方向遇紧预算反转 |
 | [E2.09](../outputs/E2_09_verify/run_20261215_201505_275972/report.md) | 留出验证 | 证据通过，EXTRA 被反例推翻 |
-| [E2.10](../outputs/E2_10_action/run_20261215_202526_629748/report.md) | 变动提案与固定模板 | 常规容量下固定模板误停更少，待审 |
+| [E2.10](../outputs/E2_10_action/run_20261215_202526_629748/report.md) | 变动提案与固定模板 | 常规容量下固定模板误停更少，证据通过，ADAPT 被反例推翻 |
 
 E1.9 是连续交互系列的历史总称。P1–P4 按主问题统一归入板块二。代码、签核、原始运行和历史分支中的旧名不变，避免破坏路径和哈希。已使用的留出布局不重新划入新确认集。
 
