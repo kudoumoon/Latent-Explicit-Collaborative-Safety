@@ -46,7 +46,15 @@ def replay(scans,rule):
         out.free,out.ft = m.free,m.ft
         for key in ('cells','ot','xy'):
             setattr(out,key,np.concatenate((getattr(m,key),getattr(combined,key)[idx])))
+        # Between updates every primary array must alias the only stored payload.
+        n = len(m.cells)
+        for key in ('cells','ot','xy'):
+            shared = getattr(out,key)[:n]
+            setattr(m,key,shared)
+            assert not n or np.shares_memory(shared,getattr(out,key))
+        assert m.free is out.free and m.ft is out.ft
         combined = out
+        del idx
         ns = perf_counter_ns()-start
         payload = sum(x.nbytes for x in vars(combined).values())
         assert payload<=20544 and len(combined.cells)<=48
