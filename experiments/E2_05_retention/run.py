@@ -179,8 +179,16 @@ def main(mode,development):
     if mode=='dev':
         with open(REF) as f:
             archived=list(csv.DictReader(f))
+        # D07 carries a separate D03 ALL-bandwidth comparator. Cross-check this
+        # provenance field against the original only after all dev predictions.
+        original=Path('outputs/E2_05_D03/run_20261215_144443_873972/results.csv')
+        with original.open() as f:
+            full={(r['episode'],r['angle']):r['decision'] for r in csv.DictReader(f) if r['policy']=='ALL'}
+        save(out/'comparator.json',dict(d03=sha(original),d07=sha(Path(REF))))
         assert len(archived)==len(rows)
         for a,b in zip(archived,rows):
+            assert a['full']==full[a['episode'],a['angle']]
+            b=dict(b,full=full[b['episode'],str(b['angle'])])
             for k,v in strip_times(a).items():
                 assert v==('' if b[k] is None else str(b[k])),(a,k,b)
     metrics=aggregate(rows,clusters,mode!='dev',measures)
