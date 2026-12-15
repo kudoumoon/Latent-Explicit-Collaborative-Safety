@@ -39,3 +39,22 @@ dest=$(mktemp -d)
 git archive 8a45354 | tar -x -C "$dest"
 (cd "$dest" && OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -B "$repo/scripts/recompute_memory_layouts.py" E2_09_verify "$repo/outputs/E2_09_verify/run_20261215_201505_275972" rebuilt)
 ```
+
+## E2.10 的复算与隔离复现
+
+完整提交 17d73e2。E2.10 主表实际每时刻只查询六条路线，原始元数据中另保留未选的第七条物理参考。先在研究分支根目录比对已公开字段。
+
+```bash
+PYTHONPATH=src python experiments/E2_10_action/contrast.py outputs/E2_10_action/run_20261215_202526_629748
+python scripts/check_v1_artifact.py outputs/E2_10_action/run_20261215_202526_629748 docs/E2_10_pins.json
+```
+
+预注册三簇用独立目录，集内核对 210201、210212、210224。
+
+```bash
+dest=$(mktemp -d)
+git archive 17d73e2 | tar -x -C "$dest"
+(cd "$dest" && PYTHONPATH=src python -B experiments/E2_10_action/supervise.py replicate)
+```
+
+第三方全量重建沿用上面脚本，将提交改成 17d73e2，参数换为 E2_10_action 和对应的 E2.10 运行目录。本地 e210_gate.py 还需要完整 raw 记录与外置校验值，GitHub 上的公开子集只用于核对和复现。
