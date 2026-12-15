@@ -65,3 +65,20 @@ class ArchiveTests(unittest.TestCase):
         nxt = update(first,m,8)
         self.assertEqual(nxt.nbytes,112)
         self.assertTrue(np.all(nxt[:,1]==8))
+
+
+class RevisitTests(unittest.TestCase):
+    def test_withdraw(self):
+        from revisit import withdraw
+        m = Memory()
+        m.free = np.array([90*181+90,91*181+91,92*181+92])
+        m.ft = np.arange(3)
+        withdraw(m,np.array([[0.,0.]]))
+        self.assertEqual(m.ft.tolist(),[2])
+
+    def test_near_index(self):
+        from revisit import nearby
+        index = nearby(np.empty((0,2),np.uint16),np.array([[0.,.1]]),np.array([1]),np.zeros(2))
+        newer = nearby(index,np.array([[i*.1,1.] for i in range(34)]),np.full(34,10),np.zeros(2))
+        self.assertIn(1,newer[:,1])
+        self.assertEqual(newer.nbytes,112)
