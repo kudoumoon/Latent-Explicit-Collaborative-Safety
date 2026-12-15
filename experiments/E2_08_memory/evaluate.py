@@ -52,6 +52,7 @@ def replay(frames,offers,queries,config,sigma,profile):
         duration=time.perf_counter_ns()-start
         peak=tracemalloc.get_traced_memory()[1]-before if profile else 0
         assert 'invalid' not in event and event['payload']<=config.limit
+        assert not config.reserve or event["secondary"]<=config.reserve
         snap=m.snapshot()
         fingerprint=snap.digest()
         # These are detached forensic samples, never supplied to a future update.

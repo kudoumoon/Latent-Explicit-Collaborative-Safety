@@ -163,3 +163,14 @@ class SpatialTests(unittest.TestCase):
             self.assertLessEqual(event['index'],8)
             m.commit('observed',[eye,[-1.-eye[0],0.,1.]])
         self.assertTrue(written)
+
+    def test_sparse_history_does_not_exceed_reserve(self):
+        from wms.spatial import SURF, _compress
+        s=np.zeros(200,SURF)
+        s['p'][:,0]=np.tile(np.arange(100)*.05,2)
+        s['t'][:100]=1
+        s['p'][100:,1]=.01
+        for policy in ('oldest','spread'):
+            for reserve,expected in [(64,64),(0,100)]:
+                result,n,loss=_compress(s,np.zeros(3),[],Config(points=policy,reserve=reserve))
+                self.assertEqual((len(result),n,loss),(100+expected,expected,0))

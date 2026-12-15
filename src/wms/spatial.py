@@ -230,7 +230,8 @@ def _compress(s,eye,paths,cfg):
         seq = old[np.lexsort((s['t'][order[old]],score,group[old]))]
         _,ix = np.unique(group[seq],return_index=True)
         top = seq[ix]
-        extra = top[np.lexsort((group[top],-distance[top]))[:spare]]
+        limit = min(spare,cfg.reserve) if cfg.reserve else spare
+        extra = top[np.lexsort((group[top],-distance[top]))[:limit]]
         fill = primary[ranked[len(chosen):len(chosen)+spare-len(extra)]]
         chosen = np.r_[chosen,fill,order[extra]]
         secondary = len(extra)

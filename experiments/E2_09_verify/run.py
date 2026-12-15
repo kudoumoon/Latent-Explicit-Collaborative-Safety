@@ -11,6 +11,7 @@ import resource
 import shutil
 import subprocess
 import sys
+import traceback
 
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE.parent/'E2_08_memory'))
@@ -50,7 +51,7 @@ def decide(m):
 
 
 def approval(cfg):
-    review=HERE/'preflight/v1.json'
+    review=HERE/'preflight/v2.json'
     decision=json.loads(review.read_bytes())
     assert decision['design_decision']=='PASS' and not decision['required_revisions']
     assert decision['reviewer_session_id']=='/root/v1_design'
@@ -66,6 +67,8 @@ def approval(cfg):
 def main(mode):
     if not __debug__ or mode not in ('test','replicate'):
         raise ValueError('test or replicate, assertions required')
+    if os.getpgrp()!=os.getpid() or os.getenv('E209_OWNER')!=str(os.getppid()):
+        raise RuntimeError('use supervise.py for the process group and memory/time limits')
     cfg=json.loads((HERE/'config.json').read_text())
     review=approval(cfg)
     seeds=cfg['seeds'] if mode=='test' else cfg['replicate']
@@ -89,7 +92,7 @@ def main(mode):
     for name in ['design.md','config.json','sources.json']:
         shutil.copyfile(HERE/name,out/name)
     (out/'design_review').mkdir()
-    shutil.copyfile(review,out/'design_review/v1.json')
+    shutil.copyfile(review,out/'design_review/v2.json')
     if mode=='test':
         for path in git('ls-files','--',*SOURCES).splitlines():
             target=out/'code'/path
@@ -98,18 +101,24 @@ def main(mode):
             assert target.read_bytes()==subprocess.check_output(['git','cat-file','blob',env['commit']+':'+path])
     dump(out/'input_manifest.json',dict(mode=mode,seeds=seeds,config_hash=sha(HERE/'config.json'),
          design_hash=sha(HERE/'design.md'),weights=None,development=[20801,20802,20803,20804]))
-    (out/'commands.txt').write_text('PYTHONPATH=src OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -B experiments/E2_09_verify/run.py '+mode+'\n')
+    (out/'commands.txt').write_text('PYTHONPATH=src OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -B experiments/E2_09_verify/supervise.py '+mode+'\n')
     (out/'raw').mkdir()
     rows,events,visits,execs=[],[],[],[]
     with ProcessPoolExecutor(max_workers=workers) as pool:
         tasks={pool.submit(layout,(s,cfg,out/'raw'/str(s)),fingerprint):s for s in seeds}
-        for task in as_completed(tasks):
-            a,b,c,d=task.result()
-            rows.extend(a)
-            events.extend(b)
-            visits.extend(c)
-            execs.extend(d)
-            print(now(),tasks[task],len(a),len(b),flush=True)
+        try:
+            for task in as_completed(tasks):
+                a,b,c,d=task.result()
+                rows.extend(a)
+                events.extend(b)
+                visits.extend(c)
+                execs.extend(d)
+                print(now(),tasks[task],len(a),len(b),flush=True)
+        except BaseException:
+            # Executor.__exit__ waits for queued jobs. Signal supervisor immediately.
+            traceback.print_exc()
+            sys.stderr.flush()
+            os._exit(1)
     for data in (rows,events,visits,execs):
         data.sort(key=lambda r:r['seed'])
     assert all(r['gap'] is not None or r['decision']=='UNKNOWN' for r in rows)

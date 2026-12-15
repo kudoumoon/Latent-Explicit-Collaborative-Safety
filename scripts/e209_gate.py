@@ -9,7 +9,7 @@ import subprocess
 ROOT = Path(__file__).resolve().parents[1]
 EXPERIMENT = "experiments/E2_09_verify"
 EXPERIMENT_ID = "E2.09-V"
-DESIGN_REVIEW = "design_review/v1.json"
+DESIGN_REVIEW = "design_review/v2.json"
 CLAIMS = {"EXTRA"}
 CONFIG = f"code/{EXPERIMENT}/config.json"
 SOURCES = {

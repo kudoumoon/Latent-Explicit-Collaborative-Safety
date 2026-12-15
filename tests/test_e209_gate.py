@@ -18,7 +18,7 @@ class E209GateTests(unittest.TestCase):
         del c.files["code/" + c.source], c.files[base.DESIGN_REVIEW]
         config = b'{"id":"E2.09-V"}'
         c.design.update(experiment_id="E2.09-V", config_hash=base.sha(config))
-        c.files["design_review/v1.json"] = c.design
+        c.files["design_review/v2.json"] = c.design
         c.files["checks.json"].update(n_rows=102816, n_episodes=192, frames=5832)
         c.files["metrics.json"]["hypotheses"] = {"EXTRA": {"outcome": "SUPPORTED"}}
         c.files.update({"config.json": config, "visits.csv": b"visits", "events.csv": b"events"})
@@ -33,7 +33,7 @@ class E209GateTests(unittest.TestCase):
 
     def commit_design(self):
         c = self.case
-        fixtures.write(c.root / "experiments/E2_09_verify/preflight/v1.json", c.design)
+        fixtures.write(c.root / "experiments/E2_09_verify/preflight/v2.json", c.design)
         base.git(c.root, "add", "experiments", "src")
         base.git(c.root, "-c", "user.name=fixture", "-c", "user.email=test@example.invalid",
                  "-c", "commit.gpgsign=false", "commit", "-qm", "verify fixture")
