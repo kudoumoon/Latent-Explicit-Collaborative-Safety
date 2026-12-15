@@ -24,3 +24,14 @@ class Range(unittest.TestCase):
             self.assertEqual(len(m.free),n)
             self.assertEqual(field.query(m,0)['decision'],'UNKNOWN')
         self.assertEqual(len(field.Memory().cells),0)
+
+    def test_direction_and_recovery(self):
+        pts = np.array([[2.1,0],[1,1.7],[1,-1.7]])
+        for hint,ok in [(60,[0,1,0]),(-60,[0,0,1])]:
+            np.testing.assert_array_equal(field.mask(pts,np.zeros(2),'H',5,hint),ok)
+            np.testing.assert_array_equal(field.mask(pts,np.zeros(2),'H',6,hint),[1,0,0])
+
+    def test_interval(self):
+        for k,label in [(0,'REFUTED'),(6,'INCONCLUSIVE'),(60,'SUPPORTED')]:
+            c = [dict(event=int(i<k),reverse=0) for i in range(60)]
+            self.assertEqual(field.hypothesis(c,True)['RANGE']['outcome'],label)

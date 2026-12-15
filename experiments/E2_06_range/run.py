@@ -16,7 +16,7 @@ from pathlib import Path
 import numpy as np
 
 HERE=Path(__file__).resolve().parent
-from field import CFG, POLICIES, D, aggregate, cluster, save
+from field import CFG, POLICIES, D, aggregate, cluster, save, contrasts, hypothesis, diagnostics
 from revisit import git
 
 BASE='6ad350eece348848a384ee83bc32a5acd92f7659'
@@ -63,7 +63,7 @@ def main(mode,development):
     test=list(range(start,end+1))
     assert len(test)==60 and not set(test)&set(CFG['dev']) and set(CFG['replicate'])<=set(test)
     seeds={'dev':CFG['dev'],'test':test,'replicate':CFG['replicate']}[mode]
-    parent=Path('outputs')/dict(dev='E2_06_D01',test='E2_06_R1',replicate='R1_replica')[mode]
+    parent=Path('outputs')/dict(dev='E2_06_D02',test='E2_06_R1',replicate='R1_replica')[mode]
     env=dict(started=now(),python=sys.version,platform=platform.platform(),device='CPU',pid=os.getpid(),
              packages={k:importlib.metadata.version(k) for k in ['numpy','pybullet']})
     if mode!='replicate':
@@ -76,7 +76,12 @@ def main(mode,development):
     parent.mkdir(exist_ok=True,parents=True)
     out=parent/datetime.now(timezone.utc).strftime('run_%Y%m%d_%H%M%S_%f')
     if mode=='test':
-        raise RuntimeError('formal design pending')
+        assert development.parent == Path('outputs/E2_06_D02')
+        checks = json.loads((development/'checks.json').read_text())
+        assert checks['complete'] and checks['d01_matched'] and checks['n_rows']==4056
+        assert json.loads((development/'environment_report.json').read_text())['commit']==env['commit']
+        with (parent/'R1.started').open('x') as f:
+            print(out,file=f)
     out.mkdir()
     print(out,flush=True)
     save(out/'environment_report.json',env)
@@ -100,14 +105,29 @@ def main(mode,development):
             episodes.extend(executions)
             events.extend(stats)
             print(executions[0]['episode'],len(chunk),now(),flush=True)
-    assert len(rows)==52*len(POLICIES)*len(seeds)==len({(r['episode'],r['policy'],r['angle'],r['t']) for r in rows})
+    assert len(rows)==104*len(POLICIES)*len(seeds)==len({(r['episode'],r['hint'],r['policy'],r['angle'],r['t']) for r in rows})
     assert len(set(e['episode'] for e in episodes))==4*len(seeds)
-    assert len(events)==len(episodes)*(16*(len(POLICIES)-1)+1)
+    assert len(events)==len(episodes)*2*(16*(len(POLICIES)-1)+1)
     for name,records in [('results',rows),('execution',episodes),('events',events)]:
         table(out/(name+'.csv'),records)
+    if mode=='dev':
+        with open('outputs/E2_06_D01/run_20261215_164630_447503/results.csv') as f:
+            ref = {(r['episode'],r['policy'],r['angle']):r for r in csv.DictReader(f)}
+        assert len(ref)==1560
+        seen = 0
+        for r in rows:
+            if not r['policy'].startswith('H_'):
+                old = ref[r['episode'],r['policy'],str(r['angle'])]
+                assert all(str(r[k] if r[k] is not None else '')==v for k,v in old.items() if k!='ns')
+                seen += 1
+        assert seen==3120
+    table(out/"cross.csv",diagnostics(rows))
+    clusters = contrasts(rows)
+    table(out/'clusters.csv',clusters)
     metrics=aggregate(rows,events)
+    metrics['hypotheses']=hypothesis(clusters,mode=='test')
     save(out/'metrics.json',metrics)
-    save(out/'checks.json',dict(complete=True,current_matched=True,unique=True,order_invariant=True,
+    save(out/'checks.json',dict(complete=True,d01_matched=mode=='dev',current_matched=True,unique=True,order_invariant=True,
         n_rows=len(rows),n_episodes=len(episodes),frames=len(episodes)*16))
     save(out/'environment_report.json',dict(env,ended=now()))
     print('complete',flush=True)
