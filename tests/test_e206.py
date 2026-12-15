@@ -47,3 +47,13 @@ class Range(unittest.TestCase):
         self.assertEqual(len(choose(m,q,'central').cells),1)
         self.assertEqual(len(choose(m,s,'central').cells),0)
         self.assertEqual(len(choose(m,s,'last').cells),1)
+
+    def test_spare(self):
+        from spare import extras
+        a,b = field.Memory(), field.Memory()
+        a.cells, b.cells = np.array([0,0]), np.array([0])
+        a.xy, b.xy = np.array([[.01,0],[.02,0]]), np.array([[0.,0]])
+        a.ot, b.ot = np.array([1,2]), np.array([3])
+        for rule,limit,expected in [('oldest',2,[0]),('spread',2,[1]),('spread',1,[])]:
+            np.testing.assert_array_equal(extras(a,b,np.zeros(2),rule,limit),expected)
+        self.assertFalse(len(extras(a,b,np.array([3.,0]),'oldest',2)))
