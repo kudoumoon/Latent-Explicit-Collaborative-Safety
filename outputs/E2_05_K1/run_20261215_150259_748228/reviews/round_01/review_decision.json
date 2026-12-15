@@ -1,0 +1,81 @@
+{
+  "experiment_id": "E2.05-K1",
+  "run_id": "run_20261215_150259_748228",
+  "reviewed_commit": "eba68bebed99955d7e3dac34f47e83747491d4e2",
+  "design_hash": "7460e5eeb489fa2ae9d69b71b176cc1fc6f038b50d1792a3406b63b06b13e168",
+  "snapshot_hash": "4e75d1303a51ef47a47bc3f1caa9ee56cb58ad841de12f40e306c73e1dd8e157",
+  "reviewer_session_id": "/root/k_review",
+  "reviewed_at": "2026-12-15T15:10:18+00:00",
+  "summary": "阶段证据通过。第 15 帧 CLEAR 与 NEAR_INDEX 相对 A16 分别纠正 7、12 次漏放，新增 33、218 次安全误停。达到全部限制的布局各为 2/60、1/60。两项校正区间均跨过 10%，结论均为 INCONCLUSIVE，保留 A16 作为比较基准。",
+  "strengths": [
+    "预审设计、固定代码及独立开发回归均可追溯。60 个布局各按一个事件计数，避免把每布局 156 次相关判断当成独立样本。",
+    "A16 控制持久数组预算，A12 单列少存四点的代价。索引命中只会触发暂缓。",
+    "保留开发检查中断、失败布局、合法接触、重看新增漏放与反向变化。"
+  ],
+  "weaknesses": [
+    "静态对称门、中心行、理想位姿与固定动作族限制外推。改向合法接触每组仅通过 1/12。",
+    "判据只限制成功布局中的代价，不能衡量失败布局的总损失，也未比较等放行率下的风险。",
+    "接近阈值时区间较宽，无法区分低频效果与刚超过筛选线的效果。"
+  ],
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    "摘要宜将“安全动作”限定为物理参考下未穿透的候选，并明确 1.8 秒按预设采样间隔折算。",
+    "建议在后续汇总并列给出相对 A12 和 A16 的配对变化及真值三态与决定交叉表，避免将暂缓理解为准确识别穿透。"
+  ],
+  "evidence_references": [
+    "design.md",
+    "design_review/v1.json",
+    "config.json",
+    "input_manifest.json",
+    "development.json",
+    "logs/development.log",
+    "logs/run.log",
+    "logs/final_tests.log",
+    "code/experiments/E2_05_retention/run.py",
+    "code/experiments/E2_05_retention/stats_k.py",
+    "code/experiments/E2_05_keep/revisit.py",
+    "code/experiments/E2_05_keep/archive.py",
+    "code/experiments/E2_05_keep/stream.py",
+    "code/src/wms/evidence.py",
+    "code/experiments/E2_05_write/door.py",
+    "raw/205444_narrow_1/frames.npz",
+    "raw/205444_narrow_1/events.json",
+    "raw/205444_narrow.npy",
+    "results.csv",
+    "clusters.csv",
+    "execution.csv",
+    "metrics.json",
+    "report.md",
+    "integrity_audit/decision.json",
+    "reproduction/decision.json",
+    "outputs/E2_05_D08/run_20261215_150240_961612/report.md"
+  ],
+  "strongest_counterexample": "205444_narrow_1，第 15 帧，意向中心 20°。改问 −5° 穿入 26.16 毫米，改问 0° 有 57.17 毫米余量。两方案对两问均由放行改为未知。布局 205444 各新增 4 次误停，超过 2 次上限。见 results.csv 第 54035–54036、54113–54114、54269–54270 行和 clusters.csv 第 45 行。",
+  "dimension_scores": {
+    "soundness": 3,
+    "presentation": 3,
+    "significance": 2,
+    "originality": 2
+  },
+  "dimension_reasons": {
+    "soundness": "配对、物理标签、两个校正区间与结论相符。有限样本和离散近似限制解释。",
+    "presentation": "成功和失败并列且可查原始记录，建议更明确说明动作与计时口径。",
+    "significance": "为有限记忆下的策略取舍提供直接证据，尚无跨场景或闭环收益。",
+    "originality": "将空闲证据撤回与索引机会成本放进同一配对试验有辨识价值，未证明方法首创性。"
+  },
+  "reproducibility_status": "PASS",
+  "scientific_integrity_status": "PASS",
+  "required_revisions": [],
+  "supported_claims": [],
+  "unsupported_claims": [
+    "K_CLEAR",
+    "K_INDEX"
+  ],
+  "hypothesis_outcomes": {
+    "K_CLEAR": "INCONCLUSIVE",
+    "K_INDEX": "INCONCLUSIVE"
+  },
+  "review_decision": "PASS",
+  "confidence": 4
+}

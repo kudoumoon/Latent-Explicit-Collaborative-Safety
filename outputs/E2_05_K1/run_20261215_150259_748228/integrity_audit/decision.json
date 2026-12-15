@@ -1,0 +1,44 @@
+{
+  "experiment_id": "E2.05-K1",
+  "status": "PASS",
+  "session_id": "/root/k_audit",
+  "snapshot_hash": "4e75d1303a51ef47a47bc3f1caa9ee56cb58ad841de12f40e306c73e1dd8e157",
+  "issues": [],
+  "findings": [
+    "封存清单 641 项逐字节校验通过。归档代码对应 eba68be，沿用依赖对应 952e4da。独立预审通过且设计、配置散列一致，开发回归先于正式运行。205401–205460 与开发集及 W1 种子分离，无缺失、重复或按结果筛选迹象。",
+    "由种子复核 60 组门参数及 240 段位姿、6000 帧，帧 15 的 120 对窄宽输入全字段逐字节相同。按冻结感知与更新函数回算 72000 条事件，记忆摘要、索引键和来源帧全符。帧 0–5 各意向前缀一致，第 6 帧起意向参与更新。查询只读，未见未来帧、标签或假想动作写回。帧 15 的全段时间和峰值为离线附注。",
+    "每步至多 600 空闲格，A16 与 CLEAR 至多 16 表面格。NEAR_INDEX 基础记忆与 A12 逐步一致，最多 28 条四字节粗索引，命中仅将通过改成未知。逐步字节数与峰值相符，上限 7648，A12 为 7536。核对更新耗时求和及查询中位数，主运行约 34.9 秒。",
+    "物理参考在预测外计算，120 份 13×1001 间隙曲线与含 1 毫米圆角的门柱截面距离最大绝对差小于 4e−12 米。前缀最小间隙均为正。独立核算 74880 条查询的覆盖、来源、触发、决定和三态标签，全部一致。",
+    "复算 16 组全部统计、60 组各 156 对的正反变化与重看差异，均吻合。帧 15 改向相对 A16，CLEAR 和 NEAR_INDEX 各纠正 7、12 次危险漏放，其中深穿透 5、6 次，新增误停 33、218 次，新增漏放均为零。反向深纠错与成功均零。两项双侧 97.5% 精确区间经每尾 0.0125 核验，CLEAR 为 2/60（0.28%–12.86%），NEAR_INDEX 为 1/60（0.02%–10.17%），均无定论。",
+    "核实报告中 205428、205410 的纠错与 205402、205401 的误停。205444 两法均纠正深穿透但各新增 4 次误停，均未计成功。重看后 A16、CLEAR、NEAR_INDEX、A12 各新增 13、11、9、12 次漏放，各修复 1 次。各组改向合法接触仅通过 1/12。"
+  ],
+  "references": [
+    "snapshot_manifest.json",
+    "design.md",
+    "design_review/v1.json",
+    "config.json",
+    "input_manifest.json",
+    "development.json",
+    "logs/run.log",
+    "environment_report.json",
+    "code/experiments/E2_05_retention/run.py",
+    "code/experiments/E2_05_retention/stats_k.py",
+    "code/experiments/E2_05_keep/revisit.py",
+    "code/experiments/E2_05_keep/stream.py",
+    "code/experiments/E2_05_keep/archive.py",
+    "code/src/wms/evidence.py",
+    "code/experiments/E2_05_write/door.py",
+    "raw/*/frames.npz",
+    "raw/*/events.json",
+    "raw/*.npy",
+    "execution.csv",
+    "results.csv",
+    "clusters.csv",
+    "metrics.json",
+    "report.md"
+  ],
+  "limits": [
+    "只复核封存证据，未启动仿真。开发回归依据封存日志与检查记录，前行逐毫米原曲线未归档，可核验最小值、终点及几何关系。时长按采样节奏折算，位姿由模拟器逐帧设置，未实际执行候选。",
+    "字节数只计持久数组，耗时为原运行记录。静态对称门、理想位姿、中心行和离散格限制外推，不能证明净安全收益、闭环效果或替换 A16。完整性通过不代替隔离复现和独立评审。"
+  ]
+}
