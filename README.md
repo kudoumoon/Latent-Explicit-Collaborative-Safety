@@ -6,6 +6,8 @@
 
 ## 最近的实验进展
 
+- **[E2.07 · 三维记忆最小回放](outputs/E2_07_interface/run_20261215_195255_api/report.md)** 单片段接口已复核。运行 `PYTHONPATH=src python scripts/memory_replay.py`。
+
 **[E2.06 · 相机看过的东西，先记哪些？](docs/E2_06_selection.md)** 建议先让写入和保留共用基础球。每格先留最新点，有剩余位置再补一个与它相距较远的旧点。这个选择还要经受方向变化和容量紧张的考验。
 
 - **[E2.06-R2 · 多存一个点，真的能少漏放吗？](outputs/E2_06_R2/run_20261215_170408_613572/report.md)** 擦边危险漏放从 163/400 降至 124/400，仍有明显风险。[独立评审通过](outputs/E2_06_R2/run_20261215_170408_613572/reviews/round_01/ICML_REVIEW.md)，仅支持局部挽回。
