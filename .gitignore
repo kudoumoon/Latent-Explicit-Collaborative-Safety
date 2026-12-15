@@ -65,3 +65,7 @@ events.out.tfevents.*
 !/outputs/**/frame_000.png
 !/outputs/**/visualizations/*.json
 !/outputs/**/visualizations/*.png
+
+# E2.06 snapshots include local inventory and duplicate code. Publish via explicit manifests.
+/outputs/E2_06_*/run_*/environment_report.json
+/outputs/E2_06_*/run_*/code/
