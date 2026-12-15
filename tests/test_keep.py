@@ -24,3 +24,22 @@ class KeepTests(unittest.TestCase):
         self.assertEqual(payload(cut('UNION')),40)
         cut('UNION').xy[0] = 0.
         self.assertEqual(m.xy[0,0],.8)
+
+
+class OnlineTests(unittest.TestCase):
+    def test_local(self):
+        from stream import FOOT, local, query
+        m = Memory()
+        self.assertEqual(local(m,0)[0],'UNKNOWN')
+        m.free = FOOT[0].copy()
+        for y in [.25,.24901,.24899,.26,1.]:
+            m.xy,m.ot = np.array([[1.,y]]),np.array([0])
+            self.assertEqual(local(m,0)[0],query(m,0)['decision'])
+
+    def test_translated(self):
+        from stream import compact
+        m = Memory()
+        m.xy = np.array([[1.,.5],[1.5,0.]])
+        m.cells,m.ot = np.array([3,5]),np.array([0,1])
+        m2 = compact(m,np.array([1.,0.]),np.array([0.,1.]),[0],'UNION',(0,1))
+        self.assertEqual(m2.cells[0],5)
