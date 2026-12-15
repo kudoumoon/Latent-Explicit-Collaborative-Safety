@@ -98,3 +98,16 @@ class SpatialTests(unittest.TestCase):
             self.assertIsNone(packet['sensor'][k])
             self.assertEqual(packet['answers'][0]['decision'],'UNKNOWN')
             self.assertEqual(packet['answers'][0]['reason'],'scale_or_error')
+
+    def test_prune_and_reserved(self):
+        a,b=packets()
+        for method in ['oldest','spread']:
+            m=SpatialMemory(Config(slots=64,reserve=16,points=method))
+            step(m,a)
+            m.commit(**a['actual'])
+            e=step(m,b)
+            self.assertLessEqual(e['surface'],64)
+            self.assertLessEqual(e['secondary'],16)
+            s=m.snapshot()
+            for p in b['candidates'].values():
+                self.assertEqual(s.query('p',p),s.query('p',p,prune=True))

@@ -24,12 +24,14 @@ class Config:
     slots: int = 256
     free_slots: int = 1600
     archive: int = 0
+    reserve: int = 0
     voxel: float = .05
     step: float = .15
     ttl: int = 24
     conflict: bool = True
     guard: float = 0.
     center_row: bool = False
+    central_pixel: bool = False
 
     @property
     def limit(self):
@@ -40,8 +42,10 @@ class Config:
                 or any(a not in ('ball','forward','all','movement') for a in (self.write,self.retain))
                 or not (0.5<=self.radius<=3 and .08<=self.step<=.18 and .01<=self.voxel<=.2)
                 or not 0<=self.guard<=.15 or not isinstance(self.conflict,bool)
-                or not isinstance(self.center_row,bool)
+                or not isinstance(self.center_row,bool) or not isinstance(self.central_pixel,bool)
                 or any(type(v)!=int or not 1<=v<=100000 for v in (self.slots,self.free_slots,self.ttl))
+                or type(self.reserve)!=int or not 0<=self.reserve<self.slots
+                or self.reserve and self.points=='last'
                 or type(self.archive)!=int or not 0<=self.archive<=100000):
             raise ValueError('invalid memory configuration')
 
@@ -204,23 +208,33 @@ def _rank(p,eye,paths,rule):
 def _compress(s,eye,paths,cfg):
     ids = _key(_cells(s['p'],cfg.voxel))
     # New observations precede older ones in each cell, ties by pixel.
-    order = np.lexsort((s['pixel'],-s['t'],ids))
+    if cfg.central_pixel:
+        offset = _norm2(s['p']-_cells(s['p'],cfg.voxel)*cfg.voxel)
+        order = np.lexsort((s['pixel'],offset,-s['t'],ids))
+    else:
+        order = np.lexsort((s['pixel'],-s['t'],ids))
     _,first,inverse = np.unique(ids[order],return_index=True,return_inverse=True)
     primary = order[first]
     rank = _rank(s['p'][primary],eye,paths,cfg.rank)
-    chosen = primary[np.lexsort((ids[primary],rank))[:cfg.slots]]
+    ranked = np.lexsort((ids[primary],rank))
+    chosen = primary[ranked[:cfg.slots-cfg.reserve]]
     spare = cfg.slots-len(chosen)
     if spare and cfg.points!='last':
         group = inverse.ravel()
         distance = _norm2(s['p'][order]-s['p'][primary[group]])
         old = np.flatnonzero((distance>0)&(s['t'][order]<s['t'][primary[group]]))
+        old = old[np.isin(group[old],ranked[:len(chosen)])]
         score = s['t'][order[old]] if cfg.points=='oldest' else -distance[old]
         seq = old[np.lexsort((s['t'][order[old]],score,group[old]))]
         _,ix = np.unique(group[seq],return_index=True)
         top = seq[ix]
         extra = top[np.lexsort((group[top],-distance[top]))[:spare]]
-        chosen = np.r_[chosen,order[extra]]
-    return s[chosen],len(primary),max(0,len(primary)-cfg.slots)
+        fill = primary[ranked[len(chosen):len(chosen)+spare-len(extra)]]
+        chosen = np.r_[chosen,fill,order[extra]]
+        secondary = len(extra)
+    else:
+        secondary = 0
+    return s[chosen],secondary,len(primary)-len(chosen)+secondary
 
 
 @dataclass(frozen=True)
@@ -245,7 +259,7 @@ class Snapshot:
             h.update(a.tobytes())
         return h.hexdigest()
 
-    def query(self,cid,path,body=Body()):
+    def query(self,cid,path,body=Body(),*,prune=False):
         base = dict(candidate=str(cid),tick=self.tick,seconds=self.seconds,
                     physical=None,sufficient=False,decision='UNKNOWN',gap=None,
                     source=None,missing=None,required=None,index_hits=0,reason=self.reason)
@@ -260,9 +274,22 @@ class Snapshot:
             h = distances(self.index['cell']*.25,a,body.half)<=body.radius+np.sqrt(3)*.125
             base['index_hits']=int(h.sum())
         if len(self.surface):
-            gaps = distances(self.surface['p'],a,body.half)-body.radius
-            j = int(np.argmin(gaps))
-            v = self.surface[j]
+            p = self.surface['p']
+            if prune:
+                # Distance to enclosing AABB is a lower bound. Never infer a free path from it.
+                extent = np.array([0.,0.,body.half])
+                lo,hi = a.min(axis=0)-extent,a.max(axis=0)+extent
+                bound = np.sqrt(_norm2(np.maximum(0.,np.maximum(lo-p,p-hi))))
+                witness = int(bound.argmin())
+                best = distances(p[witness:witness+1],a,body.half)[0]
+                keep = np.flatnonzero(bound<=best+1e-10)
+                gaps = distances(p[keep],a,body.half)-body.radius
+                j = int(np.argmin(gaps))
+                v = self.surface[keep[j]]
+            else:
+                gaps = distances(p,a,body.half)-body.radius
+                j = int(np.argmin(gaps))
+                v = self.surface[j]
             gap = float(gaps[j])
             status = 'PENETRATION' if gap < -EPS else 'CONTACT' if gap<=EPS else 'FREE'
             base.update(physical=status,gap=gap,source=dict(tick=int(v['t']),pixel=int(v['pixel']),
@@ -342,7 +369,7 @@ class SpatialMemory:
         leaving = s[~active & ~denied & ~expired]
         inside = _domain(accepted['p'],eye,cfg.retain,cfg,paths)
         joined = np.concatenate((accepted[inside],s[active&~expired&~denied]))
-        surface,unique,cap = _compress(joined,eye,paths,cfg)
+        surface,secondary,cap = _compress(joined,eye,paths,cfg)
         fp = f['cell']*cfg.step
         _,valid,_,dif = project(fp)
         blocked = valid & (abs(dif)<.01+obs.error_m) & cfg.conflict
@@ -372,7 +399,7 @@ class SpatialMemory:
             raise RuntimeError('memory budget violated')
         self._state,self._next = state,None
         return dict(tick=obs.tick,payload=state.payload,surface=len(surface),free=len(free),
-                    secondary=len(surface)-min(unique,cfg.slots),index=len(index),verified=verified,
+                    secondary=secondary,index=len(index),verified=verified,
                     lost_view=int((~seen & active).sum()),outside=len(leaving),
                     invalidated=int(denied.sum()),expired=int(expired.sum()),
                     blocked_free=int(blocked.sum()),free_exit=int((~old_free).sum()),
