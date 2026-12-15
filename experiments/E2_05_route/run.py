@@ -16,7 +16,8 @@ from pathlib import Path
 import numpy as np
 
 HERE=Path(__file__).resolve().parent
-from route_g import CFG, INTENTS, POLICIES, D, aggregate, cluster, save, git
+from route_g import CFG, INTENTS, POLICIES, D, aggregate, cluster, save
+from revisit import git
 
 BASE='06b31b59f8548835ae3d3acc49eaae1f318c16b9'
 REF='outputs/E2_05_D11/run_20261215_150913_671588/results.csv'

@@ -26,3 +26,8 @@ class RouteTests(unittest.TestCase):
         a[2]=dict(reference=-.2,truth='PENETRATION',decision='PASS')
         b[2]=dict(a[2],decision='REJECT')
         self.assertEqual(compare(a,b)['hit'],0)
+
+    def test_entrypoint(self):
+        import subprocess
+        script=Path(__file__).resolve().parents[1]/'experiments/E2_05_route/run.py'
+        subprocess.run([sys.executable,'-B',str(script),'--help'],check=True,capture_output=True)
