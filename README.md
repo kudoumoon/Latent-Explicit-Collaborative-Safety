@@ -6,6 +6,8 @@
 
 ## 最近的实验进展
 
+- **[E2.07 · 124 次擦边漏放，证据丢在哪一步？](outputs/E2_07_attribution/run_20261215_195540_diag/report.md)** 90 次原始中心行缺乏穿透点，34 次曾有证据又丢失。
+
 - **[E2.07 · 三维记忆最小回放](outputs/E2_07_interface/run_20261215_195255_api/report.md)** 单片段接口已复核。运行 `PYTHONPATH=src python scripts/memory_replay.py`。
 
 **[E2.06 · 相机看过的东西，先记哪些？](docs/E2_06_selection.md)** 建议先让写入和保留共用基础球。每格先留最新点，有剩余位置再补一个与它相距较远的旧点。这个选择还要经受方向变化和容量紧张的考验。

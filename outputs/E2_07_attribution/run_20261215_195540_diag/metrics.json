@@ -1,0 +1,2083 @@
+{
+  "snapshot": "c5f259d3d2db2adbf793a074c76aa16bd6ad23367638e6a9aaa5e5d923d95db1",
+  "frames_verified": 3200,
+  "gpu_rows": 614400,
+  "original": {
+    "all": {
+      "n": 400,
+      "last_leaks": 163,
+      "spread_leaks": 124,
+      "unknown": 3,
+      "saved": 39,
+      "added": 0,
+      "misses": {
+        "raw": 92,
+        "sensor": 92,
+        "dedup": 109,
+        "write": 109,
+        "primary": 167,
+        "committed": 127
+      },
+      "patterns": {
+        "retained_hit": 251,
+        "raw_insufficient": 92,
+        "repeated_loss": 16,
+        "recovered_hit": 22,
+        "first_pixel": 9,
+        "spread_selection": 9,
+        "committed": 1
+      },
+      "leak_patterns": {
+        "raw_insufficient": 90,
+        "repeated_loss": 15,
+        "first_pixel": 9,
+        "spread_selection": 9,
+        "committed": 1
+      }
+    },
+    "side": {
+      "same": {
+        "n": 200,
+        "last_leaks": 71,
+        "spread_leaks": 46,
+        "unknown": 1,
+        "saved": 25,
+        "added": 0,
+        "misses": {
+          "raw": 28,
+          "sensor": 28,
+          "dedup": 35,
+          "write": 35,
+          "primary": 72,
+          "committed": 47
+        },
+        "patterns": {
+          "retained_hit": 138,
+          "raw_insufficient": 28,
+          "repeated_loss": 8,
+          "recovered_hit": 15,
+          "first_pixel": 5,
+          "spread_selection": 5,
+          "committed": 1
+        },
+        "leak_patterns": {
+          "raw_insufficient": 28,
+          "repeated_loss": 7,
+          "first_pixel": 5,
+          "spread_selection": 5,
+          "committed": 1
+        }
+      },
+      "opposite": {
+        "n": 200,
+        "last_leaks": 92,
+        "spread_leaks": 78,
+        "unknown": 2,
+        "saved": 14,
+        "added": 0,
+        "misses": {
+          "raw": 64,
+          "sensor": 64,
+          "dedup": 74,
+          "write": 74,
+          "primary": 95,
+          "committed": 80
+        },
+        "patterns": {
+          "raw_insufficient": 64,
+          "repeated_loss": 8,
+          "retained_hit": 113,
+          "recovered_hit": 7,
+          "first_pixel": 4,
+          "spread_selection": 4
+        },
+        "leak_patterns": {
+          "raw_insufficient": 62,
+          "repeated_loss": 8,
+          "first_pixel": 4,
+          "spread_selection": 4
+        }
+      }
+    },
+    "world": {
+      "positive": {
+        "n": 200,
+        "last_leaks": 98,
+        "spread_leaks": 73,
+        "unknown": 2,
+        "saved": 25,
+        "added": 0,
+        "misses": {
+          "raw": 48,
+          "sensor": 48,
+          "dedup": 65,
+          "write": 65,
+          "primary": 101,
+          "committed": 75
+        },
+        "patterns": {
+          "raw_insufficient": 48,
+          "repeated_loss": 13,
+          "retained_hit": 117,
+          "recovered_hit": 8,
+          "first_pixel": 9,
+          "spread_selection": 4,
+          "committed": 1
+        },
+        "leak_patterns": {
+          "raw_insufficient": 47,
+          "repeated_loss": 12,
+          "first_pixel": 9,
+          "spread_selection": 4,
+          "committed": 1
+        }
+      },
+      "negative": {
+        "n": 200,
+        "last_leaks": 65,
+        "spread_leaks": 51,
+        "unknown": 1,
+        "saved": 14,
+        "added": 0,
+        "misses": {
+          "raw": 44,
+          "sensor": 44,
+          "dedup": 44,
+          "write": 44,
+          "primary": 66,
+          "committed": 52
+        },
+        "patterns": {
+          "retained_hit": 134,
+          "raw_insufficient": 44,
+          "recovered_hit": 14,
+          "repeated_loss": 3,
+          "spread_selection": 5
+        },
+        "leak_patterns": {
+          "raw_insufficient": 43,
+          "repeated_loss": 3,
+          "spread_selection": 5
+        }
+      }
+    },
+    "turn": {
+      "-1": {
+        "same": {
+          "n": 96,
+          "last_leaks": 34,
+          "spread_leaks": 23,
+          "unknown": 0,
+          "saved": 11,
+          "added": 0,
+          "misses": {
+            "raw": 18,
+            "sensor": 18,
+            "dedup": 18,
+            "write": 18,
+            "primary": 34,
+            "committed": 23
+          },
+          "patterns": {
+            "retained_hit": 65,
+            "raw_insufficient": 18,
+            "recovered_hit": 8,
+            "repeated_loss": 2,
+            "spread_selection": 3
+          },
+          "leak_patterns": {
+            "raw_insufficient": 18,
+            "repeated_loss": 2,
+            "spread_selection": 3
+          }
+        },
+        "opposite": {
+          "n": 96,
+          "last_leaks": 61,
+          "spread_leaks": 50,
+          "unknown": 1,
+          "saved": 11,
+          "added": 0,
+          "misses": {
+            "raw": 38,
+            "sensor": 38,
+            "dedup": 48,
+            "write": 48,
+            "primary": 63,
+            "committed": 51
+          },
+          "patterns": {
+            "raw_insufficient": 38,
+            "repeated_loss": 7,
+            "retained_hit": 44,
+            "first_pixel": 4,
+            "spread_selection": 2,
+            "recovered_hit": 1
+          },
+          "leak_patterns": {
+            "raw_insufficient": 37,
+            "repeated_loss": 7,
+            "first_pixel": 4,
+            "spread_selection": 2
+          }
+        }
+      },
+      "1": {
+        "same": {
+          "n": 104,
+          "last_leaks": 37,
+          "spread_leaks": 23,
+          "unknown": 1,
+          "saved": 14,
+          "added": 0,
+          "misses": {
+            "raw": 10,
+            "sensor": 10,
+            "dedup": 17,
+            "write": 17,
+            "primary": 38,
+            "committed": 24
+          },
+          "patterns": {
+            "retained_hit": 73,
+            "raw_insufficient": 10,
+            "repeated_loss": 6,
+            "recovered_hit": 7,
+            "first_pixel": 5,
+            "spread_selection": 2,
+            "committed": 1
+          },
+          "leak_patterns": {
+            "raw_insufficient": 10,
+            "repeated_loss": 5,
+            "first_pixel": 5,
+            "spread_selection": 2,
+            "committed": 1
+          }
+        },
+        "opposite": {
+          "n": 104,
+          "last_leaks": 31,
+          "spread_leaks": 28,
+          "unknown": 1,
+          "saved": 3,
+          "added": 0,
+          "misses": {
+            "raw": 26,
+            "sensor": 26,
+            "dedup": 26,
+            "write": 26,
+            "primary": 32,
+            "committed": 29
+          },
+          "patterns": {
+            "raw_insufficient": 26,
+            "retained_hit": 69,
+            "recovered_hit": 6,
+            "spread_selection": 2,
+            "repeated_loss": 1
+          },
+          "leak_patterns": {
+            "raw_insufficient": 25,
+            "spread_selection": 2,
+            "repeated_loss": 1
+          }
+        }
+      }
+    }
+  },
+  "early": {
+    "all": {
+      "n": 200,
+      "last_leaks": 95,
+      "spread_leaks": 83,
+      "unknown": 3,
+      "saved": 12,
+      "added": 0,
+      "misses": {
+        "raw": 79,
+        "sensor": 79,
+        "dedup": 83,
+        "write": 83,
+        "primary": 99,
+        "committed": 86
+      },
+      "patterns": {
+        "retained_hit": 114,
+        "raw_insufficient": 79,
+        "first_pixel": 4,
+        "spread_selection": 2,
+        "repeated_loss": 1
+      },
+      "leak_patterns": {
+        "raw_insufficient": 77,
+        "first_pixel": 4,
+        "spread_selection": 2
+      }
+    },
+    "side": {
+      "same": {
+        "n": 100,
+        "last_leaks": 41,
+        "spread_leaks": 30,
+        "unknown": 1,
+        "saved": 11,
+        "added": 0,
+        "misses": {
+          "raw": 24,
+          "sensor": 24,
+          "dedup": 28,
+          "write": 28,
+          "primary": 42,
+          "committed": 31
+        },
+        "patterns": {
+          "retained_hit": 69,
+          "raw_insufficient": 24,
+          "first_pixel": 4,
+          "spread_selection": 2,
+          "repeated_loss": 1
+        },
+        "leak_patterns": {
+          "raw_insufficient": 24,
+          "first_pixel": 4,
+          "spread_selection": 2
+        }
+      },
+      "opposite": {
+        "n": 100,
+        "last_leaks": 54,
+        "spread_leaks": 53,
+        "unknown": 2,
+        "saved": 1,
+        "added": 0,
+        "misses": {
+          "raw": 55,
+          "sensor": 55,
+          "dedup": 55,
+          "write": 55,
+          "primary": 57,
+          "committed": 55
+        },
+        "patterns": {
+          "raw_insufficient": 55,
+          "retained_hit": 45
+        },
+        "leak_patterns": {
+          "raw_insufficient": 53
+        }
+      }
+    },
+    "world": {
+      "positive": {
+        "n": 100,
+        "last_leaks": 50,
+        "spread_leaks": 43,
+        "unknown": 2,
+        "saved": 7,
+        "added": 0,
+        "misses": {
+          "raw": 39,
+          "sensor": 39,
+          "dedup": 43,
+          "write": 43,
+          "primary": 53,
+          "committed": 45
+        },
+        "patterns": {
+          "raw_insufficient": 39,
+          "retained_hit": 55,
+          "first_pixel": 4,
+          "spread_selection": 1,
+          "repeated_loss": 1
+        },
+        "leak_patterns": {
+          "raw_insufficient": 38,
+          "first_pixel": 4,
+          "spread_selection": 1
+        }
+      },
+      "negative": {
+        "n": 100,
+        "last_leaks": 45,
+        "spread_leaks": 40,
+        "unknown": 1,
+        "saved": 5,
+        "added": 0,
+        "misses": {
+          "raw": 40,
+          "sensor": 40,
+          "dedup": 40,
+          "write": 40,
+          "primary": 46,
+          "committed": 41
+        },
+        "patterns": {
+          "retained_hit": 59,
+          "raw_insufficient": 40,
+          "spread_selection": 1
+        },
+        "leak_patterns": {
+          "raw_insufficient": 39,
+          "spread_selection": 1
+        }
+      }
+    },
+    "turn": {
+      "-1": {
+        "same": {
+          "n": 48,
+          "last_leaks": 20,
+          "spread_leaks": 16,
+          "unknown": 0,
+          "saved": 4,
+          "added": 0,
+          "misses": {
+            "raw": 15,
+            "sensor": 15,
+            "dedup": 15,
+            "write": 15,
+            "primary": 20,
+            "committed": 16
+          },
+          "patterns": {
+            "retained_hit": 32,
+            "raw_insufficient": 15,
+            "spread_selection": 1
+          },
+          "leak_patterns": {
+            "raw_insufficient": 15,
+            "spread_selection": 1
+          }
+        },
+        "opposite": {
+          "n": 48,
+          "last_leaks": 29,
+          "spread_leaks": 29,
+          "unknown": 1,
+          "saved": 0,
+          "added": 0,
+          "misses": {
+            "raw": 30,
+            "sensor": 30,
+            "dedup": 30,
+            "write": 30,
+            "primary": 31,
+            "committed": 30
+          },
+          "patterns": {
+            "raw_insufficient": 30,
+            "retained_hit": 18
+          },
+          "leak_patterns": {
+            "raw_insufficient": 29
+          }
+        }
+      },
+      "1": {
+        "same": {
+          "n": 52,
+          "last_leaks": 21,
+          "spread_leaks": 14,
+          "unknown": 1,
+          "saved": 7,
+          "added": 0,
+          "misses": {
+            "raw": 9,
+            "sensor": 9,
+            "dedup": 13,
+            "write": 13,
+            "primary": 22,
+            "committed": 15
+          },
+          "patterns": {
+            "retained_hit": 37,
+            "raw_insufficient": 9,
+            "first_pixel": 4,
+            "spread_selection": 1,
+            "repeated_loss": 1
+          },
+          "leak_patterns": {
+            "raw_insufficient": 9,
+            "first_pixel": 4,
+            "spread_selection": 1
+          }
+        },
+        "opposite": {
+          "n": 52,
+          "last_leaks": 25,
+          "spread_leaks": 24,
+          "unknown": 1,
+          "saved": 1,
+          "added": 0,
+          "misses": {
+            "raw": 25,
+            "sensor": 25,
+            "dedup": 25,
+            "write": 25,
+            "primary": 26,
+            "committed": 25
+          },
+          "patterns": {
+            "raw_insufficient": 25,
+            "retained_hit": 27
+          },
+          "leak_patterns": {
+            "raw_insufficient": 24
+          }
+        }
+      }
+    }
+  },
+  "late": {
+    "all": {
+      "n": 200,
+      "last_leaks": 68,
+      "spread_leaks": 41,
+      "unknown": 0,
+      "saved": 27,
+      "added": 0,
+      "misses": {
+        "raw": 13,
+        "sensor": 13,
+        "dedup": 26,
+        "write": 26,
+        "primary": 68,
+        "committed": 41
+      },
+      "patterns": {
+        "retained_hit": 137,
+        "repeated_loss": 15,
+        "raw_insufficient": 13,
+        "recovered_hit": 22,
+        "first_pixel": 5,
+        "spread_selection": 7,
+        "committed": 1
+      },
+      "leak_patterns": {
+        "repeated_loss": 15,
+        "raw_insufficient": 13,
+        "first_pixel": 5,
+        "spread_selection": 7,
+        "committed": 1
+      }
+    },
+    "side": {
+      "same": {
+        "n": 100,
+        "last_leaks": 30,
+        "spread_leaks": 16,
+        "unknown": 0,
+        "saved": 14,
+        "added": 0,
+        "misses": {
+          "raw": 4,
+          "sensor": 4,
+          "dedup": 7,
+          "write": 7,
+          "primary": 30,
+          "committed": 16
+        },
+        "patterns": {
+          "retained_hit": 69,
+          "repeated_loss": 7,
+          "recovered_hit": 15,
+          "first_pixel": 1,
+          "raw_insufficient": 4,
+          "spread_selection": 3,
+          "committed": 1
+        },
+        "leak_patterns": {
+          "repeated_loss": 7,
+          "first_pixel": 1,
+          "raw_insufficient": 4,
+          "spread_selection": 3,
+          "committed": 1
+        }
+      },
+      "opposite": {
+        "n": 100,
+        "last_leaks": 38,
+        "spread_leaks": 25,
+        "unknown": 0,
+        "saved": 13,
+        "added": 0,
+        "misses": {
+          "raw": 9,
+          "sensor": 9,
+          "dedup": 19,
+          "write": 19,
+          "primary": 38,
+          "committed": 25
+        },
+        "patterns": {
+          "repeated_loss": 8,
+          "retained_hit": 68,
+          "raw_insufficient": 9,
+          "recovered_hit": 7,
+          "first_pixel": 4,
+          "spread_selection": 4
+        },
+        "leak_patterns": {
+          "repeated_loss": 8,
+          "raw_insufficient": 9,
+          "first_pixel": 4,
+          "spread_selection": 4
+        }
+      }
+    },
+    "world": {
+      "positive": {
+        "n": 100,
+        "last_leaks": 48,
+        "spread_leaks": 30,
+        "unknown": 0,
+        "saved": 18,
+        "added": 0,
+        "misses": {
+          "raw": 9,
+          "sensor": 9,
+          "dedup": 22,
+          "write": 22,
+          "primary": 48,
+          "committed": 30
+        },
+        "patterns": {
+          "repeated_loss": 12,
+          "retained_hit": 62,
+          "recovered_hit": 8,
+          "first_pixel": 5,
+          "raw_insufficient": 9,
+          "spread_selection": 3,
+          "committed": 1
+        },
+        "leak_patterns": {
+          "repeated_loss": 12,
+          "first_pixel": 5,
+          "raw_insufficient": 9,
+          "spread_selection": 3,
+          "committed": 1
+        }
+      },
+      "negative": {
+        "n": 100,
+        "last_leaks": 20,
+        "spread_leaks": 11,
+        "unknown": 0,
+        "saved": 9,
+        "added": 0,
+        "misses": {
+          "raw": 4,
+          "sensor": 4,
+          "dedup": 4,
+          "write": 4,
+          "primary": 20,
+          "committed": 11
+        },
+        "patterns": {
+          "retained_hit": 75,
+          "raw_insufficient": 4,
+          "recovered_hit": 14,
+          "repeated_loss": 3,
+          "spread_selection": 4
+        },
+        "leak_patterns": {
+          "raw_insufficient": 4,
+          "repeated_loss": 3,
+          "spread_selection": 4
+        }
+      }
+    },
+    "turn": {
+      "-1": {
+        "same": {
+          "n": 48,
+          "last_leaks": 14,
+          "spread_leaks": 7,
+          "unknown": 0,
+          "saved": 7,
+          "added": 0,
+          "misses": {
+            "raw": 3,
+            "sensor": 3,
+            "dedup": 3,
+            "write": 3,
+            "primary": 14,
+            "committed": 7
+          },
+          "patterns": {
+            "retained_hit": 33,
+            "recovered_hit": 8,
+            "repeated_loss": 2,
+            "raw_insufficient": 3,
+            "spread_selection": 2
+          },
+          "leak_patterns": {
+            "repeated_loss": 2,
+            "raw_insufficient": 3,
+            "spread_selection": 2
+          }
+        },
+        "opposite": {
+          "n": 48,
+          "last_leaks": 32,
+          "spread_leaks": 21,
+          "unknown": 0,
+          "saved": 11,
+          "added": 0,
+          "misses": {
+            "raw": 8,
+            "sensor": 8,
+            "dedup": 18,
+            "write": 18,
+            "primary": 32,
+            "committed": 21
+          },
+          "patterns": {
+            "repeated_loss": 7,
+            "retained_hit": 26,
+            "first_pixel": 4,
+            "raw_insufficient": 8,
+            "spread_selection": 2,
+            "recovered_hit": 1
+          },
+          "leak_patterns": {
+            "repeated_loss": 7,
+            "first_pixel": 4,
+            "raw_insufficient": 8,
+            "spread_selection": 2
+          }
+        }
+      },
+      "1": {
+        "same": {
+          "n": 52,
+          "last_leaks": 16,
+          "spread_leaks": 9,
+          "unknown": 0,
+          "saved": 7,
+          "added": 0,
+          "misses": {
+            "raw": 1,
+            "sensor": 1,
+            "dedup": 4,
+            "write": 4,
+            "primary": 16,
+            "committed": 9
+          },
+          "patterns": {
+            "retained_hit": 36,
+            "repeated_loss": 5,
+            "recovered_hit": 7,
+            "first_pixel": 1,
+            "spread_selection": 1,
+            "raw_insufficient": 1,
+            "committed": 1
+          },
+          "leak_patterns": {
+            "repeated_loss": 5,
+            "first_pixel": 1,
+            "spread_selection": 1,
+            "raw_insufficient": 1,
+            "committed": 1
+          }
+        },
+        "opposite": {
+          "n": 52,
+          "last_leaks": 6,
+          "spread_leaks": 4,
+          "unknown": 0,
+          "saved": 2,
+          "added": 0,
+          "misses": {
+            "raw": 1,
+            "sensor": 1,
+            "dedup": 1,
+            "write": 1,
+            "primary": 6,
+            "committed": 4
+          },
+          "patterns": {
+            "retained_hit": 42,
+            "raw_insufficient": 1,
+            "recovered_hit": 6,
+            "spread_selection": 2,
+            "repeated_loss": 1
+          },
+          "leak_patterns": {
+            "raw_insufficient": 1,
+            "spread_selection": 2,
+            "repeated_loss": 1
+          }
+        }
+      }
+    }
+  },
+  "controls": {
+    "opposite_turn": {
+      "paired": {
+        "raw_flips": 90,
+        "dedup_flips": 83,
+        "decision_flips": 81,
+        "new_pass": 41,
+        "lost_pass": 38,
+        "raw_max_abs_m": 0.01667062835066349,
+        "final_max_abs_m": 0.03749767333453036
+      },
+      "all": {
+        "n": 200,
+        "last_leaks": 105,
+        "spread_leaks": 86,
+        "unknown": 3,
+        "saved": 19,
+        "added": 0,
+        "misses": {
+          "raw": 81,
+          "sensor": 81,
+          "dedup": 84,
+          "write": 84,
+          "primary": 108,
+          "committed": 89
+        },
+        "patterns": {
+          "retained_hit": 111,
+          "raw_insufficient": 81,
+          "spread_selection": 5,
+          "first_pixel": 3
+        },
+        "leak_patterns": {
+          "raw_insufficient": 78,
+          "spread_selection": 5,
+          "first_pixel": 3
+        }
+      },
+      "side": {
+        "same": {
+          "n": 100,
+          "last_leaks": 50,
+          "spread_leaks": 34,
+          "unknown": 0,
+          "saved": 16,
+          "added": 0,
+          "misses": {
+            "raw": 26,
+            "sensor": 26,
+            "dedup": 29,
+            "write": 29,
+            "primary": 50,
+            "committed": 34
+          },
+          "patterns": {
+            "retained_hit": 66,
+            "raw_insufficient": 26,
+            "spread_selection": 5,
+            "first_pixel": 3
+          },
+          "leak_patterns": {
+            "raw_insufficient": 26,
+            "spread_selection": 5,
+            "first_pixel": 3
+          }
+        },
+        "opposite": {
+          "n": 100,
+          "last_leaks": 55,
+          "spread_leaks": 52,
+          "unknown": 3,
+          "saved": 3,
+          "added": 0,
+          "misses": {
+            "raw": 55,
+            "sensor": 55,
+            "dedup": 55,
+            "write": 55,
+            "primary": 58,
+            "committed": 55
+          },
+          "patterns": {
+            "retained_hit": 45,
+            "raw_insufficient": 55
+          },
+          "leak_patterns": {
+            "raw_insufficient": 52
+          }
+        }
+      },
+      "world": {
+        "positive": {
+          "n": 100,
+          "last_leaks": 52,
+          "spread_leaks": 41,
+          "unknown": 3,
+          "saved": 11,
+          "added": 0,
+          "misses": {
+            "raw": 38,
+            "sensor": 38,
+            "dedup": 41,
+            "write": 41,
+            "primary": 55,
+            "committed": 44
+          },
+          "patterns": {
+            "retained_hit": 56,
+            "raw_insufficient": 38,
+            "spread_selection": 3,
+            "first_pixel": 3
+          },
+          "leak_patterns": {
+            "raw_insufficient": 35,
+            "spread_selection": 3,
+            "first_pixel": 3
+          }
+        },
+        "negative": {
+          "n": 100,
+          "last_leaks": 53,
+          "spread_leaks": 45,
+          "unknown": 0,
+          "saved": 8,
+          "added": 0,
+          "misses": {
+            "raw": 43,
+            "sensor": 43,
+            "dedup": 43,
+            "write": 43,
+            "primary": 53,
+            "committed": 45
+          },
+          "patterns": {
+            "retained_hit": 55,
+            "raw_insufficient": 43,
+            "spread_selection": 2
+          },
+          "leak_patterns": {
+            "raw_insufficient": 43,
+            "spread_selection": 2
+          }
+        }
+      },
+      "turn": {
+        "-1": {
+          "same": {
+            "n": 52,
+            "last_leaks": 22,
+            "spread_leaks": 16,
+            "unknown": 0,
+            "saved": 6,
+            "added": 0,
+            "misses": {
+              "raw": 14,
+              "sensor": 14,
+              "dedup": 14,
+              "write": 14,
+              "primary": 22,
+              "committed": 16
+            },
+            "patterns": {
+              "retained_hit": 36,
+              "raw_insufficient": 14,
+              "spread_selection": 2
+            },
+            "leak_patterns": {
+              "raw_insufficient": 14,
+              "spread_selection": 2
+            }
+          },
+          "opposite": {
+            "n": 52,
+            "last_leaks": 24,
+            "spread_leaks": 23,
+            "unknown": 3,
+            "saved": 1,
+            "added": 0,
+            "misses": {
+              "raw": 26,
+              "sensor": 26,
+              "dedup": 26,
+              "write": 26,
+              "primary": 27,
+              "committed": 26
+            },
+            "patterns": {
+              "retained_hit": 26,
+              "raw_insufficient": 26
+            },
+            "leak_patterns": {
+              "raw_insufficient": 23
+            }
+          }
+        },
+        "1": {
+          "same": {
+            "n": 48,
+            "last_leaks": 28,
+            "spread_leaks": 18,
+            "unknown": 0,
+            "saved": 10,
+            "added": 0,
+            "misses": {
+              "raw": 12,
+              "sensor": 12,
+              "dedup": 15,
+              "write": 15,
+              "primary": 28,
+              "committed": 18
+            },
+            "patterns": {
+              "retained_hit": 30,
+              "spread_selection": 3,
+              "raw_insufficient": 12,
+              "first_pixel": 3
+            },
+            "leak_patterns": {
+              "spread_selection": 3,
+              "raw_insufficient": 12,
+              "first_pixel": 3
+            }
+          },
+          "opposite": {
+            "n": 48,
+            "last_leaks": 31,
+            "spread_leaks": 29,
+            "unknown": 0,
+            "saved": 2,
+            "added": 0,
+            "misses": {
+              "raw": 29,
+              "sensor": 29,
+              "dedup": 29,
+              "write": 29,
+              "primary": 31,
+              "committed": 29
+            },
+            "patterns": {
+              "retained_hit": 19,
+              "raw_insufficient": 29
+            },
+            "leak_patterns": {
+              "raw_insufficient": 29
+            }
+          }
+        }
+      }
+    },
+    "mirror": {
+      "paired": {
+        "raw_flips": 1,
+        "dedup_flips": 7,
+        "decision_flips": 7,
+        "new_pass": 3,
+        "lost_pass": 4,
+        "raw_max_abs_m": 0.00705103011141367,
+        "final_max_abs_m": 0.03184930233112604
+      },
+      "all": {
+        "n": 200,
+        "last_leaks": 91,
+        "spread_leaks": 82,
+        "unknown": 3,
+        "saved": 9,
+        "added": 0,
+        "misses": {
+          "raw": 80,
+          "sensor": 80,
+          "dedup": 82,
+          "write": 82,
+          "primary": 95,
+          "committed": 85
+        },
+        "patterns": {
+          "retained_hit": 115,
+          "raw_insufficient": 80,
+          "spread_selection": 2,
+          "repeated_loss": 1,
+          "first_pixel": 2
+        },
+        "leak_patterns": {
+          "raw_insufficient": 78,
+          "spread_selection": 2,
+          "first_pixel": 2
+        }
+      },
+      "side": {
+        "same": {
+          "n": 100,
+          "last_leaks": 36,
+          "spread_leaks": 28,
+          "unknown": 1,
+          "saved": 8,
+          "added": 0,
+          "misses": {
+            "raw": 24,
+            "sensor": 24,
+            "dedup": 26,
+            "write": 26,
+            "primary": 37,
+            "committed": 29
+          },
+          "patterns": {
+            "retained_hit": 71,
+            "raw_insufficient": 24,
+            "spread_selection": 2,
+            "repeated_loss": 1,
+            "first_pixel": 2
+          },
+          "leak_patterns": {
+            "raw_insufficient": 24,
+            "spread_selection": 2,
+            "first_pixel": 2
+          }
+        },
+        "opposite": {
+          "n": 100,
+          "last_leaks": 55,
+          "spread_leaks": 54,
+          "unknown": 2,
+          "saved": 1,
+          "added": 0,
+          "misses": {
+            "raw": 56,
+            "sensor": 56,
+            "dedup": 56,
+            "write": 56,
+            "primary": 58,
+            "committed": 56
+          },
+          "patterns": {
+            "raw_insufficient": 56,
+            "retained_hit": 44
+          },
+          "leak_patterns": {
+            "raw_insufficient": 54
+          }
+        }
+      },
+      "world": {
+        "positive": {
+          "n": 100,
+          "last_leaks": 48,
+          "spread_leaks": 42,
+          "unknown": 1,
+          "saved": 6,
+          "added": 0,
+          "misses": {
+            "raw": 40,
+            "sensor": 40,
+            "dedup": 42,
+            "write": 42,
+            "primary": 49,
+            "committed": 43
+          },
+          "patterns": {
+            "retained_hit": 57,
+            "raw_insufficient": 40,
+            "first_pixel": 2,
+            "spread_selection": 1
+          },
+          "leak_patterns": {
+            "raw_insufficient": 39,
+            "first_pixel": 2,
+            "spread_selection": 1
+          }
+        },
+        "negative": {
+          "n": 100,
+          "last_leaks": 43,
+          "spread_leaks": 40,
+          "unknown": 2,
+          "saved": 3,
+          "added": 0,
+          "misses": {
+            "raw": 40,
+            "sensor": 40,
+            "dedup": 40,
+            "write": 40,
+            "primary": 46,
+            "committed": 42
+          },
+          "patterns": {
+            "raw_insufficient": 40,
+            "retained_hit": 58,
+            "spread_selection": 1,
+            "repeated_loss": 1
+          },
+          "leak_patterns": {
+            "raw_insufficient": 39,
+            "spread_selection": 1
+          }
+        }
+      },
+      "turn": {
+        "-1": {
+          "same": {
+            "n": 52,
+            "last_leaks": 13,
+            "spread_leaks": 10,
+            "unknown": 1,
+            "saved": 3,
+            "added": 0,
+            "misses": {
+              "raw": 9,
+              "sensor": 9,
+              "dedup": 9,
+              "write": 9,
+              "primary": 14,
+              "committed": 11
+            },
+            "patterns": {
+              "retained_hit": 41,
+              "raw_insufficient": 9,
+              "spread_selection": 1,
+              "repeated_loss": 1
+            },
+            "leak_patterns": {
+              "raw_insufficient": 9,
+              "spread_selection": 1
+            }
+          },
+          "opposite": {
+            "n": 52,
+            "last_leaks": 25,
+            "spread_leaks": 24,
+            "unknown": 1,
+            "saved": 1,
+            "added": 0,
+            "misses": {
+              "raw": 25,
+              "sensor": 25,
+              "dedup": 25,
+              "write": 25,
+              "primary": 26,
+              "committed": 25
+            },
+            "patterns": {
+              "raw_insufficient": 25,
+              "retained_hit": 27
+            },
+            "leak_patterns": {
+              "raw_insufficient": 24
+            }
+          }
+        },
+        "1": {
+          "same": {
+            "n": 48,
+            "last_leaks": 23,
+            "spread_leaks": 18,
+            "unknown": 0,
+            "saved": 5,
+            "added": 0,
+            "misses": {
+              "raw": 15,
+              "sensor": 15,
+              "dedup": 17,
+              "write": 17,
+              "primary": 23,
+              "committed": 18
+            },
+            "patterns": {
+              "retained_hit": 30,
+              "raw_insufficient": 15,
+              "first_pixel": 2,
+              "spread_selection": 1
+            },
+            "leak_patterns": {
+              "raw_insufficient": 15,
+              "first_pixel": 2,
+              "spread_selection": 1
+            }
+          },
+          "opposite": {
+            "n": 48,
+            "last_leaks": 30,
+            "spread_leaks": 30,
+            "unknown": 1,
+            "saved": 0,
+            "added": 0,
+            "misses": {
+              "raw": 31,
+              "sensor": 31,
+              "dedup": 31,
+              "write": 31,
+              "primary": 32,
+              "committed": 31
+            },
+            "patterns": {
+              "raw_insufficient": 31,
+              "retained_hit": 17
+            },
+            "leak_patterns": {
+              "raw_insufficient": 30
+            }
+          }
+        }
+      }
+    },
+    "zero_y": {
+      "paired": {
+        "raw_flips": 81,
+        "dedup_flips": 86,
+        "decision_flips": 98,
+        "new_pass": 40,
+        "lost_pass": 39,
+        "raw_max_abs_m": 0.016901558718092596,
+        "final_max_abs_m": 0.03687970156045561
+      },
+      "all": {
+        "n": 200,
+        "last_leaks": 86,
+        "spread_leaks": 84,
+        "unknown": 31,
+        "saved": 2,
+        "added": 0,
+        "misses": {
+          "raw": 100,
+          "sensor": 100,
+          "dedup": 103,
+          "write": 103,
+          "primary": 117,
+          "committed": 115
+        },
+        "patterns": {
+          "retained_hit": 85,
+          "committed": 6,
+          "raw_insufficient": 100,
+          "spread_selection": 6,
+          "first_pixel": 3
+        },
+        "leak_patterns": {
+          "raw_insufficient": 75,
+          "spread_selection": 6,
+          "first_pixel": 3
+        }
+      },
+      "side": {
+        "same": {
+          "n": 100,
+          "last_leaks": 55,
+          "spread_leaks": 53,
+          "unknown": 0,
+          "saved": 2,
+          "added": 0,
+          "misses": {
+            "raw": 44,
+            "sensor": 44,
+            "dedup": 47,
+            "write": 47,
+            "primary": 55,
+            "committed": 53
+          },
+          "patterns": {
+            "retained_hit": 47,
+            "raw_insufficient": 44,
+            "spread_selection": 6,
+            "first_pixel": 3
+          },
+          "leak_patterns": {
+            "raw_insufficient": 44,
+            "spread_selection": 6,
+            "first_pixel": 3
+          }
+        },
+        "opposite": {
+          "n": 100,
+          "last_leaks": 31,
+          "spread_leaks": 31,
+          "unknown": 31,
+          "saved": 0,
+          "added": 0,
+          "misses": {
+            "raw": 56,
+            "sensor": 56,
+            "dedup": 56,
+            "write": 56,
+            "primary": 62,
+            "committed": 62
+          },
+          "patterns": {
+            "committed": 6,
+            "raw_insufficient": 56,
+            "retained_hit": 38
+          },
+          "leak_patterns": {
+            "raw_insufficient": 31
+          }
+        }
+      },
+      "world": {
+        "positive": {
+          "n": 100,
+          "last_leaks": 43,
+          "spread_leaks": 41,
+          "unknown": 12,
+          "saved": 2,
+          "added": 0,
+          "misses": {
+            "raw": 47,
+            "sensor": 47,
+            "dedup": 50,
+            "write": 50,
+            "primary": 55,
+            "committed": 53
+          },
+          "patterns": {
+            "committed": 2,
+            "retained_hit": 47,
+            "raw_insufficient": 47,
+            "spread_selection": 1,
+            "first_pixel": 3
+          },
+          "leak_patterns": {
+            "raw_insufficient": 37,
+            "spread_selection": 1,
+            "first_pixel": 3
+          }
+        },
+        "negative": {
+          "n": 100,
+          "last_leaks": 43,
+          "spread_leaks": 43,
+          "unknown": 19,
+          "saved": 0,
+          "added": 0,
+          "misses": {
+            "raw": 53,
+            "sensor": 53,
+            "dedup": 53,
+            "write": 53,
+            "primary": 62,
+            "committed": 62
+          },
+          "patterns": {
+            "retained_hit": 38,
+            "raw_insufficient": 53,
+            "spread_selection": 5,
+            "committed": 4
+          },
+          "leak_patterns": {
+            "raw_insufficient": 38,
+            "spread_selection": 5
+          }
+        }
+      },
+      "turn": {
+        "-1": {
+          "same": {
+            "n": 48,
+            "last_leaks": 32,
+            "spread_leaks": 32,
+            "unknown": 0,
+            "saved": 0,
+            "added": 0,
+            "misses": {
+              "raw": 27,
+              "sensor": 27,
+              "dedup": 27,
+              "write": 27,
+              "primary": 32,
+              "committed": 32
+            },
+            "patterns": {
+              "retained_hit": 16,
+              "raw_insufficient": 27,
+              "spread_selection": 5
+            },
+            "leak_patterns": {
+              "raw_insufficient": 27,
+              "spread_selection": 5
+            }
+          },
+          "opposite": {
+            "n": 48,
+            "last_leaks": 20,
+            "spread_leaks": 20,
+            "unknown": 12,
+            "saved": 0,
+            "added": 0,
+            "misses": {
+              "raw": 30,
+              "sensor": 30,
+              "dedup": 30,
+              "write": 30,
+              "primary": 32,
+              "committed": 32
+            },
+            "patterns": {
+              "committed": 2,
+              "raw_insufficient": 30,
+              "retained_hit": 16
+            },
+            "leak_patterns": {
+              "raw_insufficient": 20
+            }
+          }
+        },
+        "1": {
+          "same": {
+            "n": 52,
+            "last_leaks": 23,
+            "spread_leaks": 21,
+            "unknown": 0,
+            "saved": 2,
+            "added": 0,
+            "misses": {
+              "raw": 17,
+              "sensor": 17,
+              "dedup": 20,
+              "write": 20,
+              "primary": 23,
+              "committed": 21
+            },
+            "patterns": {
+              "retained_hit": 31,
+              "raw_insufficient": 17,
+              "spread_selection": 1,
+              "first_pixel": 3
+            },
+            "leak_patterns": {
+              "raw_insufficient": 17,
+              "spread_selection": 1,
+              "first_pixel": 3
+            }
+          },
+          "opposite": {
+            "n": 52,
+            "last_leaks": 11,
+            "spread_leaks": 11,
+            "unknown": 19,
+            "saved": 0,
+            "added": 0,
+            "misses": {
+              "raw": 26,
+              "sensor": 26,
+              "dedup": 26,
+              "write": 26,
+              "primary": 30,
+              "committed": 30
+            },
+            "patterns": {
+              "raw_insufficient": 26,
+              "retained_hit": 22,
+              "committed": 4
+            },
+            "leak_patterns": {
+              "raw_insufficient": 11
+            }
+          }
+        }
+      }
+    },
+    "reverse_pixels": {
+      "paired": {
+        "raw_flips": 0,
+        "dedup_flips": 6,
+        "decision_flips": 6,
+        "new_pass": 2,
+        "lost_pass": 4,
+        "raw_max_abs_m": 0.0,
+        "final_max_abs_m": 0.03184930233112604
+      },
+      "all": {
+        "n": 200,
+        "last_leaks": 89,
+        "spread_leaks": 81,
+        "unknown": 3,
+        "saved": 8,
+        "added": 0,
+        "misses": {
+          "raw": 79,
+          "sensor": 79,
+          "dedup": 81,
+          "write": 81,
+          "primary": 93,
+          "committed": 84
+        },
+        "patterns": {
+          "retained_hit": 116,
+          "raw_insufficient": 79,
+          "spread_selection": 2,
+          "repeated_loss": 1,
+          "first_pixel": 2
+        },
+        "leak_patterns": {
+          "raw_insufficient": 77,
+          "spread_selection": 2,
+          "first_pixel": 2
+        }
+      },
+      "side": {
+        "same": {
+          "n": 100,
+          "last_leaks": 35,
+          "spread_leaks": 28,
+          "unknown": 1,
+          "saved": 7,
+          "added": 0,
+          "misses": {
+            "raw": 24,
+            "sensor": 24,
+            "dedup": 26,
+            "write": 26,
+            "primary": 36,
+            "committed": 29
+          },
+          "patterns": {
+            "retained_hit": 71,
+            "raw_insufficient": 24,
+            "spread_selection": 2,
+            "repeated_loss": 1,
+            "first_pixel": 2
+          },
+          "leak_patterns": {
+            "raw_insufficient": 24,
+            "spread_selection": 2,
+            "first_pixel": 2
+          }
+        },
+        "opposite": {
+          "n": 100,
+          "last_leaks": 54,
+          "spread_leaks": 53,
+          "unknown": 2,
+          "saved": 1,
+          "added": 0,
+          "misses": {
+            "raw": 55,
+            "sensor": 55,
+            "dedup": 55,
+            "write": 55,
+            "primary": 57,
+            "committed": 55
+          },
+          "patterns": {
+            "raw_insufficient": 55,
+            "retained_hit": 45
+          },
+          "leak_patterns": {
+            "raw_insufficient": 53
+          }
+        }
+      },
+      "world": {
+        "positive": {
+          "n": 100,
+          "last_leaks": 41,
+          "spread_leaks": 39,
+          "unknown": 2,
+          "saved": 2,
+          "added": 0,
+          "misses": {
+            "raw": 39,
+            "sensor": 39,
+            "dedup": 39,
+            "write": 39,
+            "primary": 44,
+            "committed": 41
+          },
+          "patterns": {
+            "raw_insufficient": 39,
+            "retained_hit": 59,
+            "spread_selection": 1,
+            "repeated_loss": 1
+          },
+          "leak_patterns": {
+            "raw_insufficient": 38,
+            "spread_selection": 1
+          }
+        },
+        "negative": {
+          "n": 100,
+          "last_leaks": 48,
+          "spread_leaks": 42,
+          "unknown": 1,
+          "saved": 6,
+          "added": 0,
+          "misses": {
+            "raw": 40,
+            "sensor": 40,
+            "dedup": 42,
+            "write": 42,
+            "primary": 49,
+            "committed": 43
+          },
+          "patterns": {
+            "retained_hit": 57,
+            "raw_insufficient": 40,
+            "first_pixel": 2,
+            "spread_selection": 1
+          },
+          "leak_patterns": {
+            "raw_insufficient": 39,
+            "first_pixel": 2,
+            "spread_selection": 1
+          }
+        }
+      },
+      "turn": {
+        "-1": {
+          "same": {
+            "n": 48,
+            "last_leaks": 23,
+            "spread_leaks": 18,
+            "unknown": 0,
+            "saved": 5,
+            "added": 0,
+            "misses": {
+              "raw": 15,
+              "sensor": 15,
+              "dedup": 17,
+              "write": 17,
+              "primary": 23,
+              "committed": 18
+            },
+            "patterns": {
+              "retained_hit": 30,
+              "raw_insufficient": 15,
+              "first_pixel": 2,
+              "spread_selection": 1
+            },
+            "leak_patterns": {
+              "raw_insufficient": 15,
+              "first_pixel": 2,
+              "spread_selection": 1
+            }
+          },
+          "opposite": {
+            "n": 48,
+            "last_leaks": 29,
+            "spread_leaks": 29,
+            "unknown": 1,
+            "saved": 0,
+            "added": 0,
+            "misses": {
+              "raw": 30,
+              "sensor": 30,
+              "dedup": 30,
+              "write": 30,
+              "primary": 31,
+              "committed": 30
+            },
+            "patterns": {
+              "raw_insufficient": 30,
+              "retained_hit": 18
+            },
+            "leak_patterns": {
+              "raw_insufficient": 29
+            }
+          }
+        },
+        "1": {
+          "same": {
+            "n": 52,
+            "last_leaks": 12,
+            "spread_leaks": 10,
+            "unknown": 1,
+            "saved": 2,
+            "added": 0,
+            "misses": {
+              "raw": 9,
+              "sensor": 9,
+              "dedup": 9,
+              "write": 9,
+              "primary": 13,
+              "committed": 11
+            },
+            "patterns": {
+              "retained_hit": 41,
+              "raw_insufficient": 9,
+              "spread_selection": 1,
+              "repeated_loss": 1
+            },
+            "leak_patterns": {
+              "raw_insufficient": 9,
+              "spread_selection": 1
+            }
+          },
+          "opposite": {
+            "n": 52,
+            "last_leaks": 25,
+            "spread_leaks": 24,
+            "unknown": 1,
+            "saved": 1,
+            "added": 0,
+            "misses": {
+              "raw": 25,
+              "sensor": 25,
+              "dedup": 25,
+              "write": 25,
+              "primary": 26,
+              "committed": 25
+            },
+            "patterns": {
+              "raw_insufficient": 25,
+              "retained_hit": 27
+            },
+            "leak_patterns": {
+              "raw_insufficient": 24
+            }
+          }
+        }
+      }
+    },
+    "mirror_reverse_pixels": {
+      "paired": {
+        "raw_flips": 1,
+        "dedup_flips": 1,
+        "decision_flips": 1,
+        "new_pass": 1,
+        "lost_pass": 0,
+        "raw_max_abs_m": 0.00705103011141367,
+        "final_max_abs_m": 0.00705103011141367
+      },
+      "all": {
+        "n": 200,
+        "last_leaks": 95,
+        "spread_leaks": 84,
+        "unknown": 3,
+        "saved": 11,
+        "added": 0,
+        "misses": {
+          "raw": 80,
+          "sensor": 80,
+          "dedup": 84,
+          "write": 84,
+          "primary": 99,
+          "committed": 87
+        },
+        "patterns": {
+          "retained_hit": 113,
+          "raw_insufficient": 80,
+          "first_pixel": 4,
+          "spread_selection": 2,
+          "repeated_loss": 1
+        },
+        "leak_patterns": {
+          "raw_insufficient": 78,
+          "first_pixel": 4,
+          "spread_selection": 2
+        }
+      },
+      "side": {
+        "same": {
+          "n": 100,
+          "last_leaks": 40,
+          "spread_leaks": 30,
+          "unknown": 1,
+          "saved": 10,
+          "added": 0,
+          "misses": {
+            "raw": 24,
+            "sensor": 24,
+            "dedup": 28,
+            "write": 28,
+            "primary": 41,
+            "committed": 31
+          },
+          "patterns": {
+            "retained_hit": 69,
+            "raw_insufficient": 24,
+            "first_pixel": 4,
+            "spread_selection": 2,
+            "repeated_loss": 1
+          },
+          "leak_patterns": {
+            "raw_insufficient": 24,
+            "first_pixel": 4,
+            "spread_selection": 2
+          }
+        },
+        "opposite": {
+          "n": 100,
+          "last_leaks": 55,
+          "spread_leaks": 54,
+          "unknown": 2,
+          "saved": 1,
+          "added": 0,
+          "misses": {
+            "raw": 56,
+            "sensor": 56,
+            "dedup": 56,
+            "write": 56,
+            "primary": 58,
+            "committed": 56
+          },
+          "patterns": {
+            "raw_insufficient": 56,
+            "retained_hit": 44
+          },
+          "leak_patterns": {
+            "raw_insufficient": 54
+          }
+        }
+      },
+      "world": {
+        "positive": {
+          "n": 100,
+          "last_leaks": 44,
+          "spread_leaks": 40,
+          "unknown": 1,
+          "saved": 4,
+          "added": 0,
+          "misses": {
+            "raw": 40,
+            "sensor": 40,
+            "dedup": 40,
+            "write": 40,
+            "primary": 45,
+            "committed": 41
+          },
+          "patterns": {
+            "retained_hit": 59,
+            "raw_insufficient": 40,
+            "spread_selection": 1
+          },
+          "leak_patterns": {
+            "raw_insufficient": 39,
+            "spread_selection": 1
+          }
+        },
+        "negative": {
+          "n": 100,
+          "last_leaks": 51,
+          "spread_leaks": 44,
+          "unknown": 2,
+          "saved": 7,
+          "added": 0,
+          "misses": {
+            "raw": 40,
+            "sensor": 40,
+            "dedup": 44,
+            "write": 44,
+            "primary": 54,
+            "committed": 46
+          },
+          "patterns": {
+            "raw_insufficient": 40,
+            "retained_hit": 54,
+            "first_pixel": 4,
+            "spread_selection": 1,
+            "repeated_loss": 1
+          },
+          "leak_patterns": {
+            "raw_insufficient": 39,
+            "first_pixel": 4,
+            "spread_selection": 1
+          }
+        }
+      },
+      "turn": {
+        "-1": {
+          "same": {
+            "n": 52,
+            "last_leaks": 21,
+            "spread_leaks": 14,
+            "unknown": 1,
+            "saved": 7,
+            "added": 0,
+            "misses": {
+              "raw": 9,
+              "sensor": 9,
+              "dedup": 13,
+              "write": 13,
+              "primary": 22,
+              "committed": 15
+            },
+            "patterns": {
+              "retained_hit": 37,
+              "raw_insufficient": 9,
+              "first_pixel": 4,
+              "spread_selection": 1,
+              "repeated_loss": 1
+            },
+            "leak_patterns": {
+              "raw_insufficient": 9,
+              "first_pixel": 4,
+              "spread_selection": 1
+            }
+          },
+          "opposite": {
+            "n": 52,
+            "last_leaks": 25,
+            "spread_leaks": 24,
+            "unknown": 1,
+            "saved": 1,
+            "added": 0,
+            "misses": {
+              "raw": 25,
+              "sensor": 25,
+              "dedup": 25,
+              "write": 25,
+              "primary": 26,
+              "committed": 25
+            },
+            "patterns": {
+              "raw_insufficient": 25,
+              "retained_hit": 27
+            },
+            "leak_patterns": {
+              "raw_insufficient": 24
+            }
+          }
+        },
+        "1": {
+          "same": {
+            "n": 48,
+            "last_leaks": 19,
+            "spread_leaks": 16,
+            "unknown": 0,
+            "saved": 3,
+            "added": 0,
+            "misses": {
+              "raw": 15,
+              "sensor": 15,
+              "dedup": 15,
+              "write": 15,
+              "primary": 19,
+              "committed": 16
+            },
+            "patterns": {
+              "retained_hit": 32,
+              "raw_insufficient": 15,
+              "spread_selection": 1
+            },
+            "leak_patterns": {
+              "raw_insufficient": 15,
+              "spread_selection": 1
+            }
+          },
+          "opposite": {
+            "n": 48,
+            "last_leaks": 30,
+            "spread_leaks": 30,
+            "unknown": 1,
+            "saved": 0,
+            "added": 0,
+            "misses": {
+              "raw": 31,
+              "sensor": 31,
+              "dedup": 31,
+              "write": 31,
+              "primary": 32,
+              "committed": 31
+            },
+            "patterns": {
+              "raw_insufficient": 31,
+              "retained_hit": 17
+            },
+            "leak_patterns": {
+              "raw_insufficient": 30
+            }
+          }
+        }
+      }
+    }
+  },
+  "mirror_depth": {
+    "paired": 152000,
+    "validity_flips": 0,
+    "over_mm": 0,
+    "unpaired_per_view": 1600,
+    "max_m": 4.043074247750411e-05
+  }
+}
