@@ -35,3 +35,15 @@ class Range(unittest.TestCase):
         for k,label in [(0,'REFUTED'),(6,'INCONCLUSIVE'),(60,'SUPPORTED')]:
             c = [dict(event=int(i<k),reverse=0) for i in range(60)]
             self.assertEqual(field.hypothesis(c,True)['RANGE']['outcome'],label)
+
+    def test_select(self):
+        from representative import choose
+        i = np.flatnonzero((field.GRID==[1.5,0]).all(axis=1))
+        m = field.Memory()
+        s = field.Scan(i,i,field.GRID[i]+.01,np.zeros(2),0)
+        m.write(s)
+        q = field.Scan(i,i,field.GRID[i],np.zeros(2),1)
+        self.assertEqual(len(choose(m,q,'first').cells),0)
+        self.assertEqual(len(choose(m,q,'central').cells),1)
+        self.assertEqual(len(choose(m,s,'central').cells),0)
+        self.assertEqual(len(choose(m,s,'last').cells),1)
