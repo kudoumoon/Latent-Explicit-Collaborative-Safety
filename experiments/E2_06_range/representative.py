@@ -79,7 +79,7 @@ def run(root, out):
         p = root/'raw'/episode/'frames.npz'
         assert sha(p)==files[str(p.relative_to(root))]
         with np.load(p) as data:
-            frames = {k:data[k] for k in ('K','camera_to_world','depth','eye','valid')}
+            frames = {k:data[k] for k in ('K','camera_to_world','depth','eye','valid','rgb')}
         frames['K'][:,0,2] = 48.
         scans = [sense({k:v[t] for k,v in frames.items()},t) for t in range(16)]
         for rule in rules:
