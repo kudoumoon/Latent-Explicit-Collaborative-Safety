@@ -6,6 +6,8 @@
 
 ## 最近的实验进展
 
+- **[E2.08 · 把位置留给旧点，值得吗？](outputs/E2_08_screen/run_20261215_200410_766536/report.md)** 四个开发布局中，漏放从 13 次降到 9 次。紧预算下按动作排序反而多拦了安全动作。
+
 - **[E2.07 · 124 次擦边漏放，证据丢在哪一步？](outputs/E2_07_attribution/run_20261215_195540_diag/report.md)** 90 次原始中心行缺乏穿透点，34 次曾有证据又丢失。
 
 - **[E2.07 · 三维记忆最小回放](outputs/E2_07_interface/run_20261215_195255_api/report.md)** 单片段接口已复核。运行 `PYTHONPATH=src python scripts/memory_replay.py`。

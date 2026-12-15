@@ -1,5 +1,7 @@
 # 实验档案
 
+[E2.08 · 三维开发筛选](../outputs/E2_08_screen/run_20261215_200410_766536/report.md) · [设计和对照](../experiments/E2_08_memory/screen.md)
+
 [返回项目首页](../README.md) · [校验清单](results.sha256) · [原始研究分支快照](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/6bc89b0b039dbb58da42a239570581167c61e344)
 
 下表列出主分支的历史运行。每一行都能打开当时的目录、报告和环境记录。提交取自运行元数据，可能早于收录结果的提交。标注“有改动”的运行无法只凭提交完整复原。PASS 只表示运行程序的检查完成，仍可能含漏检或误拒。
