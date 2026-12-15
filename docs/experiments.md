@@ -4,6 +4,33 @@
 
 下表列出主分支的历史运行。每一行都能打开当时的目录、报告和环境记录。提交取自运行元数据，可能早于收录结果的提交。标注“有改动”的运行无法只凭提交完整复原。PASS 只表示运行程序的检查完成，仍可能含漏检或误拒。
 
+<a id="e19"></a>
+
+## E1.9 · 连续交互与动态累积
+
+完整克隆 `main` 即可使用三个入口。版本列指实验执行时的代码。脚本会校验冻结设计及历史提交，浅克隆或直接下载 ZIP 可能缺少这些对象。
+
+| 阶段 | 研究问题与实现 | 冻结执行版本 |
+|---|---|---|
+| [P1 转身与短退](../experiments/E1_9_continuous/design.md) | [跟踪早期观测点是否仍能影响末帧判决](../experiments/E1_9_continuous/probe.py)，对照当前帧、关键帧、删除与错配历史。 | [7c16bbc](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/commit/7c16bbc028fff64f5974f77c18dd9aff7021bd0a) |
+| [P2 两方向覆盖](../experiments/E1_9_cross/design.md) | [四种墙体组合与两个正交动作](../experiments/E1_9_cross/cross.py)，区分占据点检出与自由格覆盖，保留双关键帧对照。 | [678b317](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/commit/678b31728698339b1201d0178fee48894a161413) |
+| [P3 斜向角点](../experiments/E1_9_corner/design.md) | [固定斜向动作与同格旧点复原](../experiments/E1_9_corner/corner.py)，在预测后检验单点替换能否翻转判决。 | [89b69bc](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/commit/89b69bc9307f69b71b0628da372d07f5e07f9e25) |
+
+在仓库根目录激活 [Python 3.10 环境](../README.md) 后，可按需单独运行开发检查。脚本使用 CPU 和 PyBullet，输出分别进入 `outputs/E1_9_dev`、`outputs/E1_9_cross_dev`、`outputs/E1_9_corner_dev` 的新目录。
+
+```bash
+git status --short --branch
+git rev-parse HEAD
+PYTHONPATH=src python experiments/E1_9_continuous/run.py dev
+PYTHONPATH=src python experiments/E1_9_cross/run.py dev
+PYTHONPATH=src python experiments/E1_9_corner/run.py dev
+```
+
+- `dev` 用于检查采集、建图和计分。查看 `checks.json`、`results.csv` 和 `execution.csv`。实际执行的是相机运动前缀，末帧候选仅做离线物理评估。多个策略共享候选，行数不能当成独立样本数。
+- 复核历史运行时，在隔离克隆检出对应版本，将命令末尾换为 `replicate`。该模式只覆盖预定复现子集。三个阶段的 `test` 留出集均已使用，不能当作新确认集。P2 首轮开发在汇总元组和列表时失败，[修复记录](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/commit/678b31728698339b1201d0178fee48894a161413)保留在历史中。
+- 完整归档校验还需要单独保存的运行目录、独立评审和可信的外部哈希文件。恢复这些材料后使用 `python scripts/e19_gate.py "$RUN_DIR" "$PINS_FILE"`。缺失材料时不能放行。历史清单 `docs/results.sha256` 不涵盖 E1.9 的本地运行。
+- E1.8 与初版 E2 沿用[首页中的固定版本](../README.md)。各自的预设多视角和静态重访条件与 E1.9 的连续运动条件分开记录。
+
 ## 如何核对
 
 1. 在报告和逐例数据中查找同一个用例。对照输入轨迹、参考标签、预测和最小间距。E1.6 的二元 0 同时包含接触和自由。

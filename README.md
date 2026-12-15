@@ -6,11 +6,26 @@
 
 [研究框架图 · PNG](docs/figures/world-model-safety.png) · [可编辑 SVG](docs/figures/world-model-safety.svg) · [实验档案](docs/experiments.md) · [E1.8 中文核验报告][review]
 
+## 从 main 使用 E1.9
+
+[连续交互与动态累积 · 三项实验、版本及运行方法](docs/experiments.md#e19) · [空间记忆实现](src/wms/evidence.py) · [核验工具](scripts/e19_gate.py)
+
+使用完整 Git 克隆。已有 `wm_safety` Conda 环境时，在仓库根目录执行以下命令即可检查安装。新环境见下方「复现与核验」。
+
+```bash
+source scripts/activate_wm_safety.sh
+python -m pip check
+PYTHONPATH=src python -m unittest discover -s tests -v
+sha256sum --check --quiet docs/results.sha256
+```
+
+激活脚本根据仓库所在位置设置 `WM_HOME`，默认在仓库上级目录使用 `data` 和 `checkpoints`。可通过 `WMS_CONDA_ENV`、`WMS_ROOT`、`DATASETS_DIR` 和 `MODELS_DIR` 自定义。脚本保留原有代理设置。
+
 ## 研究框架
 
 **已核验的几何基线。** 相机视锥体决定可见表面。RGB-D、内参与位姿将这些表面还原到世界坐标，再按相机中心的欧氏距离筛选。对每个候选动作，[解析 Sweep](src/wms/sweep.py) 沿直线或圆弧求定高胶囊的水平截面与有限墙面之间的最小间距。PyBullet 独立提供评估标签，真实物体坐标不进入观测验证器。
 
-**下一步研究。** 在靠近、绕行、转身、短时回退和重访中，逐帧累积可见表面，检验候选运动如何影响球形范围、写入、保留与检索。离开视锥不等于离开活动记忆。退出活动范围后只研究完全删除（A）与轻量索引（C）。旧版全量保留（B）仅存档。后退触发后向检索是待验证设想，索引命中无法单独确认当前几何。
+**连续交互原型。** E1.9 已实现脚本驱动的连续相机运动、逐帧有界累积和只读候选查询。当前仅验证静态全高墙、理想位姿及水平中心扫描线。后续需检验更换格内代表的代价，以及候选运动如何影响球形范围、写入、保留与检索。离开视锥不等于离开活动记忆。退出活动范围后只研究完全删除（A）与轻量索引（C）。旧版全量保留（B）仅存档。后退触发后向检索是待验证设想，索引命中无法单独确认当前几何。
 
 **待验证的协同假设。** 同一候选动作可能关联两类证据，一类来自显式三维空间记忆，另一类来自 DiT 的历史中间隐藏特征。计划比较无安全模块、仅几何、仅隐式和融合四组，联合考察漏放、误拒和任务进度。当前实验没有接入视频生成主干，也没有验证长期生成一致性。[主干模型计划][proposal]
 
