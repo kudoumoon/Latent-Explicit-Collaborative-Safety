@@ -1,0 +1,64 @@
+{
+  "status": "verified",
+  "config": {
+    "shape": [
+      12,
+      16,
+      72,
+      96
+    ],
+    "row": 36,
+    "original_cx": 47.5,
+    "cx": 48.0,
+    "dtype": "float64",
+    "masks": [
+      "r1.25",
+      "r2.25",
+      "r3",
+      "action"
+    ],
+    "radii_xy_m": [
+      1.25,
+      2.25,
+      3.0
+    ],
+    "segment_delta_xy_m": [
+      1.0,
+      0.0
+    ],
+    "origin": "current eye",
+    "action_radius_m": 1.25,
+    "tolerance_m": 1e-09,
+    "min_free_mib_exclusive": 4096,
+    "reserve_limit_bytes": 268435456,
+    "batches": 1,
+    "seed": null,
+    "weights": null
+  },
+  "script_sha256": "c77970f2ea18dbd517d49f61d708aee942d7fddd339d539b07d8e0ee1137b52b",
+  "failure_count": 0,
+  "frames": 192,
+  "failed_frames": 0,
+  "threshold_probes": 15,
+  "threshold_failures": 0,
+  "valid_points": 18432,
+  "cpu_kept": {
+    "r1.25": 1199,
+    "r2.25": 3288,
+    "r3": 9470,
+    "action": 3276
+  },
+  "cuda_kept": {
+    "r1.25": 1199,
+    "r2.25": 3288,
+    "r3": 9470,
+    "action": 3276
+  },
+  "mask_mismatches": {
+    "r1.25": 0,
+    "r2.25": 0,
+    "r3": 0,
+    "action": 0
+  },
+  "max_xy_error_m": 8.881784197001252e-16
+}
