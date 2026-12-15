@@ -58,3 +58,16 @@ git archive 17d73e2 | tar -x -C "$dest"
 ```
 
 第三方全量重建沿用上面脚本，将提交改成 17d73e2，参数换为 E2_10_action 和对应的 E2.10 运行目录。本地 e210_gate.py 还需要完整 raw 记录与外置校验值，GitHub 上的公开子集只用于核对和复现。
+
+## 对比刚刚生成的三簇
+
+在研究分支根目录设置 repo=$PWD，dest 保持为上一步的单次隔离目录。在只有一次重跑的副本中执行下列命令。把 stage 和 published 同时改为对应实验。此模式只读取文件，不运行仿真。
+
+```bash
+repo=$PWD
+stage=E2_10_action
+published="$repo/outputs/E2_10_action/run_20261215_202526_629748"
+(cd "$dest" && python -B "$repo/scripts/recompute_memory_layouts.py" "$stage" "$published" replications/run_* --compare-replica)
+```
+
+已在两次预注册三簇重跑的归档上实际通过此比较。E2.09 的 12852 条判断、13122 条更新，E2.10 的 12240 条判断、14580 条更新，以及各自的 72 个原始文件均一致。原始文件采用严格字节哈希，压缩库或渲染器版本不同也可能导致校验失败，失败时应继续区分容器与数组差异，不能直接当作一致。
