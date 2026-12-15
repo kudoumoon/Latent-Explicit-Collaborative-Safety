@@ -308,7 +308,7 @@ class SpatialMemory:
                 or (old.tick>=0 and self._next is None)):
             raise ValueError('require increasing time, consecutive ticks and one actual commit')
         error = _validate(obs)
-        eye = np.zeros(3) if error else np.array(obs.camera_to_world[:3,3],float)
+        eye = np.zeros(3) if error else np.asarray(obs.camera_to_world,dtype=float)[:3,3].copy()
         if not error and self._next is not None and np.linalg.norm(eye-self._next)>.05:
             error='pose_discontinuity'
         if error:

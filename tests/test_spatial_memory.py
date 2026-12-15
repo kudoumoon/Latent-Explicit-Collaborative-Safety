@@ -83,3 +83,18 @@ class SpatialTests(unittest.TestCase):
         self.assertEqual(records[-1]['snapshot'],state.digest())
         self.assertIsNone(records[-1]['actual'])
         self.assertEqual(records[-1]['answers'][1]['source']['tick'],1)
+
+    def test_replay_boundary(self):
+        a,b=packets()
+        b['episode']='other'
+        with self.assertRaisesRegex(ValueError,'episode'):
+            replay([a,b],io.StringIO())
+        for k in ('meters_per_unit','error_m'):
+            a=next(packets())
+            a['sensor'][k]=np.nan
+            log=io.StringIO()
+            replay([a],log)
+            packet=json.loads(log.getvalue())
+            self.assertIsNone(packet['sensor'][k])
+            self.assertEqual(packet['answers'][0]['decision'],'UNKNOWN')
+            self.assertEqual(packet['answers'][0]['reason'],'scale_or_error')
