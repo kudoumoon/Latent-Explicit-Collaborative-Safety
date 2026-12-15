@@ -41,4 +41,4 @@
 
 </details>
 
-在仓库根目录执行 `python scripts/verify_memory.py outputs/E2_08_screen/run_20261215_200410_766536` 可复算所有组的指标。独立复核中。
+在仓库根目录执行 `python scripts/verify_memory.py outputs/E2_08_screen/run_20261215_200410_766536` 可复算所有组的指标。[独立复核通过](review_01.md)，仅限开发筛选。
