@@ -6,7 +6,25 @@ import platform
 from time import perf_counter_ns
 
 from field import Memory, Scan, GRID, query, CFG, D, advance, sense, save, np
-from run import Path, sha, json, table, now, datetime, timezone, git
+from pathlib import Path
+from datetime import datetime, timezone
+import hashlib
+from revisit import git
+
+
+def now():
+    return datetime.now(timezone.utc).isoformat()
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def table(path,rows):
+    with path.open("x") as f:
+        w = csv.DictWriter(f, fieldnames=rows[0])
+        w.writeheader()
+        w.writerows(rows)
 
 PIN = '4c218f466756bd165b6bf59c9db48750eeea90262494b9290f540039ff63c526'
 
