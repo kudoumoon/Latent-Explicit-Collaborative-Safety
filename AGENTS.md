@@ -1,5 +1,7 @@
 # Repository Guidelines
 
+开始工作时一并阅读并遵守 [科研讨论与独立判断](AGENT.md)。以可复核证据为先，必要时主动反问或反驳，包括质疑研究负责人和代理自身的假设。
+
 ## Experimental Authenticity & Anti-Result-Shaping（实验真实性与反结果导向修饰）
 
 **最高优先级科研规范。** 适用于后续所有代码修改、实验设计、执行和结果分析。研究必须发现真实问题、验证真实假设并报告真实结论。科学真实性高于指标表现、表面鲁棒性和预期结论。宁可实验失败，也不能通过代码修饰制造成功。
@@ -26,7 +28,7 @@
 ## 项目与开发
 
 - 共享模块放在 `src/wms/`，分阶段脚本放在 `experiments/`，测试放在 `tests/`，方案与审查记录放在 `docs/`。先检查实际分支、README、配置、脚本、输入、依赖和历史输出。
-- Python 使用四空格缩进和 `snake_case`。沿用 `E1_7_verification` 等目录命名。为新机制添加 `test_*.py`，运行 `PYTHONPATH=src python -m unittest discover -s tests -v`。
+- Python 使用四空格缩进和 `snake_case`。新实验按[板块编号](docs/experiments.md#numbering)命名，例如板块二 E2.05 用 `E2_05_<topic>`。历史实现与冻结快照保留原路径。按 [AGENT.md](AGENT.md) 先向负责人说明实验动机和方法。为新机制添加 `test_*.py`，运行 `PYTHONPATH=src python -m unittest discover -s tests -v`。
 - 在仓库根目录的 `wm_safety` 环境，`python experiments/E1_7_verification/run.py` 可复现选型实验。授权运行后核对逐例结果、图表、失败与配置。若存在归档清单，用 `sha256sum --check --quiet docs/results.sha256` 验证。
 
 ## 运行、提交与审核

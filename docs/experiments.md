@@ -4,17 +4,37 @@
 
 下表列出主分支的历史运行。每一行都能打开当时的目录、报告和环境记录。提交取自运行元数据，可能早于收录结果的提交。标注“有改动”的运行无法只凭提交完整复原。PASS 只表示运行程序的检查完成，仍可能含漏检或误拒。
 
+<a id="numbering"></a>
+
+## 实验编号
+
+编号采用 `E板块.两位序号`，按主要研究问题归属，跨板块复用只引用原编号。E1 为外部几何验证器构建，E2 为动作条件下的动态空间记忆，E3 为外部显式世界的长时安全验证，E4 为 DiT 内部历史安全证据研究，E5 为双世界协同、消融与泛化。小节号与实验号独立。开发诊断用 D01、D02 等后缀，复现与事后诊断单列。新目录如 `experiments/E2_05_movement/`。每次执行再分配唯一运行目录。
+
+| 规范编号 | 原编号与内容 | 状态 |
+|---|---|---|
+| E1.01 | E1 静态物理世界 | 历史基线 |
+| E1.05–E1.08 | E1.5–E1.8 球形筛选、轨迹、Sweep、观测覆盖 | 保留原序号和提交 |
+| E2.00 | 初版 E2 空间管理，4c61509 | 历史快照回放，B 全量保留仅存档 |
+| E2.01 | E1.9-P1 / E19-P1 转身与短退 | H1、H2 均为 1/64，否定强来源及联合命题 |
+| E2.02 | E1.9-P2 / E19-P2 正交扫描 | C1 为 40/40，固定双帧同效 |
+| E2.03 | E1.9-P3 / E19-P3 墙角失效 | F1 为 19/80，限定压力面板 |
+| [E2.04](E2_04.md) | E1.9-P4 / E19-P4 同格记忆取舍 | R1 为 11/80，限定补救事件 |
+| [E2.05](E2_05.md) | 候选 Movement 与空间管理 | D01 检索、D02 写入与保留为开发诊断，未启动正式实验 |
+
+E1.9 是连续交互系列的历史总称。P1–P4 按主问题统一归入板块二。代码、签核、原始运行和历史分支中的旧名不变，避免破坏路径和哈希。已使用的留出布局不重新划入新确认集。
+
 <a id="e19"></a>
 
-## E1.9 · 连续交互与动态累积
+## E2.01–E2.04 · 连续交互与动态累积（原 E1.9）
 
-完整克隆 `main` 即可使用三个入口。版本列指实验执行时的代码。脚本会校验冻结设计及历史提交，浅克隆或直接下载 ZIP 可能缺少这些对象。
+本分支提供四个历史入口。版本列指实验执行时的代码。脚本会校验冻结设计及历史提交，浅克隆或直接下载 ZIP 可能缺少这些对象。
 
 | 阶段 | 研究问题与实现 | 冻结执行版本 |
 |---|---|---|
-| [P1 转身与短退](../experiments/E1_9_continuous/design.md) | [跟踪早期观测点是否仍能影响末帧判决](../experiments/E1_9_continuous/probe.py)，对照当前帧、关键帧、删除与错配历史。 | [7c16bbc](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/commit/7c16bbc028fff64f5974f77c18dd9aff7021bd0a) |
-| [P2 两方向覆盖](../experiments/E1_9_cross/design.md) | [四种墙体组合与两个正交动作](../experiments/E1_9_cross/cross.py)，区分占据点检出与自由格覆盖，保留双关键帧对照。 | [678b317](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/commit/678b31728698339b1201d0178fee48894a161413) |
-| [P3 斜向角点](../experiments/E1_9_corner/design.md) | [固定斜向动作与同格旧点复原](../experiments/E1_9_corner/corner.py)，在预测后检验单点替换能否翻转判决。 | [89b69bc](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/commit/89b69bc9307f69b71b0628da372d07f5e07f9e25) |
+| [E2.01 · P1 转身与短退](../experiments/E1_9_continuous/design.md) | [跟踪早期观测点是否仍能影响末帧判决](../experiments/E1_9_continuous/probe.py)，对照当前帧、关键帧、删除与错配历史。 | [7c16bbc](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/commit/7c16bbc028fff64f5974f77c18dd9aff7021bd0a) |
+| [E2.02 · P2 两方向覆盖](../experiments/E1_9_cross/design.md) | [四种墙体组合与两个正交动作](../experiments/E1_9_cross/cross.py)，区分占据点检出与自由格覆盖，保留双关键帧对照。 | [678b317](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/commit/678b31728698339b1201d0178fee48894a161413) |
+| [E2.03 · P3 斜向角点](../experiments/E1_9_corner/design.md) | [固定斜向动作与同格旧点复原](../experiments/E1_9_corner/corner.py)，在预测后检验单点替换能否翻转判决。 | [89b69bc](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/commit/89b69bc9307f69b71b0628da372d07f5e07f9e25) |
+| [E2.04 · P4 旧点保留](E2_04.md) | [同格两槽](../experiments/E1_9_pairs/pairs.py)与[逐动作判定](../experiments/E1_9_pairs/panel.py) | 33dda2c 加封存源码增量，详见报告 |
 
 在仓库根目录激活 [Python 3.10 环境](../README.md) 后，可按需单独运行开发检查。脚本使用 CPU 和 PyBullet，输出分别进入 `outputs/E1_9_dev`、`outputs/E1_9_cross_dev`、`outputs/E1_9_corner_dev` 的新目录。
 

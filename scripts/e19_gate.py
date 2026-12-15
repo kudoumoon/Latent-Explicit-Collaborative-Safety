@@ -1,4 +1,4 @@
-"""Read-only E19-P1 through E19-P3 admission check. The caller supplies independently trusted pins."""
+"""Read-only E19-P1 through E19-P4 admission check. The caller supplies independently trusted pins."""
 
 import argparse
 import hashlib
@@ -18,6 +18,8 @@ REVIEW = "reviews/round_01/review_decision.json"
 REPORT = "reviews/round_01/ICML_REVIEW.md"
 ROLES = {"author", "design", "audit", "reproduction", "review"}
 PROFILES = {
+    "E19-P4": ("experiments/E1_9_pairs", "design_review/v1.json", "pairs.py",
+               {"R1"}, (23520, 160, 6880)),
     "E19-P1": (EXPERIMENT, DESIGN_REVIEW, "probe.py", {"H1", "H2"}, (2560, 128, 4096)),
     "E19-P3": ("experiments/E1_9_corner", "design_review/v1.json", "corner.py",
                {"F1"}, (26880, 160, 6880)),
@@ -80,12 +82,26 @@ def check_files(run, files, pinned, commit, root, profile):
 
     originals = {"design.md": f"{experiment}/design.md",
                  design_review: f"{experiment}/preflight/{Path(design_review).name}"}
+    local = {}
+    if profile == PROFILES["E19-P4"]:
+        local = parse((run/"sources.json").read_bytes())
+        required_sources = {f"{experiment}/{p}" for p in
+                            ("run.py", "pairs.py", "panel.py", "design.md", "config.json", "preflight/v1.json")}
+        required_sources.update({"scripts/e19_gate.py", "tests/test_pairs.py", "src/wms/evidence.py",
+                                 "experiments/E1_9_corner/corner.py", "experiments/E1_9_cross/cross.py"})
+        require(required_sources <= local.keys() and
+                all(files.get("code/"+k) == h for k,h in local.items()), "Invalid P4 code snapshot")
+        require(files["config.json"] == local[experiment+"/config.json"], "Wrong config")
+        require(parse((run/"upstream.json").read_bytes())["admitted_claims"] == ["F1"], "Missing F1")
     documents = {}
     for name, digest in {**files, **pinned}.items():
         path = run / name
         if name in originals or name.startswith("code/"):
             source = originals.get(name, name.removeprefix("code/"))
-            require(sha(git(root, "cat-file", "blob", f"{commit}:{source}")) == digest,
+            if local and (source.startswith(experiment+"/") or source in {"tests/test_pairs.py","scripts/e19_gate.py"}):
+                require(local[source] == digest, f"Local delta mismatch: {name}")
+            else:
+                require(sha(git(root, "cat-file", "blob", f"{commit}:{source}")) == digest,
                     f"Source mismatch: {name}")
         if name in {"checks.json", "metrics.json", design_review, AUDIT, REPRO, REVIEW, REPORT}:
             data = path.read_bytes()
@@ -124,6 +140,12 @@ def check(run, pins_path, claim=None, root=ROOT):
             "Invalid reviewed commit")
     profile = PROFILES[manifest["experiment_id"]]
     _, design_review, _, claims, totals = profile
+    if manifest["experiment_id"] == "E19-P4":
+        require(commit == "33dda2c67d57e7b37b4292955a31d2b07fa5e9b0" and
+                pins["source_hash"] == manifest["files"]["sources.json"] == sha((run/"sources.json").read_bytes())
+                and roles["design"] == "/root/p4_pre", "Wrong P4 base or delta")
+        require(sha((run/design_review).read_bytes()) == "24cdda44e6b1829ee26221a88242cd6271c0ff824287d7d27ce2d2471f792204",
+                "Unrecognized design review")
     docs = check_files(run, manifest["files"], pins["files"], commit, root, profile)
     design = docs[design_review]
     require(design["design_decision"] == "PASS" and design["reviewer_session_id"] == roles["design"]

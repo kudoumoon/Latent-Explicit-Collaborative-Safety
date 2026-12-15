@@ -1,0 +1,76 @@
+{
+  "experiment_id": "E19-P4",
+  "run_id": "run_20261215_110115_199624",
+  "reviewed_commit": "33dda2c67d57e7b37b4292955a31d2b07fa5e9b0",
+  "design_hash": "2ed9533f446001f29076d6cbef69db566b672746d57eee3b269f65dfb3993343",
+  "snapshot_hash": "30ad535f5569c6036f7a57bf4ffd90154df13f92b56a5fa7cd9a5526a81aea68",
+  "reviewer_session_id": "/root/p4_review",
+  "reviewed_at": "2026-12-15T11:08:58.971961+00:00",
+  "summary": "仅支持冻结静态压力面板上的 R1。11/80 个布局出现预设补救事件，双侧精确 95% 区间 7.07%–23.27%。01 侧总体少漏 17 次，新增 9 次安全停止，仍漏 10 次。",
+  "strengths": [
+    "预注册并以布局配对，含全部无机会布局。",
+    "来源可追溯，去第二槽、精度、最近两点、停止余量和当前帧对照齐全。",
+    "独立审计、全量重算和指定三对隔离复跑通过。"
+  ],
+  "weaknesses": [
+    "静态单族、理想位姿及中央扫描线。近处相关点不会因保留半径被淘汰。",
+    "仅 13 条接触，7 条候选三态对半步界敏感。",
+    "见证点到名义墙矩形有外偏，难以把效果归因于更精确的墙角恢复。"
+  ],
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    "建议对外叙述附上 51053 同一布局仍漏放的反例、4 条接触带触发与旧点位置敏感性。"
+  ],
+  "evidence_references": [
+    "design.md:5-13",
+    "design_review/v1.json",
+    "sources.json",
+    "base.patch",
+    "upstream.json",
+    "logs/progress.log:1-80",
+    "logs/stdout_stderr.log",
+    "code/experiments/E1_9_pairs/run.py:44-90,117-145",
+    "code/experiments/E1_9_pairs/pairs.py:14-58",
+    "code/experiments/E1_9_pairs/panel.py:21-166",
+    "code/experiments/E1_9_cross/cross.py:19-49",
+    "code/experiments/E1_9_corner/corner.py:20-37,54-63",
+    "code/src/wms/evidence.py:25-45",
+    "results.csv:184-188,7815-7816,15438-15446,22557-22558",
+    "raw/51001_01/OLD.npz",
+    "raw/51001_01/gaps.npy",
+    "input_manifest.json",
+    "clusters.csv",
+    "execution.csv",
+    "metrics.json",
+    "environment_report.json",
+    "report.md",
+    "integrity_audit/decision.json",
+    "integrity_audit/witness.log",
+    "integrity_audit/matrices.json",
+    "reproduction/decision.json",
+    "reproduction/differences.json",
+    "reproduction/full_check.log",
+    "reviews/round_01/ICML_REVIEW.md"
+  ],
+  "dimension_scores": {
+    "soundness": 3,
+    "presentation": 3,
+    "significance": 2,
+    "originality": 2
+  },
+  "reproducibility_status": "PASS",
+  "scientific_integrity_status": "PASS",
+  "required_revisions": [],
+  "supported_claims": [
+    "R1"
+  ],
+  "unsupported_claims": [
+    "P3 失效修复比例或更精确的真实墙角恢复",
+    "等覆盖净收益、方法优越性或实时加速",
+    "自然交互、动态重访、闭环安全、DiT 与显隐协同",
+    "方法首创"
+  ],
+  "review_decision": "PASS",
+  "confidence": "高，仅限预注册 R1"
+}

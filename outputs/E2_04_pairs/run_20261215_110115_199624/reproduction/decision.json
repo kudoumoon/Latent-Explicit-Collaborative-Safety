@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "session_id": "/root/p4_repro",
+  "snapshot_hash": "30ad535f5569c6036f7a57bf4ffd90154df13f92b56a5fa7cd9a5526a81aea68",
+  "issues": [],
+  "experiment_id": "E19-P4",
+  "run_id": "run_20261215_110115_199624",
+  "reviewed_at": "2026-12-15T11:05:30.475547+00:00",
+  "scope": [
+    "封存清单 1343 个文件及 46 个源码指纹，原仓库分支与提交记录见 status.log。",
+    "80 对全量重算。逐帧复核 6880 个观测摘要，按终态点集和自由层重建 23520 个动作判定，以采样间距重建参考标签和稳定性。独立计算 1120 个簇表行、各组指标与 R1 精确区间。",
+    "独立副本在相同 CPU 软件环境重跑 51001、51040、51080 两侧，共 258 帧、882 行。事件、摘要、判定、标签和标志一致，所有间距误差均为零，预设容差 1e-8 m。计时不参与一致性判定。"
+  ],
+  "limitations": [
+    "其余 77 对仅重算，未重新渲染或运行物理仿真。未核验跨硬件或跨依赖版本一致性。",
+    "仅涉及固定离线静态面板复现。采样参考和闭环外推限制仍适用。"
+  ],
+  "R1": {
+    "k": 11,
+    "n": 80,
+    "ci95": [
+      0.07068783270387868,
+      0.23272087082472567
+    ],
+    "target": 0.05,
+    "outcome": "SUPPORTED"
+  },
+  "input_sha256": "69d2c6851a2aaca96a48e57bcdc5e8c9ef59299fda0ce3dd7ae6668e32b70f0d",
+  "commands": [
+    "python3 -I scripts/wms_skill.py experiment-reproducibility",
+    "python3 -I \"$r/verify.py\"",
+    "cp -r \"$o/code\" \"$r/isolated\"",
+    "source ../activate.sh",
+    "cd \"$r/isolated\"",
+    "export PIP_DISABLE_PIP_VERSION_CHECK=1 PIP_NO_INDEX=1 CUDA_VISIBLE_DEVICES=\"\" TMPDIR=\"$r\"",
+    "PYTHONPATH=src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python experiments/E1_9_pairs/run.py replicate",
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -I \"$r/recompute.py\""
+  ],
+  "artifacts": {
+    "array_check.log": "f16ccb262503db5adfe919fc21eb4748aa98c03a620eb46b4e434102c16776d6",
+    "differences.json": "6db750f0254fa4ca8a485c5b3758dc5cb9617930a4ab31046ec464f271dcac17",
+    "evidence.json": "6c9354193fffb9f483e03b2d9df0a07dea987699babbfa876a14830e016a2f59",
+    "exit_code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "full_check.log": "e826fcab3e639de7e4a9e247701a7faec81e6d210bcd70eed8512a07642402e1",
+    "recompute.py": "d84b0a3e86e02699304f53ede7485da96648b2e089c6524028d8ce187df93658",
+    "recomputed_clusters.csv": "e58a2fe27381cae69a9cb4d18707cca761d0cb0660d01a0a23b2015a3df16e65",
+    "recomputed_metrics.json": "7cabd69231ad5bb5fc279bf5de0de4ff27967903bcd473a1ea1df982d6f8b740",
+    "run.log": "1e0c8d51d19e5c84180f57fecc2ef5d5906f711512e6483f4d0d0f004c4d4421",
+    "status.log": "db412bf6c0a8644cde64cfc8533168462b34de16a26bbb97c98969308e61318a",
+    "verification.log": "9895aa8ce8a4d59a6c8092f6fe9ff23d0a0451d5a7bfdd2d399ca5cd116aabbb",
+    "verify.py": "7878b297577334f4f5110d854544631b4fd5f2fdb6e943fffa071c51dcace4b9"
+  }
+}
