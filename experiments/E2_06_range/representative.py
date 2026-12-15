@@ -1,5 +1,6 @@
 """Post hoc comparison. Freeze free updates and all spatial filters."""
 import csv
+import json
 import os
 import sys
 import platform
