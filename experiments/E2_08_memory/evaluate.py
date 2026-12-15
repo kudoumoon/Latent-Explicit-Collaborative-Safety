@@ -143,7 +143,7 @@ def dump(path,d):
         json.dump(d,f,indent=2,allow_nan=False,ensure_ascii=False)
 
 
-def layout(job):
+def layout(job, fingerprint=None):
     seed,cfg,folder=job
     from scenes import generate,cases
     folder.mkdir()
@@ -160,6 +160,9 @@ def layout(job):
                           prefix_min=meta['prefix_min'],executed_candidates=0,visits=len(meta['revisits'])))
         for condition in cfg['conditions']:
             stream,hints,paths,sigma=perturb(frames,offers,queries,condition,seed)
+            if fingerprint:
+                original=fingerprint(stream,hints,paths)
+                executions[-1][condition+'_input_sha256']=original
             for panel in ['arms','tight']:
                 if not cfg.get(panel):
                     continue
@@ -177,6 +180,8 @@ def layout(job):
                     finally:
                         if profile:
                             tracemalloc.stop()
+                    if fingerprint:
+                        assert original==fingerprint(stream,hints,paths)
                     visits.extend(dict(**fields,**v) for v in attach(batch,trace,samples,meta))
                     rows.extend(dict(**fields,**r) for r in batch)
                     events.extend(dict(**fields,**e) for e in trace)

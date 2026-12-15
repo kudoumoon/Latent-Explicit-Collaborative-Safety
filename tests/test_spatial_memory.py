@@ -111,3 +111,55 @@ class SpatialTests(unittest.TestCase):
             s=m.snapshot()
             for p in b['candidates'].values():
                 self.assertEqual(s.query('p',p),s.query('p',p,prune=True))
+
+    def test_no_surface_no_pass(self):
+        from dataclasses import replace
+        from wms.spatial import FREE, _target_cells
+        a=next(packets())
+        m=SpatialMemory()
+        step(m,a)
+        state=m.snapshot()
+        path=np.array(a['candidates']['short'])
+        cells=_target_cells(path,Body(),state.config.step)
+        f=np.zeros(len(cells),FREE)
+        f['cell']=cells
+        empty=replace(state,surface=state.surface[:0],free=f)
+        result=empty.query('q',path)
+        self.assertEqual((result['missing'],result['physical'],result['gap'],result['decision']),
+                         (0,None,None,'UNKNOWN'))
+
+    def test_archive_is_only_a_cue(self):
+        from dataclasses import replace
+        from wms.spatial import FREE, INDEX, _target_cells
+        a=next(packets())
+        m=SpatialMemory(Config(archive=80,free_slots=1536))
+        step(m,a)
+        s=m.snapshot()
+        path=np.array(a['candidates']['short'])
+        cells=_target_cells(path,Body(),s.config.step)
+        f=np.zeros(len(cells),FREE)
+        f['cell']=cells
+        clear=replace(s,free=f)
+        record=np.zeros(1,INDEX)
+        record['cell']=np.rint(path[1]/.25)
+        cue=replace(clear,index=record)
+        self.assertEqual(clear.query('q',path)['decision'],'PASS')
+        self.assertEqual(cue.query('q',path)['decision'],'UNKNOWN')
+        self.assertEqual(clear.query('q',path)['gap'],cue.query('q',path)['gap'])
+        self.assertEqual(clear.config.limit,Config().limit)
+
+    def test_bounded_cycles(self):
+        m=SpatialMemory(Config(archive=8,radius=1.5,slots=32,free_slots=120))
+        a=next(packets())
+        eye=a['frame']['camera_to_world'][:3,3]
+        written=False
+        for t in range(512):
+            eye[0]=0. if t%2==0 else -1.
+            a['frame']['depth'][:]=.9-eye[0]
+            a['sensor'].update(tick=t,seconds=t/5.)
+            event=m.update(observe(a['frame'],**a['sensor']))
+            written |= event['index']>0
+            self.assertLessEqual(event['payload'],m.cfg.limit)
+            self.assertLessEqual(event['index'],8)
+            m.commit('observed',[eye,[-1.-eye[0],0.,1.]])
+        self.assertTrue(written)

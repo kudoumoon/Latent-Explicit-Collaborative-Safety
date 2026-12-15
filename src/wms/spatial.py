@@ -24,6 +24,7 @@ class Config:
     slots: int = 256
     free_slots: int = 1600
     archive: int = 0
+    archive_enabled: bool = True  # False reserves identical bytes, but stores no keys.
     reserve: int = 0
     voxel: float = .05
     step: float = .15
@@ -42,6 +43,7 @@ class Config:
                 or any(a not in ('ball','forward','all','movement') for a in (self.write,self.retain))
                 or not (0.5<=self.radius<=3 and .08<=self.step<=.18 and .01<=self.voxel<=.2)
                 or not 0<=self.guard<=.15 or not isinstance(self.conflict,bool)
+                or not isinstance(self.archive_enabled,bool)
                 or not isinstance(self.center_row,bool) or not isinstance(self.central_pixel,bool)
                 or any(type(v)!=int or not 1<=v<=100000 for v in (self.slots,self.free_slots,self.ttl))
                 or type(self.reserve)!=int or not 0<=self.reserve<self.slots
@@ -298,6 +300,9 @@ class Snapshot:
                 return dict(base,decision='REJECT',sufficient=True,reason='measured_surface')
             if self.config.guard>0 and gap<=self.config.guard+v['error']:
                 return dict(base,reason='uncertain_boundary')
+        # A complete set of sampled centres cannot provide a surface witness.
+        if not len(self.surface):
+            return dict(base,reason='no_surface_witness')
         if not len(needed) or missing or base['index_hits']:
             return dict(base,reason='missing_coverage' if missing else 'archive_or_empty')
         return dict(base,sufficient=True,decision='PASS',reason='sampled_free')
@@ -383,7 +388,7 @@ class SpatialMemory:
         free_loss = max(0,len(ids)-cfg.free_slots)
         index = old.index
         verified = 0
-        if cfg.archive:
+        if cfg.archive and cfg.archive_enabled:
             extra = np.empty(len(leaving),INDEX)
             extra['cell'],extra['t'] = _cells(leaving['p'],.25),leaving['t']
             records = np.concatenate((extra,index))
