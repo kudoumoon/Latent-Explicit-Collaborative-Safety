@@ -81,7 +81,8 @@ def main(dest):
                     require(not r["physical"] and int(trace[key[:-1]]["surface"]) == 0, key)
                 require(decision(r, r) == r["decision"], key)
             updates.append(dict(panel=panel, arm=arm,
-                different_snapshots=sum(v["snapshot"] != original[k]["snapshot"] for k,v in trace.items()),
+                different_counts=sum(any(v[col] != original[k][col] for col in ("surface","free"))
+                                     for k,v in trace.items()),
                 input_bytes=sum(int(r["input_bytes"]) for r in trace.values()),
                 peak_payload=max(int(r["payload"]) for r in trace.values()),
                 surface_cap_frames=sum(int(r["cap_surface"])>0 for r in trace.values()),
