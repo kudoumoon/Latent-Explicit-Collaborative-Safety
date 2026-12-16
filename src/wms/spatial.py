@@ -1,7 +1,7 @@
 """Causal RGB-D memory. All coordinates are metric, world Z up, camera OpenGL.
 The state contains no renderer, ground truth, past frame list or candidate cache.
 """
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from functools import lru_cache
 import hashlib
 import struct
@@ -193,6 +193,20 @@ def _cost(points,paths):
     return np.minimum.reduce([distances(points,p) for p in paths])
 
 
+def equal_volume_radius(radius, length):
+    """Radius of a straight swept ball with the original sphere's volume."""
+    if not (np.isfinite(radius) and np.isfinite(length) and radius > 0 and length >= 0):
+        raise ValueError('invalid swept domain')
+    lo, hi = 0., radius
+    for _ in range(54):
+        mid = (lo + hi) / 2
+        if 4 * mid**3 + 3 * length * mid**2 < 4 * radius**3:
+            lo = mid
+        else:
+            hi = mid
+    return hi
+
+
 def _domain(p,eye,style,cfg,paths):
     if style=='all':
         return _norm2(p-eye)<=3**2
@@ -334,8 +348,12 @@ class SpatialMemory:
         self._next = tuple(float(x) for x in a[-1])
         return dict(action_id=str(action_id),tick=self._state.tick,executed=a.tolist())
 
-    def update(self,obs,offers=None):
-        cfg,old = self.cfg,self._state
+    def update(self,obs,offers=None,*,domain_path=None,rank=None,radius=None):
+        """Domain and compression are separate interventions for this tick only."""
+        cfg = self.cfg if rank is None else replace(self.cfg, rank=rank)
+        if radius is not None:
+            cfg = replace(cfg, radius=radius)
+        old = self._state
         if (type(obs.tick)!=int or obs.tick!=old.tick+1 or obs.tick>=2**31-1
                 or not np.isfinite(obs.seconds) or obs.seconds<0 or obs.seconds<=old.seconds
                 or (old.tick>=0 and self._next is None)):
@@ -351,6 +369,22 @@ class SpatialMemory:
         paths = [_path(p,eye) for p in (offers or {}).values()]
         if not paths:
             paths = [np.array([eye,eye])]
+        span = cfg.radius if cfg.write == 'ball' else 3.
+        if domain_path is not None:
+            segment = _path(domain_path, eye)
+            if len(segment) != 2 or cfg.write != 'ball' or cfg.retain != 'ball':
+                raise ValueError('sweep requires a single segment and shared ball domain')
+            length = float(np.linalg.norm(segment[1] - eye))
+            radius = equal_volume_radius(cfg.radius, length)
+            span = length + radius
+            if span > 3.:
+                raise ValueError('equal volume sweep exceeds sensor range')
+
+        def eligible(points, style):
+            if domain_path is None:
+                return _domain(points, eye, style, cfg, paths)
+            return distances(points, segment) <= radius
+
         visible,project = _frame(obs,cfg)
         if not len(visible):
             self._state=_empty(cfg,obs.tick,obs.seconds,eye,'no_valid_depth')
@@ -358,11 +392,10 @@ class SpatialMemory:
             return dict(tick=obs.tick,invalid='no_valid_depth',payload=HEADER)
         # The fixed 3 m sensor window bounds even the broadest arm.
         visible = visible[_norm2(visible['p']-eye)<=9]
-        accepted = visible[_domain(visible['p'],eye,cfg.write,cfg,paths)]
-        span = cfg.radius if cfg.write=='ball' else 3.
+        accepted = visible[eligible(visible['p'], cfg.write)]
         cell = _offsets(cfg.step,span)+_cells(eye,cfg.step)
         p = cell*cfg.step
-        cell = cell[_domain(p,eye,cfg.write,cfg,paths)&(_norm2(p-eye)<=9)]
+        cell = cell[eligible(p, cfg.write)&(_norm2(p-eye)<=9)]
         _,ok,pix,delta = project(cell*cfg.step)
         supported = ok & (delta>=.01+obs.error_m)
         fresh = np.empty(int(supported.sum()),FREE)
@@ -371,17 +404,17 @@ class SpatialMemory:
         seen,ok,_,diff = project(s['p'])
         denied = ok & (diff>.03+obs.error_m+s['error']) & cfg.conflict
         expired = obs.tick-s['t']>cfg.ttl
-        active = _domain(s['p'],eye,cfg.retain,cfg,paths)&(_norm2(s['p']-eye)<=9)
+        active = eligible(s['p'], cfg.retain)&(_norm2(s['p']-eye)<=9)
         leaving = s[~active & ~denied & ~expired]
-        inside = _domain(accepted['p'],eye,cfg.retain,cfg,paths)
+        inside = eligible(accepted['p'], cfg.retain)
         joined = np.concatenate((accepted[inside],s[active&~expired&~denied]))
         surface,secondary,cap = _compress(joined,eye,paths,cfg)
         fp = f['cell']*cfg.step
         _,valid,_,dif = project(fp)
         blocked = valid & (abs(dif)<.01+obs.error_m) & cfg.conflict
-        old_free = _domain(fp,eye,cfg.retain,cfg,paths)&(_norm2(fp-eye)<=9)
+        old_free = eligible(fp, cfg.retain)&(_norm2(fp-eye)<=9)
         alive = obs.tick-f['t']<=cfg.ttl
-        new_free = _domain(fresh['cell']*cfg.step,eye,cfg.retain,cfg,paths)
+        new_free = eligible(fresh['cell']*cfg.step, cfg.retain)
         all_free = np.concatenate((fresh[new_free],f[old_free&alive&~blocked]))
         ids,ix = np.unique(_key(all_free['cell']),return_index=True)
         cost = _rank(all_free['cell'][ix]*cfg.step,eye,paths,cfg.rank)
