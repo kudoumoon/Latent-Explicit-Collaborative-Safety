@@ -1,0 +1,79 @@
+{
+  "arms": {
+    "base": [
+      "ball",
+      "near"
+    ],
+    "sweep_near": [
+      "move",
+      "near"
+    ],
+    "rank": [
+      "ball",
+      "move"
+    ],
+    "sweep": [
+      "move",
+      "move"
+    ],
+    "opposite_domain": [
+      "reverse",
+      "move"
+    ],
+    "wrong": [
+      "reverse",
+      "reverse"
+    ],
+    "view": [
+      "view",
+      "view"
+    ],
+    "fan": [
+      "ball",
+      "fan"
+    ],
+    "wide": [
+      "wide",
+      "move"
+    ],
+    "wide_fan": [
+      "wide",
+      "fan"
+    ],
+    "current": [
+      "ball",
+      "fan"
+    ]
+  },
+  "budgets": {
+    "normal": [
+      256,
+      1600
+    ],
+    "tight": [
+      96,
+      800
+    ],
+    "large": [
+      8192,
+      16384
+    ]
+  },
+  "seeds": [
+    213001,
+    213002,
+    213003,
+    213004,
+    213005,
+    213006,
+    213007,
+    213008,
+    213009,
+    213010,
+    213011,
+    213012
+  ],
+  "hz": 5,
+  "weights": null,
+  "executed_candidates": 0
+}
