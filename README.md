@@ -197,3 +197,7 @@ python experiments/E1_7_verification/run.py
 [post-report]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_corner_diagnostic/run_20261214_075144_041861/report.md
 [post-csv]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_corner_diagnostic/run_20261214_075144_041861/results.csv
 [post-stats]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_corner_diagnostic/run_20261214_075144_041861/metrics.json
+
+## E2.11 / E2.12 写入与管理讨论
+
+[四个开发布局的归档复算与反例](outputs/E2_11_management/run_20261216_131435_901128/report.md) · 仅供讨论，交叉方案为推算，未改变 V1。
