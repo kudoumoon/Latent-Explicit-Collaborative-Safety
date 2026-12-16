@@ -11,7 +11,7 @@ mkdir "$out"
 echo "$out"
 trap 'rc=$?; date -u -Ins > "$out/ended"; echo "$rc" > "$out/exit_code"' EXIT
 date -u -Ins > "$out/started"
-{ git status --short --branch; git rev-parse HEAD; python -VV; python -m pip list --disable-pip-version-check; uname -smr; grep -m1 "model name" /proc/cpuinfo; } > "$out/environment.txt"
+{ git status --short --branch; git rev-parse HEAD; python -VV; python -c 'import importlib.metadata as m; print(sorted((d.name, d.version) for d in m.distributions()))'; uname -smr; grep -m1 "model name" /proc/cpuinfo; } > "$out/environment.txt"
 cp "$src"/{launch.sh,design.md,review.md} "$out/"
 sha256sum "$src"/*.* src/wms/*.py experiments/E2_08_memory/scenes.py experiments/E2_13_delayed/run.py tests/test_cover.py > "$out/sources.sha256"
 ulimit -v 3145728
