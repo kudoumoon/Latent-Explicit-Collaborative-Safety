@@ -1,5 +1,7 @@
 # 实验档案
 
+[E2.14 · 空间记忆机制](E2_14_memory.md) · [D01 边界见证](../outputs/E2_14_witness/run_20261216_163420_487729/report.md) · [D02 身体高度带](../outputs/E2_14_band/run_20261216_164122_475182/report.md) · [E2.13 审查](E2_13_route_A.md)
+
 [板块二审定建议](E2_memory_v1.md) · [技术选择和证据范围](E2_memory_decisions.md) · [复算方法](E2_reproduction.md)
 
 [E2.08 · 三维开发筛选](../outputs/E2_08_screen/run_20261215_200410_766536/report.md) · [设计和对照](../experiments/E2_08_memory/screen.md)
