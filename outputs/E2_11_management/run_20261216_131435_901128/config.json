@@ -1,0 +1,25 @@
+{
+  "id":"E2.08-S", "seeds":[20801,20802,20803,20804],
+  "conditions":["clean"], "workers":4, "resamples":3000,
+  "arms":{
+    "base":{},
+    "central":{"central_pixel":true},
+    "spare":{"points":"spread"},
+    "spread":{"points":"spread","reserve":64},
+    "oldest":{"points":"oldest","reserve":64},
+    "guard":{"guard":0.025},
+    "narrow":{"radius":1.5},
+    "front":{"write":"forward","retain":"forward"},
+    "write_wide":{"write":"all"},
+    "write_hint":{"write":"movement"},
+    "retain_hint":{"retain":"movement"},
+    "priority":{"rank":"movement"},
+    "more_surface":{"slots":456,"free_slots":1240},
+    "more_free":{"slots":156,"free_slots":1780},
+    "index":{"archive":80,"free_slots":1536},
+    "no_clear":{"conflict":false},
+    "short_ttl":{"ttl":8},
+    "slice":{"center_row":true}
+  },
+  "tight":{"base":{"slots":96,"free_slots":800},"priority":{"slots":96,"free_slots":800,"rank":"movement"}}
+}
