@@ -1,6 +1,6 @@
 # 实验档案
 
-[返回项目首页](../README.md) · [校验清单](results.sha256) · [原始研究分支快照](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/6bc89b0b039dbb58da42a239570581167c61e344)
+[返回项目首页](../README.md) · [E1 至 E2.15 证据索引](EVIDENCE.md) · [校验清单](results.sha256) · [原始研究分支快照](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/6bc89b0b039dbb58da42a239570581167c61e344)
 
 下表列出主分支的历史运行。每一行都能打开当时的目录、报告和环境记录。提交取自运行元数据，可能早于收录结果的提交。标注“有改动”的运行无法只凭提交完整复原。PASS 只表示运行程序的检查完成，仍可能含漏检或误拒。
 
@@ -16,7 +16,7 @@
 | [P2 两方向覆盖](../experiments/E1_9_cross/design.md) | [四种墙体组合与两个正交动作](../experiments/E1_9_cross/cross.py)，区分占据点检出与自由格覆盖，保留双关键帧对照。 | [678b317](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/commit/678b31728698339b1201d0178fee48894a161413) |
 | [P3 斜向角点](../experiments/E1_9_corner/design.md) | [固定斜向动作与同格旧点复原](../experiments/E1_9_corner/corner.py)，在预测后检验单点替换能否翻转判决。 | [89b69bc](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/commit/89b69bc9307f69b71b0628da372d07f5e07f9e25) |
 
-在仓库根目录激活 [Python 3.10 环境](../README.md) 后，可按需单独运行开发检查。脚本使用 CPU 和 PyBullet，输出分别进入 `outputs/E1_9_dev`、`outputs/E1_9_cross_dev`、`outputs/E1_9_corner_dev` 的新目录。
+在仓库根目录激活 [Python 3.10 环境](REPRODUCE.md) 后，可按需单独运行开发检查。脚本使用 CPU 和 PyBullet，输出分别进入 `outputs/E1_9_dev`、`outputs/E1_9_cross_dev`、`outputs/E1_9_corner_dev` 的新目录。
 
 ```bash
 git status --short --branch
@@ -29,7 +29,7 @@ PYTHONPATH=src python experiments/E1_9_corner/run.py dev
 - `dev` 用于检查采集、建图和计分。查看 `checks.json`、`results.csv` 和 `execution.csv`。实际执行的是相机运动前缀，末帧候选仅做离线物理评估。多个策略共享候选，行数不能当成独立样本数。
 - 复核历史运行时，在隔离克隆检出对应版本，将命令末尾换为 `replicate`。该模式只覆盖预定复现子集。三个阶段的 `test` 留出集均已使用，不能当作新确认集。P2 首轮开发在汇总元组和列表时失败，[修复记录](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/commit/678b31728698339b1201d0178fee48894a161413)保留在历史中。
 - 完整归档校验还需要单独保存的运行目录、独立评审和可信的外部哈希文件。恢复这些材料后使用 `python scripts/e19_gate.py "$RUN_DIR" "$PINS_FILE"`。缺失材料时不能放行。历史清单 `docs/results.sha256` 不涵盖 E1.9 的本地运行。
-- E1.8 与初版 E2 沿用[首页中的固定版本](../README.md)。各自的预设多视角和静态重访条件与 E1.9 的连续运动条件分开记录。
+- E1.8 与初版 E2 沿用[证据索引中的固定版本](EVIDENCE.md)。各自的预设多视角和静态重访条件与 E1.9 的连续运动条件分开记录。
 
 ## 如何核对
 
@@ -72,5 +72,5 @@ PYTHONPATH=src python experiments/E1_9_corner/run.py dev
 
 ## 独立研究记录
 
-- **E1.8** · [主实验](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074932_347426)、[首次启动失败](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074844_553403/report.md)和[事后诊断](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_corner_diagnostic/run_20261214_075144_041861)均使用冻结版本。不同机位不能作为额外独立轨迹计算。[所有核验入口](../README.md#e18-核验入口)
+- **E1.8** · [主实验](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074932_347426)、[首次启动失败](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074844_553403/report.md)和[事后诊断](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_corner_diagnostic/run_20261214_075144_041861)均使用冻结版本。不同机位不能作为额外独立轨迹计算。[所有核验入口](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/33dda2c67d57e7b37b4292955a31d2b07fa5e9b0/README.md#e18-核验入口)
 - **E2** · [三种记忆策略的对照](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/4c61509f6f34d1242844be951f2a7f4c6230418a/outputs/E2_spatial_memory/run_20261212_111848_478009/report.md)、[重访结果](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/4c61509f6f34d1242844be951f2a7f4c6230418a/outputs/E2_spatial_memory/run_20261212_111848_478009/results.csv)、[增长图](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/4c61509f6f34d1242844be951f2a7f4c6230418a/outputs/E2_spatial_memory/run_20261212_111848_478009/visualizations/memory_growth.png)以及[历史运行目录](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/4c61509f6f34d1242844be951f2a7f4c6230418a/outputs/E2_spatial_memory)保留在原研究分支。该实验未测量闭环碰撞率。
