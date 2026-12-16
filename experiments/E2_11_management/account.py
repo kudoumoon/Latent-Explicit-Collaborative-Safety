@@ -34,7 +34,9 @@ def classify(gap):
 
 
 def decision(surface, free):
-    require(surface["physical"] in ("PENETRATION", "CONTACT", "FREE"), "no witness")
+    require(surface["physical"] in ("PENETRATION", "CONTACT", "FREE", ""), "physical")
+    if not surface["physical"]:
+        require(surface is free and not surface["gap"], "missing witness in cross term")
     require(surface["required"] == free["required"] and int(free["required"]) > 0, "body")
     require(int(free["index_hits"]) == 0, "index")
     if surface["physical"] == "PENETRATION":
@@ -73,7 +75,10 @@ def main(dest):
             require(group.keys() == ref.keys() and trace.keys() == original.keys(), arm)
             for key, r in group.items():
                 require(r["ref"] == ref[key]["ref"] and key[:-1] in trace, key)
-                require(classify(float(r["gap"])) == r["physical"], key)
+                if r["gap"]:
+                    require(classify(float(r["gap"])) == r["physical"], key)
+                else:
+                    require(not r["physical"] and int(trace[key[:-1]]["surface"]) == 0, key)
                 require(decision(r, r) == r["decision"], key)
             updates.append(dict(panel=panel, arm=arm,
                 different_snapshots=sum(v["snapshot"] != original[k]["snapshot"] for k,v in trace.items()),
@@ -100,6 +105,7 @@ def main(dest):
                         stop=not danger and not new,reject_safe=not danger and d=="REJECT",
                         unknown_safe=not danger and d=="UNKNOWN",unknown=d=="UNKNOWN",
                         contact=touch,pass_contact=touch and new,identified=touch and s["physical"]=="CONTACT",
+                        no_witness=not s["physical"],unwitnessed_pass=not s["physical"] and new,
                         passed=new,changed=d!=base["decision"],rescued=danger and old and not new,
                         added_miss=danger and new and not old,reopened=not danger and new and not old,
                         added_stop=not danger and old and not new,
