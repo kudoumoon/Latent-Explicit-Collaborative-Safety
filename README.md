@@ -15,6 +15,8 @@ PYTHONPATH=src python scripts/memory_replay.py configs/memory_v1/base.json
 python scripts/show_memory_case.py
 ```
 
+[下一轮实验设计草案](docs/E2_11_proposal.md) · 先查哪些漏放源于表面不准，哪些误停源于空闲证据缺失。尚未运行。
+
 ## 最近的实验进展
 
 - **[E2.10 · 实时知道方向，比固定照顾七条路线更好吗？](outputs/E2_10_action/run_20261215_202526_629748/report.md)** 常规安全动作比固定七路线多误停 133 次。[独立审稿通过](outputs/E2_10_action/run_20261215_202526_629748/reviews/round_01/ICML_REVIEW.md) · [范围说明](docs/E2_10_notes.md)。
