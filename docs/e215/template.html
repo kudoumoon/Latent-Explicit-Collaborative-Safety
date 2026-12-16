@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LECS · 逐例复核</title>
+<style>
+body{margin:0 auto;max-width:1140px;padding:4vw;background:#f2f5f4;color:#132f39;font:16px/1.65 "Microsoft YaHei",sans-serif}h1{font-size:clamp(27px,4vw,43px);margin:10px 0}b,small{color:#12625c}section,.panel{background:white;padding:18px;border-radius:16px;margin:14px 0;box-shadow:0 4px 14px #21445608}select,button{padding:7px 9px;margin:4px 4px 4px 0;font:inherit;color:#0b4845;background:white;border:1px solid #bed3cb;border-radius:8px;cursor:pointer}button{background:#e1f4ed}table{font:14px/1.55 sans-serif;width:100%;text-align:right;border-collapse:collapse;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{padding:7px;border-bottom:1px solid #dbe4e3}th:first-child,td:first-child{text-align:left}.bad{background:#fff1e7;color:#902913}.good{background:#e8f6ef;color:#005245}.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}svg{width:100%;display:block}#scroll{overflow:auto}.note{font-size:14px;color:#426268}h3{margin:0} @media(max-width:700px){.grid{display:block}section{padding:11px}}
+</style>
+<small>LECS　 /　 ROUTE A　 /　 E2.15　 ·　 离线逐例复核</small>
+<h1>转身之后，还记得那道障碍吗？</h1>
+<p>同一个 19,520 字节预算，检查墙或栏杆如何影响下一步。所有候选仅在末帧查询。两轮各有 12 个成对种子，跨轮输入不同。</p>
+<section>
+<div><button onclick="preset(0,215001,'tall')">V2 漏放的立墙</button><button onclick="preset(0,215003,'rail')">对称距离漏放的栏杆</button><button onclick="preset(0,215001,'rail')">参考也未识别</button><button onclick="preset(1,215112,'rail')">俯仰后 XY 漏放</button></div>
+<select id="round" aria-label="轮次"><option value="0">D01 水平相机</option><option value="1">D02 俯仰相机</option></select>
+<select id="seed" aria-label="种子"></select>
+<select id="panel" aria-label="高度"><option value="tall">立墙</option><option value="rail">栏杆</option></select>
+<select id="world" aria-label="有无目标"><option value="wall">有障碍</option><option value="open">开口</option></select>
+<select id="cid" aria-label="候选"></select>
+</section>
+<div class="grid"><section><h3>俯视 · 世界坐标</h3><svg id="map" viewBox="0 0 440 320"></svg>
+<div class="note">灰虚线为实际前缀，绿色为候选与身体水平投影。橙色为目标，灰色为背景。栏杆高度会影响间隙，平面重叠不能单独判碰。</div></section>
+<section><h3 id="truth"></h3><p id="desc"></p>
+<p>间隙以毫米计。小于 −1 表示穿透，−1 至 +1 为正常接触。预测穿透就拒绝，其余情况还要求空闲支持充分。</p><p class="note">无槽损参考也经过相机采样、体素去重和离域删除。它用于定位压缩损失。物理真值另由胶囊和场景实体的解析几何计算。固定球有自己的参考。</p></section></div>
+<section><h3>末帧 · 所有策略</h3><div id="scroll"><table><thead><tr><th>策略</th><th>参考 mm</th><th>预测 mm</th><th>物理</th><th>判决</th><th>缺格 / 所需</th><th>证据帧 · 像素</th><th>空闲 B</th><th>表面数 / 槽</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="note">红色为真实穿透被放行，绿色为真实穿透被拒绝。接触识别与接触放行分开看。直行与折线可能共享终点。</p></section>
+<section><h3>每次写入后，字节怎样分配？</h3><select id="arm" aria-label="策略"></select>
+<input id="tick" type="range" min="0" max="13" value="13" aria-label="观察帧"><b id="where"></b>
+<svg id="budget" viewBox="0 0 800 70"></svg><div id="counts"></div>
+<p class="note">蓝绿色为空闲，深蓝为表面，黑色为逻辑头，浅灰为未用。切换帧只改变预算图，判决表固定为第 13 帧。来源为 E2.15 的两份 inputs.json、events.csv、results.csv，页面无网络请求。</p></section>
+<script>
+const all=__RAW__, el=k=>document.getElementById(k),val=k=>el(k).value;
+const names={v2:'V2',pool:'只扩容',clip:'先筛高度',xyz:'XYZ',xy:'XY',v3:'对称扩容',body96:'对称 96',column:'列内最小 b',symmetric:'对称距离',one:'单侧距离',one96:'单侧 96',xy96:'XY 96',pose:'单侧 + 来源投影',zip:'单侧 + 通用压缩',sparse:'单侧 + 4B',fixed:'固定球 + 单侧投影',REJECT:'拒绝',PASS:'放行',UNKNOWN:'暂缓',PENETRATION:'穿透',FREE:'自由',CONTACT:'接触',edge:'临界前进',touch:'正常接触长度',long:'长前进',short:'短前进',bend_edge:'折线临界',bend_touch:'折线接触长度',back:'后退',side:'侧移'};
+function choices(k,a){el(k).replaceChildren(...a.map(v=>new Option(names[v]||v,v)))}
+function data(){return all[val('round')][['seed','panel','world'].map(val).join('/')]}
+function preset(n,s,p){el('round').value=n;choices('seed',Array.from({length:12},(_,i)=>215001+n*100+i));el('seed').value=s;el('panel').value=p;el('world').value='wall';choices('cid',Object.keys(data().values));el('cid').value='edge';choices('arm',Object.keys(data().states));el('arm').value=n?'pose':'v3';draw()}
+function bytes(){let t=+val('tick'),[a,k,n,b]=data().states[val('arm')][t],x=0;
+el('where').textContent=' 第 '+t+' 帧';el('budget').innerHTML=[a,n*36,64,19520-b].map((size,i)=>{let w=size*800/19520,z='<rect x="'+x+'" y="15" width="'+w+'" height="36" fill="'+['#159788','#285582','#10191e','#e1e7e8'][i]+'"/>';x+=w;return z}).join('');
+el('counts').textContent='空闲 '+a+' B　表面 '+n+' 点 / '+k+' 槽　头 64 B　剩余 '+(19520-b)+' B'}
+function draw(){let m=data(),c=val('cid'),v=m.values[c],r=Object.values(v)[0],mm=g=>(1000*g).toFixed(2),x=u=>220+u*108,y=u=>160-u*108,pts=a=>a.map(([u,w])=>x(u)+','+y(w)).join(' ');
+el('map').innerHTML=m.box.map(([a,b,z,d,e],i)=>'<rect x="'+x(a)+'" y="'+y(e)+'" width="'+108*(d-a)+'" height="'+108*(e-b)+'" fill="'+(i===3?'#d8743a':'#a8b8bf')+'"/>').join('')+
+'<polyline points="'+pts(m.poses)+'" fill="none" stroke="#324653" stroke-width="3" stroke-dasharray="5 5"/>'+[43.2,3].map(w=>'<polyline fill="none" stroke="#118c7a" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="'+(w>4?.17:1)+'" stroke-width="'+w+'" points="'+pts(m.paths[c])+'"/>').join('')+'<circle cx="220" cy="160" r="5" fill="#123746"/>';
+el('truth').textContent='真值 · '+names[r[0]]+'　'+mm(r[1])+' mm';
+el('desc').textContent=m.box.length===4?'目标高度范围 '+m.box[3][2].toFixed(3)+' 至 '+m.box[3][5].toFixed(3)+' 米。':'目标已移除，保留背景。';
+el('rows').innerHTML=Object.entries(v).map(([a,t])=>{let [f,k,n]=m.states[a][13];return '<tr class="'+(t[0]==='PENETRATION'?(t[5]==='PASS'?'bad':t[5]==='REJECT'?'good':''):'')+'">'+[names[a],mm(t[2]),mm(t[3]),names[t[4]],names[t[5]],t[6]+' / '+t[7],t[8]+' · '+t[9],f,n+' / '+k].map(q=>'<td>'+q+'</td>').join('')+'</tr>'}).join('');bytes()}
+el('round').onchange=()=>preset(+val('round'),215001+100*val('round'),'rail');
+for(let id of ['seed','panel','world','cid'])el(id).onchange=draw;
+el('tick').oninput=el('arm').onchange=bytes;preset(1,215112,'rail');
+</script></html>

@@ -1,5 +1,7 @@
 # World Model Safety
 ## E2.15 · 路线 A 空间记忆
+[V3 研究规格与边界](docs/E2_15_V3.md) · [第二轮结果](outputs/E2_15_directed/run_20261216_175600_247659/report.md) · [离线交互页](docs/e215/LECS-V3.html) · 单侧距离与投影作为内部候选，未超过全部简单对照。待负责人审定。
+
 [第一轮结果](outputs/E2_15_cover/run_20261216_174937_748217/report.md) · 身体距离优于 V2，未超过简单水平覆盖。保留失败与现有基线。
 
 
