@@ -55,12 +55,12 @@ class WitnessMemory(SpatialMemory):
         event, _ = self._step(obs, command)
         return event
 
-    def _step(self, obs, command):
+    def _step(self, obs, command, *, fixed_domain=False):
         """The extra return value is for the one-step audit, never fed back."""
         rays = directions(command)
         eye = obs.camera_to_world[:3, 3]
         line = np.array([eye, eye + 3.*rays[0]])
-        domain = None if self.arm == 'ball' else np.array([eye, eye + .90*rays[0]])
+        domain = None if fixed_domain or self.arm == 'ball' else np.array([eye, eye + .90*rays[0]])
         event = super().update(obs, {'movement': line}, domain_path=domain)
         if 'invalid' in event:
             return event, self._state
