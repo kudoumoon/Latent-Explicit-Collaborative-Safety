@@ -29,3 +29,11 @@ class CompressionTests(unittest.TestCase):
     def test_no_silent_invalid_state(self):
         with self.assertRaises(ValueError):
             compress(SpatialMemory().snapshot(), 1, 1, 'local')
+
+    def test_contact_and_penetration_share_sampled_cells(self):
+        from experiments.E2_08_memory.scenes import _commands
+        for sign in (-1, 1):
+            paths = _commands(np.array([0., 0., 1.]), ['line_a', 'line_b'])
+            a, b = [_target_cells(p * [sign, 1, 1], Body(), .15) for p in paths.values()]
+            self.assertEqual(len(a), 126)
+            np.testing.assert_array_equal(a, b)
