@@ -302,6 +302,10 @@ class Snapshot:
         return h.hexdigest()
 
     def query(self,cid,path,body=Body(),*,prune=False):
+        return self._query(cid, path, body, prune, None)
+
+    def _query(self, cid, path, body, prune, count_missing):
+        """Use the same geometric decision for packed and decoded free cells."""
         base = dict(candidate=str(cid),tick=self.tick,seconds=self.seconds,
                     physical=None,sufficient=False,decision='UNKNOWN',gap=None,
                     source=None,missing=None,required=None,index_hits=0,reason=self.reason)
@@ -309,8 +313,11 @@ class Snapshot:
             return base
         a = _path(path,np.asarray(self.origin))
         needed = _target_cells(a,body,self.config.step)
-        available = _key(self.free['cell'])
-        missing = int((~np.isin(_key(needed),available)).sum())
+        if count_missing is None:
+            available = _key(self.free['cell'])
+            missing = int((~np.isin(_key(needed),available)).sum())
+        else:
+            missing = count_missing(needed)
         base.update(required=len(needed),missing=missing)
         if len(self.index):
             h = distances(self.index['cell']*.25,a,body.half)<=body.radius+np.sqrt(3)*.125
