@@ -1,5 +1,7 @@
 # 实验档案
 
+[E4.05 · 原深度帧的证据](../outputs/E4_05_witness/run_20261217_093722_137480/report.md) · [设计](../experiments/E4_05_witness/design.md)
+
 [E4.03 · 离视球体自旋与深度等价反例](../outputs/E4_03_spin/run_20261217_091553_870624/report.md) · [E4.02-D03 · 交叉动作干预](../outputs/E4_02_movement/run_20261217_090544_991605/report.md)
 
 [E4.02 · 离视历史与动作条件](../outputs/E4_02_history/run_20261217_084948_071640/report.md) · [主设计](../experiments/E4_02_history/design.md) · [附加反例](../experiments/E4_02_limits/design.md)
