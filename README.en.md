@@ -16,6 +16,8 @@
 
 A wall and an opening can produce the same current view but require opposite decisions about a backward step. LECS asks which observations a finite memory should retain to assess a proposed motion **before execution**. Ordinary contact is allowed. Missing evidence can defer a decision.
 
+[Motion interventions](outputs/E4_02_movement/run_20261217_090544_991605/report.md) reverse the mid-block contrast when the discrete direction is swapped. The final prediction is inconclusive. In a separate [spinning-ball test](outputs/E4_03_spin/run_20261217_091553_870624/report.md), a calibrated two-frame RGB-D model resolved all 96 candidate labels. DiT-specific value remains open.
+
 [E4.02 · Off-screen history and candidate motion](outputs/E4_02_history/run_20261217_084948_071640/report.md) tests 12 paired rooms. Both the block 27 write state and a 12-byte RGB contrast identified all 36 histories. Candidate queries missed hazards. An advantage over cheap history remains unproven.
 
 [E4.01](outputs/E4_01_dit/run_20261217_075947_674762/report.md) captures six hidden layers of the full HY-WorldPlay backbone. A single replay shows sensitivity to reordered visual history. Safety semantics remain untested. Whether historical DiT representations provide complementary evidence remains open. V1 is the engineering baseline. V3 is a research candidate.
