@@ -45,7 +45,7 @@ def ledgers():
 def table(rows, stage, fields):
     data = {}
     for row in rows:
-        if row['stage'] == stage:
+        if row.get('stage') == stage:
             key = tuple(row[f] for f in fields.split())
             check(key not in data, 'duplicate event')
             data[key] = row
