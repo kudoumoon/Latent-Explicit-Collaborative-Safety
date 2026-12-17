@@ -16,6 +16,8 @@
 
 A wall and an opening can produce the same current view but require opposite decisions about a backward step. LECS asks which observations a finite memory should retain to assess a proposed motion **before execution**. Ordinary contact is allowed. Missing evidence can defer a decision.
 
+[E4.16 · Same path, different arrival times](outputs/E4_16_timing/run_20261217_115238_308559/report.md) · Extrapolation caught 48 penetrations and raised 48 false alarms after unobservable stops.
+
 [E4.14 · Material and cart extent](outputs/E4_14_material/run_20261217_113541_488289/report.md) · Coarse spectra recovered all 96 missed penetrations in the main group. All 96 remained undetected with identical surfaces.
 
 **[E4 evidence review](docs/E4_DECISIONS.md)** · Earlier history affects intermediate DiT states. With identical action codes and endpoints, [longer excursions toward the wall](outputs/E4_11_return/run_20261217_104953_388160/report.md) reduced the final-slice contrast in all 12 layout averages, opposite to the prediction. A safety gain over inexpensive explicit memory remains unproven.
