@@ -1,0 +1,29 @@
+{
+  "experiment_id": "E2.09-V",
+  "reviewer_session_id": "/root/v1_design",
+  "reviewed_commit": "6405ea74a5cfb5c5e56e7187b772d60e89c35220",
+  "design_hash": "a7327c82952628d49ce38942720b66fe0cb2c5a467f3e31179ba96a3d83d88ce",
+  "config_hash": "edf08e0661938a180dc32da0c708d075ad1ae06db9c443692264fcdf4f549f33",
+  "source_hash": "685b03496f22ea074c22d7053988d9f2bfd271f1a937d25e1d87f4cc67b9e0ed",
+  "design_decision": "PASS",
+  "required_revisions": [],
+  "previous_review": {
+    "path": "experiments/E2_09_verify/preflight/v1.json",
+    "sha256": "6a856b2c20282fe4ba3452f8a53ccf2a6d7becedca734edf07d9179f6542bb7d",
+    "decision": "REVISE"
+  },
+  "summary": "两项必要修订已落实。通过冻结设计及其受监控的执行方案。限一次预定留出和隔离的三簇复现，尚未判定 EXTRA、最终选型或安全性。",
+  "evidence": [
+    "三个指定哈希匹配。sources.json 中 29 项均逐一核对工作树和 6405ea7 的 Git 对象。后续 29dfc7e 只增加配置示例和接入文档。核对 v1 判决原文及哈希，原件保留。未启动正式或复现实验，未生成留出输入。",
+    "R1 已解决。src/wms/spatial.py:222–240 对 reserve>0 以 min(spare,reserve) 限制补点，余槽回填主格，reserve=0 仍可补纯空位。experiments/E2_08_memory/evaluate.py:54–55 逐帧断言载荷和副点数。独立运行 tests/test_spatial_memory.py 的 test_sparse_history_does_not_exceed_reserve 通过。100 格时 oldest、spread 预留 64 均补 64，纯空位均补 100。joint 共用此上限。另查阅 e209pre2.log 的 134 项通过记录。",
+    "R2 已解决。experiments/E2_09_verify/supervise.py:9–50 创建独立进程组，限制计算线程，按进程组统计 RSS 和单调墙钟，检测失败或超限后终止余下进程。run.py:53–88,104–121 校验监护关系、审批与源码，独占创建 started.once。收到任务异常时先输出堆栈再立即非零退出，不等待队列清空。监控合成故障演练的 0.41 秒由作者报告，本次仅静态核对其异常路径。",
+    "配置、脚本家族、物理参考、分层与组合判据维持 v1。每臂逻辑持久预算 41280 B。24 个新布局按簇配对，9 臂 × 2 条件 × 5712 个候选合计 102816 条判断。重复轨迹和高低栏对照不计为独立样本。唯一确认性对比为 clean 常规 spread 相对 base 的临界危险漏放率差。metrics.py:138–231 按整簇配对重采样 5000 次，合计分子分母。run.py:40–50 结合两条件全量新增漏放和安全误停作判定。oldest 与 central 解释替代机制。scenes.py:46–85,255–304 与 evaluate.py:36–88,147–193 将盒子参考与预测隔离，预测后附标签，候选不写回。未发现修订引入新的标签或时间泄漏。"
+  ],
+  "limitations": [
+    "仅从 supervise.py 进入。外部留存 stdout、stderr、监控峰值和退出状态。6 个计算 worker，16 GiB 与 1200 秒按约 0.2 秒采样检测，不能排除短时尖峰或共享页重复计数。禁止自动重启。封存后另行独立审计、按 209101、209112、209124 隔离复现、审稿和脚本准入。",
+    "仅 24 个独立布局，合计分母加权的簇贡献未必均为 4.2%。若没有新增错误且仅 k 簇挽回，配对重采样完全漏掉挽回簇的理论概率为 ((24−k)/24)^24，k=3 时约 4.06%，k=4 时约 1.26%。对稀少有效簇的百分位区间敏感，不能据此保证小效应功效。即使 24 簇零新错，在独立同分布假设下新增错误簇概率的单侧 95% 二项上限仍约 11.7%。",
+    "若得到支持，仅说明在预设脚本和候选上整套策略满足组合判据。oldest 的实际副点数可不同，central 也能挽回，不能分离额外点、挤掉的主格和选远本身。报告挽回到 REJECT 或 UNKNOWN 的去向及每簇贡献。全不放行仍不得推荐。",
+    "scenes.py:290–294 早期左右提示与后续转身共享 turn，不能据此独立归因错误方向提示或未来运动预测收益。evaluate.py:15–33 按脚本长度归一化漂移，并在簇内复用扰动序列，仅解释联合压力。查询换序检查不等于对所有布局重做写入换序。",
+    "同粗格重见和距目标边界 2 mm 的点是代理。evaluate.py:90–97 用最大轴向偏差，非欧氏距离。未触发不评价，不能据此声称身份恢复。逻辑载荷不含 Python 容器和调用方历史，tracemalloc 仅首布局。候选无真实执行，不能推出实际碰撞率、安全性或主干干预收益。"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "experiment_id": "E2.05-W1",
+  "run_id": "run_20261215_144554_071471",
+  "reviewed_commit": "ac0d7fa14afde7381ae006b245ad94c9234b7b99",
+  "design_hash": "1ad215e34e1432dd91dae964cd97f05770b6dc354ea80fad5b6abe6307a3ada2",
+  "snapshot_hash": "8b2a7a7c94dd95a606c532a87beccedc7a6bfeb9ad0f4724edc1dc4e1659b7c4",
+  "reviewer_session_id": "/root/w_review",
+  "reviewed_at": "2026-12-15T14:53:17.332281+00:00",
+  "summary": "阶段证据通过。每帧四个表面格、空闲格全写时，EXIT 在 60 个静态布局中有 11 个同时满足三组预定净改善条件。95% 精确二项区间为 9.52% 至 30.44%，跨过 10% 门槛。W1 无定论，维持现有默认值。",
+  "strengths": [
+    "预审固定生成器、预算和唯一检验。以布局为单位，在 52 项配对动作上检查三组比较各自的增益及损失，避免把重复判定当独立样本。",
+    "读取当前命令后选点，各策略分开维护记忆，末帧逆序只读核对。查询完成后另建物理场景取标签。报告区分明确拒绝、未知停车与实际执行。",
+    "对照含距离、中央、路径、双侧、反向、全写和末帧。保留了中央优先漏放更少、共同漏放和误停的反证。"
+  ],
+  "weaknesses": [
+    "转向预告完全准确，布局和姿态变化小。表面采样、格内覆盖及空闲离散可能与方向共同决定结果。未检验跨分布稳定性。",
+    "事件只统计满足条件的布局，无法抵消其他布局的损失。允许不同动作贡献三组增益，未知转明确拒绝也可以形成增益。",
+    "每帧四格只约束表面。各限额组仍写入 7,372,900 个空闲格，未等化总耗时，也没有测末帧闭环行为。"
+  ],
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    "报告列出了退步总数。建议在后续摘要中点出相对 FLIP 的四次深穿透漏放，以及 205153 同布局双向得失，说明反向事件为零的原因。",
+    "建议后续补列真值与观测三态交叉表，和未知、放行、拒绝分开展示。当前逐例表可还原，接触放行数只说明通行结果。"
+  ],
+  "evidence_references": [
+    "design.md、config.json、design_review/v1.json、input_manifest.json、snapshot_manifest.json",
+    "commands.txt、environment_report.json、logs/run.log、logs/tests.log、checks.json",
+    "code/experiments/E2_05_write/{door.py,run.py,score.py}、code/tests/test_door.py、code/src/wms/{evidence.py,camera.py,sweep.py}、code/experiments/E1_9_continuous/probe.py",
+    "results.csv、clusters.csv、execution.csv、metrics.json、report.md，归档提交 e2f835b",
+    "raw/205106_wide_-1/{frames.npz,events.json}、raw/205106_wide.npy，+20°",
+    "raw/205153_wide_-1/{frames.npz,events.json}、raw/205153_wide.npy，−25° 和 +25°，另对照 205153_wide_1 的 −25°",
+    "results.csv 中 205101_wide_-1、205158_wide_-1 的 +25° 和 205124、205137、205153、205155 宽门右转 −25°",
+    "integrity_audit/decision.json、reproduction/decision.json",
+    "仓库外 ../workspace/literature/E2_05_sources.md，评审参照 https://icml.cc/Conferences/2026/ReviewerInstructions"
+  ],
+  "dimension_scores": {
+    "soundness": 3,
+    "presentation": 3,
+    "significance": 2,
+    "originality": 2
+  },
+  "score_reasons": {
+    "soundness": "预先定义的布局检验与实际代码及复算相符，有限样本和近似几何约束解释范围。",
+    "presentation": "报告保留分母、成本和失败，三态交叉表及反向损失案例可更清楚。",
+    "significance": "能约束本项目写入策略选择，未测真实行动或模型安全效果。",
+    "originality": "预测视野变化与有限写入各有相关先例。此处贡献集中于出画侧和反向提示的配对辨认检验。"
+  },
+  "reproducibility_status": "PASS",
+  "scientific_integrity_status": "PASS",
+  "required_revisions": [],
+  "supported_claims": [],
+  "unsupported_claims": [
+    "W1"
+  ],
+  "claim_outcomes": {
+    "W1": "INCONCLUSIVE"
+  },
+  "review_decision": "PASS",
+  "confidence": 4
+}

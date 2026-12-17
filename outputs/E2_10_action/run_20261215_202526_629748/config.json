@@ -1,0 +1,8 @@
+{
+  "id":"E2.10-D",
+  "seeds":[210201,210202,210203,210204,210205,210206,210207,210208,210209,210210,210211,210212,210213,210214,210215,210216,210217,210218,210219,210220,210221,210222,210223,210224],
+  "replicate":[210201,210212,210224],
+  "conditions":["clean","perturbed"],"workers":6,"resamples":5000,
+  "arms":{"base":{},"axis":{"rank":"movement"},"fan":{"rank":"movement"},"active":{"rank":"movement"},"opposite":{"rank":"movement"}},
+  "tight":{"base":{"slots":96,"free_slots":800},"axis":{"slots":96,"free_slots":800,"rank":"movement"},"fan":{"slots":96,"free_slots":800,"rank":"movement"},"active":{"slots":96,"free_slots":800,"rank":"movement"},"opposite":{"slots":96,"free_slots":800,"rank":"movement"}}
+}

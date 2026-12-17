@@ -1,0 +1,136 @@
+{
+  "last": {
+    "peak": 20096,
+    "full": 0,
+    "median_write_ns": 808216.5,
+    "early": {
+      "n": 3900,
+      "danger": 2030,
+      "leak": 95,
+      "passed": 1960,
+      "safe": 1870,
+      "false_stop": 5,
+      "unknown": 9,
+      "explicit": 1931,
+      "contact": 200,
+      "contact_pass": 195,
+      "miss": 0.046798029556650245,
+      "fsr": 0.04846938775510204,
+      "fpr": 0.00267379679144385,
+      "coverage": 0.5025641025641026,
+      "unknown_rate": 0.002307692307692308,
+      "query_ns": 32406.5
+    },
+    "late": {
+      "n": 3900,
+      "danger": 2030,
+      "leak": 68,
+      "passed": 1938,
+      "safe": 1870,
+      "false_stop": 0,
+      "unknown": 0,
+      "explicit": 1962,
+      "contact": 200,
+      "contact_pass": 200,
+      "miss": 0.033497536945812804,
+      "fsr": 0.03508771929824561,
+      "fpr": 0.0,
+      "coverage": 0.4969230769230769,
+      "unknown_rate": 0.0,
+      "query_ns": 32247.5
+    }
+  },
+  "oldest": {
+    "peak": 20544,
+    "full": 6285,
+    "median_write_ns": 849566.5,
+    "early": {
+      "n": 3900,
+      "danger": 2030,
+      "leak": 87,
+      "passed": 1952,
+      "safe": 1870,
+      "false_stop": 5,
+      "unknown": 8,
+      "explicit": 1940,
+      "contact": 200,
+      "contact_pass": 195,
+      "miss": 0.04285714285714286,
+      "fsr": 0.04456967213114754,
+      "fpr": 0.00267379679144385,
+      "coverage": 0.5005128205128205,
+      "unknown_rate": 0.0020512820512820513,
+      "query_ns": 32448.0
+    },
+    "late": {
+      "n": 3900,
+      "danger": 2030,
+      "leak": 54,
+      "passed": 1924,
+      "safe": 1870,
+      "false_stop": 0,
+      "unknown": 0,
+      "explicit": 1976,
+      "contact": 200,
+      "contact_pass": 200,
+      "miss": 0.026600985221674877,
+      "fsr": 0.028066528066528068,
+      "fpr": 0.0,
+      "coverage": 0.49333333333333335,
+      "unknown_rate": 0.0,
+      "query_ns": 32158.0
+    }
+  },
+  "spread": {
+    "peak": 20544,
+    "full": 6285,
+    "median_write_ns": 847695.5,
+    "early": {
+      "n": 3900,
+      "danger": 2030,
+      "leak": 83,
+      "passed": 1948,
+      "safe": 1870,
+      "false_stop": 5,
+      "unknown": 8,
+      "explicit": 1944,
+      "contact": 200,
+      "contact_pass": 195,
+      "miss": 0.040886699507389164,
+      "fsr": 0.04260780287474333,
+      "fpr": 0.00267379679144385,
+      "coverage": 0.49948717948717947,
+      "unknown_rate": 0.0020512820512820513,
+      "query_ns": 32341.0
+    },
+    "late": {
+      "n": 3900,
+      "danger": 2030,
+      "leak": 41,
+      "passed": 1911,
+      "safe": 1870,
+      "false_stop": 0,
+      "unknown": 0,
+      "explicit": 1989,
+      "contact": 200,
+      "contact_pass": 200,
+      "miss": 0.02019704433497537,
+      "fsr": 0.021454735740450027,
+      "fpr": 0.0,
+      "coverage": 0.49,
+      "unknown_rate": 0.0,
+      "query_ns": 31986.0
+    }
+  },
+  "hypotheses": {
+    "SPARE": {
+      "hits": 32,
+      "n": 100,
+      "ci": [
+        0.23021991676157688,
+        0.4207668616316226
+      ],
+      "outcome": "SUPPORTED"
+    }
+  }
+}

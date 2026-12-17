@@ -1,0 +1,102 @@
+{
+  "start": "2026-12-15T14:45:06.605738+00:00",
+  "python": "3.12.3",
+  "numpy": "2.3.2",
+  "status": "verified",
+  "failures": [],
+  "script_sha256": "10724610acbf3d28acf23df4e57518cfb5e79e03cc7157c3ec80502f7adbbd82",
+  "config": {
+    "shape": [
+      12,
+      16,
+      72,
+      96
+    ],
+    "angles_deg": [
+      0,
+      -10,
+      10,
+      -20,
+      20
+    ],
+    "yaw_deg": [
+      -15,
+      15
+    ],
+    "segment_m": 1.0,
+    "origin_xy": [
+      0.0,
+      0.0
+    ],
+    "range_xy_m": 3.0,
+    "radius_m": 0.25,
+    "contact_m": 0.001,
+    "tolerance_m": 1e-09,
+    "state_codes": {
+      "-1": "PENETRATION",
+      "0": "CONTACT",
+      "1": "FREE",
+      "2": "NO_SURFACE"
+    },
+    "reserve_limit_bytes": 268435456,
+    "batches": 1,
+    "seed": null,
+    "weights": null
+  },
+  "commit": "b54c028edeacf64e3d48eebe2e59e1e582e6c6f4",
+  "numpy_s": 0.006839033216238022,
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "cuda_batch_with_transfers_s": 0.19491273164749146,
+  "peak_allocated_bytes": 5723648,
+  "peak_reserved_bytes": 8388608,
+  "thresholds": {
+    "gaps_m": [
+      -0.001000001,
+      -0.001,
+      -0.000999999,
+      0.0,
+      0.000999999,
+      0.001,
+      0.001000001
+    ],
+    "expected": [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cpu": [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cuda": [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "frames": 192,
+  "valid_points": 18432,
+  "retained": 10139,
+  "range_mismatches": 0,
+  "yaw_mismatches": 0,
+  "state_mismatches": 0,
+  "finite_gaps": 960,
+  "max_gap_error_m": 4.440892098500626e-16,
+  "max_xy_error_m": 8.881784197001252e-16,
+  "end": "2026-12-15T14:45:08.127657+00:00",
+  "elapsed_s": 1.5220657773315907
+}

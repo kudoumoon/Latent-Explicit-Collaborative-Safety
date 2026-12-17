@@ -1,0 +1,47 @@
+{
+  "methods": {
+    "full": {
+      "queries": 126,
+      "occupied_reads": 11466,
+      "threshold_mismatch": 0,
+      "decision_mismatch": 0,
+      "dangerous_pass": 1,
+      "safe_stop": 0,
+      "median_us": 42.8635
+    },
+    "sphere": {
+      "queries": 126,
+      "occupied_reads": 1302,
+      "threshold_mismatch": 0,
+      "decision_mismatch": 0,
+      "dangerous_pass": 1,
+      "safe_stop": 0,
+      "median_us": 61.443
+    },
+    "tube": {
+      "queries": 126,
+      "occupied_reads": 186,
+      "threshold_mismatch": 0,
+      "decision_mismatch": 0,
+      "dangerous_pass": 1,
+      "safe_stop": 0,
+      "median_us": 47.0925
+    },
+    "unpadded": {
+      "queries": 126,
+      "occupied_reads": 136,
+      "threshold_mismatch": 0,
+      "decision_mismatch": 0,
+      "dangerous_pass": 1,
+      "safe_stop": 0,
+      "median_us": 46.097
+    }
+  },
+  "setup_ns": 40183806,
+  "extra_table_bytes": {
+    "full": 0,
+    "sphere": 16680,
+    "tube": 55752,
+    "unpadded": 47328
+  }
+}

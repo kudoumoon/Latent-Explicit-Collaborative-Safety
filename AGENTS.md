@@ -1,5 +1,7 @@
 # Repository Guidelines
 
+开始工作时一并阅读并遵守 [科研讨论与独立判断](AGENT.md)。以可复核证据为先，必要时主动反问或反驳，包括质疑研究负责人和代理自身的假设。
+
 ## Experimental Authenticity & Anti-Result-Shaping（实验真实性与反结果导向修饰）
 
 **最高优先级科研规范。** 适用于后续所有代码修改、实验设计、执行和结果分析。研究必须发现真实问题、验证真实假设并报告真实结论。科学真实性高于指标表现、表面鲁棒性和预期结论。宁可实验失败，也不能通过代码修饰制造成功。
@@ -26,11 +28,11 @@
 ## 项目与开发
 
 - 共享模块放在 `src/wms/`，分阶段脚本放在 `experiments/`，测试放在 `tests/`，方案与审查记录放在 `docs/`。先检查实际分支、README、配置、脚本、输入、依赖和历史输出。
-- Python 使用四空格缩进和 `snake_case`。沿用 `E1_7_verification` 等目录命名。为新机制添加 `test_*.py`，运行 `PYTHONPATH=src python -m unittest discover -s tests -v`。
+- Python 使用四空格缩进和 `snake_case`。新实验按[板块编号](docs/experiments.md#numbering)命名，例如板块二 E2.05 用 `E2_05_<topic>`。历史实现与冻结快照保留原路径。按 [AGENT.md](AGENT.md) 先向负责人说明实验动机和方法。为新机制添加 `test_*.py`，运行 `PYTHONPATH=src python -m unittest discover -s tests -v`。
 - 在仓库根目录的 `wm_safety` 环境，`python experiments/E1_7_verification/run.py` 可复现选型实验。授权运行后核对逐例结果、图表、失败与配置。若存在归档清单，用 `sha256sum --check --quiet docs/results.sha256` 验证。
 
 ## 运行、提交与审核
 
 运行前执行 `git status --short --branch` 和 `git rev-parse HEAD`。每次实验新建 `outputs/<阶段>/run_<时间戳>/`，保存命令、种子、配置、数据与权重版本、分支、提交、未提交状态、依赖、硬件、起止时间、原始日志、逐例指标和报告。保留失败目录。大数组和日志在本地单独备份，敏感凭证不入库。
 
-基础几何优先 CPU。未经授权不下载大型数据或权重、不启动长训练、不改稳定环境。使用研究分支和 `exp:`、`fix:`、`docs:` 等提交前缀。合并说明写明目的、相关问题、验证命令、失败和局限。保留已有历史，未经授权不推送。阶段结束提交审查，获明确批准后才推进下一阶段或合并实验成果。
+基础几何优先 CPU。未经授权不下载大型数据或权重、不启动长训练、不改稳定环境。使用研究分支和 `exp:`、`fix:`、`docs:` 等提交前缀。合并说明写明目的、相关问题、验证命令、失败和局限。保留已有历史。负责人已授权每次实验完成后直接推送至项目研究分支，按 [AGENT.md](AGENT.md) 写简明报告并核对远端。合入 main 仍需单独授权。阶段结束提交审查，获明确批准后才推进下一阶段或合并实验成果。

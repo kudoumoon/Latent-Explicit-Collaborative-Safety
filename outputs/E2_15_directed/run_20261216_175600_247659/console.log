@@ -1,0 +1,19 @@
++ timeout 900 taskset -c 0 python -B experiments/E2_15_directed/run.py outputs/E2_15_directed/run_20261216_175600_247659
+pybullet build time: Jan 29 2025 23:16:28
+layout 215101
+layout 215102
+layout 215103
+layout 215104
+layout 215105
+layout 215106
+layout 215107
+layout 215108
+layout 215109
+layout 215110
+layout 215111
+layout 215112
+RSS KiB including audit 89152
++ timeout 60 taskset -c 0 python -B experiments/E2_15_directed/summary.py outputs/E2_15_directed/run_20261216_175600_247659
++ rc=0
++ date -u -Ins
++ echo 0

@@ -1,0 +1,17 @@
+{
+  "id":"E2.09-V",
+  "seeds":[209101,209102,209103,209104,209105,209106,209107,209108,209109,209110,209111,209112,209113,209114,209115,209116,209117,209118,209119,209120,209121,209122,209123,209124],
+  "replicate":[209101,209112,209124],
+  "conditions":["clean","perturbed"],"workers":6,"resamples":5000,
+  "arms":{
+    "base":{},
+    "central":{"central_pixel":true},
+    "oldest":{"points":"oldest","reserve":64},
+    "spread":{"points":"spread","reserve":64},
+    "priority":{"rank":"movement"},
+    "joint":{"points":"spread","reserve":64,"rank":"movement"},
+    "narrow":{"radius":1.5},
+    "vacant":{"radius":1.5,"free_slots":1536,"archive":80,"archive_enabled":false},
+    "index":{"radius":1.5,"free_slots":1536,"archive":80}
+  }
+}

@@ -1,0 +1,20 @@
++ timeout 900 taskset -c 0 python -B experiments/E2_13_delayed/run.py outputs/E2_13_delayed/run_20261216_140438_566881
+layout 213001
+pybullet build time: Jan 29 2025 23:16:28
+layout 213002
+layout 213003
+layout 213004
+layout 213005
+layout 213006
+layout 213007
+layout 213008
+layout 213009
+layout 213010
+layout 213011
+layout 213012
+process peak RSS KiB 85736
++ timeout 60 taskset -c 0 python -B experiments/E2_13_delayed/summary.py outputs/E2_13_delayed/run_20261216_140438_566881
+11088 queries 6624 updates 66 groups
++ rc=0
++ date -u -Ins
++ echo 0

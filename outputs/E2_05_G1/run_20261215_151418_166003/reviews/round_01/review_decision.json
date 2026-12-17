@@ -1,0 +1,86 @@
+{
+  "experiment_id": "E2.05-G1",
+  "run_id": "run_20261215_151418_166003",
+  "reviewed_commit": "17debf38488350b18c8862ef5ddb1de2b79d1a34",
+  "design_hash": "b365dc9d2f570d3dac55e9553a2a0c5c694c0e127d6490d00d9b9855b2b9b6f1",
+  "snapshot_hash": "72791846f0677ceaa898010e6563be9f8e4fcd992aa2f3058f8f78ac48e018b6",
+  "reviewer_session_id": "/root/g_review",
+  "reviewed_at": "2026-12-15T15:23:55.257960+00:00",
+  "summary": "E2.05-G1 比较静态门前转身后，在固定持久数组预算下如何保留空闲格与表面点。联合保留 BOTH 在 55/60 个布局分别比 PREVIOUS 和 UNION 净少误停至少两次，且相对两者均无新增危险放行。95% 精确区间 81.61%–97.24%，支持预设局部机会频率超过 10%。全样本仍有 18/5280 次危险放行，两个对照合计涉及 7 个不同的新增条件，未达直接替换要求。末尾查询均未实际执行。",
+  "strengths": [
+    "独立预审锁定单一布局交集、损害条件和判定阈值。60 个布局均保留，按布局推断，转向和意向未视为独立样本。",
+    "主对照共用观测、校准、写入、持久数组上限和查询。按时序更新，查询只读，末尾候选的物理标签在预测后附加。",
+    "冻结归档支持逐例复核。独立审计和预定三个布局的隔离复现均通过。正文同时给出净收益和新增漏放。"
+  ],
+  "weaknesses": [
+    "上次平移始终接近门轴。缺少同预算额外加入固定 +x 路径的对照，无法归因于真实运动方向的独特信息。",
+    "重复意向和转向共享几何，布局达标允许共同漏放。枚举改向比例与真实用户频率无对应关系。",
+    "近阈值误差集中，重看未消除既有危险放行。持久数组等额不代表延迟、临时峰值或放行率相等。"
+  ],
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    "报告导语的六次只针对 UNION。建议在公开摘要列出相对 UNION 新增 6、相对 PREVIOUS 新增 3、两组重合 2、去重 7。205746_wide_1 预告中心 +20° 查询 +20° 为已提动作，仅相对 PREVIOUS 新增。",
+    "建议并列展示三态识别与通行判定。帧 15 的 BOTH 放行 13/24 次合法接触，其中仅 5 次识别为接触，另 8 次判自由。"
+  ],
+  "evidence_references": [
+    "snapshot_manifest.json",
+    "design.md",
+    "design_review/v1.json",
+    "config.json",
+    "commands.txt",
+    "environment_report.json",
+    "development.json",
+    "logs/",
+    "input_manifest.json",
+    "checks.json",
+    "code/experiments/E2_05_route/route_g.py",
+    "code/experiments/E2_05_route/run.py",
+    "code/experiments/E2_05_keep/stream.py",
+    "code/experiments/E2_05_keep/revisit.py",
+    "code/experiments/E2_05_keep/archive.py",
+    "code/experiments/E2_05_write/door.py",
+    "code/src/wms/evidence.py",
+    "raw/205713_narrow_1/frames.npz",
+    "raw/205713_narrow.npz",
+    "raw/205731_narrow_-1/events.json",
+    "raw/205731_narrow.npz",
+    "raw/205708_wide.npz",
+    "raw/205743_narrow.npz",
+    "raw/205746_wide.npz",
+    "execution.csv",
+    "results.csv",
+    "clusters.csv",
+    "metrics.json",
+    "report.md",
+    "integrity_audit/decision.json",
+    "reproduction/decision.json"
+  ],
+  "dimension_scores": {
+    "soundness": 3,
+    "presentation": 3,
+    "significance": 3,
+    "originality": 2
+  },
+  "dimension_reasons": {
+    "soundness": "单一交集、逐布局配对和方向性损害核验支持限定命题。物理参考仍有采样精度和场景范围限制。",
+    "presentation": "正文分开报告两组损害、未知停车和反事实动作。导语参照和接触识别可更清楚。",
+    "significance": "揭示减少误停与新增危险放行可同时发生，能指导下一轮保留机制筛查。闭环效果未测。",
+    "originality": "有限容量下交叉检验历史方向与预告方向有诊断价值。运动引导的选择已有相邻研究，未分离门轴效应，无法支持方法首创。"
+  },
+  "reproducibility_status": "PASS",
+  "scientific_integrity_status": "PASS",
+  "required_revisions": [],
+  "supported_claims": [
+    "G1"
+  ],
+  "unsupported_claims": [
+    "整体漏放下降、零新增风险或直接替换默认机制",
+    "同一查询必然同时优于两个简单对照",
+    "运动方向具有独特因果贡献或索引单独有效",
+    "真实用户平均受益、动态长时闭环或 DiT 协同安全获益",
+    "相同延迟、全过程峰值内存或放行率下更优"
+  ],
+  "review_decision": "PASS",
+  "confidence": 4
+}
