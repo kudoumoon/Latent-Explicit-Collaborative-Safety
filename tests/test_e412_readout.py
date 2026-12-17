@@ -2,10 +2,16 @@ import unittest
 import numpy as np
 
 from experiments.E4_12_extent import readout, scene
-from experiments.E4_12_extent.audit import ceiling
+from experiments.E4_12_extent.audit import ceiling, occupied
 
 
 class ExtentReadout(unittest.TestCase):
+    def test_upper_bound_is_coordinatewise_after_json_roundtrip(self):
+        box = [[.12, -.84, 0., 1.30, -.72, 1.40]]
+        self.assertEqual(occupied(box, [.15, .75, 1.05]), 0)
+        self.assertEqual(occupied(box, [.15, -.75, 1.05]), 1)
+        self.assertEqual(occupied(box, [.15, -.75, 1.41]), 0)
+
     def test_controlled_measurements(self):
         data = [{'value': 1.18}, {'value': 1.38}]
         self.assertEqual(readout.estimate(data, True)['prediction'], 'CONTACT')

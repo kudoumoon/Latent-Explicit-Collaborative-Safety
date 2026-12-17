@@ -9,12 +9,17 @@ import numpy as np
 
 from experiments.E4_02_history.analyze import check, check_hash, digest, records
 from experiments.E4_05_witness.probe import state
-from experiments.E4_09_recheck.run import occupied
 from . import scene
 from .readout import estimate
 
 METHODS = ('continuous', 'calibrated')
 PEN = 'PENETRATION'
+
+
+def occupied(solids, point):
+    """Independent scalar check. Two JSON lists compare lexicographically."""
+    check(len(point) == 3 and all(len(b) == 6 for b in solids), 'coordinates')
+    return int(any(all(box[i] <= point[i] <= box[i+3] for i in range(3)) for box in solids))
 
 
 def ceiling(rows, histories, ticks):
