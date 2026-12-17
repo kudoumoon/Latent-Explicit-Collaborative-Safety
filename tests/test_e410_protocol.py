@@ -22,3 +22,15 @@ class TestTemporal(unittest.TestCase):
         z = combine(np.empty_like(b), a, b, (slice(0, 3), slice(3, 4)))
         self.assertTrue(np.all(z[:, :, :3] == 1))
         self.assertTrue(np.all(z[:, :, 3] == 0))
+
+    def test_pinned_architecture(self):
+        from experiments.E4_10_temporal.check_patch import validate
+
+        cfg = {'patch_size': [1, 1, 1]}
+        header = {'img_in.proj.weight': {'shape': [2048, 65, 1, 1, 1], 'dtype': 'F32'}}
+        validate(cfg, header)
+        with self.assertRaises(ValueError):
+            validate({'patch_size': [1, 2, 2]}, header)
+        header['img_in.proj.weight']['shape'][-1] = 2
+        with self.assertRaises(ValueError):
+            validate(cfg, header)

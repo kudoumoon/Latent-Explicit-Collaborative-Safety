@@ -151,8 +151,12 @@ def main():
     net = load(HunyuanVideo_1_5_DiffusionTransformer, 'transformer/480p_i2v',
                'ar_distilled_action_model/model.safetensors', DT, action=True)
     require(len(net.double_blocks) == 54 and not net.training, 'backbone')
-    require(net.img_in.flatten and tuple(net.img_in.proj.kernel_size) == (1, 2, 2) and
-            tuple(net.img_in.proj.stride) == (1, 2, 2), "time order")
+    patch = net.img_in.proj
+    require(net.img_in.flatten and tuple(net.patch_size) == (1, 1, 1)
+            and tuple(patch.kernel_size) == tuple(patch.stride) == (1, 1, 1)
+            and tuple(patch.padding) == (0, 0, 0)
+            and tuple(patch.weight.shape) == (2048, 65, 1, 1, 1), 'time order')
+    log(stage='patch', kernel=patch.kernel_size, stride=patch.stride, weight=list(patch.weight.shape))
     for seed in base.SEEDS:
         layout(net, prompt, seed, writes, references)
     log(stage='end', allocated=torch.cuda.max_memory_allocated(), reserved=torch.cuda.max_memory_reserved())

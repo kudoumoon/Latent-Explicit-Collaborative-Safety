@@ -38,6 +38,7 @@ while read -r digest asset; do
     test "$E4_PINS/assets.log" -nt "$E4_ASSETS/$asset"
 done < "$E4_OUT/assets.sha256"
 py="$E4_ASSETS/.venv/bin/python"
+"$py" -B experiments/E4_10_temporal/check_patch.py "$E4_ASSETS"
 "$py" -B -c 'from importlib.metadata import distributions
 import sys
 print(sys.version)

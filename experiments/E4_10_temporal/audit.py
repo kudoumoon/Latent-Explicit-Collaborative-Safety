@@ -33,6 +33,7 @@ def audit(gpu, reference):
     start = take('start', d01_events=source, seeds=list(SEEDS), cells=list(CELLS),
                  layers=list(LAYERS))
     take('module', module='transformer/480p_i2v', dtype='torch.bfloat16', tensors=1905)
+    take('patch', kernel=[1, 1, 1], stride=[1, 1, 1], weight=[2048, 65, 1, 1, 1])
     queries, natural = {}, 0
     seconds = Counter()
     for seed in SEEDS:
