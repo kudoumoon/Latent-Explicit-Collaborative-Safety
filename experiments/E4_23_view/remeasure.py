@@ -54,7 +54,7 @@ def simulate(item, rows, source, root, maps, selected, hashes):
             check(not remaining or ans['decision'] != 'PASS', 'unexpected pass')
             found[i]['results'].append(dict(angle=angle*45, predicted_missing=remaining,
                                             missing=ans['missing'], decision=ans['decision'],
-                                            reason=ans['reason'], valid=int(frame['valid'].sum())))
+                                            reason=ans['reason'], valid=int((frame['valid'] & (frame['depth'] > .05)).sum())))
     return list(found.values())
 
 
@@ -92,7 +92,7 @@ def run(dest):
     cases = []
     for item in records(REF/'records.jsonl'):
         subset = [r for r in rows if r['key'] == item['key'] and r['v1'] == 'UNKNOWN'
-                  and r['reason'] == 'valid' and min(r['remaining']) == 0]
+                  and min(r['remaining']) == 0]
         if subset:
             observed = simulate(item, subset, source, root, maps, selected, hashes)
             for x in observed:
