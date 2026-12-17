@@ -16,6 +16,8 @@
 
 A wall and an opening can produce the same current view but require opposite decisions about a backward step. LECS asks which observations a finite memory should retain to assess a proposed motion **before execution**. Ordinary contact is allowed. Missing evidence can defer a decision.
 
+[E4.10 · Temporal intervention](outputs/E4_10_temporal/run_20261217_102556_652516/report.md) preserved a positive paired mid-block contrast in 12/12 layouts after replacing both final-position sources. Block 53 was positive in 4/12.
+
 [Offscreen ends of moving objects](outputs/E4_12_extent/run_20261217_104253_890742/report.md) required information from separated observations. Two depth frames resolved all 384 primary proposals but falsely flagged 11 of 24 contacts.
 
 [Stale free-space records](outputs/E4_09_recheck/run_20261217_102301_284317/report.md) affected 168 of 480 queried cells. An initial-position shortcut matched the aggregate ceiling but located neither blind outcome exactly in 48 proposals.
