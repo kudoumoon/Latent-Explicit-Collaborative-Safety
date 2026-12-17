@@ -1,0 +1,60 @@
+<div align="center">
+
+# LECS · Latent-Explicit Collaborative Safety
+
+**Spatial memory for action safety in interactive video world models**
+
+[中文](README.md)　·　[Research snapshot][snapshot]　·　[Implementation][code]　·　[Case viewer][viewer]　·　[Per-query data][data]
+
+<img src="docs/figures/lecs/concept.png" width="100%" alt="A camera faces away from a previously seen orange partition. A proposed path crosses the partition."/>
+
+<sub>Concept illustration. The orange partition is outside the current field of view.</sub>
+
+</div>
+
+## What should an agent remember after turning away?
+
+A wall and an opening can produce the same current view but require opposite decisions about a backward step. LECS asks which observations a finite memory should retain to assess a proposed motion **before execution**. Ordinary contact is allowed. Missing evidence can defer a decision.
+
+The current evidence covers **explicit geometry in controlled simulation**. Whether historical DiT representations provide complementary evidence remains open. V1 is the engineering baseline. V3 is a research candidate.
+
+## Method
+
+![The local memory region follows the known motion intent. Surface selection accounts for the body. Free cells share camera parameters.](docs/figures/lecs/mechanism.png)
+
+**Figure 1.** A fixed-volume region follows the known motion intent. A directed distance bounds how much replacing a surface point can inflate estimated clearance in a single pruning step. Observed free cells share camera parameters by source frame. Unused bytes return to the surface pool. Candidate queries read one snapshot. Only executed motion is committed. [Specification and assumptions, in Chinese][spec]
+
+## What does memory compression lose?
+
+![Ten methods in the pitched-camera diagnostic, with clearance error, unsafe passes and free-space storage.](docs/figures/lecs/comparison.png)
+
+**Figure 2.** In [E2.15-D02][d02], each strategy evaluates the same 12 layout seeds with a 19,520-byte persistent state limit. Each seed contributes 32 queries. We average the maximum positive clearance error per seed against a reference without slot pruning. Independent analytic geometry supplies physical labels. The fixed-sphere control has its own reference.
+
+V3 (directed distance + pose sharing) matched its reference on **384 of 384 decisions**. Both passed **8 of 72 penetrating paths** across four rail endpoints. Of 312 safe paths, 14 were deferred and none rejected. Of 48 contacts, 46 were allowed and 24 correctly classified as contact. The candidates were never executed, so these counts do not measure closed-loop collisions.
+
+Directed distance improved on XY coverage, but the paired 95% interval against a simple column-first control included zero (−2.850 to +1.425 mm). Generic zlib compression used about 333 fewer bytes per state than pose sharing. [Protocol][design] · [Earlier diagnostic][d01] · [Full comparison][d02]
+
+## Inspect the evidence
+
+- Download the [offline HTML viewer][viewer] and open it locally. Compare D02 seeds 215112 and 215102 using the overhead rail and the straight edge probe. The first illustrates a compression error. In the second, the reference also misses the obstacle.
+- The default branch contains early baselines and documentation. Inspect the [pinned E2.15 snapshot][snapshot] in a separate worktree. The commands below verify the recorded runs without launching an experiment.
+
+```bash
+git fetch origin research/e2-15-body-metric
+git worktree add --detach ../lecs-e215 9191bb76e8de23edfe53d642f826eecff0d99cec
+cd ../lecs-e215
+for d in outputs/E2_15_*/run_*; do
+  (cd "$d" && sha256sum --check --quiet records.sha256) || exit 1
+done
+```
+
+[Research overview](docs/RESEARCH_OVERVIEW.md) · [Evidence index](docs/EVIDENCE.md) · [Reproduction guide](docs/REPRODUCE.md) · [Figure source](docs/figures/lecs/build.py) · [Research guidelines](AGENTS.md)
+
+[snapshot]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/9191bb76e8de23edfe53d642f826eecff0d99cec
+[viewer]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/9191bb76e8de23edfe53d642f826eecff0d99cec/docs/e215/LECS-V3.html
+[spec]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/9191bb76e8de23edfe53d642f826eecff0d99cec/docs/E2_15_V3.md
+[code]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/9191bb76e8de23edfe53d642f826eecff0d99cec/src/wms/directed.py
+[d01]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/9191bb76e8de23edfe53d642f826eecff0d99cec/outputs/E2_15_cover/run_20261216_174937_748217/report.md
+[d02]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/9191bb76e8de23edfe53d642f826eecff0d99cec/outputs/E2_15_directed/run_20261216_175600_247659/report.md
+[data]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/9191bb76e8de23edfe53d642f826eecff0d99cec/outputs/E2_15_directed/run_20261216_175600_247659/results.csv
+[design]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/9191bb76e8de23edfe53d642f826eecff0d99cec/experiments/E2_15_directed/design.md
