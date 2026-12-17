@@ -16,6 +16,10 @@
 
 A wall and an opening can produce the same current view but require opposite decisions about a backward step. LECS asks which observations a finite memory should retain to assess a proposed motion **before execution**. Ordinary contact is allowed. Missing evidence can defer a decision.
 
+[Range intervention](outputs/E4_04_range/run_20261217_092705_699226/report.md) · [Single-proposal clearance](outputs/E4_06_margin/run_20261217_095103_512760/report.md) · [Cross-host audit](outputs/E4_05_portability/run_20261217_095220_768549/report.md)
+
+The endpoint contrast increased in all 12 layouts. The boundary test did not pass. Adding a block 27 query changed same-side error from 93.71 to 94.82 mm.
+
 [E4.05 · Depth replay](outputs/E4_05_witness/run_20261217_093722_137480/report.md) recovered 8/8 missed penetrations at four endpoints. It still missed 22 of 48 contact labels.
 
 [Motion interventions](outputs/E4_02_movement/run_20261217_090544_991605/report.md) reverse the mid-block contrast when the discrete direction is swapped. The final prediction is inconclusive. In a separate [spinning-ball test](outputs/E4_03_spin/run_20261217_091553_870624/report.md), a calibrated two-frame RGB-D model resolved all 96 candidate labels. DiT-specific value remains open.

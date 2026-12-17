@@ -1,5 +1,7 @@
 # 实验档案
 
+[E4.06 · 单候选间隙](../outputs/E4_06_margin/run_20261217_095103_512760/report.md) · [E4.05-D02 · 跨机复核](../outputs/E4_05_portability/run_20261217_095220_768549/report.md) · [E4.04 · 距离干预](../outputs/E4_04_range/run_20261217_092705_699226/report.md)
+
 [E4.05 · 原深度帧的证据](../outputs/E4_05_witness/run_20261217_093722_137480/report.md) · [设计](../experiments/E4_05_witness/design.md)
 
 [E4.03 · 离视球体自旋与深度等价反例](../outputs/E4_03_spin/run_20261217_091553_870624/report.md) · [E4.02-D03 · 交叉动作干预](../outputs/E4_02_movement/run_20261217_090544_991605/report.md)

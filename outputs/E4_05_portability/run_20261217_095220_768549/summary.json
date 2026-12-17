@@ -1,0 +1,61 @@
+{
+  "mode": "compare",
+  "fixed_verified": 672,
+  "fresh_original_hash_matches": 0,
+  "fresh_exact_including_pitch": 0,
+  "fields": {
+    "rgb": {
+      "mismatched_frames": 0,
+      "changed_elements": 0,
+      "shape_mismatch": 0,
+      "max_abs": 0.0
+    },
+    "depth": {
+      "mismatched_frames": 0,
+      "changed_elements": 0,
+      "shape_mismatch": 0,
+      "max_abs": 0.0
+    },
+    "valid": {
+      "mismatched_frames": 0,
+      "changed_elements": 0,
+      "shape_mismatch": 0,
+      "max_abs": 0.0
+    },
+    "K": {
+      "mismatched_frames": 672,
+      "changed_elements": 1344,
+      "shape_mismatch": 0,
+      "max_abs": 7.105427357601002e-15
+    },
+    "camera_to_world": {
+      "mismatched_frames": 204,
+      "changed_elements": 224,
+      "shape_mismatch": 0,
+      "max_abs": 2.220446049250313e-16
+    },
+    "pitch": {
+      "mismatched_frames": 0,
+      "changed_elements": 0,
+      "shape_mismatch": 0,
+      "max_abs": 0.0
+    }
+  },
+  "replay": {
+    "trail": {
+      "n": 5376,
+      "max_gap_diff": 4.996003610813204e-16,
+      "state_changed": 0,
+      "pixel_changed": 8,
+      "tick_changed": 0
+    },
+    "arms": {
+      "n": 1536,
+      "max_gap_diff": 4.718447854656915e-16,
+      "state_changed": 0,
+      "pixel_changed": 0,
+      "tick_changed": 0
+    }
+  },
+  "transfer_sha256": "48dd4e5dc47ec5fa670796518f9834fce24612ac94fd9e5f6ec71e71b1c610da"
+}
