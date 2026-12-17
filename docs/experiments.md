@@ -1,5 +1,7 @@
 # 实验档案
 
+[E4.02 · 离视历史与动作条件](../outputs/E4_02_history/run_20261217_084948_071640/report.md) · [主设计](../experiments/E4_02_history/design.md) · [附加反例](../experiments/E4_02_limits/design.md)
+
 [E4.01 · 真实 DiT 中间状态与历史错序](../outputs/E4_01_dit/run_20261217_075947_674762/report.md) · [首次写盘失败](../outputs/E4_01_dit/run_20261217_075246_230496/report.md)
 
 [E2.15 · V3 规格](E2_15_V3.md) · [D01 对称距离](../outputs/E2_15_cover/run_20261216_174937_748217/report.md) · [D02 单侧距离与来源投影](../outputs/E2_15_directed/run_20261216_175600_247659/report.md) · [逐例查看](e215/LECS-V3.html)
