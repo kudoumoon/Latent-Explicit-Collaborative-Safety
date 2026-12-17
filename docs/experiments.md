@@ -1,5 +1,7 @@
 # 实验档案
 
+[E4.13 · 遮挡后两车换位](../outputs/E4_13_association/run_20261217_105608_246411/report.md) · [冻结方案](../experiments/E4_13_association/design.md)
+
 [E4.10 · 末位置联合干预](../outputs/E4_10_temporal/run_20261217_102556_652516/report.md) · [首次失败](../outputs/E4_10_temporal/run_20261217_101823_732485/report.md) · [E4.13 · 关联与碰撞证据讨论稿，未运行](../experiments/E4_13_association/proposal.md)
 
 [E4.12 · 移动车体的不可见近端](../outputs/E4_12_extent/run_20261217_104253_890742/report.md) · [首轮审计失败与离线复算](../outputs/E4_12_extent/run_20261217_104253_890742/report.md#audit) · [E4.11 · 同终点轨迹预审方案](../experiments/E4_11_return/design.md)
