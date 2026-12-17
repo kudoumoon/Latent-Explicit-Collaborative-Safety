@@ -16,6 +16,8 @@
 
 A wall and an opening can produce the same current view but require opposite decisions about a backward step. LECS asks which observations a finite memory should retain to assess a proposed motion **before execution**. Ordinary contact is allowed. Missing evidence can defer a decision.
 
+[Stale free-space records](outputs/E4_09_recheck/run_20261217_102301_284317/report.md) affected 168 of 480 queried cells. An initial-position shortcut matched the aggregate ceiling but located neither blind outcome exactly in 48 proposals.
+
 [Historical K/V interventions](outputs/E4_07_paths/run_20261217_095402_427847/report.md) preserved a positive mid-block directional contrast in 12/12 layouts when the ProPE rows came from the empty room. Current camera computation remained active.
 
 [Single-frame retrieval](outputs/E4_08_retrieval/run_20261217_100521_740564/report.md) found 163 of 178 penetrations with a four-point column index, matching all archived point witnesses. Two unsafe passes and 13 unresolved penetrations remained.
