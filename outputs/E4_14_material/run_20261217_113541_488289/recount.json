@@ -1,0 +1,194 @@
+{
+  "raw": {
+    "main": {
+      "rgb": {
+        "stay": 48,
+        "correct": 56,
+        "swap": 48,
+        "wrong": 40
+      },
+      "hog": {
+        "swap": 48,
+        "wrong": 16,
+        "stay": 48,
+        "correct": 80
+      },
+      "lbp": {
+        "stay": 48,
+        "correct": 96,
+        "swap": 48
+      },
+      "coarse": {
+        "stay": 48,
+        "correct": 96,
+        "swap": 48
+      },
+      "spectral": {
+        "stay": 48,
+        "correct": 96,
+        "swap": 48
+      },
+      "covariance": {
+        "stay": 48,
+        "correct": 96,
+        "swap": 48
+      },
+      "explicit": {
+        "stay": 48,
+        "correct": 96,
+        "swap": 48
+      },
+      "stay": {
+        "stay": 96,
+        "correct": 48,
+        "wrong": 48
+      },
+      "swap": {
+        "swap": 96,
+        "wrong": 48,
+        "correct": 48
+      },
+      "no_history": {
+        "unknown": 96
+      }
+    },
+    "blind": {
+      "rgb": {
+        "unknown": 96
+      },
+      "hog": {
+        "unknown": 96
+      },
+      "lbp": {
+        "unknown": 96
+      },
+      "coarse": {
+        "unknown": 96
+      },
+      "spectral": {
+        "unknown": 96
+      },
+      "covariance": {
+        "unknown": 96
+      },
+      "explicit": {
+        "unknown": 96
+      },
+      "stay": {
+        "stay": 96,
+        "correct": 48,
+        "wrong": 48
+      },
+      "swap": {
+        "swap": 96,
+        "wrong": 48,
+        "correct": 48
+      },
+      "no_history": {
+        "unknown": 96
+      }
+    }
+  },
+  "ideal_main_minus_cpu": {
+    "coarse": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 0,
+      "zero": 12
+    },
+    "covariance": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 0,
+      "zero": 12
+    },
+    "explicit": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 0,
+      "zero": 12
+    },
+    "hog": {
+      "mean": 0.08333333333333333,
+      "ci95": [
+        0.0,
+        0.20833333333333334
+      ],
+      "positive": 2,
+      "negative": 0,
+      "zero": 10
+    },
+    "lbp": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 0,
+      "zero": 12
+    },
+    "no_history": {
+      "mean": 0.25,
+      "ci95": [
+        0.25,
+        0.25
+      ],
+      "positive": 12,
+      "negative": 0,
+      "zero": 0
+    },
+    "rgb": {
+      "mean": 0.20833333333333334,
+      "ci95": [
+        0.08333333333333333,
+        0.3333333333333333
+      ],
+      "positive": 5,
+      "negative": 0,
+      "zero": 7
+    },
+    "spectral": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 0,
+      "zero": 12
+    },
+    "stay": {
+      "mean": 0.25,
+      "ci95": [
+        0.25,
+        0.25
+      ],
+      "positive": 12,
+      "negative": 0,
+      "zero": 0
+    },
+    "swap": {
+      "mean": 0.25,
+      "ci95": [
+        0.25,
+        0.25
+      ],
+      "positive": 12,
+      "negative": 0,
+      "zero": 0
+    }
+  }
+}

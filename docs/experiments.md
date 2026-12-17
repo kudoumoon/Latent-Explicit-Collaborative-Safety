@@ -1,5 +1,7 @@
 # 实验档案
 
+[E4.14 · 旧车长的归属](../outputs/E4_14_material/run_20261217_113541_488289/report.md)　五种显式方法在主组达到上限，盲组无法消歧。
+
 [E4 阶段判断](E4_DECISIONS.md) · [E4.11 · 固定动作码和终点的折返](../outputs/E4_11_return/run_20261217_104953_388160/report.md)
 
 [E4.13 · 遮挡后两车换位](../outputs/E4_13_association/run_20261217_105608_246411/report.md) · [冻结方案](../experiments/E4_13_association/design.md)

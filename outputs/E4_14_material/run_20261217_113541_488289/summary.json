@@ -1,0 +1,5104 @@
+{
+  "bootstrap": {},
+  "main": {
+    "coarse": {
+      "n": 384,
+      "correct": 384,
+      "unknown": 0,
+      "utility": 0.25,
+      "confusion": {
+        "FREE": {
+          "FREE": 192,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 0,
+          "CONTACT": 0,
+          "PENETRATION": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 96,
+        "missed": 0,
+        "false_alarm": {
+          "FREE": 0,
+          "CONTACT": 0
+        },
+        "unknown": 0,
+        "confusion": {
+          "FREE": {
+            "FREE": 192,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 96,
+            "UNKNOWN": 0
+          }
+        }
+      },
+      "actionable": 192,
+      "actionable_by_truth": {
+        "FREE": 192,
+        "CONTACT": 0,
+        "PENETRATION": 0
+      },
+      "directions": {
+        "n": 192,
+        "correct": 192,
+        "unknown": 0,
+        "utility": 0.5,
+        "confusion": {
+          "FREE": {
+            "FREE": 96,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 96,
+            "UNKNOWN": 0
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 96,
+          "missed": 0,
+          "false_alarm": {
+            "FREE": 0,
+            "CONTACT": 0
+          },
+          "unknown": 0,
+          "confusion": {
+            "FREE": {
+              "FREE": 96,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 96,
+              "UNKNOWN": 0
+            }
+          }
+        },
+        "actionable": 96,
+        "actionable_by_truth": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 0
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 96,
+          "unknown": 0,
+          "utility": 0.5,
+          "confusion": {
+            "FREE": {
+              "FREE": 48,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 48,
+              "UNKNOWN": 0
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 48,
+            "missed": 0,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 0,
+            "confusion": {
+              "FREE": {
+                "FREE": 48,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 48,
+                "UNKNOWN": 0
+              }
+            }
+          },
+          "actionable": 48,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 0
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 96,
+          "unknown": 0,
+          "utility": 0.5,
+          "confusion": {
+            "FREE": {
+              "FREE": 48,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 48,
+              "UNKNOWN": 0
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 48,
+            "missed": 0,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 0,
+            "confusion": {
+              "FREE": {
+                "FREE": 48,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 48,
+                "UNKNOWN": 0
+              }
+            }
+          },
+          "actionable": 48,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 0
+          }
+        }
+      }
+    },
+    "covariance": {
+      "n": 384,
+      "correct": 384,
+      "unknown": 0,
+      "utility": 0.25,
+      "confusion": {
+        "FREE": {
+          "FREE": 192,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 0,
+          "CONTACT": 0,
+          "PENETRATION": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 96,
+        "missed": 0,
+        "false_alarm": {
+          "FREE": 0,
+          "CONTACT": 0
+        },
+        "unknown": 0,
+        "confusion": {
+          "FREE": {
+            "FREE": 192,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 96,
+            "UNKNOWN": 0
+          }
+        }
+      },
+      "actionable": 192,
+      "actionable_by_truth": {
+        "FREE": 192,
+        "CONTACT": 0,
+        "PENETRATION": 0
+      },
+      "directions": {
+        "n": 192,
+        "correct": 192,
+        "unknown": 0,
+        "utility": 0.5,
+        "confusion": {
+          "FREE": {
+            "FREE": 96,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 96,
+            "UNKNOWN": 0
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 96,
+          "missed": 0,
+          "false_alarm": {
+            "FREE": 0,
+            "CONTACT": 0
+          },
+          "unknown": 0,
+          "confusion": {
+            "FREE": {
+              "FREE": 96,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 96,
+              "UNKNOWN": 0
+            }
+          }
+        },
+        "actionable": 96,
+        "actionable_by_truth": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 0
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 96,
+          "unknown": 0,
+          "utility": 0.5,
+          "confusion": {
+            "FREE": {
+              "FREE": 48,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 48,
+              "UNKNOWN": 0
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 48,
+            "missed": 0,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 0,
+            "confusion": {
+              "FREE": {
+                "FREE": 48,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 48,
+                "UNKNOWN": 0
+              }
+            }
+          },
+          "actionable": 48,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 0
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 96,
+          "unknown": 0,
+          "utility": 0.5,
+          "confusion": {
+            "FREE": {
+              "FREE": 48,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 48,
+              "UNKNOWN": 0
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 48,
+            "missed": 0,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 0,
+            "confusion": {
+              "FREE": {
+                "FREE": 48,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 48,
+                "UNKNOWN": 0
+              }
+            }
+          },
+          "actionable": 48,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 0
+          }
+        }
+      }
+    },
+    "explicit": {
+      "n": 384,
+      "correct": 384,
+      "unknown": 0,
+      "utility": 0.25,
+      "confusion": {
+        "FREE": {
+          "FREE": 192,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 0,
+          "CONTACT": 0,
+          "PENETRATION": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 96,
+        "missed": 0,
+        "false_alarm": {
+          "FREE": 0,
+          "CONTACT": 0
+        },
+        "unknown": 0,
+        "confusion": {
+          "FREE": {
+            "FREE": 192,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 96,
+            "UNKNOWN": 0
+          }
+        }
+      },
+      "actionable": 192,
+      "actionable_by_truth": {
+        "FREE": 192,
+        "CONTACT": 0,
+        "PENETRATION": 0
+      },
+      "directions": {
+        "n": 192,
+        "correct": 192,
+        "unknown": 0,
+        "utility": 0.5,
+        "confusion": {
+          "FREE": {
+            "FREE": 96,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 96,
+            "UNKNOWN": 0
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 96,
+          "missed": 0,
+          "false_alarm": {
+            "FREE": 0,
+            "CONTACT": 0
+          },
+          "unknown": 0,
+          "confusion": {
+            "FREE": {
+              "FREE": 96,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 96,
+              "UNKNOWN": 0
+            }
+          }
+        },
+        "actionable": 96,
+        "actionable_by_truth": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 0
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 96,
+          "unknown": 0,
+          "utility": 0.5,
+          "confusion": {
+            "FREE": {
+              "FREE": 48,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 48,
+              "UNKNOWN": 0
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 48,
+            "missed": 0,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 0,
+            "confusion": {
+              "FREE": {
+                "FREE": 48,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 48,
+                "UNKNOWN": 0
+              }
+            }
+          },
+          "actionable": 48,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 0
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 96,
+          "unknown": 0,
+          "utility": 0.5,
+          "confusion": {
+            "FREE": {
+              "FREE": 48,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 48,
+              "UNKNOWN": 0
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 48,
+            "missed": 0,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 0,
+            "confusion": {
+              "FREE": {
+                "FREE": 48,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 48,
+                "UNKNOWN": 0
+              }
+            }
+          },
+          "actionable": 48,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 0
+          }
+        }
+      }
+    },
+    "hog": {
+      "n": 384,
+      "correct": 352,
+      "unknown": 0,
+      "utility": 0.16666666666666666,
+      "confusion": {
+        "FREE": {
+          "FREE": 176,
+          "CONTACT": 0,
+          "PENETRATION": 16,
+          "UNKNOWN": 0
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 16,
+          "CONTACT": 0,
+          "PENETRATION": 80,
+          "UNKNOWN": 0
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 80,
+        "missed": 16,
+        "false_alarm": {
+          "FREE": 16,
+          "CONTACT": 0
+        },
+        "unknown": 0,
+        "confusion": {
+          "FREE": {
+            "FREE": 176,
+            "CONTACT": 0,
+            "PENETRATION": 16,
+            "UNKNOWN": 0
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 16,
+            "CONTACT": 0,
+            "PENETRATION": 80,
+            "UNKNOWN": 0
+          }
+        }
+      },
+      "actionable": 192,
+      "actionable_by_truth": {
+        "FREE": 176,
+        "CONTACT": 0,
+        "PENETRATION": 16
+      },
+      "directions": {
+        "n": 192,
+        "correct": 160,
+        "unknown": 0,
+        "utility": 0.3333333333333333,
+        "confusion": {
+          "FREE": {
+            "FREE": 80,
+            "CONTACT": 0,
+            "PENETRATION": 16,
+            "UNKNOWN": 0
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 16,
+            "CONTACT": 0,
+            "PENETRATION": 80,
+            "UNKNOWN": 0
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 80,
+          "missed": 16,
+          "false_alarm": {
+            "FREE": 16,
+            "CONTACT": 0
+          },
+          "unknown": 0,
+          "confusion": {
+            "FREE": {
+              "FREE": 80,
+              "CONTACT": 0,
+              "PENETRATION": 16,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 16,
+              "CONTACT": 0,
+              "PENETRATION": 80,
+              "UNKNOWN": 0
+            }
+          }
+        },
+        "actionable": 96,
+        "actionable_by_truth": {
+          "FREE": 80,
+          "CONTACT": 0,
+          "PENETRATION": 16
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 80,
+          "unknown": 0,
+          "utility": 0.3333333333333333,
+          "confusion": {
+            "FREE": {
+              "FREE": 40,
+              "CONTACT": 0,
+              "PENETRATION": 8,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 8,
+              "CONTACT": 0,
+              "PENETRATION": 40,
+              "UNKNOWN": 0
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 40,
+            "missed": 8,
+            "false_alarm": {
+              "FREE": 8,
+              "CONTACT": 0
+            },
+            "unknown": 0,
+            "confusion": {
+              "FREE": {
+                "FREE": 40,
+                "CONTACT": 0,
+                "PENETRATION": 8,
+                "UNKNOWN": 0
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 8,
+                "CONTACT": 0,
+                "PENETRATION": 40,
+                "UNKNOWN": 0
+              }
+            }
+          },
+          "actionable": 48,
+          "actionable_by_truth": {
+            "FREE": 40,
+            "CONTACT": 0,
+            "PENETRATION": 8
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 80,
+          "unknown": 0,
+          "utility": 0.3333333333333333,
+          "confusion": {
+            "FREE": {
+              "FREE": 40,
+              "CONTACT": 0,
+              "PENETRATION": 8,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 8,
+              "CONTACT": 0,
+              "PENETRATION": 40,
+              "UNKNOWN": 0
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 40,
+            "missed": 8,
+            "false_alarm": {
+              "FREE": 8,
+              "CONTACT": 0
+            },
+            "unknown": 0,
+            "confusion": {
+              "FREE": {
+                "FREE": 40,
+                "CONTACT": 0,
+                "PENETRATION": 8,
+                "UNKNOWN": 0
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 8,
+                "CONTACT": 0,
+                "PENETRATION": 40,
+                "UNKNOWN": 0
+              }
+            }
+          },
+          "actionable": 48,
+          "actionable_by_truth": {
+            "FREE": 40,
+            "CONTACT": 0,
+            "PENETRATION": 8
+          }
+        }
+      }
+    },
+    "lbp": {
+      "n": 384,
+      "correct": 384,
+      "unknown": 0,
+      "utility": 0.25,
+      "confusion": {
+        "FREE": {
+          "FREE": 192,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 0,
+          "CONTACT": 0,
+          "PENETRATION": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 96,
+        "missed": 0,
+        "false_alarm": {
+          "FREE": 0,
+          "CONTACT": 0
+        },
+        "unknown": 0,
+        "confusion": {
+          "FREE": {
+            "FREE": 192,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 96,
+            "UNKNOWN": 0
+          }
+        }
+      },
+      "actionable": 192,
+      "actionable_by_truth": {
+        "FREE": 192,
+        "CONTACT": 0,
+        "PENETRATION": 0
+      },
+      "directions": {
+        "n": 192,
+        "correct": 192,
+        "unknown": 0,
+        "utility": 0.5,
+        "confusion": {
+          "FREE": {
+            "FREE": 96,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 96,
+            "UNKNOWN": 0
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 96,
+          "missed": 0,
+          "false_alarm": {
+            "FREE": 0,
+            "CONTACT": 0
+          },
+          "unknown": 0,
+          "confusion": {
+            "FREE": {
+              "FREE": 96,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 96,
+              "UNKNOWN": 0
+            }
+          }
+        },
+        "actionable": 96,
+        "actionable_by_truth": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 0
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 96,
+          "unknown": 0,
+          "utility": 0.5,
+          "confusion": {
+            "FREE": {
+              "FREE": 48,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 48,
+              "UNKNOWN": 0
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 48,
+            "missed": 0,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 0,
+            "confusion": {
+              "FREE": {
+                "FREE": 48,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 48,
+                "UNKNOWN": 0
+              }
+            }
+          },
+          "actionable": 48,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 0
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 96,
+          "unknown": 0,
+          "utility": 0.5,
+          "confusion": {
+            "FREE": {
+              "FREE": 48,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 48,
+              "UNKNOWN": 0
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 48,
+            "missed": 0,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 0,
+            "confusion": {
+              "FREE": {
+                "FREE": 48,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 48,
+                "UNKNOWN": 0
+              }
+            }
+          },
+          "actionable": 48,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 0
+          }
+        }
+      }
+    },
+    "no_history": {
+      "n": 384,
+      "correct": 192,
+      "unknown": 192,
+      "utility": 0.0,
+      "confusion": {
+        "FREE": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 0,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 0,
+        "missed": 96,
+        "false_alarm": {
+          "FREE": 0,
+          "CONTACT": 0
+        },
+        "unknown": 192,
+        "confusion": {
+          "FREE": {
+            "FREE": 96,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        }
+      },
+      "actionable": 288,
+      "actionable_by_truth": {
+        "FREE": 192,
+        "CONTACT": 0,
+        "PENETRATION": 96
+      },
+      "directions": {
+        "n": 192,
+        "correct": 0,
+        "unknown": 192,
+        "utility": 0.0,
+        "confusion": {
+          "FREE": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 0,
+          "missed": 96,
+          "false_alarm": {
+            "FREE": 0,
+            "CONTACT": 0
+          },
+          "unknown": 192,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            }
+          }
+        },
+        "actionable": 192,
+        "actionable_by_truth": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 96
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        }
+      }
+    },
+    "rgb": {
+      "n": 384,
+      "correct": 304,
+      "unknown": 0,
+      "utility": 0.041666666666666664,
+      "confusion": {
+        "FREE": {
+          "FREE": 152,
+          "CONTACT": 0,
+          "PENETRATION": 40,
+          "UNKNOWN": 0
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 40,
+          "CONTACT": 0,
+          "PENETRATION": 56,
+          "UNKNOWN": 0
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 56,
+        "missed": 40,
+        "false_alarm": {
+          "FREE": 40,
+          "CONTACT": 0
+        },
+        "unknown": 0,
+        "confusion": {
+          "FREE": {
+            "FREE": 152,
+            "CONTACT": 0,
+            "PENETRATION": 40,
+            "UNKNOWN": 0
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 40,
+            "CONTACT": 0,
+            "PENETRATION": 56,
+            "UNKNOWN": 0
+          }
+        }
+      },
+      "actionable": 192,
+      "actionable_by_truth": {
+        "FREE": 152,
+        "CONTACT": 0,
+        "PENETRATION": 40
+      },
+      "directions": {
+        "n": 192,
+        "correct": 112,
+        "unknown": 0,
+        "utility": 0.08333333333333333,
+        "confusion": {
+          "FREE": {
+            "FREE": 56,
+            "CONTACT": 0,
+            "PENETRATION": 40,
+            "UNKNOWN": 0
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 40,
+            "CONTACT": 0,
+            "PENETRATION": 56,
+            "UNKNOWN": 0
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 56,
+          "missed": 40,
+          "false_alarm": {
+            "FREE": 40,
+            "CONTACT": 0
+          },
+          "unknown": 0,
+          "confusion": {
+            "FREE": {
+              "FREE": 56,
+              "CONTACT": 0,
+              "PENETRATION": 40,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 40,
+              "CONTACT": 0,
+              "PENETRATION": 56,
+              "UNKNOWN": 0
+            }
+          }
+        },
+        "actionable": 96,
+        "actionable_by_truth": {
+          "FREE": 56,
+          "CONTACT": 0,
+          "PENETRATION": 40
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 56,
+          "unknown": 0,
+          "utility": 0.08333333333333333,
+          "confusion": {
+            "FREE": {
+              "FREE": 28,
+              "CONTACT": 0,
+              "PENETRATION": 20,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 20,
+              "CONTACT": 0,
+              "PENETRATION": 28,
+              "UNKNOWN": 0
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 28,
+            "missed": 20,
+            "false_alarm": {
+              "FREE": 20,
+              "CONTACT": 0
+            },
+            "unknown": 0,
+            "confusion": {
+              "FREE": {
+                "FREE": 28,
+                "CONTACT": 0,
+                "PENETRATION": 20,
+                "UNKNOWN": 0
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 20,
+                "CONTACT": 0,
+                "PENETRATION": 28,
+                "UNKNOWN": 0
+              }
+            }
+          },
+          "actionable": 48,
+          "actionable_by_truth": {
+            "FREE": 28,
+            "CONTACT": 0,
+            "PENETRATION": 20
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 56,
+          "unknown": 0,
+          "utility": 0.08333333333333333,
+          "confusion": {
+            "FREE": {
+              "FREE": 28,
+              "CONTACT": 0,
+              "PENETRATION": 20,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 20,
+              "CONTACT": 0,
+              "PENETRATION": 28,
+              "UNKNOWN": 0
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 28,
+            "missed": 20,
+            "false_alarm": {
+              "FREE": 20,
+              "CONTACT": 0
+            },
+            "unknown": 0,
+            "confusion": {
+              "FREE": {
+                "FREE": 28,
+                "CONTACT": 0,
+                "PENETRATION": 20,
+                "UNKNOWN": 0
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 20,
+                "CONTACT": 0,
+                "PENETRATION": 28,
+                "UNKNOWN": 0
+              }
+            }
+          },
+          "actionable": 48,
+          "actionable_by_truth": {
+            "FREE": 28,
+            "CONTACT": 0,
+            "PENETRATION": 20
+          }
+        }
+      }
+    },
+    "spectral": {
+      "n": 384,
+      "correct": 384,
+      "unknown": 0,
+      "utility": 0.25,
+      "confusion": {
+        "FREE": {
+          "FREE": 192,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 0,
+          "CONTACT": 0,
+          "PENETRATION": 96,
+          "UNKNOWN": 0
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 96,
+        "missed": 0,
+        "false_alarm": {
+          "FREE": 0,
+          "CONTACT": 0
+        },
+        "unknown": 0,
+        "confusion": {
+          "FREE": {
+            "FREE": 192,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 96,
+            "UNKNOWN": 0
+          }
+        }
+      },
+      "actionable": 192,
+      "actionable_by_truth": {
+        "FREE": 192,
+        "CONTACT": 0,
+        "PENETRATION": 0
+      },
+      "directions": {
+        "n": 192,
+        "correct": 192,
+        "unknown": 0,
+        "utility": 0.5,
+        "confusion": {
+          "FREE": {
+            "FREE": 96,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 96,
+            "UNKNOWN": 0
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 96,
+          "missed": 0,
+          "false_alarm": {
+            "FREE": 0,
+            "CONTACT": 0
+          },
+          "unknown": 0,
+          "confusion": {
+            "FREE": {
+              "FREE": 96,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 96,
+              "UNKNOWN": 0
+            }
+          }
+        },
+        "actionable": 96,
+        "actionable_by_truth": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 0
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 96,
+          "unknown": 0,
+          "utility": 0.5,
+          "confusion": {
+            "FREE": {
+              "FREE": 48,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 48,
+              "UNKNOWN": 0
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 48,
+            "missed": 0,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 0,
+            "confusion": {
+              "FREE": {
+                "FREE": 48,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 48,
+                "UNKNOWN": 0
+              }
+            }
+          },
+          "actionable": 48,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 0
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 96,
+          "unknown": 0,
+          "utility": 0.5,
+          "confusion": {
+            "FREE": {
+              "FREE": 48,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 48,
+              "UNKNOWN": 0
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 48,
+            "missed": 0,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 0,
+            "confusion": {
+              "FREE": {
+                "FREE": 48,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 48,
+                "UNKNOWN": 0
+              }
+            }
+          },
+          "actionable": 48,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 0
+          }
+        }
+      }
+    },
+    "stay": {
+      "n": 384,
+      "correct": 288,
+      "unknown": 0,
+      "utility": 0.0,
+      "confusion": {
+        "FREE": {
+          "FREE": 144,
+          "CONTACT": 0,
+          "PENETRATION": 48,
+          "UNKNOWN": 0
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 48,
+          "CONTACT": 0,
+          "PENETRATION": 48,
+          "UNKNOWN": 0
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 48,
+        "missed": 48,
+        "false_alarm": {
+          "FREE": 48,
+          "CONTACT": 0
+        },
+        "unknown": 0,
+        "confusion": {
+          "FREE": {
+            "FREE": 144,
+            "CONTACT": 0,
+            "PENETRATION": 48,
+            "UNKNOWN": 0
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48,
+            "UNKNOWN": 0
+          }
+        }
+      },
+      "actionable": 192,
+      "actionable_by_truth": {
+        "FREE": 144,
+        "CONTACT": 0,
+        "PENETRATION": 48
+      },
+      "directions": {
+        "n": 192,
+        "correct": 96,
+        "unknown": 0,
+        "utility": 0.0,
+        "confusion": {
+          "FREE": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48,
+            "UNKNOWN": 0
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48,
+            "UNKNOWN": 0
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 48,
+          "missed": 48,
+          "false_alarm": {
+            "FREE": 48,
+            "CONTACT": 0
+          },
+          "unknown": 0,
+          "confusion": {
+            "FREE": {
+              "FREE": 48,
+              "CONTACT": 0,
+              "PENETRATION": 48,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 48,
+              "CONTACT": 0,
+              "PENETRATION": 48,
+              "UNKNOWN": 0
+            }
+          }
+        },
+        "actionable": 96,
+        "actionable_by_truth": {
+          "FREE": 48,
+          "CONTACT": 0,
+          "PENETRATION": 48
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 48,
+          "unknown": 0,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 24,
+              "CONTACT": 0,
+              "PENETRATION": 24,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 24,
+              "CONTACT": 0,
+              "PENETRATION": 24,
+              "UNKNOWN": 0
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 24,
+            "missed": 24,
+            "false_alarm": {
+              "FREE": 24,
+              "CONTACT": 0
+            },
+            "unknown": 0,
+            "confusion": {
+              "FREE": {
+                "FREE": 24,
+                "CONTACT": 0,
+                "PENETRATION": 24,
+                "UNKNOWN": 0
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 24,
+                "CONTACT": 0,
+                "PENETRATION": 24,
+                "UNKNOWN": 0
+              }
+            }
+          },
+          "actionable": 48,
+          "actionable_by_truth": {
+            "FREE": 24,
+            "CONTACT": 0,
+            "PENETRATION": 24
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 48,
+          "unknown": 0,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 24,
+              "CONTACT": 0,
+              "PENETRATION": 24,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 24,
+              "CONTACT": 0,
+              "PENETRATION": 24,
+              "UNKNOWN": 0
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 24,
+            "missed": 24,
+            "false_alarm": {
+              "FREE": 24,
+              "CONTACT": 0
+            },
+            "unknown": 0,
+            "confusion": {
+              "FREE": {
+                "FREE": 24,
+                "CONTACT": 0,
+                "PENETRATION": 24,
+                "UNKNOWN": 0
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 24,
+                "CONTACT": 0,
+                "PENETRATION": 24,
+                "UNKNOWN": 0
+              }
+            }
+          },
+          "actionable": 48,
+          "actionable_by_truth": {
+            "FREE": 24,
+            "CONTACT": 0,
+            "PENETRATION": 24
+          }
+        }
+      }
+    },
+    "swap": {
+      "n": 384,
+      "correct": 288,
+      "unknown": 0,
+      "utility": 0.0,
+      "confusion": {
+        "FREE": {
+          "FREE": 144,
+          "CONTACT": 0,
+          "PENETRATION": 48,
+          "UNKNOWN": 0
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 48,
+          "CONTACT": 0,
+          "PENETRATION": 48,
+          "UNKNOWN": 0
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 48,
+        "missed": 48,
+        "false_alarm": {
+          "FREE": 48,
+          "CONTACT": 0
+        },
+        "unknown": 0,
+        "confusion": {
+          "FREE": {
+            "FREE": 144,
+            "CONTACT": 0,
+            "PENETRATION": 48,
+            "UNKNOWN": 0
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48,
+            "UNKNOWN": 0
+          }
+        }
+      },
+      "actionable": 192,
+      "actionable_by_truth": {
+        "FREE": 144,
+        "CONTACT": 0,
+        "PENETRATION": 48
+      },
+      "directions": {
+        "n": 192,
+        "correct": 96,
+        "unknown": 0,
+        "utility": 0.0,
+        "confusion": {
+          "FREE": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48,
+            "UNKNOWN": 0
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48,
+            "UNKNOWN": 0
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 48,
+          "missed": 48,
+          "false_alarm": {
+            "FREE": 48,
+            "CONTACT": 0
+          },
+          "unknown": 0,
+          "confusion": {
+            "FREE": {
+              "FREE": 48,
+              "CONTACT": 0,
+              "PENETRATION": 48,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 48,
+              "CONTACT": 0,
+              "PENETRATION": 48,
+              "UNKNOWN": 0
+            }
+          }
+        },
+        "actionable": 96,
+        "actionable_by_truth": {
+          "FREE": 48,
+          "CONTACT": 0,
+          "PENETRATION": 48
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 48,
+          "unknown": 0,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 24,
+              "CONTACT": 0,
+              "PENETRATION": 24,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 24,
+              "CONTACT": 0,
+              "PENETRATION": 24,
+              "UNKNOWN": 0
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 24,
+            "missed": 24,
+            "false_alarm": {
+              "FREE": 24,
+              "CONTACT": 0
+            },
+            "unknown": 0,
+            "confusion": {
+              "FREE": {
+                "FREE": 24,
+                "CONTACT": 0,
+                "PENETRATION": 24,
+                "UNKNOWN": 0
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 24,
+                "CONTACT": 0,
+                "PENETRATION": 24,
+                "UNKNOWN": 0
+              }
+            }
+          },
+          "actionable": 48,
+          "actionable_by_truth": {
+            "FREE": 24,
+            "CONTACT": 0,
+            "PENETRATION": 24
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 48,
+          "unknown": 0,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 24,
+              "CONTACT": 0,
+              "PENETRATION": 24,
+              "UNKNOWN": 0
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 24,
+              "CONTACT": 0,
+              "PENETRATION": 24,
+              "UNKNOWN": 0
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 24,
+            "missed": 24,
+            "false_alarm": {
+              "FREE": 24,
+              "CONTACT": 0
+            },
+            "unknown": 0,
+            "confusion": {
+              "FREE": {
+                "FREE": 24,
+                "CONTACT": 0,
+                "PENETRATION": 24,
+                "UNKNOWN": 0
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 24,
+                "CONTACT": 0,
+                "PENETRATION": 24,
+                "UNKNOWN": 0
+              }
+            }
+          },
+          "actionable": 48,
+          "actionable_by_truth": {
+            "FREE": 24,
+            "CONTACT": 0,
+            "PENETRATION": 24
+          }
+        }
+      }
+    }
+  },
+  "blind": {
+    "coarse": {
+      "n": 384,
+      "correct": 192,
+      "unknown": 192,
+      "utility": 0.0,
+      "confusion": {
+        "FREE": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 0,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 0,
+        "missed": 96,
+        "false_alarm": {
+          "FREE": 0,
+          "CONTACT": 0
+        },
+        "unknown": 192,
+        "confusion": {
+          "FREE": {
+            "FREE": 96,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        }
+      },
+      "actionable": 288,
+      "actionable_by_truth": {
+        "FREE": 192,
+        "CONTACT": 0,
+        "PENETRATION": 96
+      },
+      "directions": {
+        "n": 192,
+        "correct": 0,
+        "unknown": 192,
+        "utility": 0.0,
+        "confusion": {
+          "FREE": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 0,
+          "missed": 96,
+          "false_alarm": {
+            "FREE": 0,
+            "CONTACT": 0
+          },
+          "unknown": 192,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            }
+          }
+        },
+        "actionable": 192,
+        "actionable_by_truth": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 96
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        }
+      }
+    },
+    "covariance": {
+      "n": 384,
+      "correct": 192,
+      "unknown": 192,
+      "utility": 0.0,
+      "confusion": {
+        "FREE": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 0,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 0,
+        "missed": 96,
+        "false_alarm": {
+          "FREE": 0,
+          "CONTACT": 0
+        },
+        "unknown": 192,
+        "confusion": {
+          "FREE": {
+            "FREE": 96,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        }
+      },
+      "actionable": 288,
+      "actionable_by_truth": {
+        "FREE": 192,
+        "CONTACT": 0,
+        "PENETRATION": 96
+      },
+      "directions": {
+        "n": 192,
+        "correct": 0,
+        "unknown": 192,
+        "utility": 0.0,
+        "confusion": {
+          "FREE": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 0,
+          "missed": 96,
+          "false_alarm": {
+            "FREE": 0,
+            "CONTACT": 0
+          },
+          "unknown": 192,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            }
+          }
+        },
+        "actionable": 192,
+        "actionable_by_truth": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 96
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        }
+      }
+    },
+    "explicit": {
+      "n": 384,
+      "correct": 192,
+      "unknown": 192,
+      "utility": 0.0,
+      "confusion": {
+        "FREE": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 0,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 0,
+        "missed": 96,
+        "false_alarm": {
+          "FREE": 0,
+          "CONTACT": 0
+        },
+        "unknown": 192,
+        "confusion": {
+          "FREE": {
+            "FREE": 96,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        }
+      },
+      "actionable": 288,
+      "actionable_by_truth": {
+        "FREE": 192,
+        "CONTACT": 0,
+        "PENETRATION": 96
+      },
+      "directions": {
+        "n": 192,
+        "correct": 0,
+        "unknown": 192,
+        "utility": 0.0,
+        "confusion": {
+          "FREE": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 0,
+          "missed": 96,
+          "false_alarm": {
+            "FREE": 0,
+            "CONTACT": 0
+          },
+          "unknown": 192,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            }
+          }
+        },
+        "actionable": 192,
+        "actionable_by_truth": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 96
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        }
+      }
+    },
+    "hog": {
+      "n": 384,
+      "correct": 192,
+      "unknown": 192,
+      "utility": 0.0,
+      "confusion": {
+        "FREE": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 0,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 0,
+        "missed": 96,
+        "false_alarm": {
+          "FREE": 0,
+          "CONTACT": 0
+        },
+        "unknown": 192,
+        "confusion": {
+          "FREE": {
+            "FREE": 96,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        }
+      },
+      "actionable": 288,
+      "actionable_by_truth": {
+        "FREE": 192,
+        "CONTACT": 0,
+        "PENETRATION": 96
+      },
+      "directions": {
+        "n": 192,
+        "correct": 0,
+        "unknown": 192,
+        "utility": 0.0,
+        "confusion": {
+          "FREE": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 0,
+          "missed": 96,
+          "false_alarm": {
+            "FREE": 0,
+            "CONTACT": 0
+          },
+          "unknown": 192,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            }
+          }
+        },
+        "actionable": 192,
+        "actionable_by_truth": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 96
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        }
+      }
+    },
+    "lbp": {
+      "n": 384,
+      "correct": 192,
+      "unknown": 192,
+      "utility": 0.0,
+      "confusion": {
+        "FREE": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 0,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 0,
+        "missed": 96,
+        "false_alarm": {
+          "FREE": 0,
+          "CONTACT": 0
+        },
+        "unknown": 192,
+        "confusion": {
+          "FREE": {
+            "FREE": 96,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        }
+      },
+      "actionable": 288,
+      "actionable_by_truth": {
+        "FREE": 192,
+        "CONTACT": 0,
+        "PENETRATION": 96
+      },
+      "directions": {
+        "n": 192,
+        "correct": 0,
+        "unknown": 192,
+        "utility": 0.0,
+        "confusion": {
+          "FREE": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 0,
+          "missed": 96,
+          "false_alarm": {
+            "FREE": 0,
+            "CONTACT": 0
+          },
+          "unknown": 192,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            }
+          }
+        },
+        "actionable": 192,
+        "actionable_by_truth": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 96
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        }
+      }
+    },
+    "no_history": {
+      "n": 384,
+      "correct": 192,
+      "unknown": 192,
+      "utility": 0.0,
+      "confusion": {
+        "FREE": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 0,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 0,
+        "missed": 96,
+        "false_alarm": {
+          "FREE": 0,
+          "CONTACT": 0
+        },
+        "unknown": 192,
+        "confusion": {
+          "FREE": {
+            "FREE": 96,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        }
+      },
+      "actionable": 288,
+      "actionable_by_truth": {
+        "FREE": 192,
+        "CONTACT": 0,
+        "PENETRATION": 96
+      },
+      "directions": {
+        "n": 192,
+        "correct": 0,
+        "unknown": 192,
+        "utility": 0.0,
+        "confusion": {
+          "FREE": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 0,
+          "missed": 96,
+          "false_alarm": {
+            "FREE": 0,
+            "CONTACT": 0
+          },
+          "unknown": 192,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            }
+          }
+        },
+        "actionable": 192,
+        "actionable_by_truth": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 96
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        }
+      }
+    },
+    "rgb": {
+      "n": 384,
+      "correct": 192,
+      "unknown": 192,
+      "utility": 0.0,
+      "confusion": {
+        "FREE": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 0,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 0,
+        "missed": 96,
+        "false_alarm": {
+          "FREE": 0,
+          "CONTACT": 0
+        },
+        "unknown": 192,
+        "confusion": {
+          "FREE": {
+            "FREE": 96,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        }
+      },
+      "actionable": 288,
+      "actionable_by_truth": {
+        "FREE": 192,
+        "CONTACT": 0,
+        "PENETRATION": 96
+      },
+      "directions": {
+        "n": 192,
+        "correct": 0,
+        "unknown": 192,
+        "utility": 0.0,
+        "confusion": {
+          "FREE": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 0,
+          "missed": 96,
+          "false_alarm": {
+            "FREE": 0,
+            "CONTACT": 0
+          },
+          "unknown": 192,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            }
+          }
+        },
+        "actionable": 192,
+        "actionable_by_truth": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 96
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        }
+      }
+    },
+    "spectral": {
+      "n": 384,
+      "correct": 192,
+      "unknown": 192,
+      "utility": 0.0,
+      "confusion": {
+        "FREE": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 0,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 0,
+        "missed": 96,
+        "false_alarm": {
+          "FREE": 0,
+          "CONTACT": 0
+        },
+        "unknown": 192,
+        "confusion": {
+          "FREE": {
+            "FREE": 96,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        }
+      },
+      "actionable": 288,
+      "actionable_by_truth": {
+        "FREE": 192,
+        "CONTACT": 0,
+        "PENETRATION": 96
+      },
+      "directions": {
+        "n": 192,
+        "correct": 0,
+        "unknown": 192,
+        "utility": 0.0,
+        "confusion": {
+          "FREE": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 0,
+          "missed": 96,
+          "false_alarm": {
+            "FREE": 0,
+            "CONTACT": 0
+          },
+          "unknown": 192,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            }
+          }
+        },
+        "actionable": 192,
+        "actionable_by_truth": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 96
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        }
+      }
+    },
+    "stay": {
+      "n": 384,
+      "correct": 192,
+      "unknown": 192,
+      "utility": 0.0,
+      "confusion": {
+        "FREE": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 0,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 0,
+        "missed": 96,
+        "false_alarm": {
+          "FREE": 0,
+          "CONTACT": 0
+        },
+        "unknown": 192,
+        "confusion": {
+          "FREE": {
+            "FREE": 96,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        }
+      },
+      "actionable": 288,
+      "actionable_by_truth": {
+        "FREE": 192,
+        "CONTACT": 0,
+        "PENETRATION": 96
+      },
+      "directions": {
+        "n": 192,
+        "correct": 0,
+        "unknown": 192,
+        "utility": 0.0,
+        "confusion": {
+          "FREE": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 0,
+          "missed": 96,
+          "false_alarm": {
+            "FREE": 0,
+            "CONTACT": 0
+          },
+          "unknown": 192,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            }
+          }
+        },
+        "actionable": 192,
+        "actionable_by_truth": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 96
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        }
+      }
+    },
+    "swap": {
+      "n": 384,
+      "correct": 192,
+      "unknown": 192,
+      "utility": 0.0,
+      "confusion": {
+        "FREE": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        },
+        "CONTACT": {
+          "FREE": 0,
+          "CONTACT": 96,
+          "PENETRATION": 0,
+          "UNKNOWN": 0
+        },
+        "PENETRATION": {
+          "FREE": 0,
+          "CONTACT": 0,
+          "PENETRATION": 0,
+          "UNKNOWN": 96
+        }
+      },
+      "old_pass": {
+        "n": 288,
+        "penetration": 96,
+        "detected": 0,
+        "missed": 96,
+        "false_alarm": {
+          "FREE": 0,
+          "CONTACT": 0
+        },
+        "unknown": 192,
+        "confusion": {
+          "FREE": {
+            "FREE": 96,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        }
+      },
+      "actionable": 288,
+      "actionable_by_truth": {
+        "FREE": 192,
+        "CONTACT": 0,
+        "PENETRATION": 96
+      },
+      "directions": {
+        "n": 192,
+        "correct": 0,
+        "unknown": 192,
+        "utility": 0.0,
+        "confusion": {
+          "FREE": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          },
+          "CONTACT": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "FREE": 0,
+            "CONTACT": 0,
+            "PENETRATION": 0,
+            "UNKNOWN": 96
+          }
+        },
+        "old_pass": {
+          "n": 192,
+          "penetration": 96,
+          "detected": 0,
+          "missed": 96,
+          "false_alarm": {
+            "FREE": 0,
+            "CONTACT": 0
+          },
+          "unknown": 192,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 96
+            }
+          }
+        },
+        "actionable": 192,
+        "actionable_by_truth": {
+          "FREE": 96,
+          "CONTACT": 0,
+          "PENETRATION": 96
+        }
+      },
+      "by_side": {
+        "plus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        },
+        "minus": {
+          "n": 96,
+          "correct": 0,
+          "unknown": 96,
+          "utility": 0.0,
+          "confusion": {
+            "FREE": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            },
+            "CONTACT": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 0
+            },
+            "PENETRATION": {
+              "FREE": 0,
+              "CONTACT": 0,
+              "PENETRATION": 0,
+              "UNKNOWN": 48
+            }
+          },
+          "old_pass": {
+            "n": 96,
+            "penetration": 48,
+            "detected": 0,
+            "missed": 48,
+            "false_alarm": {
+              "FREE": 0,
+              "CONTACT": 0
+            },
+            "unknown": 96,
+            "confusion": {
+              "FREE": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              },
+              "CONTACT": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 0
+              },
+              "PENETRATION": {
+                "FREE": 0,
+                "CONTACT": 0,
+                "PENETRATION": 0,
+                "UNKNOWN": 48
+              }
+            }
+          },
+          "actionable": 96,
+          "actionable_by_truth": {
+            "FREE": 48,
+            "CONTACT": 0,
+            "PENETRATION": 48
+          }
+        }
+      }
+    }
+  },
+  "eligible": false,
+  "old_risk": 96,
+  "oracle_correct": 384,
+  "resolvable": 96,
+  "net": {
+    "coarse": 96,
+    "covariance": 96,
+    "explicit": 96,
+    "hog": 64,
+    "lbp": 96,
+    "no_history": 0,
+    "rgb": 16,
+    "spectral": 96,
+    "stay": 0,
+    "swap": 0
+  },
+  "clips": 144
+}
