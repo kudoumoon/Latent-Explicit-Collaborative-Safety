@@ -16,6 +16,8 @@
 
 A wall and an opening can produce the same current view but require opposite decisions about a backward step. LECS asks which observations a finite memory should retain to assess a proposed motion **before execution**. Ordinary contact is allowed. Missing evidence can defer a decision.
 
+[E4.19 · Do witness points re-enter view?](outputs/E4_19_frustum/run_20261217_123323_730057/report.md)　11 of 28 past-only cases stay outside the frustum throughout the move and have support inside the original image bounds.
+
 [E4.17 · Recorded trajectories in 44 scenes](outputs/E4_17_trajectory/run_20261217_121556_882776/report.md)　Only past measurements witnessed 28 of 111 penetrations. V1 passed just 7 of 2,623 free proposals.
 
 [E4.15 · GPU revisit test](outputs/E4_15_revisit/run_20261217_114216_342296/report.md) · Only 5 of 12 rooms showed a larger projection toward the reference for the matching action. [Criteria for added value](docs/E4_VALUE.md)
