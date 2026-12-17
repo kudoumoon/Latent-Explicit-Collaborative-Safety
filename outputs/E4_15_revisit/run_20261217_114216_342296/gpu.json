@@ -1,0 +1,47 @@
+{
+  "gpu": "NVIDIA RTX 5880 Ada Generation",
+  "torch": "2.8.0+cu128",
+  "counts": {
+    "start": 1,
+    "module": 3,
+    "encode": 48,
+    "write": 48,
+    "query": 192,
+    "reverse": 16,
+    "end": 1,
+    "targets_start": 1,
+    "target": 48,
+    "targets_end": 1
+  },
+  "precision": {
+    "pred": "torch.bfloat16",
+    "target": "torch.float16"
+  },
+  "seconds": 760.0140272090212,
+  "timing_s": {
+    "encode": 56.808281786274165,
+    "write": 49.416543668136,
+    "query": 253.53098230378237,
+    "reverse": 21.13866672210861,
+    "end": 683.2496801610105,
+    "target": 72.84729654178955,
+    "targets_end": 76.76434704801068
+  },
+  "peaks": {
+    "prediction": {
+      "allocated": 29550270976,
+      "reserved": 30779899904
+    },
+    "reference": {
+      "allocated": 13726307840,
+      "reserved": 16557015040
+    }
+  },
+  "allocated": 29550270976,
+  "reserved": 30779899904,
+  "events_sha256": "37f835a9911b2af3208de41b7409fd3c4b6ccf1edcebcabe07a2d6eff8c8beb8",
+  "prediction_events": "c9db810b1ff646a7d2910af5eb0656bed73c8aa3fc629f96fc193e718482c023",
+  "panel_sha256": "6f1fb58a867d0d452c73375c18a2b2d4356110026f63047c0a8c1d820bd98d26",
+  "scope": "Stored arrays and event identities. Cache and hidden tensors are not archived.",
+  "private_sha256": "8cda70f8fa522db01a209e5e1f109b65b3768cbc640cf97a6ba7309a01e5f69d"
+}
