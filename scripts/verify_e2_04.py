@@ -1,13 +1,17 @@
 """Read-only verification of the published E2.04 tables, without simulation."""
+import argparse
 import csv
 import hashlib
 import json
 import math
+import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 RUN = ROOT / 'outputs/E2_04_pairs/run_20261215_110115_199624'
 SNAPSHOT = '30ad535f5569c6036f7a57bf4ffd90154df13f92b56a5fa7cd9a5526a81aea68'
+# First public tree containing the full P4 source delta over 33dda2c.
+SOURCE_TREE = '00cbf7e9b0eb5b13b22ebc4e1b074c9c3437ab66'
 POLICIES = ('LATEST', 'OLD', 'PREV', 'M5', 'M25', 'REF', 'CURRENT')
 
 
@@ -25,7 +29,20 @@ def read_table(name):
         return list(csv.DictReader(handle))
 
 
-def verify():
+def verify_sources(sources, *, archived):
+    for path, digest in sources.items():
+        if archived:
+            data = subprocess.check_output(
+                ['git', '--no-replace-objects', 'cat-file', 'blob', f'{SOURCE_TREE}:{path}'],
+                cwd=ROOT,
+            )
+        else:
+            data = (ROOT / path).read_bytes()
+        check(hashlib.sha256(data).hexdigest() == digest, path)
+    print('Source hashes verified:', len(sources), SOURCE_TREE if archived else 'working tree')
+
+
+def verify(*, archived_sources=False):
     manifest = load('snapshot_manifest.json')
     check(hashlib.sha256((RUN/'snapshot_manifest.json').read_bytes()).hexdigest() == SNAPSHOT,
           'Snapshot mismatch')
@@ -36,8 +53,7 @@ def verify():
     for name in ('results.csv', 'metrics.json', 'clusters.csv', 'execution.csv', 'input_manifest.json',
                  'config.json', 'checks.json', 'report.md', 'design.md', 'design_review/v1.json', 'sources.json'):
         check((RUN/name).is_file() and name in manifest['files'], name)
-    for path, digest in load('sources.json').items():
-        check(hashlib.sha256((ROOT/path).read_bytes()).hexdigest() == digest, path)
+    verify_sources(load('sources.json'), archived=archived_sources)
     check(load('design_review/v1.json')['design_decision'] == 'PASS', 'Design')
     for name in ['integrity_audit/decision.json', 'reproduction/decision.json',
                  'reviews/round_01/review_decision.json']:
@@ -95,4 +111,7 @@ def verify():
 
 
 if __name__ == '__main__':
-    verify()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--archived-sources', action='store_true',
+                        help='Check sources at the pinned P4 commit instead of the working tree.')
+    verify(archived_sources=parser.parse_args().archived_sources)
