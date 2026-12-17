@@ -113,3 +113,21 @@ class E402AnalysisTest(unittest.TestCase):
             path.write_text('\n'.join(path.read_text().splitlines()[1:]))
             with self.assertRaisesRegex(ValueError, 'event order'):
                 a.audit_gpu(gpu)
+
+    def test_asymmetric_contrast_and_layer_cancellation(self):
+        rows = {}
+        for seed in a.SEEDS:
+            for world in 'LR':
+                for side in a.SIDES:
+                    item = query(0.)
+                    if side[0].upper() == world:
+                        item['delta']['27']['delta'] = .75 if world == 'L' else .25
+                    else:
+                        item['delta']['33']['delta'] = .25 if world == 'L' else .75
+                    rows[seed, world, side] = item
+        effects, _ = a.effects(rows)
+        self.assertEqual(effects['27']['S']['mean'], .5)
+        self.assertEqual(effects['33']['S']['mean'], -.5)
+        self.assertEqual(effects['primary']['S']['zero'], 12)
+        self.assertEqual(effects['primary']['L']['mean'], .25)
+        self.assertEqual(effects['primary']['R']['mean'], -.25)
