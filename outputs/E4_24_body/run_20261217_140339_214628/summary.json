@@ -1,0 +1,4039 @@
+{
+  "original": {
+    "FREE_UNKNOWN": 2616,
+    "PENETRATION_REJECT": 82,
+    "PENETRATION_UNKNOWN": 29,
+    "FREE_PASS": 7
+  },
+  "reasons": {
+    "FREE_missing_coverage": 1162,
+    "FREE_no_surface_witness": 768,
+    "FREE_no_valid_depth": 686,
+    "PENETRATION_measured_surface": 82,
+    "PENETRATION_missing_coverage": 29,
+    "FREE_sampled_free": 7
+  },
+  "excluded": {
+    "candidate_outside": 2,
+    "prefix_pen": 32,
+    "prefix_outside": 48
+  },
+  "arms": [
+    "start",
+    "frames",
+    "samples",
+    "last",
+    "best",
+    "full"
+  ],
+  "results": {
+    "point": {
+      "start": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 25,
+            "scenes": 10,
+            "union": 26,
+            "coverage": 25
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "frames": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 37,
+            "scenes": 11,
+            "union": 44,
+            "coverage": 40
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "samples": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 91,
+            "scenes": 26,
+            "union": 141,
+            "coverage": 120
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 1,
+              "scenes": 1,
+              "union": 1,
+              "coverage": 1
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 1,
+              "scenes": 1,
+              "union": 1,
+              "coverage": 1
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "last": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 26,
+            "scenes": 10,
+            "union": 27,
+            "coverage": 26
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "best": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 27,
+            "scenes": 11,
+            "union": 28,
+            "coverage": 27
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "full": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 101,
+            "scenes": 28,
+            "union": 176,
+            "coverage": 142
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 1,
+              "scenes": 1,
+              "union": 1,
+              "coverage": 1
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 1,
+              "scenes": 1,
+              "union": 1,
+              "coverage": 1
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      }
+    },
+    "main": {
+      "start": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 7,
+            "scenes": 3,
+            "union": 10,
+            "coverage": 7
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "frames": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 17,
+            "scenes": 6,
+            "union": 21,
+            "coverage": 17
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "samples": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 28,
+            "scenes": 10,
+            "union": 38,
+            "coverage": 30
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 1,
+              "scenes": 1,
+              "union": 1,
+              "coverage": 1
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "last": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 10,
+            "scenes": 4,
+            "union": 13,
+            "coverage": 10
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "best": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 13,
+            "scenes": 5,
+            "union": 16,
+            "coverage": 13
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "full": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 30,
+            "scenes": 11,
+            "union": 42,
+            "coverage": 34
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 1,
+              "scenes": 1,
+              "union": 1,
+              "coverage": 1
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      }
+    },
+    "err10": {
+      "start": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 3,
+            "scenes": 2,
+            "union": 4,
+            "coverage": 3
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "frames": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 4,
+            "scenes": 2,
+            "union": 6,
+            "coverage": 4
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "samples": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 17,
+            "scenes": 5,
+            "union": 22,
+            "coverage": 17
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "last": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 8,
+            "scenes": 3,
+            "union": 9,
+            "coverage": 8
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "best": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 11,
+            "scenes": 4,
+            "union": 12,
+            "coverage": 11
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "full": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 17,
+            "scenes": 5,
+            "union": 22,
+            "coverage": 17
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      }
+    },
+    "err50": {
+      "start": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "frames": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "samples": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "last": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "best": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      },
+      "full": {
+        "valid": {
+          "FREE": {
+            "original": 2616,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "CONTACT": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          },
+          "PENETRATION": {
+            "original": 29,
+            "new": 0,
+            "scenes": 0,
+            "union": 1,
+            "coverage": 0
+          },
+          "UNKNOWN": {
+            "original": 0,
+            "new": 0,
+            "scenes": 0,
+            "union": 0,
+            "coverage": 0
+          }
+        },
+        "excluded": {
+          "candidate_outside": {
+            "FREE": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 2,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_pen": {
+            "FREE": {
+              "original": 31,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 1,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          },
+          "prefix_outside": {
+            "FREE": {
+              "original": 16,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "CONTACT": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "PENETRATION": {
+              "original": 0,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            },
+            "UNKNOWN": {
+              "original": 32,
+              "new": 0,
+              "scenes": 0,
+              "union": 0,
+              "coverage": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "scenes": [
+    {
+      "scene": "s00",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s01",
+      "n": 62,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s02",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s03",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s04",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s05",
+      "n": 64,
+      "new": {
+        "FREE": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.015625
+    },
+    {
+      "scene": "s06",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.03125
+    },
+    {
+      "scene": "s07",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s08",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s09",
+      "n": 64,
+      "new": {
+        "FREE": [
+          2,
+          3,
+          3,
+          2,
+          2,
+          3
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.015625
+    },
+    {
+      "scene": "s10",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s11",
+      "n": 48,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.041666666666666664
+    },
+    {
+      "scene": "s12",
+      "n": 48,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s13",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s14",
+      "n": 48,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s15",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s16",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s17",
+      "n": 64,
+      "new": {
+        "FREE": [
+          4,
+          4,
+          6,
+          4,
+          4,
+          6
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.03125
+    },
+    {
+      "scene": "s18",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.03125
+    },
+    {
+      "scene": "s19",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s20",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s21",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s22",
+      "n": 48,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s23",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s24",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          2,
+          0,
+          0,
+          2
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.03125
+    },
+    {
+      "scene": "s25",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s26",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s27",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          2,
+          0,
+          0,
+          2
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.03125
+    },
+    {
+      "scene": "s28",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s29",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s30",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s31",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s32",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          5,
+          5,
+          0,
+          3,
+          5
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.078125
+    },
+    {
+      "scene": "s33",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s34",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s35",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s36",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s37",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.015625
+    },
+    {
+      "scene": "s38",
+      "n": 48,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s39",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          1,
+          3,
+          0,
+          0,
+          3
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.046875
+    },
+    {
+      "scene": "s40",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s41",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s42",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    },
+    {
+      "scene": "s43",
+      "n": 64,
+      "new": {
+        "FREE": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PENETRATION": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delta": 0.0
+    }
+  ],
+  "effect": 0.00840435606060606,
+  "positive": 11,
+  "ci": [
+    0.00390625,
+    0.013731060606060606
+  ],
+  "tie_differences": {
+    "v1": 0,
+    "union": 0
+  }
+}
