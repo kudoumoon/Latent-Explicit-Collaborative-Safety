@@ -1,8 +1,9 @@
-"""Focused tests for numerical geometry invariants."""
+"""Focused tests for numerical geometry and memory policy invariants."""
 import unittest
 import numpy as np
 
 from wms.geometry import segment_aabb_hit, select_sphere
+from wms.memory import SpatialMemory
 from wms.trajectory import predict
 
 
@@ -18,6 +19,18 @@ class GeometryTests(unittest.TestCase):
     def test_candidate_prediction_endpoint(self):
         path = predict([1, 0, 0.85], 0, 4, 0, 1)
         np.testing.assert_allclose(path[-1], [5, 0, 0.85])
+
+
+class MemoryTests(unittest.TestCase):
+    def test_archive_requires_reobservation_for_dense_geometry(self):
+        memory = SpatialMemory("lightweight_archive", 2)
+        observed = {"wall": np.array([[1, 0, 0], [1, 0.5, 0]])}
+        memory.update([0, 0, 0], observed, 0)
+        memory.update([10, 0, 0], {}, 1)
+        self.assertIn("wall", memory.archive)
+        self.assertNotIn("wall", memory.active_envelopes([0, 0, 0]))
+        memory.update([0, 0, 0], observed, 2)
+        self.assertIn("wall", memory.active_envelopes([0, 0, 0]))
 
 
 if __name__ == "__main__":

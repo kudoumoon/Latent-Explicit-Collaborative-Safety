@@ -48,11 +48,14 @@ def start_run(name, config, source):
         torch_version, cuda = torch.__version__, torch.version.cuda
     except ImportError:
         torch_version, cuda = None, None
+    # This run uses CPU only. An unavailable device inventory is unknown,
+    # not evidence that the machine has zero GPUs.
+    gpu_error = None
     try:
         gpu = subprocess.check_output(["nvidia-smi", "--query-gpu=name", "--format=csv,noheader"],
                                       text=True, stderr=subprocess.DEVNULL).splitlines()
-    except (FileNotFoundError, subprocess.CalledProcessError):
-        gpu = []
+    except (FileNotFoundError, PermissionError, subprocess.CalledProcessError) as exc:
+        gpu, gpu_error = None, f"{type(exc).__name__}: {exc}"
     env = {**state, "git_status_scope": "before output directory creation", "start_utc": timestamp(),
            "end_utc": None, "command": " ".join([sys.executable, str(source), *sys.argv[1:]]),
            "source_sha256": hashlib.sha256(Path(source).read_bytes()).hexdigest(),
@@ -60,7 +63,8 @@ def start_run(name, config, source):
            "opencv": cv2.__version__, "matplotlib": matplotlib.__version__,
            "pybullet": importlib.metadata.version("pybullet"),
            "torch": torch_version, "cuda_runtime": cuda, "gpu_visible": gpu,
-           "gpu_used": False, "seed": config["seed"], "data_version": "procedural PyBullet scene",
+           "gpu_query_error": gpu_error, "gpu_used": False, "seed": config["seed"],
+           "data_version": "procedural PyBullet scene",
            "model_weights": None}
     save_json(path / "environment_report.json", env)
     return path, env
