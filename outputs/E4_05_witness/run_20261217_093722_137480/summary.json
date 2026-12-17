@@ -1,0 +1,148 @@
+{
+  "n": 384,
+  "truth": {
+    "FREE": 264,
+    "CONTACT": 48,
+    "PENETRATION": 72
+  },
+  "missed": 8,
+  "arms": {
+    "last": {
+      "confusion": {
+        "FREE": {
+          "FREE": 264
+        },
+        "CONTACT": {
+          "FREE": 48
+        },
+        "PENETRATION": {
+          "FREE": 72
+        }
+      },
+      "rescued": 0,
+      "rescued_layouts": 0,
+      "rescued_endpoints": 0,
+      "new_safe_flags": {}
+    },
+    "source": {
+      "confusion": {
+        "FREE": {
+          "FREE": 264
+        },
+        "CONTACT": {
+          "CONTACT": 26,
+          "FREE": 22
+        },
+        "PENETRATION": {
+          "PENETRATION": 72
+        }
+      },
+      "rescued": 8,
+      "rescued_layouts": 4,
+      "rescued_endpoints": 4,
+      "new_safe_flags": {}
+    },
+    "three": {
+      "confusion": {
+        "FREE": {
+          "FREE": 264
+        },
+        "CONTACT": {
+          "CONTACT": 32,
+          "FREE": 16
+        },
+        "PENETRATION": {
+          "PENETRATION": 68,
+          "FREE": 2,
+          "CONTACT": 2
+        }
+      },
+      "rescued": 6,
+      "rescued_layouts": 3,
+      "rescued_endpoints": 3,
+      "new_safe_flags": {}
+    },
+    "all": {
+      "confusion": {
+        "FREE": {
+          "FREE": 264
+        },
+        "CONTACT": {
+          "CONTACT": 34,
+          "FREE": 14
+        },
+        "PENETRATION": {
+          "PENETRATION": 72
+        }
+      },
+      "rescued": 8,
+      "rescued_layouts": 4,
+      "rescued_endpoints": 4,
+      "new_safe_flags": {}
+    },
+    "high": {
+      "confusion": {
+        "FREE": {
+          "FREE": 264
+        },
+        "CONTACT": {
+          "CONTACT": 48
+        },
+        "PENETRATION": {
+          "PENETRATION": 72
+        }
+      },
+      "rescued": 8,
+      "rescued_layouts": 4,
+      "rescued_endpoints": 4,
+      "new_safe_flags": {}
+    },
+    "reference": {
+      "confusion": {
+        "FREE": {
+          "FREE": 264
+        },
+        "CONTACT": {
+          "CONTACT": 24,
+          "FREE": 24
+        },
+        "PENETRATION": {
+          "PENETRATION": 64,
+          "FREE": 6,
+          "CONTACT": 2
+        }
+      },
+      "rescued": 0,
+      "rescued_layouts": 0,
+      "rescued_endpoints": 0,
+      "new_safe_flags": {}
+    },
+    "v3": {
+      "confusion": {
+        "FREE": {
+          "FREE": 264
+        },
+        "CONTACT": {
+          "CONTACT": 24,
+          "FREE": 24
+        },
+        "PENETRATION": {
+          "PENETRATION": 64,
+          "FREE": 6,
+          "CONTACT": 2
+        }
+      },
+      "rescued": 0,
+      "rescued_layouts": 0,
+      "rescued_endpoints": 0,
+      "new_safe_flags": {}
+    }
+  },
+  "old_miss_bits_all_reference_v3": {
+    "100": 8
+  },
+  "sources": {
+    "inputs.json": "580c7ea43582ae33459f3a6a7872b01276698a2da8d10a97f96716000715a3a8",
+    "results.csv": "6f5521bd91ff7856ea0fa492e2048643c407e64257109d7c293928f683bc69df"
+  }
+}
