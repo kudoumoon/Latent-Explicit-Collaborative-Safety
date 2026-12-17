@@ -1,5 +1,7 @@
 # 实验档案
 
+[E4.01 · 真实 DiT 中间状态与历史错序](../outputs/E4_01_dit/run_20261217_075947_674762/report.md) · [首次写盘失败](../outputs/E4_01_dit/run_20261217_075246_230496/report.md)
+
 [E2.15 · V3 规格](E2_15_V3.md) · [D01 对称距离](../outputs/E2_15_cover/run_20261216_174937_748217/report.md) · [D02 单侧距离与来源投影](../outputs/E2_15_directed/run_20261216_175600_247659/report.md) · [逐例查看](e215/LECS-V3.html)
 
 [E2.14 · 空间记忆机制](E2_14_memory.md) · [D01 边界见证](../outputs/E2_14_witness/run_20261216_163420_487729/report.md) · [D02 身体高度带](../outputs/E2_14_band/run_20261216_164122_475182/report.md) · [E2.13 审查](E2_13_route_A.md)

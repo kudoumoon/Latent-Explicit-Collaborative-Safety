@@ -16,7 +16,7 @@
 
 A wall and an opening can produce the same current view but require opposite decisions about a backward step. LECS asks which observations a finite memory should retain to assess a proposed motion **before execution**. Ordinary contact is allowed. Missing evidence can defer a decision.
 
-The current evidence covers **explicit geometry in controlled simulation**. Whether historical DiT representations provide complementary evidence remains open. V1 is the engineering baseline. V3 is a research candidate.
+[E4.01](outputs/E4_01_dit/run_20261217_075947_674762/report.md) captures six hidden layers of the full HY-WorldPlay backbone. A single replay shows sensitivity to reordered visual history. Safety semantics remain untested. Whether historical DiT representations provide complementary evidence remains open. V1 is the engineering baseline. V3 is a research candidate.
 
 ## Method
 
