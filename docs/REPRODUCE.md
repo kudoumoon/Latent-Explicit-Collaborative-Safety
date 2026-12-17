@@ -8,7 +8,7 @@
 
 在 [E2.15 逐例查看页](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/9191bb76e8de23edfe53d642f826eecff0d99cec/docs/e215/LECS-V3.html) 选择 **Download raw file**，将 HTML 文件保存到本地并用浏览器打开。无需安装 Python。先选 D02 的种子 215112，切换至栏杆、有障碍、临界前进，再对照 215102。页面中的预算条随观察帧变化，判决表始终对应末帧。
 
-## 2　默认分支的历史基线
+## 2　主分支回归与归档核验
 
 使用完整 Git 克隆，在仓库根目录执行。已有 Python 3.10 环境可以跳过创建虚拟环境的步骤。
 
@@ -23,14 +23,24 @@ python -m pip check
 PYTHONPATH=src python -m unittest discover -s tests -v
 ```
 
-[依赖版本](../requirements.txt) · [已有 Conda 环境的激活脚本](../scripts/activate_wm_safety.sh) · [早期实验命令与环境说明](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/33dda2c67d57e7b37b4292955a31d2b07fa5e9b0/README.md#复现与核验)。上面的文件清单只覆盖默认分支的历史归档。
+[依赖版本](../requirements.txt) · [已有 Conda 环境的激活脚本](../scripts/activate_wm_safety.sh) · [早期实验命令与环境说明](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/33dda2c67d57e7b37b4292955a31d2b07fa5e9b0/README.md#复现与核验)。上面的清单只覆盖 162 项早期归档。[合并审查](INTEGRATION_REVIEW.md)说明其他阶段的核验范围。
 
-## 3　独立检出 E2.15
-
-在同一个终端、默认分支根目录执行。保留当前分支，单独建立只读核查用的工作树。目标路径须为新目录。
+在当前 `main` 可直接复核下列公开结果。E2.04 使用收录当时源码增量的固定 Git 对象，表格仍读取工作树中的归档。省略 `--archived-sources` 将严格要求工作树中的源码和文档也与历史版本一致。
 
 ```bash
-git fetch origin research/e2-15-body-metric
+python scripts/verify_e2_04.py --archived-sources
+python scripts/verify_e2_05.py
+python scripts/verify_e206.py
+for d in outputs/E2_1[345]_*/run_*; do
+  (cd "$d" && sha256sum --check --quiet records.sha256) || exit 1
+done
+```
+
+## 3　独立检出 E2.15（可选）
+
+完整克隆的 `main` 已包含两轮材料，可直接进入第 4 节。如需与当时发布的版本对照，在主分支根目录执行以下命令。目标路径须为新目录。
+
+```bash
 rev=9191bb76e8de23edfe53d642f826eecff0d99cec
 git worktree add --detach ../lecs-e215 "$rev"
 cd ../lecs-e215
@@ -46,7 +56,7 @@ PYTHONPATH=src python -m unittest discover -s tests -v
 
 ## 4　从判决表重新计算
 
-在上一步的 E2.15 工作树中运行。先对采集时的 Git 对象验哈希，再直接调用两轮原始汇总程序，逐项比较完整输出。不会覆盖已归档的 summary.json。
+在主分支或上一步的 E2.15 工作树根目录运行。先对采集时的 Git 对象验哈希，再直接调用两轮原始汇总程序，逐项比较完整输出。不会覆盖已归档的 summary.json。
 
 ```bash
 PYTHONPATH=src:. python - <<'PY'
@@ -78,7 +88,7 @@ D01 对应 2,688 条候选查询和 4,704 条更新。D02 对应 3,840 条查询
 
 ## 5　重建图表
 
-回到含新版文档的工作树根目录，在完成上述 fetch 后执行。脚本从固定提交直接读取两轮归档，校验清单，重算十组指标，并使用归档几何绘制两个案例。
+在包含完整 Git 历史和新版文档的主分支根目录执行。脚本从固定提交直接读取两轮归档，校验清单，重算十组指标，并使用归档几何绘制两个案例。
 
 ```bash
 out=$(mktemp -d)

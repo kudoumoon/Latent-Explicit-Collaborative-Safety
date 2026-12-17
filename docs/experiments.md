@@ -1,5 +1,7 @@
 # 实验档案
 
+[E2.15 · V3 规格](E2_15_V3.md) · [D01 对称距离](../outputs/E2_15_cover/run_20261216_174937_748217/report.md) · [D02 单侧距离与来源投影](../outputs/E2_15_directed/run_20261216_175600_247659/report.md) · [逐例查看](e215/LECS-V3.html)
+
 [E2.14 · 空间记忆机制](E2_14_memory.md) · [D01 边界见证](../outputs/E2_14_witness/run_20261216_163420_487729/report.md) · [D02 身体高度带](../outputs/E2_14_band/run_20261216_164122_475182/report.md) · [E2.13 审查](E2_13_route_A.md)
 
 [板块二审定建议](E2_memory_v1.md) · [技术选择和证据范围](E2_memory_decisions.md) · [复算方法](E2_reproduction.md)
@@ -31,6 +33,10 @@
 | [E2.08](../outputs/E2_08_screen/run_20261215_200410_766536/report.md) | 三维开发筛选 | 20 组，方向遇紧预算反转 |
 | [E2.09](../outputs/E2_09_verify/run_20261215_201505_275972/report.md) | 留出验证 | 证据通过，EXTRA 被反例推翻 |
 | [E2.10](../outputs/E2_10_action/run_20261215_202526_629748/report.md) | 变动提案与固定模板 | 常规容量下固定模板误停更少，证据通过，ADAPT 被反例推翻 |
+| [E2.11–12](../outputs/E2_11_management/run_20261216_131435_901128/report.md) | 写入与双池管理 | 复算 E2.08 四个开发布局，交叉推算单列 |
+| [E2.13](E2_13_route_A.md) | 延迟查询、前缀排序与压缩 | 开发诊断，保留压缩导致危险放行的反例 |
+| [E2.14](E2_14_memory.md) | 边界见证与身体高度带 | V2 研究方案，固定身体高度限制适用范围 |
+| [E2.15](E2_15_V3.md) | 身体间隙与空闲来源共享 | V3 开发诊断，D02 与无槽损参考均漏放 8/72 次穿透 |
 
 E1.9 是连续交互系列的历史总称。P1–P4 按主问题统一归入板块二。代码、签核、原始运行和历史分支中的旧名不变，避免破坏路径和哈希。已使用的留出布局不重新划入新确认集。
 
@@ -104,7 +110,7 @@ PYTHONPATH=src python experiments/E1_9_corner/run.py dev
 ## 独立研究记录
 
 - **E1.8** · [主实验](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074932_347426)、[首次启动失败](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_observation_coverage/run_20261214_074844_553403/report.md)和[事后诊断](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/be85fa57e3389d260d0c414a4027c8cf4b5793b9/outputs/E1_8_corner_diagnostic/run_20261214_075144_041861)均使用冻结版本。不同机位不能作为额外独立轨迹计算。[所有核验入口](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/33dda2c67d57e7b37b4292955a31d2b07fa5e9b0/README.md#e18-核验入口)
-- **E2** · [三种记忆策略的对照](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/4c61509f6f34d1242844be951f2a7f4c6230418a/outputs/E2_spatial_memory/run_20261212_111848_478009/report.md)、[重访结果](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/4c61509f6f34d1242844be951f2a7f4c6230418a/outputs/E2_spatial_memory/run_20261212_111848_478009/results.csv)、[增长图](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/4c61509f6f34d1242844be951f2a7f4c6230418a/outputs/E2_spatial_memory/run_20261212_111848_478009/visualizations/memory_growth.png)以及[历史运行目录](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/4c61509f6f34d1242844be951f2a7f4c6230418a/outputs/E2_spatial_memory)保留在原研究分支。该实验未测量闭环碰撞率。
+- **E2** · [三种记忆策略的对照](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/4c61509f6f34d1242844be951f2a7f4c6230418a/outputs/E2_spatial_memory/run_20261212_111848_478009/report.md)、[重访结果](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/4c61509f6f34d1242844be951f2a7f4c6230418a/outputs/E2_spatial_memory/run_20261212_111848_478009/results.csv)、[增长图](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/4c61509f6f34d1242844be951f2a7f4c6230418a/outputs/E2_spatial_memory/run_20261212_111848_478009/visualizations/memory_growth.png)以及[历史运行目录](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/4c61509f6f34d1242844be951f2a7f4c6230418a/outputs/E2_spatial_memory)均可在[主分支归档](../outputs/E2_spatial_memory/)与原研究提交中找到。该实验未测量闭环碰撞率。
 
 ## E2.11 / E2.12 开发表复算
 

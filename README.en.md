@@ -37,12 +37,10 @@ Directed distance improved on XY coverage, but the paired 95% interval against a
 ## Inspect the evidence
 
 - Download the [offline HTML viewer][viewer] and open it locally. Compare D02 seeds 215112 and 215102 using the overhead rail and the straight edge probe. The first illustrates a compression error. In the second, the reference also misses the obstacle.
-- The default branch contains early baselines and documentation. Inspect the [pinned E2.15 snapshot][snapshot] in a separate worktree. The commands below verify the recorded runs without launching an experiment.
+- The default branch includes the [V1 baseline](src/wms/spatial.py), [V3 research code](src/wms/directed.py) and public records through E2.15. The [integration review](docs/INTEGRATION_REVIEW.md) lists the source commits. Run the checks below from the repository root or use the [pinned E2.15 snapshot][snapshot].
 
 ```bash
-git fetch origin research/e2-15-body-metric
-git worktree add --detach ../lecs-e215 9191bb76e8de23edfe53d642f826eecff0d99cec
-cd ../lecs-e215
+sha256sum --check --quiet docs/results.sha256
 for d in outputs/E2_15_*/run_*; do
   (cd "$d" && sha256sum --check --quiet records.sha256) || exit 1
 done

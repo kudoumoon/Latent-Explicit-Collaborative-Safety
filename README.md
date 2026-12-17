@@ -48,16 +48,19 @@
 |---|---|
 | 看一条具体轨迹 | [下载 HTML][viewer] 后本地打开，选择 D02、215112、栏杆、临界前进，再切换到 215102 |
 | 读研究主线 | [总览与方法](docs/RESEARCH_OVERVIEW.md) · [最高执行方案](docs/RESEARCH_PLAN.md) · [实验手册](docs/实验手册.md) |
-| 查历史与反例 | [E1 到 E2.15 的证据索引](docs/EVIDENCE.md) · [早期实验档案](docs/experiments.md) · [旧版首页][archive] |
-| 检查实现 | [主分支几何工具](src/wms/) · [固定研究快照 9191bb7][snapshot] · [图表生成源码](docs/figures/lecs/build.py) |
+| 查历史与反例 | [E1 到 E2.15 的证据索引](docs/EVIDENCE.md) · [编号与运行档案](docs/experiments.md#numbering) · [旧版首页][archive] |
+| 检查实现 | [V1 工程基线](src/wms/spatial.py) · [V3 研究实现](src/wms/directed.py) · [只读回放接口](docs/E2_memory_DiT.md) · [图表生成源码](docs/figures/lecs/build.py) |
 | 复算与贡献 | [环境、校验与复算](docs/REPRODUCE.md) · [科研真实性规范](AGENTS.md) |
 
-**版本提示**　默认分支保留早期可运行基线。E2.15 的源码、配置、逐例表和负结果由固定研究提交提供。以下命令只校验当前分支的历史清单。
+**版本与复核**　`main` 已收录 E1 至 E2.15 的公开代码、配置、逐例表与失败记录。[分支合并审查](docs/INTEGRATION_REVIEW.md)列出来源和核验范围。[固定研究快照 9191bb7][snapshot] 用于追溯 V3。下列命令分别校验早期清单和 E2.15 的运行记录。
 
 ```bash
 git status --short --branch
 git rev-parse HEAD
 sha256sum --check --quiet docs/results.sha256
+for d in outputs/E2_15_*/run_*; do
+  (cd "$d" && sha256sum --check --quiet records.sha256) || exit 1
+done
 ```
 
 [snapshot]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/9191bb76e8de23edfe53d642f826eecff0d99cec
