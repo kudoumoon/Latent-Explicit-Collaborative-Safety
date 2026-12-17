@@ -1,5 +1,7 @@
 # 实验档案
 
+[E4.08 · 多障碍下的单帧检索](../outputs/E4_08_retrieval/run_20261217_100521_740564/report.md) · [设计](../experiments/E4_08_retrieval/design.md)
+
 [E4.06 · 单候选间隙](../outputs/E4_06_margin/run_20261217_095103_512760/report.md) · [E4.05-D02 · 跨机复核](../outputs/E4_05_portability/run_20261217_095220_768549/report.md) · [E4.04 · 距离干预](../outputs/E4_04_range/run_20261217_092705_699226/report.md)
 
 [E4.05 · 原深度帧的证据](../outputs/E4_05_witness/run_20261217_093722_137480/report.md) · [设计](../experiments/E4_05_witness/design.md)
