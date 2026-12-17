@@ -27,6 +27,7 @@ mkdir "$HOME"
 date -u
 git status -sb
 git rev-parse HEAD
+test "$(sha256sum < "$ADDRESSES" | cut -d' ' -f1)" = 9f9dfb81323d09b67e032d30fca132882c453a7c7f3ad03bc7df9ff8fce2678d
 test "$(cat "$PANEL/exit_code")" = 0
 (cd "$PANEL"; sha256sum --quiet -c scored/inputs.sha256)
 test "$(sha256sum < "$pins" | cut -d' ' -f1)" = 9ba83cbb113f4c6a0a05c5a53555309f70524e2948508765e9bfa0ae326a44e7
@@ -51,7 +52,10 @@ for ((i=0;i<480;i++)); do
         if idle "$card"; then
             sleep 10
             if idle "$card"; then
-                export CUDA_VISIBLE_DEVICES="$card"
+                uuid=$(nvidia-smi -i "$card" --query-gpu=uuid --format=csv,noheader)
+                [[ "$uuid" = GPU-* ]]
+                echo "GPU $card $uuid"
+                export CUDA_VISIBLE_DEVICES="$uuid"
                 break 2
             fi
         fi
