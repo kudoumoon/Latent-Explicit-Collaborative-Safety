@@ -16,6 +16,8 @@
 
 A wall and an opening can produce the same current view but require opposite decisions about a backward step. LECS asks which observations a finite memory should retain to assess a proposed motion **before execution**. Ordinary contact is allowed. Missing evidence can defer a decision.
 
+[E4.18 · Full denoising and controlled final step](outputs/E4_18_denoise/run_20261217_122405_752599/report.md)　The matching action produced a stronger effect in 6/12 rooms at the endpoint and 4/12 with fixed input to the final step. [When is another query worthwhile?](docs/E4_ACTION_READOUT.md)
+
 [E4.17 · Recorded trajectories in 44 scenes](outputs/E4_17_trajectory/run_20261217_121556_882776/report.md)　Only past measurements witnessed 28 of 111 penetrations. V1 passed just 7 of 2,623 free proposals.
 
 [E4.15 · GPU revisit test](outputs/E4_15_revisit/run_20261217_114216_342296/report.md) · Only 5 of 12 rooms showed a larger projection toward the reference for the matching action. [Criteria for added value](docs/E4_VALUE.md)
