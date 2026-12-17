@@ -16,6 +16,8 @@
 
 A wall and an opening can produce the same current view but require opposite decisions about a backward step. LECS asks which observations a finite memory should retain to assess a proposed motion **before execution**. Ordinary contact is allowed. Missing evidence can defer a decision.
 
+[E4.22 · How do action codes change responses to an unseen wall?](outputs/E4_22_keys/run_20261217_133304_516258/report.md)　Early regular keys and values together preserved the mid-block reversal in 12 layouts. Neither component alone passed the full test.
+
 [E4.21 · Can an unseen pedestrian change the route?](outputs/E4_21_lyon/run_20261217_132344_644110/report.md)　Median joint tolerance was 1.81 cm across 52 pairs from nine sites. No DiT inference on these tracks.
 
 [E4.20 · Can we act without predicting a sudden stop?](outputs/E4_20_decision/run_20261217_130959_980371/report.md)　Motion extrapolation avoided 48 penetrations and left 48 empty-scene requests unresolved.
