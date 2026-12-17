@@ -1,0 +1,51 @@
+#!/usr/bin/env bash
+# Run from a clean checkout. The caller supplies a private output directory and pinned assets.
+set -euo pipefail
+umask 077
+: "${E4_ASSETS:?}" "${E4_OUT:?}" "${E4_PINS:?}" "${CUDA_VISIBLE_DEVICES:?}"
+test ! -e "$E4_OUT"
+mkdir -p "$E4_OUT"
+exec >>"$E4_OUT/console.log" 2>&1
+finish() {
+    rc=$?
+    date -u +%FT%TZ > "$E4_OUT/ended"
+    printf '%s\n' "$rc" > "$E4_OUT/exit_code"
+}
+trap finish EXIT
+date -u +%FT%TZ > "$E4_OUT/started"
+git status --short --branch > "$E4_OUT/status"
+git rev-parse HEAD > "$E4_OUT/commit"
+test -z "$(git status --porcelain)"
+cp "$E4_PINS"/assets.sha256 "$E4_OUT/"
+cp experiments/E4_11_return/{design.md,launch.sh,run.py,protocol.py} src/wms/dit_tap.py "$E4_OUT/"
+test "$(cat "${D:?}/exit_code")" = 0
+(cd "${REF:?}" && sha256sum --quiet -c public.sha256)
+(cd "$D" && sha256sum -c --quiet "$REF/private.sha256")
+cmp "$D/events.jsonl" "$REF/events.jsonl"
+cmp "$D/assets.sha256" "$E4_OUT/assets.sha256"
+cmp "$D/run.py" experiments/E4_02_history/run.py
+export PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+export HOME="$E4_OUT/home" HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export PYTHONPATH="$PWD/src:$PWD:$E4_ASSETS/generators/hy_worldplay/HY-WorldPlay"
+export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false
+mkdir "$HOME"
+test "$(cat "$E4_PINS/assets.exit")" = 0
+test "$(grep -c ': OK$' "$E4_PINS/assets.log")" = 62
+test "$(wc -l < "$E4_OUT/assets.sha256")" = 62
+cmp "$E4_OUT/assets.sha256" outputs/E4_01_dit/run_20261217_075947_674762/assets.sha256
+while read -r digest asset; do
+    test -f "$E4_ASSETS/$asset"
+    test "$E4_PINS/assets.log" -nt "$E4_ASSETS/$asset"
+done < "$E4_OUT/assets.sha256"
+py="$E4_ASSETS/.venv/bin/python"
+"$py" -B experiments/E4_10_temporal/check_patch.py "$E4_ASSETS"
+"$py" -B -c 'from importlib.metadata import distributions
+import sys
+print(sys.version)
+print(*sorted(f"{d.name}=={d.version}" for d in distributions()),sep="\n")' > "$E4_OUT/packages"
+nvidia-smi --query-gpu=index,uuid,name,memory.free,utilization.gpu,driver_version --format=csv > "$E4_OUT/devices"
+test "$(nvidia-smi -i "$CUDA_VISIBLE_DEVICES" --query-compute-apps=pid --format=csv,noheader | wc -l)" -eq 0
+test "$(df --output=avail -k "$E4_OUT" | tail -1)" -gt 1048576
+printf '%s\n' "$CUDA_VISIBLE_DEVICES" > "$E4_OUT/device"
+echo 'python -B experiments/E4_11_return/run.py' > "$E4_OUT/command"
+timeout -k 20s 2100 "$py" -B experiments/E4_11_return/run.py
