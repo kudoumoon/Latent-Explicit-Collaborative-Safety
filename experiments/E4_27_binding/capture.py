@@ -32,6 +32,7 @@ def save(name, tensor):
 
 def layout(net, prompt, seed, state):
     first, _, videos = state
+    require(first.dtype == torch.float16, "first latent dtype")
     save(f'current_{seed}', first[0, :, 0].float())
     sequence = iter(old.WORLDS)
     seen = set()
