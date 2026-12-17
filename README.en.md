@@ -16,6 +16,11 @@
 
 A wall and an opening can produce the same current view but require opposite decisions about a backward step. LECS asks which observations a finite memory should retain to assess a proposed motion **before execution**. Ordinary contact is allowed. Missing evidence can defer a decision.
 
+**[E4 evidence review](docs/E4_DECISIONS.md)** · Earlier history affects intermediate DiT states. With identical action codes and endpoints, [longer excursions toward the wall](outputs/E4_11_return/run_20261217_104953_388160/report.md) reduced the final-slice contrast in all 12 layout averages, opposite to the prediction. A safety gain over inexpensive explicit memory remains unproven.
+
+<details>
+<summary>Explore E4 experiments, counterexamples and controls</summary>
+
 [E4.13 · Association after occlusion](outputs/E4_13_association/run_20261217_105608_246411/report.md) resolved 192/192 proposals from two depth views with distinct loads. Indistinguishable loads left all 192 proposals unresolved, including 96 penetrations.
 
 [E4.10 · Temporal intervention](outputs/E4_10_temporal/run_20261217_102556_652516/report.md) preserved a positive paired mid-block contrast in 12/12 layouts after replacing both final-position sources. Block 53 was positive in 4/12.
@@ -39,6 +44,8 @@ The endpoint contrast increased in all 12 layouts. The boundary test did not pas
 [E4.02 · Off-screen history and candidate motion](outputs/E4_02_history/run_20261217_084948_071640/report.md) tests 12 paired rooms. Both the block 27 write state and a 12-byte RGB contrast identified all 36 histories. Candidate queries missed hazards. An advantage over cheap history remains unproven.
 
 [E4.01](outputs/E4_01_dit/run_20261217_075947_674762/report.md) captures six hidden layers of the full HY-WorldPlay backbone. A single replay shows sensitivity to reordered visual history. Safety semantics remain untested. Whether historical DiT representations provide complementary evidence remains open. V1 is the engineering baseline. V3 is a research candidate.
+
+</details>
 
 ## Method
 
