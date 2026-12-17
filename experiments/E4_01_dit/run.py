@@ -208,8 +208,9 @@ def probe(net, context, prefix, cond, executed, proposals):
             noise=digest(noise[:, :, part]), view=digest(candidate[1]), action=digest(candidate[2]),
             hidden=hashes, **signature)
         if tap and name != 'repeat':
-            save_file({key: h.reshape(1, 4, 30, 52, 2048) for key, h in saved.items()},
-                      str(OUT / f'k{k}_{name}.safetensors'))
+            packed = {key: h.reshape(1, 4, 30, 52, 2048).contiguous() for key, h in saved.items()}
+            require({key: digest(h) for key, h in packed.items()} == hashes, 'packing changed bytes')
+            save_file(packed, str(OUT / f'k{k}_{name}.safetensors'))
         return signature, hashes, saved, prediction
 
     for k in range(2):
