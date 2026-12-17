@@ -106,6 +106,9 @@ def audit_inputs(source):
 
 
 def run(source, out):
+    for fn in (render, fingerprint, backproject, distances, _add_box):
+        check(Path(fn.__code__.co_filename).resolve().is_relative_to((out/'frozen_tree').resolve()),
+              ('not loaded from pinned code', fn.__name__))
     inputs, results = audit_inputs(source)
     # Validate the full archived panel before any new comparisons.
     for m in inputs:

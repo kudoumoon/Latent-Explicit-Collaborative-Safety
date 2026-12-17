@@ -23,7 +23,7 @@ frozen=5ef88fbf9a2cba997824da921ddb264d2355ef8a
 echo "$frozen" > "$E4_OUT/frozen"
 old="$E4_OUT/frozen_tree"
 mkdir "$old"
-git archive "$frozen" src/wms experiments/E2_08_memory experiments/E2_13_delayed experiments/E2_15_cover experiments/E2_15_directed | tar xf - -C "$old"
+git archive "$frozen" src/wms experiments/E2_08_memory experiments/E2_13_delayed experiments/E2_15_cover experiments/E2_15_directed tests/test_directed.py | tar xf - -C "$old"
 (cd "$old"; sha256sum --quiet -c "$src/sources.sha256")
 export PYTHONPATH="$old/src:$old"
 lscpu > "$E4_OUT/hardware"
