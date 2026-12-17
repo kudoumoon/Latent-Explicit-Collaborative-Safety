@@ -1,5 +1,7 @@
 # 实验档案
 
+[E4.12 · 移动车体的不可见近端](../outputs/E4_12_extent/run_20261217_104253_890742/report.md) · [首轮审计失败与离线复算](../outputs/E4_12_extent/run_20261217_104253_890742/report.md#audit) · [E4.11 · 同终点轨迹预审方案](../experiments/E4_11_return/design.md)
+
 [E4.09 · 旧空闲失效定位](../outputs/E4_09_recheck/run_20261217_102301_284317/report.md) · [E4.10 · 首次加载失败](../outputs/E4_10_temporal/run_20261217_101823_732485/report.md)
 
 [E4.07 · 历史 K/V 互换](../outputs/E4_07_paths/run_20261217_095402_427847/report.md) · [冻结设计](../experiments/E4_07_paths/design.md) · [E4.09 · 失效定位讨论稿，未运行](../experiments/E4_09_recheck/proposal.md)
