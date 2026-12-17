@@ -6,7 +6,9 @@
 
 ## E4　DiT 中间状态
 
-[E4.01 · 历史写入与提案查询](../outputs/E4_01_dit/run_20261217_075947_674762/report.md)　仅接入与敏感性检查。1 条回放，2 个时刻，其中 1 个有历史。
+[完整的 v1 探索与失败记录](../E4%20v1/README.md) · [v2 新设计](E4_V2.md)
+
+[E4.01 · 历史写入与提案查询](../E4%20v1/outputs/E4_01_dit/run_20261217_075947_674762/report.md)　仅接入与敏感性检查。1 条回放，2 个时刻，其中 1 个有历史。
 
 ## 资料版本
 
@@ -54,7 +56,7 @@ E1.9 是连续交互系列的旧名。P1 至 P4 按主问题对应 E2.01 至 E2.
 
 **保留的故障记录**　[早期运行失败](experiments.md) · [E2.11–12 缺失间隙解析失败](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/9191bb76e8de23edfe53d642f826eecff0d99cec/outputs/E2_11_management/run_20261216_131350_330783/report.md) · [E2.15 环境记录失败](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/9191bb76e8de23edfe53d642f826eecff0d99cec/outputs/E2_15_cover/run_20261216_174919_702127/failure.md)。后者在采集前退出，单列保留，没有计入两轮结果。
 
-**尚无对应结论**　E3 长时闭环、E4 隐式历史可读性和 E5 显隐协同属于[后续研究问题](RESEARCH_PLAN.md)。本索引不把主干部署、特征形状检查或预设场景判决当作这些问题的实验结果。
+**尚无对应结论**　E3 长时闭环、E4 的长期主动读取和 E5 显隐协同属于[后续研究问题](RESEARCH_PLAN.md)。本索引不把主干部署、特征形状检查或预设场景判决当作这些问题的实验结果。
 
 [snapshot]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/tree/9191bb76e8de23edfe53d642f826eecff0d99cec
 [spec]: https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/blob/9191bb76e8de23edfe53d642f826eecff0d99cec/docs/E2_15_V3.md

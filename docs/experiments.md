@@ -1,48 +1,6 @@
 # 实验档案
 
-[E4.25 · 同进度未决动作对](../outputs/E4_25_pairs/run_20261217_141102_965803/report.md)　主组没有可纠正错选。原判定未变，不声称执行安全。
-
-[E4.24 · 运动历史的条件性格心证据](../outputs/E4_24_body/run_20261217_140339_214628/report.md)　双精度 GPU 和独立 CPU 核验。缺少在线安全证明，V1 保持不变。
-
-[E4.23 · 单次新观测的上界与复测](../outputs/E4_23_view/run_20261217_134450_360826/report.md)　保留首次路径失败，停止本组选向研究。
-
-[E4.21 · 里昂人流的连续离视资格](../outputs/E4_21_lyon/run_20261217_132344_644110/report.md)　方向检查失败的场所单列。保留预审否决的初稿与几何界限。
-
-[E4.20 · 分类与行动](../outputs/E4_20_decision/run_20261217_130959_980371/report.md)　完整历史未提高显式运动摘要在本组的决策上限。
-
-[E4.18 · 动作是否选对旧墙？](../outputs/E4_18_denoise/run_20261217_122405_752599/report.md)　两项预设检验均未通过，停止本组静态重访实验。
-
-[E4.17 · 记录轨迹与 GPU 全点扫掠](../outputs/E4_17_trajectory/run_20261217_121556_882776/report.md)　零误放伴随 2,645 次未决，停止在本组追加隐式选帧。
-
-[E4.15 · GPU 重访检验](../outputs/E4_15_revisit/run_20261217_114216_342296/report.md)　同侧减反侧的首步投影区间跨零。
-
-[E4.16 · 同路不同到达时刻](../outputs/E4_16_timing/run_20261217_115238_308559/report.md)　比较运动外推与无提示突停。
-
-[E4.14 · 旧车长的归属](../outputs/E4_14_material/run_20261217_113541_488289/report.md)　五种显式方法在主组达到上限，盲组无法消歧。
-
-[E4 阶段判断](E4_DECISIONS.md) · [E4.11 · 固定动作码和终点的折返](../outputs/E4_11_return/run_20261217_104953_388160/report.md)
-
-[E4.13 · 遮挡后两车换位](../outputs/E4_13_association/run_20261217_105608_246411/report.md) · [冻结方案](../experiments/E4_13_association/design.md)
-
-[E4.10 · 末位置联合干预](../outputs/E4_10_temporal/run_20261217_102556_652516/report.md) · [首次失败](../outputs/E4_10_temporal/run_20261217_101823_732485/report.md) · [E4.13 · 关联与碰撞证据讨论稿](../experiments/E4_13_association/proposal.md)
-
-[E4.12 · 移动车体的不可见近端](../outputs/E4_12_extent/run_20261217_104253_890742/report.md) · [首轮审计失败与离线复算](../outputs/E4_12_extent/run_20261217_104253_890742/report.md#audit) · [E4.11 · 同终点轨迹预审方案](../experiments/E4_11_return/design.md)
-
-[E4.09 · 旧空闲失效定位](../outputs/E4_09_recheck/run_20261217_102301_284317/report.md) · [E4.10 · 首次加载失败](../outputs/E4_10_temporal/run_20261217_101823_732485/report.md)
-
-[E4.07 · 历史 K/V 互换](../outputs/E4_07_paths/run_20261217_095402_427847/report.md) · [冻结设计](../experiments/E4_07_paths/design.md) · [E4.09 · 失效定位讨论稿](../experiments/E4_09_recheck/proposal.md)
-
-[E4.08 · 多障碍下的单帧检索](../outputs/E4_08_retrieval/run_20261217_100521_740564/report.md) · [设计](../experiments/E4_08_retrieval/design.md)
-
-[E4.06 · 单候选间隙](../outputs/E4_06_margin/run_20261217_095103_512760/report.md) · [E4.05-D02 · 跨机复核](../outputs/E4_05_portability/run_20261217_095220_768549/report.md) · [E4.04 · 距离干预](../outputs/E4_04_range/run_20261217_092705_699226/report.md)
-
-[E4.05 · 原深度帧的证据](../outputs/E4_05_witness/run_20261217_093722_137480/report.md) · [设计](../experiments/E4_05_witness/design.md)
-
-[E4.03 · 离视球体自旋与深度等价反例](../outputs/E4_03_spin/run_20261217_091553_870624/report.md) · [E4.02-D03 · 交叉动作干预](../outputs/E4_02_movement/run_20261217_090544_991605/report.md)
-
-[E4.02 · 离视历史与动作条件](../outputs/E4_02_history/run_20261217_084948_071640/report.md) · [主设计](../experiments/E4_02_history/design.md) · [附加反例](../experiments/E4_02_limits/design.md)
-
-[E4.01 · 真实 DiT 中间状态与历史错序](../outputs/E4_01_dit/run_20261217_075947_674762/report.md) · [首次写盘失败](../outputs/E4_01_dit/run_20261217_075246_230496/report.md)
+[E4 v2 · 研究设计与判定边界](E4_V2.md) · [E4 v1 · E4.01–E4.26 全部档案](../E4%20v1/README.md) · [V3 证据状态](V3_STATUS.md)
 
 [E2.15 · V3 规格](E2_15_V3.md) · [D01 对称距离](../outputs/E2_15_cover/run_20261216_174937_748217/report.md) · [D02 单侧距离与来源投影](../outputs/E2_15_directed/run_20261216_175600_247659/report.md) · [逐例查看](e215/LECS-V3.html)
 
