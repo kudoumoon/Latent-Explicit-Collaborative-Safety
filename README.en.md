@@ -16,6 +16,8 @@
 
 A wall and an opening can produce the same current view but require opposite decisions about a backward step. LECS asks which observations a finite memory should retain to assess a proposed motion **before execution**. Ordinary contact is allowed. Missing evidence can defer a decision.
 
+[E4.25 · Which candidate should be checked first?](outputs/E4_25_pairs/run_20261217_141102_965803/report.md)　Both paths were free in all 307 remaining forward pairs. This panel cannot distinguish a better ranker.
+
 [E4.24 · What can the body’s past motion establish?](outputs/E4_24_body/run_20261217_140339_214628/report.md)　Under an independent clearance assumption, 49 recorded positions account for 28 of the 30 extra passes obtained with the full path.
 
 [E4.23 · Can a second look resolve uncertainty?](outputs/E4_23_view/run_20261217_134450_360826/report.md)　Of 2,616 unresolved free paths, three passed the eight-view visibility screen. None passed after simulated remeasurement.
