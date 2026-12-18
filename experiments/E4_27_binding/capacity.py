@@ -208,7 +208,7 @@ def main():
             check_assets(track)
             stamp = time.strftime('%Y%m%d_%H%M%S', time.gmtime())+f'_{time.time_ns()%1000000:06d}'
             run = Path(os.environ['W'])/'E4 v2/outputs/E4_27_binding'/('run_'+stamp)
-            run.mkdir()
+            run.mkdir(parents=True)
             (run/'data').mkdir()
             with (track/'runs').open('a') as file:
                 print(run, file=file)

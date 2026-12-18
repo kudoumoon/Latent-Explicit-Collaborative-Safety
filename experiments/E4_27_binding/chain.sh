@@ -42,7 +42,7 @@ if [[ -n "${PIN_JOB:-}" ]]; then
     while read -r digest asset; do
         test -f "$A/$asset" && test "$PIN_JOB/pins.start" -nt "$A/$asset" || exit 4
     done < "$pins"
-    cp "$PIN_JOB"/pins.{start,end,exit,log} "$TRACK/"
+    cp -p "$PIN_JOB"/pins.{start,end,exit,log} "$TRACK/"
 else
     date -u > "$TRACK/pins.start"
     (cd "$A"; timeout 1800s ionice -c3 nice -n 15 sha256sum --quiet -c "$pins")
