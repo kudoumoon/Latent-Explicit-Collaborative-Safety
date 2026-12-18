@@ -71,3 +71,24 @@ class TestAdmission(unittest.TestCase):
                     capture.old, 'predict', side_effect=InterruptedError('reached prediction')):
                 with self.assertRaisesRegex(InterruptedError, 'reached prediction'):
                     capture.replay(stream=stream)
+
+    def test_official_pose_reader(self):
+        import os
+        if not os.environ.get('E427_CPU_TEST'):
+            self.skipTest('requires frozen NoPeWorld reader')
+        import json
+        import numpy as np
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from experiments.E4_27_binding.official import replay_poses
+        from nopeworld.training.replay import read_jsonl
+        poses = np.broadcast_to(np.eye(4), (34, 5, 4, 4)).copy()
+        poses[5, 2, 0, 3] = 1/3
+        with TemporaryDirectory() as temp:
+            f = Path(temp)/'fixture.jsonl'
+            f.write_text(json.dumps(dict(candidate_poses=poses.tolist()))+'\n')
+            expected = read_jsonl(f)[0]['candidate_poses']
+        actual = replay_poses(poses.tolist())
+        self.assertEqual(actual.dtype, expected.dtype)
+        self.assertEqual(actual.tobytes(), expected.tobytes())
+        self.assertFalse(np.array_equal(actual.astype(np.float64), poses))

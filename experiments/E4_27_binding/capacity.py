@@ -126,7 +126,7 @@ def select(devices, deadline):
             if age >= (60 if s.peers else 10):
                 ready.append((d, s))
         if ready:
-            return min(ready, key=lambda pair: len(pair[1].peers))
+            return min(ready, key=lambda pair: (len(pair[1].peers), devices.index(pair[0]) != 1))
         if now >= log_at:
             log_at = now+60
         time.sleep(1 if first else 10)

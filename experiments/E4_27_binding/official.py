@@ -22,7 +22,23 @@ SOURCE = 'mech_gpu0_1217_1721/paired5880/p35/6c4dafc729c9'
 PIN = 'e525351adb1dd819157f82657c980ad95de363c8e7511b82f7e7a42fafb67ce9'
 
 
+def replay_poses(poses):
+    # Match read_jsonl(HEAVY_FIELDS) BEFORE candidate_camera promotes to FP64.
+    # Reading the Python floats straight into FP64 changes the ray field.
+    result = np.asarray(poses, dtype=np.float32)
+    require(result.shape == (34, 5, 4, 4) and np.isfinite(result).all(), 'candidate poses')
+    return result
+
+
 def inputs():
+    sources = {
+        'NoPeWorld-main/nopeworld/training/replay.py':
+            '5f9bc7e7af48258d6c5406934078e2a6ee090cfd0540502b7b19dffbce74e1d3',
+        'mech_gpu0_1217_1721/paired5880/replay_work.py':
+            '9873d755c3e5d9435b2522cc5e9ab59a483009380e2cd0f799de2936c191f50c',
+    }
+    for name, expected in sources.items():
+        require(sha256((BASE/name).read_bytes()).hexdigest() == expected, 'reader drift')
     files = [BASE/p for p in (ROWS, 'NoPeWorld-main/nopeworld/head/model.py',
                               'NoPeWorld-main/nopeworld/head/choose.py',
                               'NoPeWorld-main/world_models/hy_worldplay.py', HEAD)]
@@ -40,7 +56,7 @@ def inputs():
             row = json.loads(line)
             if row['id'] in cases:
                 require(row['id'] not in rows, 'ambiguous row')
-                rows[row['id']] = row['candidate_poses'], row['interval_ends']
+                rows[row['id']] = replay_poses(row['candidate_poses']), row['interval_ends']
     require(rows.keys() == cases.keys(), 'row identity')
     return cases, rows
 
@@ -54,7 +70,7 @@ def main():
     module = TimestepEmbedder(2048, get_activation_layer('silu'))
     with safe_open(str(WEIGHTS/'ar_distilled_action_model/model.safetensors'), framework='pt') as f:
         module.load_state_dict({k: f.get_tensor('action_in.'+k) for k in module.state_dict()})
-    dit = SimpleNamespace(action_in=module.eval().to(dev, DT))
+    dit = SimpleNamespace(action_in=module.eval().to(dtype=DT).to(dev))
     for i, (key, f) in enumerate(cases.items()):
         row = json.loads((f.parent/'A.json').read_bytes())
         require(row['id'] == key and row['arm'] == 'A', 'case')
@@ -70,7 +86,15 @@ def main():
             values = {'risk': 1-selected['P'], 'intent': fit, 'logits': logits}
             same = {k: np.array_equal(v[0].cpu().numpy(), z['prediction_'+k]) for k, v in values.items()}
             action = int(selected['choice'][0]) == row['modes']['prediction']['choice']
+            errors = {}
+            for k, v in values.items():
+                actual, ref = v[0].cpu().numpy(), z['prediction_'+k]
+                require(actual.dtype == ref.dtype and actual.shape == ref.shape, 'output format')
+                finite = np.isfinite(ref) & np.isfinite(actual)
+                require(finite.any(), 'no finite candidates')
+                errors[k] = float(np.abs(actual[finite]-ref[finite]).max())
             log(stage='official', case=i, tensor=sha256(f.read_bytes()).hexdigest(),
+                pose_sha256=sha256(poses.tobytes()).hexdigest(), max_abs_finite=errors,
                 same=same, action=action)
             require(all(same.values()) and action, 'official head drift')
             del cam
