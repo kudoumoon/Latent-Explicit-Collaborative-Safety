@@ -1,0 +1,73 @@
+from dataclasses import replace
+import unittest
+
+from experiments.E4_27_binding.capacity import GIB, State, guard, permitted
+
+
+class TestAdmission(unittest.TestCase):
+    def test_active_and_parked(self):
+        base = State('GPU-example', 45*GIB, 0, 0, ())
+        self.assertTrue(permitted(base))
+        for key in ('sm', 'engine'):
+            self.assertFalse(permitted(replace(base, **{key: 1})))
+        for status in ('R', 'S', 'D', '?', 't'):
+            self.assertFalse(permitted(replace(base, peers=((100, 101, status, GIB),))))
+        peer = ((100, 101, 'T', 16*GIB),)
+        shared = replace(base, peers=peer, free=30*GIB)
+        self.assertTrue(permitted(shared))
+        self.assertFalse(permitted(replace(shared, free=27*GIB)))
+        guard(shared, replace(shared, sm=100, free=12*GIB, owned=18*GIB))
+        for now in (base, replace(shared, peers=((100, 101, 'R', 16*GIB),)),
+                    replace(shared, uuid='GPU-other'), replace(shared, owned=21*GIB),
+                    replace(shared, free=6*GIB), replace(shared, peers=peer+peer)):
+            with self.assertRaises(RuntimeError):
+                guard(shared, now)
+
+    def test_wait_resets_when_busy(self):
+        from unittest.mock import Mock, patch
+        import experiments.E4_27_binding.capacity as cap
+
+        free = State('GPU-a', 45*GIB, 0, 0, ())
+        gpu = Mock(uuid=free.uuid)
+        gpu.sample.side_effect = [free, replace(free, sm=100), free, free, free]
+        clock = iter([0, 0, 9, 9, 10, 10, 15, 15, 20, 20])
+        with patch.object(cap.time, 'monotonic', side_effect=clock), patch.object(
+                cap.time, 'sleep'), patch.object(cap, 'report'):
+            self.assertEqual(cap.select([gpu], 50), (gpu, free))
+            self.assertEqual(gpu.sample.call_count, 5)
+
+    def test_abort_monitor(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import Mock, patch
+        import experiments.E4_27_binding.capacity as cap
+
+        s = State('GPU-a', 45*GIB, 0, 0, ())
+        for failure in ('monitor', 'exit'):
+            with TemporaryDirectory() as tmp, patch.object(cap, 'report'), patch.object(
+                    cap.subprocess, 'Popen') as popen:
+                gpu = Mock()
+                gpu.sample.side_effect = [s, RuntimeError('NVML lost')]
+                child = popen.return_value
+                child.poll.return_value = None if failure == 'monitor' else 1
+                child.wait.return_value = 1
+                with self.assertRaises(RuntimeError):
+                    cap.supervise(gpu, s, 'capture', 60, Path(tmp))
+                self.assertEqual(child.kill.call_count, int(failure == 'monitor'))
+                child.wait.assert_called_once()
+
+    def test_capture_does_not_forward_cli(self):
+        import os
+        import sys
+        from unittest.mock import patch
+        if not os.environ.get('E427_CPU_TEST'):
+            self.skipTest('requires the frozen HY import environment on the server')
+        from experiments.E4_27_binding import capture
+        for stream in (False, True):
+            with patch.object(sys, 'argv', ['worker.py', 'capture']), patch.object(
+                    capture.torch.cuda, 'device_count', return_value=1), patch.object(
+                    capture.torch.cuda, 'mem_get_info', return_value=(44*GIB, 48*GIB)), patch.object(
+                    capture.old, 'layout'), patch.object(capture.old, 'initialize'), patch.object(
+                    capture.old, 'predict', side_effect=InterruptedError('reached prediction')):
+                with self.assertRaisesRegex(InterruptedError, 'reached prediction'):
+                    capture.replay(stream=stream)

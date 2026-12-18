@@ -75,9 +75,14 @@ def layout(net, prompt, seed, state):
     require(len(seen) == 16 and next(sequence, None) is None, 'incomplete layout')
 
 
-if __name__ == '__main__':
+@torch.no_grad()
+def replay(stream=False):
     old.layout = layout
-    old.main()
+    require(torch.cuda.device_count() == 1 and
+            torch.cuda.mem_get_info()[0] >= (27 if stream else 42)*2**30, 'device gate')
+    torch.manual_seed(402)
+    old.initialize()
+    old.predict()
     ref = [json.loads(r) for r in ledger.splitlines()]
     actual = [json.loads(r) for r in (OUT/'events.jsonl').read_bytes().splitlines()]
     for a, b in zip(actual, ref[:len(actual)], strict=True):
@@ -85,3 +90,7 @@ if __name__ == '__main__':
             require(a[k] == b[k], k)
     require(actual[-1]['stage'] == 'end', 'incomplete')
     print('Verified 48 full writes and 192 queries plus 16 reverse checks.')
+
+
+if __name__ == '__main__':
+    replay()

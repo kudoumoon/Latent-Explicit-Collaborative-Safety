@@ -1,0 +1,81 @@
+"""Preserve frozen arithmetic. In stream mode transfer BF16 blocks without truncation."""
+import ctypes
+import os
+import signal
+import sys
+
+
+def stage(block):
+    # Keep the sole host copy alive. A module must be called through __call__.
+    slots = [(param, param.detach()) for param in block.parameters()]
+    if not slots or any(t.device.type != 'cpu' for _, t in slots):
+        raise ValueError('expected a host block')
+    def enter(module, args):
+        for param, host in slots:
+            param.data = host.to('cuda')
+    def leave(module, args, output):
+        for param, host in slots:
+            param.data = host
+    block.register_forward_pre_hook(enter)
+    block.register_forward_hook(leave, always_call=True)
+
+
+def streamed_load(cls, cfg, checkpoint, dtype, action=False):
+    import torch
+    from safetensors import safe_open
+    from experiments.E4_01_dit import run as core
+    if not action:
+        return core.load(cls, cfg, checkpoint, dtype, action)
+    core.require(cfg == 'transformer/480p_i2v' and dtype == core.DT, 'native HY only')
+    with torch.device('meta'):
+        net = cls.from_config(cls.load_config(str(core.RUNTIME / cfg)))
+        net.add_action_parameters()
+    core.require(not list(net.buffers()) and len(net.double_blocks) == 54, 'architecture')
+    net.to(dtype=dtype).to_empty(device='cpu')
+    params = dict(net.named_parameters())
+    with safe_open(str(core.WEIGHTS/checkpoint), framework='pt') as f:
+        core.require(set(params) == set(f.keys()), 'checkpoint identity')
+        for key, param in params.items():
+            raw = f.get_tensor(key)
+            core.require(raw.dtype == torch.float32 and raw.shape == param.shape, key)
+            param.copy_(raw.to(dtype))
+    net.eval().requires_grad_(False)
+    for key, param in params.items():
+        if not key.startswith('double_blocks.'):
+            param.data = param.data.to('cuda')
+    for block in net.double_blocks:
+        stage(block)
+    core.log(module=cfg, tensors=len(params), dtype=str(dtype))
+    return net
+
+
+def main(task):
+    # Fail closed if the NVML monitor dies, including during module loading.
+    expected = int(os.environ['E427_MONITOR_PID'])
+    if ctypes.CDLL(None).prctl(1, signal.SIGKILL, 0, 0, 0) or os.getppid() != expected:
+        raise RuntimeError('missing supervisor')
+    import torch
+    mode = os.environ['E427_MODE']
+    if mode not in ('resident', 'stream') or torch.cuda.device_count() != 1:
+        raise ValueError('device or mode')
+    free, total = torch.cuda.mem_get_info(0)
+    cap, gate = (18, 27) if mode == 'stream' else (35, 41)
+    if free < gate*2**30:
+        raise RuntimeError('insufficient post-context margin')
+    torch.cuda.set_per_process_memory_fraction(cap*2**30/total, 0)
+    print('mode', mode, 'allocator cap GiB', cap, 'free', free, flush=True)
+    if task == 'official':
+        from . import official
+        official.main()
+    elif task == 'capture':
+        from . import capture
+        if mode == 'stream':
+            capture.old.load = streamed_load
+        capture.replay(stream=mode == 'stream')
+    else:
+        raise ValueError(task)
+    print('peak reserved', torch.cuda.max_memory_reserved(0), flush=True)
+
+
+if __name__ == '__main__':
+    main(*sys.argv[1:])
