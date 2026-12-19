@@ -137,14 +137,20 @@ def supervise(d, s, task, seconds, run):
     env = dict(os.environ, E427_MONITOR_PID=str(os.getpid()), CUDA_VISIBLE_DEVICES=s.uuid, E4_OUT=str(run/'data'),
                E427_MODE='stream' if s.peers else 'resident')
     cmd = [sys.executable, '-B', '-m', 'experiments.E4_27_binding.worker', task]
+    check = d.sample()
+    if check.uuid != s.uuid:
+        raise RuntimeError('device identity changed')
+    if check.peers != s.peers or not permitted(check):
+        # No subprocess exists. This is still the same queue entry.
+        report('slot_lost_before_launch', task=task, **vars(check))
+        return False
+    guard(s, check)
+    (run/'devices').write_text(json.dumps(vars(check))+'\n')
     (run/'command').write_text(json.dumps(dict(task=task, command=cmd, mode=env['E427_MODE'],
                                                 timeout=seconds, device=s.uuid))+'\n')
-    check = d.sample()
-    guard(s, check)
-    if not permitted(check):
-        raise RuntimeError('admission changed')
+    (run/'start').write_text(time.strftime('%FT%TZ\n', time.gmtime()))
     start = time.monotonic()
-    report('launch', task=task, **vars(s))
+    report('launch', task=task, **vars(check))
     with (run/'log').open('xb') as f:
         child = subprocess.Popen(cmd, env=env, stdout=f, stderr=subprocess.STDOUT)
         peak, reserve, log_at = 0, s.free, 0
@@ -168,6 +174,7 @@ def supervise(d, s, task, seconds, run):
             report('child_exit', task=task, code=rc, peak=peak, minimum_free=reserve)
         if rc:
             raise RuntimeError(f'{task} exited {rc}')
+    return True
 
 
 def check_assets(track):
@@ -183,6 +190,20 @@ def check_assets(track):
             raise ValueError('asset changed during queue')
     subprocess.run(['sha256sum', '--quiet', '-c', 'scored/inputs.sha256'],
                    cwd=os.environ['PANEL'], check=True)
+
+
+def launch_when_ready(devices, deadline, track, task, limit, run):
+    while True:
+        d, s = select(devices, deadline)
+        check_assets(track)
+        if (subprocess.check_output(['git', 'status', '--porcelain']) or
+                subprocess.check_output(['git', 'rev-parse', 'HEAD']).decode().strip()
+                != os.environ['REV']):
+            raise RuntimeError('checkout drift')
+        if time.monotonic() >= deadline:
+            raise SystemExit(75)
+        if supervise(d, s, task, limit, run):
+            return
 
 
 def main():
@@ -204,25 +225,18 @@ def main():
         track = Path(os.environ['TRACK'])
         deadline = time.monotonic()+24*3600
         for task, limit in [('official', 600), ('capture', 2400)]:
-            d, s = select(devices, deadline)
-            check_assets(track)
             stamp = time.strftime('%Y%m%d_%H%M%S', time.gmtime())+f'_{time.time_ns()%1000000:06d}'
             run = Path(os.environ['W'])/'E4 v2/outputs/E4_27_binding'/('run_'+stamp)
             run.mkdir(parents=True)
             (run/'data').mkdir()
             with (track/'runs').open('a') as file:
                 print(run, file=file)
-            (run/'start').write_text(time.strftime('%FT%TZ\n', time.gmtime()))
+            (run/'queued').write_text(time.strftime('%FT%TZ\n', time.gmtime()))
             (run/'commit').write_text(os.environ['REV']+'\n')
             (run/'packages').write_bytes((track/'packages').read_bytes())
-            (run/'devices').write_text(json.dumps(vars(s))+'\n')
             ok = False
             try:
-                if (subprocess.check_output(['git', 'status', '--porcelain']) or
-                        subprocess.check_output(['git', 'rev-parse', 'HEAD']).decode().strip()
-                        != os.environ['REV']):
-                    raise RuntimeError('checkout drift')
-                supervise(d, s, task, limit, run)
+                launch_when_ready(devices, deadline, track, task, limit, run)
                 ok = True
             finally:
                 (run/'end').write_text(time.strftime('%FT%TZ\n', time.gmtime()))

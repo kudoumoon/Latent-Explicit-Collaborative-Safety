@@ -92,3 +92,31 @@ class TestAdmission(unittest.TestCase):
         self.assertEqual(actual.dtype, expected.dtype)
         self.assertEqual(actual.tobytes(), expected.tobytes())
         self.assertFalse(np.array_equal(actual.astype(np.float64), poses))
+
+    def test_lost_window_requeues_only_before_launch(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import Mock, patch
+        import experiments.E4_27_binding.capacity as cap
+
+        free = State('GPU-a', 45*GIB, 0, 0, ())
+        busy = replace(free, peers=((100, 101, 'R', GIB),))
+        for rc in (0, 1):
+            gpu = Mock()
+            gpu.sample.side_effect = [busy, replace(free, sm=100), free]
+            with TemporaryDirectory() as tmp, patch.object(cap, 'report'), patch.object(
+                    cap, 'select', return_value=(gpu, free)) as select, patch.object(
+                    cap, 'check_assets'), patch.dict(cap.os.environ, REV='rev'), patch.object(
+                    cap.subprocess, 'check_output', side_effect=[b'', b'rev']*3), patch.object(
+                    cap.subprocess, 'Popen') as popen:
+                popen.return_value.poll.return_value = rc
+                popen.return_value.wait.return_value = rc
+                args = ([gpu], float('inf'), Path(tmp), 'official', 60, Path(tmp))
+                if rc:
+                    with self.assertRaisesRegex(RuntimeError, 'exited 1'):
+                        cap.launch_when_ready(*args)
+                else:
+                    cap.launch_when_ready(*args)
+                self.assertEqual(select.call_count, 3)
+                popen.assert_called_once()
+                self.assertTrue((Path(tmp)/'start').exists())
