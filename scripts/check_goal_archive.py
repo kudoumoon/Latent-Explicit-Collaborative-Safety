@@ -17,6 +17,13 @@ import subprocess
 ROOT = Path(__file__).resolve().parents[1]
 DOC = ROOT / "docs/goal"
 META = ("log", "packages", "command", "launch.sh", "devices", "status")
+MIGRATION = ("run_20261220_134254_948953", "849dcb54ed1cad16ceee7baada44ce703b7b1ee3f44ecb5acb2831b6451b9462")
+
+
+def migrated(record):
+    return record.get("exit") == 1 and (record.get("run"), record.get("log_sha256")) == MIGRATION
+
+
 PATTERN = re.compile(r"run_[0-9]{8}_[0-9]{6}_[0-9]{6}")
 
 
@@ -56,9 +63,13 @@ def audit_private(folder, record, exports):
         if k + "_sha256" in record:
             require(fingerprint(folder / k) == record[k + "_sha256"],
                     "private metadata " + folder.name + "/" + k)
+    for k, pin in record.get("scheduler", {}).items():
+        require(k in ("admission.jsonl", "capacity.json", "nvml.jsonl", "torch.jsonl",
+                      "step.json", "verified.json") and fingerprint(folder/k) == pin,
+                "scheduler metadata " + folder.name)
     for k, pin in exports.items():
         require(fingerprint(folder / "data" / k) == pin, "private export " + folder.name + "/" + k)
-    if record["exit"] == 75:
+    if record["exit"] == 75 or migrated(record):
         require(not any((folder / "data").iterdir()), "nonempty expired queue " + folder.name)
         raw = (folder / "log").read_bytes()
         require(all(b'"event": "' + k + b'"' not in raw for k in (b"launch", b"capped", b"child_exit")),
@@ -76,7 +87,7 @@ def classify(r, legacy, successful, wall):
         require("launch" in r and (not successful or child["code"] == 0), "child status")
         return ("gpu" if successful else "extra"), child["seconds"], r["launch"]["wait"], child["peak"]
     require("launch" not in r and "capped" not in r, "launched without exit")
-    if r["exit"] in (75, 143):
+    if r["exit"] in (75, 143) or migrated(r):
         return "queue", 0., None, None
     return "cpu" if successful else "failed", 0., None, None
 
@@ -103,6 +114,15 @@ def collect(server):
         kind, gpu, wait, peak = classify(r, legacy, successful, wall)
         require(math.isfinite(gpu) and 0 <= gpu <= wall + 2 and
                 (wait is None or math.isfinite(wait) and 0 <= wait <= wall + 2), "elapsed budget")
+        extra = r.get("scheduler", {})
+        if extra:
+            require(all(re.fullmatch("[0-9a-f]{64}", v) for v in extra.values()) and
+                    set(extra).issubset({"admission.jsonl", "capacity.json", "nvml.jsonl",
+                                         "torch.jsonl", "step.json", "verified.json"}),
+                    "invalid scheduler record")
+            if successful and "child_exit" in r:
+                require({"admission.jsonl", "capacity.json", "nvml.jsonl", "torch.jsonl",
+                         "step.json", "verified.json"} == set(extra), "scheduler evidence incomplete")
         metadata = META[:3] if legacy else META
         require(all(re.fullmatch("[0-9a-f]{64}", r[k + "_sha256"]) for k in metadata),
                 "incomplete metadata " + str(rel))
@@ -125,7 +145,7 @@ def collect(server):
         entries.append(dict(number=int(stage_id[3:]), run=name, stage=stage, commit=sha, kind=kind,
                             code=r["exit"], start=r["start"], end=r["end"], seconds=wall,
                             gpu_seconds=gpu, wait_seconds=wait, peak_bytes=peak,
-                            path=str(path.relative_to(ROOT)), files=len(exports), metadata=len(metadata)))
+                            path=str(path.relative_to(ROOT)), files=len(exports), metadata=len(metadata)+len(extra)))
     require(entries, "no records")
     return sorted(entries, key=lambda r: (r["start"], r["run"]))
 
