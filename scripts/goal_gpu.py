@@ -11,6 +11,7 @@ import sys
 import time
 
 from experiments.E4_27_binding.capacity import Device, GIB, checked, report
+from scripts.gpu_priority import permitted
 
 PIN = '9ba83cbb113f4c6a0a05c5a53555309f70524e2948508765e9bfa0ae326a44e7'
 PINS = Path('E4 v1/outputs/E4_15_revisit/run_20261217_114216_342296/assets.sha256')
@@ -71,6 +72,11 @@ def select(devices, deadline):
                 fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
             except BlockingIOError:
                 lock.close()
+                continue
+            if not permitted(Path(os.environ['W'])/'workspace/research_control', i,
+                             os.environ.get('LECS_PRIORITY', '')):
+                lock.close()
+                first.pop(i, None)
                 continue
             state = dev.sample()
             if eligible(state) and state.peers == s.peers and state.uuid == s.uuid:
