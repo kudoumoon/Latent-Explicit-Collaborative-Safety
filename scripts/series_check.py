@@ -80,6 +80,9 @@ def decoded(data, index, seal, events):
 
 
 def codec(data, index, seal, events):
+    entries = (data/"events.jsonl").read_bytes().splitlines(keepends=True)
+    check(seal["events_before_end"] == sha256(b"".join(entries[:-1])).hexdigest(),
+          "codec event digest")
     a, b = data/"encodings.jsonl", data/"cells.jsonl"
     verified(a, seal["encodings"])
     verified(b, seal["cells"])

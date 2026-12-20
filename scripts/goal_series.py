@@ -68,6 +68,7 @@ def args_for(family, i):
 def history(folder, family, first, allowed):
     """No unregistered predecessor, duplicate shard, running job or silent retry."""
     finished, old_stops = set(), set()
+    upstream = {}
     spent = 0.
     for path in sorted(folder.glob("run_*")):
         line = shlex.split(get(path/"command"))
@@ -77,19 +78,23 @@ def history(folder, family, first, allowed):
             check(rc == 0 and fingerprint(path/"data/requests.jsonl") == ROUTE_PIN,
                   "routes changed")
             continue
-        if family == "video" and MODULES["gen"] in line:
-            continue
-        check(MODULES[family] in line, "unrecognized previous run")
-        tail = line[line.index(MODULES[family]):]
-        i = 0 if family == "codec" else int(tail[-1])
-        check(tail == args_for(family, i), "previous command mismatch")
+        kind = "gen" if family == "video" and MODULES["gen"] in line else family
+        check(MODULES[kind] in line, "unrecognized previous run")
+        tail = line[line.index(MODULES[kind]):]
+        i = 0 if kind == "codec" else int(tail[-1])
+        check(0 <= i < LIMITS[kind] and tail == args_for(kind, i), "previous command mismatch")
         raw = (path/"log").read_bytes()
         if rc == 0:
-            check(i < first and i not in finished, "successful shard cannot restart")
-            pin = verify_outputs(path, family, i)["manifest"]
+            pin = verify_outputs(path, kind, i)["manifest"]
             check(allowed.get(path.name) == pin, "previous result not pinned")
-            finished.add(i)
-        elif (family, i) == ("gen", 0) and digest(raw) == FIRST_STOP:
+            if kind != family:
+                check(i not in upstream and not path.is_symlink() and not (path/"data").is_symlink(),
+                      "duplicate or linked generation")
+                upstream[i] = [str((path/"data").resolve(strict=True)), pin]
+            else:
+                check(i < first and i not in finished, "successful shard cannot restart")
+                finished.add(i)
+        elif (kind, i) == ("gen", 0) and digest(raw) == FIRST_STOP:
             check(rc == 1 and not any((path/"data").iterdir()), "original stop")
             spent += 39.
         else:
@@ -98,7 +103,11 @@ def history(folder, family, first, allowed):
                   and allowed.get(path.name) == digest(raw), "unreviewed interruption")
             old_stops.add(path.name)
     check(finished == set(range(first)), "incomplete predecessors")
-    check(spent == (39. if family == "gen" else 0.), "unaccounted earlier time")
+    if family == "video":
+        check(set(upstream) == set(range(LIMITS["gen"])), "incomplete generation set")
+        inputs = json.loads(os.environ["LECS_VIDEO_INPUTS"])
+        check(inputs == [upstream[i] for i in range(LIMITS["gen"])], "generation input order or pin")
+    check(spent == (39. if family in ("gen", "video") else 0.), "unaccounted earlier time")
     return sorted(old_stops)
 
 
@@ -200,6 +209,9 @@ def stage_loop(parent, base, devices, family, first, last, max_wait):
     dev = guard = lock = owner = deadline = None
     wall = time.monotonic()
     spent_wait = 0.
+    waiting_since = None
+    completed, launched = [], []
+    reason = "completed"
     try:
         with ThreadPoolExecutor(max_workers=1) as executor:
             for i in range(first, last+1):
@@ -211,17 +223,16 @@ def stage_loop(parent, base, devices, family, first, last, max_wait):
                         cmd = monitored(executor, guard, dev, owner, deadline, metadata,
                                         folder, track, family, i)
                         if guard is None:
-                            then = time.monotonic()
+                            then = waiting_since = time.monotonic()
                             dev, slot, lock = select(devices, then+max_wait-HANDOFF*(last-first))
                             guard = Continuity(slot)
-                            wait = time.monotonic()-then
-                            spent_wait = wait
                             initial_free = slot.free
                             monitored(executor, guard, dev, None, time.monotonic()+10, verify)
                         else:
                             release_window(guard, dev, owner, deadline, initial_free)
-                            wait = time.monotonic()-(deadline-HANDOFF)
-                            spent_wait += wait
+                        wait = time.monotonic()-waiting_since
+                        spent_wait += wait
+                        waiting_since = None
                         check(spent_wait <= max_wait, "queue time limit")
                         env = environment(family, i)
                         env.update(CUDA_VISIBLE_DEVICES=dev.uuid, LECS_PARENT=str(os.getpid()),
@@ -229,6 +240,7 @@ def stage_loop(parent, base, devices, family, first, last, max_wait):
                                    E4_OUT=str(folder/"data"))
                         if deadline and time.monotonic() >= deadline:
                             raise Conflict("handoff_timeout")
+                        launched.append(i)
                         report("launch", card=dev.index, uuid=dev.uuid, shared=guard.policy.shared,
                                timeout=budget(family, i), wait=wait, args=args_for(family, i),
                                allocator_gib=guard.policy.allocator, series=True)
@@ -242,10 +254,12 @@ def stage_loop(parent, base, devices, family, first, last, max_wait):
                             lock = None
                             proof = verify_outputs(folder, family, i)
                         else:
+                            waiting_since = finished
                             proof = monitored(executor, guard, dev, owner, deadline,
                                               verify_outputs, folder, family, i)
                         report("files_verified", **proof)
                         put(folder/"verified.json", json.dumps(proof))
+                        completed.append(i)
                         rc = 0
                 except SystemExit as exc:
                     if exc.code == 75:
@@ -258,10 +272,19 @@ def stage_loop(parent, base, devices, family, first, last, max_wait):
                 finally:
                     record_exit(track, folder, rc)
                 report("verified", family=family, index=i, **proof)
+    except BaseException as error:
+        reason = ("queue_timeout" if isinstance(error, SystemExit) and error.code == 75
+                  else str(error) if isinstance(error, Conflict) else type(error).__name__)
+        raise
     finally:
         if lock:
             lock.close()
-        report("series_end", elapsed=time.monotonic()-wall, admission_and_handoffs=spent_wait)
+        end = time.monotonic()
+        if waiting_since is not None:
+            spent_wait += end-waiting_since
+        report("series_end", elapsed=end-wall, admission_and_handoffs=spent_wait,
+               completed=completed, launch_attempts=launched, reason=reason,
+               not_started=[n for n in range(first, last+1) if n not in launched])
 
 
 def main(family, start, stop):

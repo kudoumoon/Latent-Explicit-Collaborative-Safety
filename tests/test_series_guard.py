@@ -2,6 +2,7 @@
 from dataclasses import replace
 import io
 import json
+import os
 from pathlib import Path
 import subprocess
 import tempfile
@@ -11,8 +12,8 @@ from unittest.mock import Mock, patch
 from experiments.E4_27_binding.capacity import State, GIB
 from scripts.gpu_allocation import (Conflict, Continuity, LiveDevice, finish_own, progress,
                                     supervise)
-from scripts.goal_series import budget, history, release_window
-from scripts.series_check import fingerprint
+from scripts.goal_series import budget, history, release_window, stage_loop, MODULES
+from scripts.series_check import codec, fingerprint
 
 BASE = State("GPU-test", 31*GIB, 0, 0, ((111, 88, "S", 16*GIB),))
 
@@ -25,7 +26,7 @@ class GuardTests(unittest.TestCase):
     def test_cpu_states_release_and_departure(self):
         g = Continuity(BASE)
         for s in ("R", "D", "S"):
-            g.check(replace(changed(s), sm=100, engine=80, owned=20*GIB, free=9*GIB), {999})
+            g.check(replace(changed(s), sm=100, engine=80, owned=20*GIB, free=9*GIB), set())
         g.check(changed(used=15), set())
         g.check(replace(BASE, peers=()), set())
         self.assertEqual((g.transitions, g.left, g.released), (3, 1, GIB))
@@ -88,17 +89,21 @@ class GuardTests(unittest.TestCase):
 
     def test_last_sample_and_since_launch_deadline(self):
         device = Mock()
-        device.sample.side_effect = [BASE, changed(used=17)]
+        device.sample.side_effect = [BASE, replace(changed(used=17), free=10*GIB, owned=19*GIB)]
         device.activity.return_value = set()
         child = Mock(pid=900, returncode=0)
         child.poll.return_value = 0
         with tempfile.TemporaryDirectory() as path, patch(
                 "scripts.gpu_allocation.subprocess.Popen", return_value=child), patch(
-                    "scripts.gpu_allocation.report"):
+                    "scripts.gpu_allocation.report") as logging:
             with self.assertRaisesRegex(Conflict, "allocation_grew"):
                 supervise(device, Continuity(BASE), [], {}, 2400, path, io.StringIO())
             child.kill.assert_not_called()
+            self.assertEqual(logging.call_args.kwargs["reserve"], 10*GIB)
+            self.assertEqual(logging.call_args.kwargs["peak"], 19*GIB)
+            self.assertEqual(logging.call_args_list[-2].kwargs["last_free"], 10*GIB)
         guard = Mock()
+        guard.last_state = BASE
         guard.stats.return_value = {}
         guard.poll.return_value = BASE
         with patch("scripts.gpu_allocation.subprocess.Popen", return_value=child), patch(
@@ -151,3 +156,64 @@ class GuardTests(unittest.TestCase):
         self.assertEqual(sum(budget("video", i) for i in range(2)), 4800)
         with self.assertRaisesRegex(ValueError, "part"):
             budget("gen", 6)
+
+    def test_foreign_activity_even_after_short_lived_process(self):
+        for state in (BASE, replace(BASE, free=44*GIB, peers=())):
+            dev = Mock()
+            dev.sample.return_value = state
+            dev.activity.side_effect = [{999}, {777, 999}]
+            guard = Continuity(state)
+            guard.poll(dev, 999)
+            with self.assertRaisesRegex(Conflict, "unattributed"):
+                guard.poll(dev, 999)
+
+    def test_wait_accounting_on_timeout(self):
+        with tempfile.TemporaryDirectory() as tmp, patch("scripts.goal_series.metadata"), patch(
+                "scripts.goal_series.select", side_effect=SystemExit(75)), patch(
+                "scripts.goal_series.time.monotonic", side_effect=[1, 3, 6903]), patch(
+                "scripts.goal_series.report") as out:
+            base = Path(tmp)
+            (base/"track").mkdir()
+            (base/"track/start").write_text("locked")
+            with self.assertRaises(SystemExit):
+                stage_loop(base/"track", base, [], "gen", 0, 5, 7200)
+            final = out.call_args.kwargs
+            self.assertEqual(final["admission_and_handoffs"], 6900)
+            self.assertEqual(final["not_started"], list(range(6)))
+            self.assertEqual(final["reason"], "queue_timeout")
+
+    def test_video_only_after_verified_ordered_set(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {}), patch(
+                "scripts.goal_series.verify_outputs", side_effect=lambda p, k, i: {"manifest": str(i)}), patch(
+                "scripts.goal_series.FIRST_STOP", fingerprint(Path(__file__))):
+            base = Path(tmp)
+            pins, selected = {}, []
+            def record(name, i, rc):
+                folder = base/name
+                (folder/"data").mkdir(parents=True)
+                (folder/"command").write_text(f'python -m {MODULES["gen"]} {i}')
+                (folder/"log").write_bytes(Path(__file__).read_bytes() if rc else b"ok")
+                (folder/"exit").write_text(str(rc))
+                return folder
+            record("run_stop", 0, 1)
+            with self.assertRaisesRegex(ValueError, "incomplete generation"):
+                history(base, "video", 0, {})
+            for i in range(6):
+                path = record("run_"+str(i), i, 0)
+                pins[path.name] = str(i)
+                selected.append([str((path/"data").resolve()), str(i)])
+            for inputs in (list(reversed(selected)), selected[:1]*6, []):
+                os.environ["LECS_VIDEO_INPUTS"] = json.dumps(inputs)
+                with self.assertRaisesRegex(ValueError, "input order"):
+                    history(base, "video", 0, pins)
+            os.environ["LECS_VIDEO_INPUTS"] = json.dumps(selected)
+            self.assertEqual(history(base, "video", 0, pins), [])
+            with self.assertRaisesRegex(ValueError, "not pinned"):
+                history(base, "video", 0, {})
+
+    def test_tampered_codec_events(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp)
+            (p/"events.jsonl").write_bytes(b'{}\n{}\n')
+            with self.assertRaisesRegex(ValueError, "codec event digest"):
+                codec(p, 0, {"events_before_end": "0"*64}, [])

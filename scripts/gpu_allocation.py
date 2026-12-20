@@ -99,6 +99,7 @@ class Continuity:
         self.uuid = initial.uuid
         self.policy = Policy(bool(initial.peers))
         self.live = index_peers(initial.peers)
+        self.last_state = initial
         self.since = sample_time()
         self.last = time.monotonic()
         self.samples = 0
@@ -124,6 +125,8 @@ class Continuity:
                 raise Conflict("resident_allocation_grew")
         if busy & self.live.keys():
             raise Conflict("resident_device_activity")
+        if busy:
+            raise Conflict("unattributed_device_activity")
         for pid, (_, flag, used) in peers.items():
             _, old_flag, old_used = self.live[pid]
             self.transitions += flag != old_flag
@@ -137,8 +140,11 @@ class Continuity:
         if now < self.since:
             raise Conflict("clock_regressed")
         state = dev.sample(owner)
+        self.last_state = state
         # Use an overlapping interval, including the previous NVML update.
-        busy = dev.activity(max(0, self.since-1_500_000)) if self.policy.shared else set()
+        busy = dev.activity(max(0, self.since-1_500_000))
+        if owner is not None:
+            busy.discard(owner)
         self.since = now
         if time.monotonic() - self.last > 5:
             raise Conflict("monitor_gap")
@@ -221,10 +227,13 @@ def supervise(dev, guard, cmd, env, budget, output, log, deadline=None):
     except BaseException as error:
         finish_own(child)
         report("guard_stop", reason=str(error) if isinstance(error, Conflict) else type(error).__name__,
+               last_free=guard.last_state.free, last_owned=guard.last_state.owned,
                shared=guard.policy.shared, **guard.stats(), **progress(output))
         raise
     finally:
         code = child.returncode if child.returncode is not None else finish_own(child)
+        reserve = min(reserve, guard.last_state.free)
+        peak = max(peak, guard.last_state.owned)
         report("child_exit", code=code, seconds=time.monotonic()-start,
                peak=peak, reserve=reserve, **guard.stats())
     return child.pid, finished
