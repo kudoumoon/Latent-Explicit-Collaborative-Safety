@@ -120,3 +120,24 @@ class TestAdmission(unittest.TestCase):
                 self.assertEqual(select.call_count, 3)
                 popen.assert_called_once()
                 self.assertTrue((Path(tmp)/'start').exists())
+
+    def test_authorized_gpu1(self):
+        import os
+        from unittest.mock import Mock, patch
+        import experiments.E4_27_binding.capacity as cap
+        s = State('GPU-a', 22*GIB, 100, 35, ((100, 111, 'R', 25*GIB),))
+        sleeping = replace(s, peers=((100, 111, 'S', 25*GIB),))
+        with patch.dict(os.environ, E427_SHARED_UUID=s.uuid), patch.object(cap, 'report'):
+            gpu = Mock(uuid=s.uuid)
+            gpu.sample.return_value = s
+            self.assertEqual(cap.select([None, gpu], float('inf')), (gpu, s))
+            with self.assertRaises(RuntimeError):
+                cap.select([gpu], float('inf'))
+            self.assertFalse(permitted(replace(s, free=21*GIB)))
+            guard(s, replace(sleeping, owned=15*GIB, free=7*GIB))
+            for bad in (replace(s, free=6*GIB), replace(s, owned=16*GIB),
+                        replace(s, uuid='GPU-0'), replace(s, peers=s.peers*2),
+                        replace(s, peers=((100, 112, 'R', 25*GIB),)),
+                        replace(s, peers=((100, 111, 'R', 26*GIB),))):
+                with self.assertRaises(RuntimeError):
+                    guard(s, bad)

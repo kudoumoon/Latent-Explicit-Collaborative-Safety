@@ -83,7 +83,27 @@ class Device:
         return State(self.uuid, mem.free, util.gpu, util.memory, tuple(sorted(peers)), owned)
 
 
+def shared_uuid():
+    return os.environ.get('E427_SHARED_UUID')
+
+
+def same_slot(before, now):
+    if not shared_uuid():
+        return before.uuid == now.uuid and before.peers == now.peers
+    # A pre-existing job may switch between running and sleeping. Never
+    # admit an unknown process, a reused PID or a changed allocation.
+    def identities(state):
+        return [(pid, start, used) for pid, start, status, used in state.peers]
+    return (before.uuid == now.uuid == shared_uuid() and
+            all(start > 0 and status in ('R', 'S', 'T') and 0 < used < 2**64-1
+                for pid, start, status, used in now.peers) and
+            identities(before) == identities(now))
+
+
 def permitted(state):
+    if shared_uuid():
+        return (same_slot(state, state) and state.free >= 22*GIB and
+                (bool(state.peers) or state.sm == state.engine == 0))
     # Only a kernel-reported group stop qualifies for unattended sharing.
     # T must be confirmed for every peer, not just an idle utilization sample.
     return (state.sm == state.engine == 0 and
@@ -93,9 +113,9 @@ def permitted(state):
 
 
 def guard(before, now):
-    if now.uuid != before.uuid or now.peers != before.peers:
+    if not same_slot(before, now):
         raise RuntimeError('GPU identity, peer membership, state or allocation changed')
-    limit = 20 if before.peers else 37
+    limit = 15.5 if shared_uuid() else (20 if before.peers else 37)
     if now.free < 7*GIB or now.owned > limit*GIB:
         raise RuntimeError('device reserve or process budget breached')
 
@@ -106,6 +126,15 @@ def report(event, **kw):
 
 
 def select(devices, deadline):
+    if shared_uuid():
+        if len(devices) < 2 or devices[1].uuid != shared_uuid():
+            raise RuntimeError('shared job requires verified GPU 1')
+        d = devices[1]
+        s = d.sample()
+        report('shared_inspect', **vars(s))
+        if not permitted(s):
+            raise RuntimeError('shared device unavailable')
+        return d, s
     first = {}
     previous = {}
     log_at = 0
@@ -135,14 +164,16 @@ def select(devices, deadline):
 
 def supervise(d, s, task, seconds, run):
     env = dict(os.environ, E427_MONITOR_PID=str(os.getpid()), CUDA_VISIBLE_DEVICES=s.uuid, E4_OUT=str(run/'data'),
-               E427_MODE='stream' if s.peers else 'resident')
+               E427_MODE='stream' if shared_uuid() or s.peers else 'resident')
     cmd = [sys.executable, '-B', '-m', 'experiments.E4_27_binding.worker', task]
     check = d.sample()
     if check.uuid != s.uuid:
         raise RuntimeError('device identity changed')
-    if check.peers != s.peers or not permitted(check):
+    if not same_slot(s, check) or not permitted(check):
         # No subprocess exists. This is still the same queue entry.
         report('slot_lost_before_launch', task=task, **vars(check))
+        if shared_uuid():
+            raise RuntimeError('shared slot changed before launch')
         return False
     guard(s, check)
     (run/'devices').write_text(json.dumps(vars(check))+'\n')
@@ -166,7 +197,7 @@ def supervise(d, s, task, seconds, run):
                 if elapsed >= log_at:
                     report('watch', task=task, peak=peak, minimum_free=reserve, **vars(current))
                     log_at = elapsed+30
-                time.sleep(.2)
+                time.sleep(.05 if shared_uuid() else .2)
         finally:
             if child.poll() is None:
                 child.kill()

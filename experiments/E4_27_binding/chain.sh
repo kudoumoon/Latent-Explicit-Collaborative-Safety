@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run only from a dedicated clean checkout. One attempt. Never force co-tenancy with an active job.
+# Run only from a dedicated clean checkout. One attempt. Active sharing requires a separately authorized UUID.
 set -euo pipefail
 umask 077
 : "${W:?}" "${A:?}" "${TRACK:?}" "${REV:?}" "${ADDRESSES:?}"

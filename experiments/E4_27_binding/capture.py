@@ -78,8 +78,9 @@ def layout(net, prompt, seed, state):
 @torch.no_grad()
 def replay(stream=False):
     old.layout = layout
+    gate = 21 if stream and os.environ.get("E427_SHARED_UUID") else (27 if stream else 42)
     require(torch.cuda.device_count() == 1 and
-            torch.cuda.mem_get_info()[0] >= (27 if stream else 42)*2**30, 'device gate')
+            torch.cuda.mem_get_info()[0] >= gate*2**30, 'device gate')
     torch.manual_seed(402)
     old.initialize()
     old.predict()

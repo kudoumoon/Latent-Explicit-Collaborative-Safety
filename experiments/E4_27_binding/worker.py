@@ -49,6 +49,27 @@ def streamed_load(cls, cfg, checkpoint, dtype, action=False):
     return net
 
 
+def staged_text(pipe, original_text):
+    """Use the frozen text routine with only its FP16 layer placement changed."""
+    import torch
+
+    class Loader:
+        @staticmethod
+        def _load_text_encoders(path, device):
+            enc, other = pipe._load_text_encoders(path, torch.device('cpu'))
+            model = enc.model
+            if len(model.layers) != 28 or enc.dtype != torch.float16 or other is not None:
+                raise ValueError('unexpected text encoder')
+            for name, child in model.named_children():
+                if name != 'layers':
+                    child.to(device)
+            for layer in model.layers:
+                stage(layer)
+            return enc, other
+
+    return original_text(Loader)
+
+
 def main(task):
     # Fail closed if the NVML monitor dies, including during module loading.
     expected = int(os.environ['E427_MONITOR_PID'])
@@ -60,6 +81,11 @@ def main(task):
         raise ValueError('device or mode')
     free, total = torch.cuda.mem_get_info(0)
     cap, gate = (18, 27) if mode == 'stream' else (35, 41)
+    shared = os.environ.get('E427_SHARED_UUID')
+    if shared:
+        if mode != 'stream' or os.environ['CUDA_VISIBLE_DEVICES'] != shared:
+            raise RuntimeError('shared device mismatch')
+        cap, gate = (4 if task == 'official' else 14.5), 21
     if free < gate*2**30:
         raise RuntimeError('insufficient post-context margin')
     torch.cuda.set_per_process_memory_fraction(cap*2**30/total, 0)
@@ -71,6 +97,9 @@ def main(task):
         from . import capture
         if mode == 'stream':
             capture.old.load = streamed_load
+        if shared:
+            original_text = capture.old.base.text
+            capture.old.base.text = lambda pipe: staged_text(pipe, original_text)
         capture.replay(stream=mode == 'stream')
     else:
         raise ValueError(task)
