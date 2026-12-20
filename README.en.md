@@ -18,7 +18,9 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
-The proposed study reads committed DiT features before measuring what the first denoising pass adds. Geometry checks the body path. The DiT generates video. Their joint benefit remains an open question.
+[Research log](GOAL_STATUS.md) · [Paired generation tests](docs/goal/E4_29/report.md) · [Full-prefix video controls](docs/goal/E4_30/report.md)
+
+We verified 48 history writes and 192 first-step queries. The first-step selector showed no reliable held-out gain on this development panel. Geometry checks the body path. The DiT generates video. Their joint benefit remains an open question.
 
 [E4 v1 archive, including failures](E4%20v1/README.md) · [V3 implementation and evidence](docs/V3_STATUS.md)
 
