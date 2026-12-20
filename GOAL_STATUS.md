@@ -2,7 +2,7 @@
 
 [项目全景](docs/goal/PROJECT_MAP.md) · [大型验证与工作量](docs/goal/VALIDATION.md) · [执行规范](LECS_Codex_Goal.md) · [证据矩阵](EVIDENCE_MATRIX.md) · [已结束作业](docs/goal/RUNS.md) · [调度 V3](docs/goal/GPU_SCHEDULER_V3.md) · [V3 证据](docs/V3_STATUS.md) · [E4 证据](docs/E4_27_29.md) · [封存失败](E4%20v1/docs/E4_DECISIONS.md) · [预审与接管](docs/goal/intake.md)
 
-2026-12-20 17:14 UTC。研究分支 research/e4-v2。任务书 3dfc041，初始研究证据 9531804。何月涛授权内部独立审查后连续执行受控选型，不含主干长训、扩大费用、动用旧留出或合入 main。旧登记的 E2 状态不覆盖 E4。
+2026-12-20 17:46 UTC。研究分支 research/e4-v2。任务书 3dfc041，初始研究证据 9531804。何月涛授权内部独立审查后连续执行受控选型，不含主干长训、扩大费用、动用旧留出或合入 main。旧登记的 E2 状态不覆盖 E4。
 
 [LingBot-World 2.0 第二主干](docs/goal/LINGBOT_V2.md)的代码与官方样例已静态核对。未下载权重，未执行推理。
 
@@ -36,7 +36,7 @@
 | PASS-NEGATIVE | [E4.47 选择上限](docs/goal/E4_47/report.md) | 0cbc83a，run_20261220_170851_257081，CPU 1 s。事后选较八臂固定最优 −0.005475%，严格修复 0。已[独审](docs/goal/E4_47/review.md) |
 | 未执行 | [E4.48 预测回读收益](docs/goal/E4_48/decision.md) | E4.47 未过门，D01 禁用。无取特征或拟合 |
 | PASS | [E4.49 历史传感器对照](experiments/E4_49_sensor_challenge/design.md) | [预审 GO](docs/goal/E4_49/preflight.md)。52e51e5 在 CPU 9 s 内[封存 96 份提案](docs/goal/E4_49/inputs/record.json)，cbab708 评分 run_20261220_144145_984967，[24 个评分批次](docs/goal/E4_49/report.md) 14:47:17 全部完成，332 s。[独审](docs/goal/E4_49/review.md)确认模板可饱和，接缝明显受损。无新 GPU 前向 |
-| 正式生成中 | [E4.50 历史写入](docs/goal/WRITE_DIRECTION.md) | 两项[工程独审](docs/goal/E4_50/engineering_postreview.md) PASS。[正式签核](docs/goal/E4_50/formal_preflight.md)后冻结 61fc49e。卡 0 于 17:08:42 启动 write50_61fc49e005，首片 run_20261220_170842_863847。四种写法与三个低成本输出对照。先核 6 片，再进 4 片解码，最后隔离评分和独审。另见[测试边界](docs/goal/E4_50/regression_note.md) |
+| 生成进行中 | [E4.50 历史写入](docs/goal/WRITE_DIRECTION.md) | [工程独审](docs/goal/E4_50/engineering_postreview.md)与[正式签核](docs/goal/E4_50/formal_preflight.md)已完成。独立运行树 61fc49e，[回归记录](docs/goal/E4_50/regression_note.md)另列。write50_61fc49e005 已核 1/6 片，56 次实际生成与 8 条等输入引用，首片另有 4 次反序。[最近核验片](docs/goal/E4_50/formal/write/0/record.json)。生成累计 2255.32 GPU 秒，等待 0.03 秒，峰值 19.123 GiB。尚未评分。 |
 | 已结束 | E4 v1 的候选方向性、V3 代替完整物理基准、从排序直接推安全 | 均无充分正向证据；保留既有负结果，不重开留出 |
 
 ## 恢复顺序
