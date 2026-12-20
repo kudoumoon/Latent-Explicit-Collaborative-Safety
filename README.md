@@ -16,7 +16,7 @@
 
 只看眼前的画面，身后有墙和身后有开口可能完全一样。对准备后退的人，两种情形却需要不同判断。LECS 研究如何在动作发生前，从有限的观察历史中找出与整条运动轨迹有关的证据，同时允许绕行和正常接触。
 
-[**当前长期任务与复核进度**](GOAL_STATUS.md)　·　[选型规范](LECS_Codex_Goal.md)
+[**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
 [**E4.27–29 · 读出实验、失败案例与生成误差审计**](docs/E4_27_29.md)　·　[机制设计](docs/E4_V2.md)
 
