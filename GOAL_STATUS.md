@@ -2,7 +2,9 @@
 
 [执行规范](LECS_Codex_Goal.md) · [证据矩阵](EVIDENCE_MATRIX.md) · [已结束作业](docs/goal/RUNS.md) · [调度 V3](docs/goal/GPU_SCHEDULER_V3.md) · [V3 证据](docs/V3_STATUS.md) · [E4 证据](docs/E4_27_29.md) · [封存失败](E4%20v1/docs/E4_DECISIONS.md) · [预审与接管](docs/goal/intake.md)
 
-2026-12-20 15:08 UTC。研究分支 research/e4-v2。任务书 3dfc041，初始研究证据 9531804。何月涛授权内部独立审查后连续执行受控选型，不含主干长训、扩大费用、动用旧留出或合入 main。旧登记的 E2 状态不覆盖 E4。
+2026-12-20 15:25 UTC。研究分支 research/e4-v2。任务书 3dfc041，初始研究证据 9531804。何月涛授权内部独立审查后连续执行受控选型，不含主干长训、扩大费用、动用旧留出或合入 main。旧登记的 E2 状态不覆盖 E4。
+
+[LingBot-World 2.0 第二主干](docs/goal/LINGBOT_V2.md)的代码与官方样例已静态核对。未下载权重，未执行推理。
 
 ## 当前问题
 
@@ -20,7 +22,7 @@
 | PASS | [E4.35 相对位姿](docs/goal/E4_35/report.md) | 7835727，pose35_78357275c2，90 s CPU，单平面静态开发标定。24/24 纹理滑移仍获接受 |
 | PASS-NEGATIVE | [E4.36 约束标定](docs/goal/E4_36/report.md) | 39d9aea，constraint36_39d9aea84f，22 s CPU，半像素视差停止向生成 RGB 外推 |
 | PASS | [E4.37 证据回读](docs/goal/E4_37/report.md) | 340cc09，18 s CPU。仅几何支持门通过。固定单帧 8 是必要对照 |
-| 正在生成 | [E4.38 读取干预](experiments/E4_38_reread/design.md) | 8b6d97e [封存](docs/goal/E4_38/inputs/seal.json)，CPU 5 s。eaeecf7 首片 [技术中断](docs/goal/E4_38/interrupted/review.md) 经独审，[旧排队](docs/goal/E4_38/queue1/record.json) 13:42:25 退出 75，无计算。第二队列[主动迁移](docs/goal/E4_38/migration/review.md)。e971b49 首片 run_20261220_142032_458021，于 14:21:02 在卡 0 启动，14:36:35 退出 0。[首片](docs/goal/E4_38/generation/0/record.json) 64 行含 48 次真实生成。第二片 run_20261220_143635_985380 15:00:17 启动卡 0，未获研究结论 |
+| 正在生成 | [E4.38 读取干预](experiments/E4_38_reread/design.md) | 8b6d97e [封存](docs/goal/E4_38/inputs/seal.json)，CPU 5 s。eaeecf7 首片 [技术中断](docs/goal/E4_38/interrupted/review.md) 经独审，[旧排队](docs/goal/E4_38/queue1/record.json) 13:42:25 退出 75，无计算。第二队列[主动迁移](docs/goal/E4_38/migration/review.md)。e971b49 首片 run_20261220_142032_458021，于 14:21:02 在卡 0 启动，14:36:35 退出 0。[首片](docs/goal/E4_38/generation/0/record.json) 64 行含 48 次真实生成。[第二片](docs/goal/E4_38/generation/1/record.json) 15:00:17 在卡 0 启动，15:17:23 退出 0，64 行、52 次生成。第三片运行，尚无评分 |
 | PASS-NEGATIVE | [E4.39 相机确认](docs/goal/E4_39/report.md) | af014bb，confirm39_af014bb865，run_20261220_123356_611503，CPU 510 s。4/5700 已接受超限。单次 started.once，禁止重复 |
 | 未执行 | [E4.40 编解码标定](experiments/E4_40_codec_pose/design.md) | E4.39 失败，D01 禁用，零预算消耗 |
 | PASS-NEGATIVE | [E4.41 纹理位移](docs/goal/E4_41/report.md) | d12a52d，image41_d12a52d4a3，run_20261220_125445_187249，CPU 36 s。往返三点 52/96，不用裸峰补值 |
@@ -41,7 +43,7 @@
 
 ## 资源及下一步
 
-WSL 只调度与审计。服务器为计算和私有原件所在地。每次先查 tmux、runs、exit、log 和进程。无退出码不重启。锁属于项目，不能提供系统独占。卡 0 和 1 发现其他工作，队列独立于 WSL 检查准入。无付费余额数据，不扩额度。允许活跃共享。UUID 变化、真实显存不足、资产或精度漂移、超时、非有限数、散列不符均停止自有任务。保留现场。27、30、34 成功子进程合计 3955.53 s，另 27 失败约 260 s，38 等 296.49 s 后中断计 38.31 s。任务前旧超时 3365 s 另列。38 首片另用 933.015 s，余 5 份生成与 2 份解码各 ≤2400 s，尚未验收部分上限 4.667 卡时。各子进程扣实耗，卡时不含排队。E4.44 另有独立上限。两项均有唯一工作树，不能改动。
+WSL 只调度与审计。服务器为计算和私有原件所在地。每次先查 tmux、runs、exit、log 和进程。无退出码不重启。锁属于项目，不能提供系统独占。卡 0 和 1 发现其他工作，队列独立于 WSL 检查准入。无付费余额数据，不扩额度。允许活跃共享。UUID 变化、真实显存不足、资产或精度漂移、超时、非有限数、散列不符均停止自有任务。保留现场。27、30、34 成功子进程合计 3955.53 s，另 27 失败约 260 s，38 等 296.49 s 后中断计 38.31 s。任务前旧超时 3365 s 另列。38 首两片另用约 933 和 1026 s，余 4 份生成与 2 份解码各 ≤2400 s，尚未验收部分上限 4 卡时。各子进程扣实耗，卡时不含排队。E4.44 另有独立上限。两项均有唯一工作树，不能改动。
 
 [主动共享策略与工程复审](docs/goal/GPU_SCHEDULER_V3.md) e971b49，替代 D02a 的准入和监控。项目优先队列至 2026-12-21 11:22:42 UTC。卡 0 已按单次授权交接，等待任务由脚本每秒查双卡。E4.38 六片依次验收，按片执行 `python -B -m scripts.check_e438 --generation 0`（片号 0 至 5）。六片全部核验并绑定地址和内容后，另起 `bash scripts/goal_run.sh series video 0 1`。成功再做 CPU 评分与独审。E4.44 已核验 96 份编码和 144 段新增解码及单线程评分，不重启。任何实际中断先独审。不得靠观察未完成结果调整协议。两份旧预备 E4.44 脚本均未启动，作废保留。
 
