@@ -77,3 +77,6 @@ events.out.tfevents.*
 /outputs/E2_10_*/run_*/environment_report.json
 /replications/
 /E4 v1/outputs/**
+
+# Sealed per-run metadata is published through docs/goal/E4_36/data/.
+/outputs/E4_36_constraint/run_*/data/config.json
