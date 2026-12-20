@@ -32,3 +32,22 @@ class TestPrefix(unittest.TestCase):
             rows[i] = dict(rows[i], seed=-1)
             with self.assertRaises(ValueError):
                 split_prefix(rows, self.ref)
+
+    def test_new_predictions_start_clean(self):
+        from tempfile import TemporaryDirectory
+        from experiments.E4_27_binding.resume import publish
+        with TemporaryDirectory() as tmp:
+            stage, out = Path(tmp)/'verified_prefix', Path(tmp)/'data'
+            stage.mkdir()
+            out.mkdir()
+            name = 'pred_fixture.npy'
+            (stage/name).touch()
+            (stage/'resume.json').write_text(json.dumps(dict(files={name: 'fixture'})))
+            self.assertFalse(list(out.glob('pred_*.npy')))
+            with self.assertRaisesRegex(ValueError, 'missing new'):
+                publish(stage, out)
+            (out/'events.jsonl').touch()
+            publish(stage, out)
+            self.assertTrue((out/name).samefile(stage/name))
+            with self.assertRaisesRegex(ValueError, 'collision'):
+                publish(stage, out)

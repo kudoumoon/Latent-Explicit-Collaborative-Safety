@@ -96,3 +96,14 @@ def prepare(workspace, out, reference, expected_hash):
     with (out/'resume.json').open('x') as stream:
         json.dump(evidence, stream, indent=2)
     return seeds, start, rows[start:stop]
+
+
+def publish(stage, out):
+    """Only link verified local copies after the frozen predictor finishes."""
+    check((out/'events.jsonl').is_file(), 'missing new prediction ledger')
+    info = json.loads((stage/'resume.json').read_text())
+    names = [*info['files'], 'resume.json']
+    check(all(not (out/name).exists() and not (out/name).is_symlink() for name in names),
+          'prefix collision')
+    for name in names:
+        (out/name).hardlink_to(stage/name)

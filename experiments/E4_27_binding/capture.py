@@ -80,8 +80,10 @@ def replay(stream=False):
     ref = [json.loads(r) for r in ledger.splitlines()]
     prior = os.environ.get('E427_PRIOR_SHA')
     if prior:
-        from .resume import prepare, verify_files
-        reused, offset, prefix = prepare(Path(os.environ['W']), OUT, ref, prior)
+        from .resume import prepare, verify_files, publish
+        stage = OUT.parent/'verified_prefix'
+        stage.mkdir()
+        reused, offset, prefix = prepare(Path(os.environ['W']), stage, ref, prior)
 
         def remaining(net, prompt, seed, state):
             if seed not in reused:
@@ -99,6 +101,7 @@ def replay(stream=False):
     if prior:
         # The combined sequence exists only for checking. Never synthesize
         # new raw events for a layout calculated by the earlier process.
+        publish(stage, OUT)
         actual = actual[:offset] + prefix + actual[offset:]
         require(len(list(OUT.glob('*.npy'))) == 516, 'joint array count')
         verify_files(OUT, old.SEEDS, ref)
