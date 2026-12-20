@@ -104,6 +104,18 @@ class AdmissionTests(unittest.TestCase):
             with patch.dict(os.environ, {"LECS_DEVICES": "1=GPU-b,0=GPU-a"}):
                 self.assertEqual(len(devices_from_env(None)), 2)
 
+    def test_two_jobs_can_fit_without_head_of_line_blocking(self):
+        from scripts.gpu_priority import ready
+        control = self.root/"workspace/research_control"
+        a, b = Mock(), Mock()
+        a.sample.return_value = replace(self.active, free=25*GIB)
+        b.sample.return_value = replace(self.active, free=21*GIB)
+        codec = profile("codec")
+        with ready(control, "codec", "", codec.rank, codec.need, codec.seconds, [0, 1]):
+            dev, _, lock = select([(0, a), (1, b)], time.monotonic()+2, self.plan, self.task)
+            lock.close()
+            self.assertIs(dev, b)
+
     def test_cuda_telemetry(self):
         cuda, stop = Mock(), Mock()
         cuda.memory_allocated.return_value = 1

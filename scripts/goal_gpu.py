@@ -16,7 +16,7 @@ import time
 from experiments.E4_27_binding.capacity import checked, report
 from scripts.gpu_allocation import Continuity, LiveDevice, supervise
 from scripts.gpu_plan import efficiency, profile
-from scripts.gpu_priority import ready, has_turn
+from scripts.gpu_priority import companion_slots, ready, has_turn
 
 PIN = '9ba83cbb113f4c6a0a05c5a53555309f70524e2948508765e9bfa0ae326a44e7'
 PINS = Path('E4 v1/outputs/E4_15_revisit/run_20261217_114216_342296/assets.sha256')
@@ -79,7 +79,12 @@ def select(devices, deadline, plan, folder, before_launch=None):
                     swing = downward(samples[i])
                     eta = efficiency(state, plan, swing)
                     choices.append((eta, i, dev, state, swing))
-                for eta, i, dev, state, swing in sorted(choices):
+                free = {i: state.free-swing for _, i, _, state, swing in choices}
+                other = companion_slots(control, ticket, free)
+                # If another READY task can fit on just one card, try the other
+                # card first. Otherwise use the lowest predicted time.
+                ranked = sorted(choices, key=lambda row: (other == {row[1]}, row[0], row[1]))
+                for eta, i, dev, state, swing in ranked:
                     status = "memory"
                     if eligible(state, plan, swing):
                         lock = (control/f"gpu{i}.lock").open("a")

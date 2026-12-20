@@ -101,6 +101,24 @@ def ready(control, task, tag, rank, need, seconds, cards):
                 path.rename(root / ("closed_" + path.name))
 
 
+def companion_slots(control, ticket, available):
+    """Two-card matching. Preserve space for the highest other feasible task.
+
+    A recommendation only. Admission still reacquires the card lock and checks
+    live priority and memory immediately before starting each child.
+    """
+    with records(control) as root:
+        owners = current(root, time.time())
+        for row in _live(root):
+            if row["ticket"] == ticket:
+                continue
+            possible = {i for i in row["cards"] if available.get(i, 0) >= row["need"]
+                        and (i not in owners or row["tag"] == owners[i])}
+            if possible:
+                return possible
+    return set()
+
+
 def has_turn(control, ticket, index, available):
     """Caller holds the card lock and supplies free bytes less dynamic variation."""
     if type(index) is not int or index not in (0, 1):
