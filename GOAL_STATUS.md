@@ -2,7 +2,7 @@
 
 [执行规范](LECS_Codex_Goal.md) · [V3 证据](docs/V3_STATUS.md) · [E4 证据](docs/E4_27_29.md) · [封存失败](E4%20v1/docs/E4_DECISIONS.md) · [预审与接管](docs/goal/intake.md)
 
-2026-12-20 11:30 UTC。研究分支 research/e4-v2。任务书 3dfc041，初始研究证据 9531804。何月涛授权内部独立审查后连续执行受控选型，不含主干长训、扩大费用、动用旧留出或合入 main。旧登记的 E2 状态不覆盖 E4。
+2026-12-20 11:45 UTC。研究分支 research/e4-v2。任务书 3dfc041，初始研究证据 9531804。何月涛授权内部独立审查后连续执行受控选型，不含主干长训、扩大费用、动用旧留出或合入 main。旧登记的 E2 状态不覆盖 E4。
 
 ## 当前问题
 
@@ -10,10 +10,11 @@
 
 | 状态 | 实验与依赖 | 证据或恢复点 |
 |---|---|---|
-| 运行 | E4.27 官方面板 + 8 个已验布局和 4 个补算布局 | GPU 0，代码 c0de0d4，gpu027_c0de0d446c，run_20261220_112939_508459、run_20261220_112958_311718 |
-| 可恢复 | E4.27 旧超时采集 | run_20261220_061450_146861 的 344 份已核验数组；不拼接未完成布局 |
-| 依赖待审 | E4.28 B 与 E4.29 full | 各自独立、依赖 E4.27 完整校验与审稿通过，各 900 s CPU，禁止用子集替代 |
-| 准备 | [E4.30 生成与往返](experiments/E4_30_decode/design.md)、[E4.31 可辨识性](experiments/E4_31_observability/design.md)、[E4.32 反侧历史](experiments/E4_32_interference/design.md) | 开发性独立任务。E4.30 仅依赖 E4.15、18，E4.31 使用冻结几何，E4.32 使用既有成对结果 |
+| 待审 | [E4.27 绑定](docs/goal/E4_27/report.md) | c0de0d4，gpu027_c0de0d446c，采集结束 11:43:09 UTC。B33 48/48、B27 192/192。不可重复启动 |
+| 已回收分片 | E4.27 旧超时 | run_20261220_061450_146861 的 344 份已核验数组。保留旧现场 |
+| 待审依赖 | E4.28 B 与 E4.29 full | 各自独立，依赖 E4.27 完整校验与审稿通过，各 900 s CPU。FEATURES 为 run_20261220_112958_311718/data |
+| 运行 | [E4.30 解码](experiments/E4_30_decode/design.md) | 22ba345，d30tmux_22ba345db6，run_20261220_113952_486365。卡 0 排队 261 s 后 11:44:13 UTC 启动，2400 s 上限。误启的准入进程在无 CUDA 子进程时结束，退出 [143](docs/goal/E4_30/admission/record.json) |
+| 待归档审查 | [E4.31 可辨识性](docs/goal/E4_31/report.md)、[E4.32 反侧历史](docs/goal/E4_32/report.md) | c153b48，分别 68、43 s CPU，无 GPU 成本。仅开发与反例 |
 | 已结束 | E4 v1 的候选方向性、V3 代替完整物理基准、从排序直接推安全 | 均无充分正向证据；保留既有负结果，不重开留出 |
 
 ## 资源及下一步
@@ -22,8 +23,8 @@ WSL 只调度与审计。服务器从 ~/yuetao/World Model Safety 进入。先�
 
 ```bash
 tmux -L lecs ls
-q="workspace/incoming/gpu027_c0de0d446c"
-tail -5 "$q/log"
+q="workspace/incoming/d30tmux_22ba345db6"
+tail -5 "$(cat "$q/runs")/log"
 cat "$q/runs"
 test ! -f "$q/exit" || cat "$q/exit"
 ```
