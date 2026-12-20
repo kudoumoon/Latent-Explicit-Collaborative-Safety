@@ -10,9 +10,9 @@
 
 | 状态 | 实验与依赖 | 证据或恢复点 |
 |---|---|---|
-| 待审 | [E4.27 绑定](docs/goal/E4_27/report.md) | c0de0d4，gpu027_c0de0d446c，采集结束 11:43:09 UTC。B33 48/48、B27 192/192。不可重复启动 |
+| PASS | [E4.27 绑定](docs/goal/E4_27/report.md) | c0de0d4，gpu027_c0de0d446c，采集结束 11:43:09 UTC。B33 48/48、B27 192/192。不可重复启动 |
 | 已回收分片 | E4.27 旧超时 | run_20261220_061450_146861 的 344 份已核验数组。保留旧现场 |
-| 待审依赖 | E4.28 B 与 E4.29 full | 各自独立，依赖 E4.27 完整校验与审稿通过，各 900 s CPU。FEATURES 为 run_20261220_112958_311718/data |
+| 待审 | [E4.28 B](docs/goal/E4_28/report.md) 与 [E4.29 full](docs/goal/E4_29/report.md) | c153b48，read28_c153b486fa、inc29_c153b486fa，CPU 35 s 和 32 s。FEATURES 为 run_20261220_112958_311718/data |
 | 运行 | [E4.30 解码](experiments/E4_30_decode/design.md) | 22ba345，d30tmux_22ba345db6，run_20261220_113952_486365。卡 0 排队 261 s 后 11:44:13 UTC 启动，2400 s 上限。误启的准入进程在无 CUDA 子进程时结束，退出 [143](docs/goal/E4_30/admission/record.json) |
 | PASS-NEGATIVE | [E4.31 可辨识性](docs/goal/E4_31/report.md)、[E4.32 反侧历史](docs/goal/E4_32/report.md) | c153b48，分别 68、43 s CPU，无 GPU 成本。仅开发与反例 |
 | 已结束 | E4 v1 的候选方向性、V3 代替完整物理基准、从排序直接推安全 | 均无充分正向证据；保留既有负结果，不重开留出 |
