@@ -11,7 +11,8 @@ from experiments.E4_15_revisit import run as old
 from experiments.E4_29_increment.run import bits, check, digest, ledgers, table, write
 from experiments.E4_30_decode.run import encode
 from experiments.E4_44_codec_null.common import sensor
-from scripts.write_jobs import key, original, stage
+from scripts.write_jobs import key, original, stage, upstream
+from .integrity import binding
 from .display import OUT, prepare, render
 from .protocol import DESIGN, admit, selection
 
@@ -27,6 +28,7 @@ def verified(index, pilot):
           and first["design"] == DESIGN and first["rows"] == stage(events, "video") and
           [key(row) for row in first["rows"]] == natural and
           first["inputs"] == json.loads(os.environ["E450_INPUTS"]), "natural seal required")
+    binding(first, json.loads(os.environ["E450_INPUTS"]), upstream(pilot, verify_files=False), OUT)
     return first, digest(raw)
 
 
