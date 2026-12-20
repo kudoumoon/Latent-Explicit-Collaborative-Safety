@@ -138,11 +138,10 @@ def progress(root):
     return result
 
 
-def supervise(dev, guard, cmd, env, budget, output, log):
+def supervise(dev, guard, cmd, env, budget, output, log, on_start=None):
     """Persist every child outcome. A failed shard always requires reconciliation."""
-    state = guard.poll(dev)
-    if not guard.ready(state):
-        raise Conflict("lost_before_child")
+    # The final sample came after verification under this device lock.
+    state = guard.last_state
     reserve, peak = state.free, 0
     tick = start = time.monotonic()
     prior = (start, 0, 0)
@@ -150,6 +149,8 @@ def supervise(dev, guard, cmd, env, budget, output, log):
     with path.open("x", buffering=1) as trace:
         child = subprocess.Popen(cmd, env=env, stdout=log, stderr=subprocess.STDOUT)
         try:
+            if on_start:
+                on_start()
             while child.poll() is None:
                 state = guard.poll(dev, child.pid)
                 reserve, peak = min(reserve, state.free), max(peak, state.owned)

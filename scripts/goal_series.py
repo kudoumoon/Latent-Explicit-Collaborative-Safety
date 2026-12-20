@@ -210,24 +210,26 @@ def stage_loop(parent, base, devices, family, first, last, max_wait):
                     if measurement is not None:
                         plan = replace(measurement, units=plan.units,
                                        seconds=measurement.seconds*plan.units/measurement.units)
+                    env = child_env(dict(env, TRACK=str(track)), folder, plan)
                     waiting_since = time.monotonic()
                     dev, slot, lock = select(devices, waiting_since+max_wait-spent_wait,
-                                             plan, folder, lock)
+                                             plan, folder, verify)
                     wait = time.monotonic()-waiting_since
                     spent_wait += wait
                     waiting_since = None
                     guard = Continuity(slot, plan)
-                    verify()
-                    env = child_env(dict(env, TRACK=str(track)), folder, plan, slot)
-                    launched.append(i)
-                    report("launch", card=dev.index, uuid=dev.uuid, shared=bool(slot.peers),
-                           timeout=budget(family, i), wait=wait, args=args_for(family, i),
-                           allocator_bytes=plan.allocator, series=True)
+                    env["CUDA_VISIBLE_DEVICES"] = slot.uuid
+
+                    def on_start():
+                        launched.append(i)
+                        report("launch", card=dev.index, uuid=dev.uuid, shared=bool(slot.peers),
+                               timeout=budget(family, i), wait=wait, args=args_for(family, i),
+                               allocator_bytes=plan.allocator, series=True)
+
                     peak, seconds = supervise(dev, guard, cmd, env, budget(family, i),
-                                              folder/"data", log)
-                    if i == last:
-                        lock.close()
-                        lock = None
+                                              folder/"data", log, on_start)
+                    lock.close()
+                    lock = None
                     proof = verify_outputs(folder, family, i)
                     seal = json.loads((folder/"data"/("capture.json" if family == "codec"
                                        else "seal.json")).read_bytes())

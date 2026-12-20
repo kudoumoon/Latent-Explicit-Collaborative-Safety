@@ -63,14 +63,12 @@ def downward(samples):
     return max([0]+[a-b for a, b in zip(samples, list(samples)[1:])])
 
 
-def select(devices, deadline, plan, folder, held=None):
+def select(devices, deadline, plan, folder, before_launch=None):
     control = Path(os.environ["W"])/"workspace/research_control"
     tag = os.environ.get("LECS_PRIORITY", "")
     samples = {i: deque(maxlen=9) for i, _ in devices}
     report("ready", **plan.record())
     with ready(control, folder.name, tag, plan.rank, plan.need, plan.seconds, samples) as ticket:
-        if held:
-            held.close()
         with (folder/"admission.jsonl").open("x", buffering=1) as audit:
             while time.monotonic() < deadline:
                 now = time.monotonic()
@@ -98,11 +96,23 @@ def select(devices, deadline, plan, folder, held=None):
                                     status = "memory_recheck"
                                 elif not has_turn(control, ticket, i, fresh.free-extra):
                                     status = "priority"
-                                elif time.monotonic() < deadline:
-                                    report("selected", card=i, free=fresh.free, sm=fresh.sm,
-                                           peers=len(fresh.peers), variation=extra, estimate=eta)
-                                    admitted = True
-                                    return dev, fresh, lock
+                                else:
+                                    if before_launch:
+                                        before_launch()
+                                        final = dev.sample()
+                                        extra = max(extra, fresh.free-final.free,
+                                                    state.free-final.free)
+                                        fresh = final
+                                    if not eligible(fresh, plan, extra):
+                                        status = "last_drop"
+                                        samples[i].append(fresh.free)
+                                    elif time.monotonic() >= deadline:
+                                        status = "expired"
+                                    else:
+                                        report("selected", card=i, free=fresh.free, sm=fresh.sm,
+                                               peers=len(fresh.peers), variation=extra, estimate=eta)
+                                        admitted = True
+                                        return dev, fresh, lock
                         finally:
                             if not admitted:
                                 lock.close()
@@ -163,10 +173,10 @@ def worker(module, args):
             sensor.result()
 
 
-def child_env(env, folder, plan, slot):
+def child_env(env, folder, plan):
     with (folder/"capacity.json").open("x") as stream:
         print(json.dumps(plan.record()), file=stream)
-    return dict(env, CUDA_VISIBLE_DEVICES=slot.uuid, LECS_PARENT=str(os.getpid()),
+    return dict(env, LECS_PARENT=str(os.getpid()),
                 LECS_LIMIT_BYTES=str(plan.allocator), E4_OUT=str(folder/"data"))
 
 
@@ -188,16 +198,20 @@ def main():
     checked(lib.nvmlInit_v2())
     try:
         devices = devices_from_env(lib)
+        cmd = [sys.executable, "-B", "-m", "scripts.goal_gpu", "child", *sys.argv[1:]]
+        env = child_env(os.environ, folder, plan)
         start = time.monotonic()
-        device, slot, lock = select(devices, start+max_wait, plan, folder)
+        device, slot, lock = select(devices, start+max_wait, plan, folder, verify)
         with lock:
-            verify()
-            cmd = [sys.executable, "-B", "-m", "scripts.goal_gpu", "child", *sys.argv[1:]]
-            env = child_env(os.environ, folder, plan, slot)
-            report("launch", uuid=slot.uuid, card=device.index, shared=bool(slot.peers),
-                   timeout=timeout, wait=time.monotonic()-start, args=sys.argv[1:],
-                   allocator_bytes=plan.allocator)
-            supervise(device, Continuity(slot, plan), cmd, env, timeout, folder/"data", sys.stdout)
+            env["CUDA_VISIBLE_DEVICES"] = slot.uuid
+
+            def on_start():
+                report("launch", uuid=slot.uuid, card=device.index, shared=bool(slot.peers),
+                       timeout=timeout, wait=time.monotonic()-start, args=sys.argv[1:],
+                       allocator_bytes=plan.allocator)
+
+            supervise(device, Continuity(slot, plan), cmd, env, timeout, folder/"data",
+                      sys.stdout, on_start)
     finally:
         checked(lib.nvmlShutdown())
 

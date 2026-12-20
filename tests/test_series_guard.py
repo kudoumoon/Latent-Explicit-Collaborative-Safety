@@ -12,8 +12,11 @@ from unittest.mock import Mock, patch
 from experiments.E4_27_binding.capacity import State, GIB
 from scripts.gpu_allocation import (Conflict, Continuity, LiveDevice, finish_own, progress,
                                     supervise)
-from scripts.goal_series import budget, history, release_window, stage_loop, MODULES
+from scripts.goal_series import budget, history, stage_loop, MODULES
 from scripts.series_check import codec, fingerprint
+from scripts.gpu_plan import profile
+
+PLAN = profile("gen")
 
 BASE = State("GPU-test", 31*GIB, 0, 0, ((111, 88, "S", 16*GIB),))
 
@@ -23,46 +26,25 @@ def changed(signal="S", used=16, start=88):
 
 
 class GuardTests(unittest.TestCase):
-    def test_cpu_states_release_and_departure(self):
-        g = Continuity(BASE)
-        for s in ("R", "D", "S"):
-            g.check(replace(changed(s), sm=100, engine=80, owned=20*GIB, free=9*GIB), set())
-        g.check(changed(used=15), set())
-        g.check(replace(BASE, peers=()), set())
-        self.assertEqual((g.transitions, g.left, g.released), (3, 1, GIB))
-        self.assertEqual((g.policy.cap, g.policy.allocator), (22, 20))
-        with self.assertRaisesRegex(Conflict, "new_compute"):
-            g.check(BASE, set())
-
-    def test_no_new_id_activity_resume_or_growth(self):
-        peer = (112, 12, "S", GIB)
-        for state, ids, reason in (
-            (changed(used=17), set(), "allocation_grew"),
-            (changed(start=90), set(), "reused"),
-            (changed(signal="?"), set(), "unknown"),
-            (replace(BASE, peers=BASE.peers+(peer,)), set(), "new_compute"),
-            (replace(BASE, uuid="other"), set(), "device_changed"),
-            (BASE, {111}, "resident_device"),
-            (replace(BASE, free=7*GIB-1), set(), "below"),
-            (replace(BASE, owned=22*GIB+1), set(), "memory_cap"),
-        ):
-            with self.subTest(reason=reason), self.assertRaisesRegex(Conflict, reason):
-                Continuity(BASE).check(state, ids)
-        g = Continuity(BASE)
-        g.check(changed(used=15), set())
-        with self.assertRaisesRegex(Conflict, "allocation_grew"):
-            g.check(changed(used=16), set())
-        with self.assertRaisesRegex(Conflict, "resumed"):
-            Continuity(changed(signal="T")).check(BASE, set())
-
-    def test_empty_slot(self):
-        initial = replace(BASE, free=45*GIB, peers=())
-        g = Continuity(initial)
-        self.assertEqual((g.policy.cap, g.policy.allocator), (37, 35))
-        with self.assertRaisesRegex(Conflict, "new_compute"):
-            g.check(BASE, set())
+    def test_shared_computation_never_fakes_a_conflict(self):
+        for initial in (BASE, changed(signal="T"), replace(BASE, peers=())):
+            guard = Continuity(initial, PLAN)
+            for s in (changed("R", 17), changed("D", 19, 90), changed("?"),
+                      replace(BASE, peers=BASE.peers+((112, 32, "R", GIB),)),
+                      replace(BASE, peers=()), BASE):
+                guard.check(replace(s, sm=100, engine=100, owned=12*GIB, free=4*GIB))
+            self.assertEqual(guard.pressure, 6)
+            self.assertEqual(guard.samples, 6)
+            self.assertGreater(guard.transitions, 0)
+            self.assertTrue(guard.ready(replace(BASE, sm=100, engine=100, free=PLAN.need)))
+            self.assertFalse(guard.ready(replace(BASE, free=PLAN.need-1)))
+            self.assertFalse(guard.ready(replace(BASE, owned=1)))
+            with self.assertRaisesRegex(Conflict, "device_changed"):
+                guard.check(replace(BASE, uuid="other"))
+            with self.assertRaisesRegex(Conflict, "invalid_memory"):
+                guard.check(replace(BASE, owned=2**64-1))
         with self.assertRaisesRegex(Conflict, "not_admitted"):
-            Continuity(replace(BASE, free=29*GIB))
+            Continuity(replace(BASE, free=PLAN.need-1), PLAN)
 
     def test_live_uuid_and_failed_sensor(self):
         a, b = Mock(uuid=BASE.uuid), Mock(uuid="different")
@@ -73,9 +55,9 @@ class GuardTests(unittest.TestCase):
                 device.sample()
         source = Mock()
         source.sample.return_value = BASE
-        source.activity.side_effect = RuntimeError("NVML unavailable")
+        source.sample.side_effect = RuntimeError("NVML unavailable")
         with self.assertRaisesRegex(RuntimeError, "unavailable"):
-            Continuity(BASE).poll(source, 999)
+            Continuity(BASE, PLAN).poll(source, 999)
 
     def test_only_child_and_terminate_first(self):
         for needs_kill in (True, False):
@@ -89,41 +71,60 @@ class GuardTests(unittest.TestCase):
 
     def test_last_sample_and_since_launch_deadline(self):
         device = Mock()
-        device.sample.side_effect = [BASE, replace(changed(used=17), free=10*GIB, owned=19*GIB)]
-        device.activity.return_value = set()
+        device.sample.side_effect = [replace(changed(used=17), free=10*GIB, owned=15*GIB)]
         child = Mock(pid=900, returncode=0)
         child.poll.return_value = 0
-        with tempfile.TemporaryDirectory() as path, patch(
+        with tempfile.TemporaryDirectory() as p, patch(
                 "scripts.gpu_allocation.subprocess.Popen", return_value=child), patch(
                     "scripts.gpu_allocation.report") as logging:
-            with self.assertRaisesRegex(Conflict, "allocation_grew"):
-                supervise(device, Continuity(BASE), [], {}, 2400, path, io.StringIO())
+            peak, seconds = supervise(device, Continuity(BASE, PLAN), [], {}, 2400,
+                                      Path(p)/"data", io.StringIO())
             child.kill.assert_not_called()
             self.assertEqual(logging.call_args.kwargs["reserve"], 10*GIB)
-            self.assertEqual(logging.call_args.kwargs["peak"], 19*GIB)
-            self.assertEqual(logging.call_args_list[-2].kwargs["last_free"], 10*GIB)
+            self.assertEqual(peak, 15*GIB)
         guard = Mock()
         guard.last_state = BASE
         guard.stats.return_value = {}
         guard.poll.return_value = BASE
-        with patch("scripts.gpu_allocation.subprocess.Popen", return_value=child), patch(
+        with tempfile.TemporaryDirectory() as p, patch(
+                "scripts.gpu_allocation.subprocess.Popen", return_value=child), patch(
                 "scripts.gpu_allocation.report"), patch("scripts.gpu_allocation.time.monotonic",
                                                         side_effect=(1, 3, 3, 3)):
             with self.assertRaisesRegex(Conflict, "limit_at_exit"):
-                supervise(device, guard, [], {}, 1, ".", io.StringIO())
+                supervise(device, guard, [], {}, 1, Path(p)/"data", io.StringIO())
 
-    def test_handoff_resets_on_alloc_or_nonzero_activity(self):
-        g, dev = Mock(), Mock()
-        g.poll.side_effect = [BASE, replace(BASE, engine=2), BASE, replace(BASE, owned=GIB),
-                              BASE, BASE, BASE]
-        g.ready.side_effect = Continuity(BASE).ready
-        clock = iter(i for i in range(1, 8) for _ in range(2))
-        with patch("scripts.goal_series.time.monotonic", side_effect=clock), patch(
-                "scripts.goal_series.time.sleep"):
-            release_window(g, dev, 123, 30, BASE.free)
-        self.assertEqual(g.poll.call_count, 7)
-        with self.assertRaisesRegex(Conflict, "handoff_idle"):
-            release_window(g, dev, 123, -1, BASE.free)
+    def test_v3_migration_is_not_generic_restart(self):
+        from scripts import goal_series as g
+        with tempfile.TemporaryDirectory() as p, patch.dict(os.environ, {"W": p}):
+            base = Path(p)/"base"
+            job = Path(p)/"workspace/incoming/batch38_c0b81f88c4"
+            job.mkdir(parents=True)
+            (job/"exit").write_text("130")
+            (job/"bootstrap.log").write_text("parent")
+            (job/"migration.json").write_text("stop")
+            for name in ("run_a", g.MIGRATED):
+                item = base/name
+                (item/"data").mkdir(parents=True)
+                (item/"exit").write_text("1")
+                (item/"command").write_text(f'python -m {MODULES["gen"]} 0')
+                (item/"commit").write_text("c0b81f88c4a7e0beab854fb433b7e16c6a667f44")
+                (item/"log").write_text("KeyboardInterrupt" if name == g.MIGRATED else "first")
+            pin = fingerprint(item/"log")
+            allowed = {g.MIGRATED: pin}
+            with patch.multiple(g, FIRST_STOP=fingerprint(base/"run_a/log"), MIGRATION_LOG=pin,
+                                MIGRATION_PARENT=fingerprint(job/"bootstrap.log"),
+                                MIGRATION_REASON=fingerprint(job/"migration.json")):
+                self.assertEqual(history(base, "gen", 0, allowed), [g.MIGRATED])
+                for file, payload in ((item/"log", "launch"), (job/"exit", "1"),
+                                      (item/"data/extra", "value"), (item/"exit", "75")):
+                    prior = file.read_bytes() if file.exists() else None
+                    file.write_text(payload)
+                    with self.assertRaises(ValueError):
+                        history(base, "gen", 0, allowed)
+                    if prior is None:
+                        file.unlink()
+                    else:
+                        file.write_bytes(prior)
 
     def test_queue_no_automatic_retry(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -156,16 +157,6 @@ class GuardTests(unittest.TestCase):
         self.assertEqual(sum(budget("video", i) for i in range(2)), 4800)
         with self.assertRaisesRegex(ValueError, "part"):
             budget("gen", 6)
-
-    def test_foreign_activity_even_after_short_lived_process(self):
-        for state in (BASE, replace(BASE, free=44*GIB, peers=())):
-            dev = Mock()
-            dev.sample.return_value = state
-            dev.activity.side_effect = [{999}, {777, 999}]
-            guard = Continuity(state)
-            guard.poll(dev, 999)
-            with self.assertRaisesRegex(Conflict, "unattributed"):
-                guard.poll(dev, 999)
 
     def test_wait_accounting_on_timeout(self):
         with tempfile.TemporaryDirectory() as tmp, patch("scripts.goal_series.metadata"), patch(

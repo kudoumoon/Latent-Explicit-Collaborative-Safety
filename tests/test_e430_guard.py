@@ -1,26 +1,120 @@
+"""Scheduler V3 resource tests. CUDA counters and NVML are mocked."""
 from dataclasses import replace
+import json
+import os
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import time
 import unittest
+from unittest.mock import Mock, patch
 
 from experiments.E4_27_binding.capacity import GIB, State
-from scripts.goal_gpu import eligible, protect
+from scripts.goal_gpu import devices_from_env, downward, eligible, select, telemetry
+from scripts.gpu_plan import profile, STREAM, ROUNDTRIP, PREFIX
 
 
 class AdmissionTests(unittest.TestCase):
-    def test_idle_only(self):
-        slot = State('GPU-test', 43*GIB, 0, 0, ())
-        self.assertTrue(eligible(slot))
-        self.assertFalse(eligible(replace(slot, free=41*GIB)))
-        shared = replace(slot, peers=((123, 1234, 'S', 14*GIB),), free=30*GIB)
-        self.assertTrue(eligible(shared))
-        for change in (dict(free=29*GIB), dict(sm=1), dict(engine=1),
-                       dict(peers=((123, 1234, 'R', 14*GIB),))):
-            self.assertFalse(eligible(replace(shared, **change)))
+    def setUp(self):
+        d = TemporaryDirectory()
+        self.addCleanup(d.cleanup)
+        self.root = Path(d.name)
+        self.task = self.root/"run_001"
+        self.task.mkdir()
+        (self.root/"workspace/research_control").mkdir(parents=True)
+        env = patch.dict(os.environ, {"W": d.name, "LECS_PRIORITY": ""})
+        env.start()
+        self.addCleanup(env.stop)
+        self.plan = profile("gen")
+        self.active = State("GPU-test", self.plan.need, 100, 100, ((123, 1234, "R", 14*GIB),))
 
-    def test_guard(self):
-        slot = State('GPU-test', 32*GIB, 0, 0, ((1, 2, 'S', 16*GIB),))
-        protect(slot, replace(slot, sm=100, owned=22*GIB, free=8*GIB))
-        for change in (dict(free=7*GIB-1), dict(owned=22*GIB+1), dict(peers=()),
-                       dict(peers=((1, 2, 'R', 16*GIB),)), dict(uuid='GPU-different'),
-                       dict(peers=((1, 3, 'S', 16*GIB),))):
-            with self.assertRaises(RuntimeError):
-                protect(slot, replace(slot, **change))
+    def test_native_peaks_from_records_and_update(self):
+        root = Path(__file__).resolve().parents[1]/"docs/goal"
+        for path, expected in (("E4_27/complete/E4_27_binding/run_20261220_112958_311718", STREAM),
+                               ("E4_30/capture", ROUNDTRIP), ("E4_34/capture", PREFIX)):
+            receipt = json.loads((root/path/"record.json").read_bytes())
+            end = json.loads((root/path/"events.jsonl").read_bytes().splitlines()[-1])
+            self.assertEqual((end["allocated"], end["reserved"],
+                              receipt.get("child_exit", receipt)["peak"]), expected)
+        p = self.plan
+        updated = p.measured({"allocated": 15*GIB, "reserved": 16*GIB}, 17*GIB, 600, "run_a")
+        self.assertGreater(updated.need, p.need)
+        self.assertGreater(profile("codec").need, p.need)
+        with self.assertRaisesRegex(ValueError, "unprofiled"):
+            profile("unapproved")
+
+    def test_busy_device_selected_on_first_tick(self):
+        dev = Mock()
+        dev.sample.return_value = self.active
+        with patch("scripts.goal_gpu.time.sleep") as timer:
+            selected, state, lock = select([(1, dev)], time.monotonic()+2, self.plan, self.task)
+            lock.close()
+            self.assertIs(selected, dev)
+            timer.assert_not_called()
+        self.assertTrue(eligible(state, self.plan))
+        self.assertFalse(eligible(state, self.plan, 1))
+        self.assertEqual(downward([4, 2, 12, 11]), 2)
+
+    def test_both_busy_ranked_and_race_rechecked(self):
+        a, b = Mock(), Mock()
+        a.sample.return_value = self.active
+        b.sample.return_value = replace(self.active, sm=10, engine=20)
+        dev, _, lock = select([(0, a), (1, b)], time.monotonic()+2, self.plan, self.task)
+        lock.close()
+        self.assertIs(dev, b)
+        b.sample.side_effect = [b.sample.return_value, replace(self.active, free=0)]
+        dev, _, lock = select([(0, a), (1, b)], time.monotonic()+2, self.plan, self.root)
+        lock.close()
+        self.assertIs(dev, a)
+        self.assertEqual(json.loads((self.root/"admission.jsonl").read_text())["reason"],
+                         "memory_recheck")
+
+    def test_poll_every_second_and_no_zero_window(self):
+        a, b = Mock(), Mock()
+        a.sample.return_value = replace(self.active, free=1)
+        b.sample.side_effect = [a.sample.return_value, self.active, self.active]
+        with patch("scripts.goal_gpu.time.sleep") as timer:
+            dev, _, lock = select([(0, a), (1, b)], time.monotonic()+2, self.plan, self.task)
+            lock.close()
+            self.assertIs(dev, b)
+            self.assertEqual(a.sample.call_count, 2)
+            self.assertEqual(timer.call_count, 1)
+            self.assertTrue(.8 < timer.call_args.args[0] <= 1)
+            rows = list(map(json.loads, (self.task/"admission.jsonl").read_text().splitlines()))
+            self.assertEqual([r["card"] for r in rows], [0, 1, 0])
+
+    def test_final_drop_retains_ticket_and_chooses_other_card(self):
+        a, b, verify = Mock(), Mock(), Mock()
+        idle = replace(self.active, free=self.plan.need+2*GIB, sm=1)
+        a.sample.side_effect = [idle, idle, self.active]
+        b.sample.return_value = self.active
+        dev, _, lock = select([(0, a), (1, b)], time.monotonic()+2,
+                              self.plan, self.task, verify)
+        lock.close()
+        self.assertIs(dev, b)
+        self.assertEqual(verify.call_count, 2)
+        self.assertEqual(json.loads((self.task/"admission.jsonl").read_text())["reason"],
+                         "last_drop")
+        self.assertEqual(len(list(self.root.rglob("closed_ready_*.json"))), 1)
+
+    def test_both_devices_mandatory_and_distinct(self):
+        with patch("scripts.goal_gpu.LiveDevice", side_effect=lambda lib, i, u: Mock(uuid=u)):
+            for spec in ("0=GPU-a", "0=GPU-a,1=GPU-a", "1=GPU-a,1=GPU-b"):
+                with patch.dict(os.environ, {"LECS_DEVICES": spec}), self.assertRaises(ValueError):
+                    devices_from_env(None)
+            with patch.dict(os.environ, {"LECS_DEVICES": "1=GPU-b,0=GPU-a"}):
+                self.assertEqual(len(devices_from_env(None)), 2)
+
+    def test_cuda_telemetry(self):
+        cuda, stop = Mock(), Mock()
+        cuda.memory_allocated.return_value = 1
+        cuda.memory_reserved.return_value = 2
+        cuda.max_memory_allocated.return_value = 3
+        cuda.max_memory_reserved.return_value = 4
+        stop.wait.side_effect = [False, True]
+        f = self.task/"torch.jsonl"
+        with f.open("x") as out:
+            telemetry(cuda, f, stop, out)
+        rows = list(map(json.loads, f.read_text().splitlines()))
+        self.assertEqual(len(rows), 3)
+        self.assertEqual(rows[-1]["peak_reserved"], 4)
+        cuda.synchronize.assert_not_called()
