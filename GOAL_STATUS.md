@@ -31,7 +31,7 @@
 | PASS-NEGATIVE | [E4.46 动作交互](docs/goal/E4_46/report.md) | 94e15df，factor46_94e15dfc53，run_20261220_133629_710233，单线程 CPU 132 s。12/12 重排低于零，停止固定重排及单独反侧抑制 |
 | 已冻结 | [E4.47 选择上限](experiments/E4_47_switch_bound/design.md) | [独立预审 GO](docs/goal/E4_47/preflight.md)，f94046a 已实现。等待 E4.38 完整证据及独审，无模型前向 |
 | 条件预审 | [E4.48 预测回读收益](experiments/E4_48_read_value/design.md) | [修订后 GO](docs/goal/E4_48/preflight.md)，执行必须满足 E4.47 保留噪声研究的判据及上游独审 |
-| 待独立审查 | [E4.49 历史传感器对照](experiments/E4_49_sensor_challenge/design.md) | [预审 GO](docs/goal/E4_49/preflight.md)。52e51e5 在 CPU 9 s 内[封存 96 份提案](docs/goal/E4_49/inputs/record.json)，cbab708 评分 run_20261220_144145_984967，[24 个评分批次](docs/goal/E4_49/report.md) 14:47:17 全部完成，332 s。无新 GPU 前向 |
+| PASS | [E4.49 历史传感器对照](experiments/E4_49_sensor_challenge/design.md) | [预审 GO](docs/goal/E4_49/preflight.md)。52e51e5 在 CPU 9 s 内[封存 96 份提案](docs/goal/E4_49/inputs/record.json)，cbab708 评分 run_20261220_144145_984967，[24 个评分批次](docs/goal/E4_49/report.md) 14:47:17 全部完成，332 s。[独审](docs/goal/E4_49/review.md)确认模板可饱和，接缝明显受损。无新 GPU 前向 |
 | 已结束 | E4 v1 的候选方向性、V3 代替完整物理基准、从排序直接推安全 | 均无充分正向证据；保留既有负结果，不重开留出 |
 
 ## 恢复顺序
