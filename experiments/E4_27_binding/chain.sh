@@ -82,6 +82,10 @@ step() {
     test "$rc" = 0 || exit "$rc"
 }
 timeout 300 "$py" -m experiments.E4_27_binding.join
+if [[ "${E427_REVIEW_GATE:-}" == "1" ]]; then
+    echo 'E4.27 complete, awaiting independent review'
+    exit 0
+fi
 step E4_28_read 900 "$py" -m experiments.E4_28_read.run B
 step E4_29_increment 900 "$py" -m experiments.E4_29_increment.run full
 date -u

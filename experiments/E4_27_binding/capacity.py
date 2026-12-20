@@ -127,9 +127,10 @@ def report(event, **kw):
 
 def select(devices, deadline):
     if shared_uuid():
-        if len(devices) < 2 or devices[1].uuid != shared_uuid():
-            raise RuntimeError('shared job requires verified GPU 1')
-        d = devices[1]
+        index = int(os.environ.get('E427_SHARED_INDEX', '1'))
+        if index not in (0, 1) or index >= len(devices) or devices[index].uuid != shared_uuid():
+            raise RuntimeError('shared job requires verified GPU index and UUID')
+        d = devices[index]
         s = d.sample()
         report('shared_inspect', **vars(s))
         if not permitted(s):

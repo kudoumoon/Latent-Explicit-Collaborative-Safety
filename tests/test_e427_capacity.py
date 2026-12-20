@@ -133,6 +133,10 @@ class TestAdmission(unittest.TestCase):
             self.assertEqual(cap.select([None, gpu], float('inf')), (gpu, s))
             with self.assertRaises(RuntimeError):
                 cap.select([gpu], float('inf'))
+            with patch.dict(os.environ, E427_SHARED_INDEX='0'):
+                self.assertEqual(cap.select([gpu], float('inf')), (gpu, s))
+                with self.assertRaises(RuntimeError):
+                    cap.select([Mock(uuid='not-authorized'), gpu], float('inf'))
             self.assertFalse(permitted(replace(s, free=21*GIB)))
             guard(s, replace(s, peers=((100, 111, 'D', 25*GIB),)))
             guard(s, replace(sleeping, owned=15*GIB, free=7*GIB))
