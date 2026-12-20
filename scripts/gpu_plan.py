@@ -75,6 +75,16 @@ class Plan:
 
 
 def profile(family, index=0):
+    if family == "write_probe" and index == 0:
+        # E4.38 generation 1, plus one more 54-block visual bank at peak
+        # (A+joint), 8-frame activations, temporary two-branch checks and L2.
+        extra = blocks(54*2*2*16*6240*128*2+2304*MIB)
+        return Plan(family, 1, 4, 320., (13586714624, 14250147840, 14684258304),
+                    extra, "E4.38 part 1 + 4 extra cached positions and joint checks")
+    if family == "display_probe" and index == 0:
+        # 16 extra decoded images, input frames, FP16/FP32 conversion buffers.
+        return Plan(family, 1, 2, 80., tuple(map(max, zip(PREFIX, ROUNDTRIP))),
+                    768*MIB, "E4.30+34 + 16 extra frames and conversion")
     if family == "gen" and 0 <= index < len(ENDPOINTS):
         n = ENDPOINTS[index]
         # B27: 2 camera branches, 16 heads, 6240 tokens, width 128.

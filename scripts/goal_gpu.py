@@ -168,11 +168,18 @@ def worker(module, args):
     if not 0 < cap == plan["allocator"] < plan["need"] <= total:
         raise ValueError("unverified allocator plan")
     torch.cuda.set_per_process_memory_fraction(cap/total, 0)
-    report('capped', cap=cap, total=total, torch=torch.__version__)
+    from scripts.write_jobs import CALIBRATE
+    if module != CALIBRATE:
+        report('capped', cap=cap, total=total, torch=torch.__version__)
     sys.argv = [module, *args]
     stopping = threading.Event()
     path = root/"torch.jsonl"
-    with path.open("x") as out, ThreadPoolExecutor(max_workers=1) as pool:
+    continuation = module == CALIBRATE
+    if continuation:
+        if not path.is_file() or not (root/"data/natural.json").is_file():
+            raise ValueError("missing first process")
+        report("calibration_worker", cap=cap, torch=torch.__version__)
+    with path.open("a" if continuation else "x") as out, ThreadPoolExecutor(max_workers=1) as pool:
         sensor = pool.submit(telemetry, torch.cuda, path, stopping, out)
         try:
             runpy.run_module(module, run_name="__main__")

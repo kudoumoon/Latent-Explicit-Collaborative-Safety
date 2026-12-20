@@ -105,7 +105,12 @@ def verify_outputs(folder, family, index):
     seal = json.loads(path.read_bytes())
     events = lines(data/"events.jsonl")
     check(events and events[-1] == dict(stage="end", **seal), "missing final event")
-    files = {"gen": generation, "video": decoded, "codec": codec}[family](data, index, seal, events)
+    from scripts import write_jobs as jobs
+    if family in jobs.STAGE:
+        validate = jobs.generation if family.startswith("write") else jobs.display
+        files = validate(data, index, seal, events, family.endswith("_probe"))
+    else:
+        files = {"gen": generation, "video": decoded, "codec": codec}[family](data, index, seal, events)
     check(set(files) == {p.name for p in data.glob("*.npy")} and
           not any(p.suffix in (".part", ".partial") for p in data.iterdir()), "uncommitted arrays")
     for name, pin in files.items():

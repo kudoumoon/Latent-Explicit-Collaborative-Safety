@@ -138,7 +138,7 @@ def progress(root):
     return result
 
 
-def supervise(dev, guard, cmd, env, budget, output, log, on_start=None):
+def supervise(dev, guard, cmd, env, budget, output, log, on_start=None, successor=None):
     """Persist every child outcome. A failed shard always requires reconciliation."""
     # The final sample came after verification under this device lock.
     state = guard.last_state
@@ -151,7 +151,21 @@ def supervise(dev, guard, cmd, env, budget, output, log, on_start=None):
         try:
             if on_start:
                 on_start()
-            while child.poll() is None:
+            while True:
+                if child.poll() is not None:
+                    if successor is None or child.returncode:
+                        break
+                    # One predefined calibration worker after isolated natural decoding.
+                    # Same lock, wall deadline, telemetry, device and process memory limit.
+                    guard.poll(dev, child.pid)
+                    reserve, peak = min(reserve, guard.last_state.free), max(peak, guard.last_state.owned)
+                    if time.monotonic()-start >= budget:
+                        raise Conflict("child_time_limit_before_calibration")
+                    report("natural_worker_exit", code=child.returncode,
+                           seconds=time.monotonic()-start, peak=peak)
+                    child = subprocess.Popen(successor, env=env, stdout=log, stderr=subprocess.STDOUT)
+                    successor = None
+                    continue
                 state = guard.poll(dev, child.pid)
                 reserve, peak = min(reserve, state.free), max(peak, state.owned)
                 now = time.monotonic()

@@ -23,12 +23,16 @@ from scripts.goal_gpu import child_env, devices_from_env, select, verify
 from scripts.gpu_plan import profile
 from scripts.gpu_allocation import Conflict, Continuity, supervise
 from scripts.series_check import fingerprint, verify_outputs
+from scripts import write_jobs as jobs
 
 STAGES = {"gen": "E4_38_reread", "video": "E4_38_reread", "codec": "E4_44_codec_null"}
 MODULES = {"gen": "experiments.E4_38_reread.run",
            "video": "experiments.E4_38_reread.decode",
            "codec": "experiments.E4_44_codec_null.run"}
 LIMITS = {"gen": 6, "video": 2, "codec": 1}
+STAGES.update(jobs.STAGE)
+MODULES.update(write_probe=jobs.WRITE, display_probe=jobs.DISPLAY)
+LIMITS.update(write_probe=1, display_probe=1)
 FIRST_STOP = "affdb44b56f27d15d7f1454dc6550f22e5cd119d900f9f7a8885f49f575534b9"
 ROUTE_PIN = "f5aa4e7a5648733a3cfd8c675a3b1cd801c3213c8a79bcf2e1fe3172f367d62d"
 PACKAGE = "19e97fd5a8c385b961313b783133879fb2e1023f66f8d3e282da27dfd4e8c2bd"
@@ -62,10 +66,14 @@ def command(*args):
 
 def budget(family, i):
     check(family in LIMITS and 0 <= i < LIMITS[family], "part out of range")
+    if family in ("write_probe", "display_probe"):
+        return 900
     return 2361 if (family, i) == ("gen", 0) else 2400
 
 
 def args_for(family, i):
+    if family in ("write_probe", "display_probe"):
+        return [MODULES[family], "probe", str(i)]
     return [MODULES[family]] + ([] if family == "codec" else [str(i)])
 
 
@@ -153,7 +161,14 @@ def metadata(folder, track, family, i):
     put(folder/"command", shlex.join(cmd))
     put(folder/"timeout", budget(family, i))
     store(folder/"launch.sh", (track/"start").read_bytes())
-    put(folder/"step.json", json.dumps({"family": family, "part": i, "revision": os.environ["REV"]}))
+    step = dict(family=family, part=i, revision=os.environ["REV"])
+    if family in jobs.STAGE:
+        from experiments.E4_50_write_order.protocol import assets
+        assets()
+        if family.startswith("display"):
+            jobs.upstream(family.endswith("_probe"), verify_files=True)
+            step.update(calibration=[*cmd[:5], jobs.CALIBRATE, *args[1:]])
+    put(folder/"step.json", json.dumps(step))
     panel = Path(os.environ["PANEL"])
     check(get(panel/"exit_code") == "0" and fingerprint(panel/"scored/panel.jsonl") ==
           "6f1fb58a867d0d452c73375c18a2b2d4356110026f63047c0a8c1d820bd98d26", "panel drift")
@@ -226,8 +241,11 @@ def stage_loop(parent, base, devices, family, first, last, max_wait):
                                timeout=budget(family, i), wait=wait, args=args_for(family, i),
                                allocator_bytes=plan.allocator, series=True)
 
+                    options = {}
+                    if family in jobs.STAGE and family.startswith("display"):
+                        options["successor"] = json.loads(get(folder/"step.json"))["calibration"]
                     peak, seconds = supervise(dev, guard, cmd, env, budget(family, i),
-                                              folder/"data", log, on_start)
+                                              folder/"data", log, on_start, **options)
                     lock.close()
                     lock = None
                     proof = verify_outputs(folder, family, i)
