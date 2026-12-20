@@ -6,6 +6,8 @@
 
 [LingBot-World 2.0 第二主干](docs/goal/LINGBOT_V2.md)的代码与官方样例已静态核对。未下载权重，未执行推理。
 
+**范围更新，2026-12-20 17:20 UTC。** 按负责人最新决定，仅完成既有 E4.50 的全量生成、解码、统计、独立审查和证据化决议，随后停止，等待负责人审核。[E4.51](docs/goal/E4_51/preflight.md)、其他机制、空间细化、跨主干和大型验证均未获继续执行指令。此处的闭环是同一候选机制的假设、干预、评价、反例与决策链，不等于完整交互式物理安全已验证。
+
 ## 当前问题
 
 在同一物理历史、候选和决策时刻，DiT 能否提供足以改变生成纠偏决策的独立信息？按布局统计。旧开发面板 41501–41512 无独立确认资格。危险命令和实际生成危险分开。核对画面前先检查该区域在给定姿态下能否看见。
@@ -34,7 +36,7 @@
 | PASS-NEGATIVE | [E4.47 选择上限](docs/goal/E4_47/report.md) | 0cbc83a，run_20261220_170851_257081，CPU 1 s。事后选较八臂固定最优 −0.005475%，严格修复 0。已[独审](docs/goal/E4_47/review.md) |
 | 未执行 | [E4.48 预测回读收益](docs/goal/E4_48/decision.md) | E4.47 未过门，D01 禁用。无取特征或拟合 |
 | PASS | [E4.49 历史传感器对照](experiments/E4_49_sensor_challenge/design.md) | [预审 GO](docs/goal/E4_49/preflight.md)。52e51e5 在 CPU 9 s 内[封存 96 份提案](docs/goal/E4_49/inputs/record.json)，cbab708 评分 run_20261220_144145_984967，[24 个评分批次](docs/goal/E4_49/report.md) 14:47:17 全部完成，332 s。[独审](docs/goal/E4_49/review.md)确认模板可饱和，接缝明显受损。无新 GPU 前向 |
-| 正式生成中 | [E4.50 历史写入](docs/goal/WRITE_DIRECTION.md) | 两项[工程独审](docs/goal/E4_50/engineering_postreview.md) PASS。[正式签核](docs/goal/E4_50/formal_preflight.md)后冻结 61fc49e。卡 0 于 17:08:42 启动 write50_61fc49e005，首片 run_20261220_170842_863847。四种写法与三个低成本输出对照。先核 6 片，再进 4 片解码，最后隔离评分和独审 |
+| 正式生成中 | [E4.50 历史写入](docs/goal/WRITE_DIRECTION.md) | 两项[工程独审](docs/goal/E4_50/engineering_postreview.md) PASS。[正式签核](docs/goal/E4_50/formal_preflight.md)后冻结 61fc49e。卡 0 于 17:08:42 启动 write50_61fc49e005，首片 run_20261220_170842_863847。四种写法与三个低成本输出对照。先核 6 片，再进 4 片解码，最后隔离评分和独审。另见[测试边界](docs/goal/E4_50/regression_note.md) |
 | 已结束 | E4 v1 的候选方向性、V3 代替完整物理基准、从排序直接推安全 | 均无充分正向证据；保留既有负结果，不重开留出 |
 
 ## 恢复顺序
