@@ -2,7 +2,7 @@
 
 [进度](GOAL_STATUS.md) · [逐次运行与代码](docs/goal/RUNS.md) · [研究边界与相邻工作](docs/goal/RELATED_WORK.md) · [任务书](LECS_Codex_Goal.md)
 
-**滚动证据版，2026-12-20 14:24 UTC。** 已审查的研究轮次 17 项。E4.38 和 E4.44 的关键计算仍待完成。E4.47 只完成预审和代码测试，E4.48 有条件预审。这里没有最终审稿结论。
+**滚动证据版，2026-12-20 14:49 UTC。** 已审查的研究轮次 17 项。E4.38 和 E4.44 的关键计算仍待完成。E4.47 只完成预审和代码测试，E4.48 有条件预审。这里没有最终审稿结论。
 
 每行实验号链接到报告、协议和数据，判决链接到单独的模拟方法学审查与回应。PASS 表示支持该行限定的解释，PASS-NEGATIVE 表示可采信该负面结论。技术退出 0 与假设通过分开。耗时列为本轮新增 GPU 子进程秒和 CPU 作业墙钟秒。采集中的载入及核验包含在 GPU 子进程内，排队另计。复用资产的历史成本和异常结束见[运行账本](docs/goal/RUNS.md)与[起始记录](docs/goal/intake.md)。
 
@@ -39,14 +39,15 @@ A 的命令安全与生成安全、B 的历史通行与生成后通行均缺两�
 | [E4.33](docs/goal/E4_33/report.md) | V3 直接投影有墙多来源名义覆盖均值 0.3519% [0.1677%, 0.5644%]，0/12 布局过门 | [PASS-NEGATIVE](docs/goal/E4_33/review.md) 停止只用保留点选源 | 0 / 11 |
 | [E4.34](docs/goal/E4_34/report.md) | 固定前缀换终态 D 为正 91/96 [88.54%, 100%]。换前缀 V 为正 0/96。自然 D+V 为正 41/96。41510 贡献 D 总和 45.23% | [PASS](docs/goal/E4_34/review.md) 限条件模板响应，须检验视频编码解释 | 1,154.88 / 182 |
 | [E4.37](docs/goal/E4_37/report.md) | V3 索引回读与固定第 4、8 帧的核验覆盖 49.978% 对 49.198%，差 +0.780 [−1.427, 3.197] 个百分点。少读 39.58%，可访问深度为后者的 6.5 倍 | [PASS](docs/goal/E4_37/review.md) 有比较机会，索引优势未证 | 0 / 18 |
-| [E4.38](experiments/E4_38_reread/design.md) | 固定命令、噪声与历史总读取量，原生、indexed、均匀、错列、固定 8、固定 4/8、最近、随机。48 请求 384 臂行是设计数 | [中断](docs/goal/E4_38/interrupted/review.md)与[空队列](docs/goal/E4_38/queue1/review.md)及[迁移](docs/goal/E4_38/migration/review.md)只审技术。V3 已启动首片，效果待测 | 已中断 38.31 / 5 |
+| [E4.38](experiments/E4_38_reread/design.md) | 固定命令、噪声与历史总读取量，原生、indexed、均匀、错列、固定 8、固定 4/8、最近、随机。48 请求 384 臂行是设计数 | [中断](docs/goal/E4_38/interrupted/review.md)与[空队列](docs/goal/E4_38/queue1/review.md)及[迁移](docs/goal/E4_38/migration/review.md)只审技术。V3 [首片](docs/goal/E4_38/generation/0/record.json) 已验收，效果待测 | 933.02，另中断 38.31 / 5 |
 | [E4.42](docs/goal/E4_42/report.md) | 固定末步输入，159/192 配对方向正。统一放大后 0/192 双向总误差改善。等能量逐格非负上界 0.57338% | [PASS](docs/goal/E4_42/review.md) 停止同预算动作差放大 | 0 / 123 |
 | [E4.43](docs/goal/E4_43/report.md) | 条件差 D 平均 +0.004457，均色项 +0.004411。去粗色带、错位置、带内错位和跨布局替换均未过完整条件 | [PASS-NEGATIVE](docs/goal/E4_43/review.md) 未证明细节级调用 | 0 / 99 |
-| [E4.44](experiments/E4_44_codec_null/design.md) | 固定相同无墙未来，仅改变历史，比较因果 VAE 四格。计划 48 组、复用 48 段、新解码 144 段 | [预审 GO](docs/goal/E4_44/preflight.md)，效果待测 | 排队 |
+| [E4.44](experiments/E4_44_codec_null/design.md) | 固定相同无墙未来，仅改变历史，比较因果 VAE 四格。计划 48 组、复用 48 段、新解码 144 段 | [预审 GO](docs/goal/E4_44/preflight.md)，效果待测 | 已启动 |
 | [E4.45](docs/goal/E4_45/report.md) | 同视频同坐标去回程凸组合，峰帧不动，逐像素真值上限严格修复 0/95 个原错。块最优局部相对改善 0.3686% | [PASS-NEGATIVE](docs/goal/E4_45/review.md) 关闭该凸融合 | 0 / 121 |
 | [E4.46](docs/goal/E4_46/report.md) | 按动作重排一阶项，交互损失相对零预测改善 −11.696% [−16.551%, −7.469%]。分侧缩放上限均值 0.654% [0.008%, 1.921%] | [PASS-NEGATIVE](docs/goal/E4_46/review.md) 关闭规定的重排，不能给总体上限 | 0 / 132 |
 | [E4.47](experiments/E4_47_switch_bound/design.md) | 八臂固定、二臂固定、按历史、按噪声和逐请求的选择空间，另有固定地址门 | [预审 GO](docs/goal/E4_47/preflight.md)，依赖 E4.38 及其审核 | 尚未运行 |
 | [E4.48](experiments/E4_48_read_value/design.md) | 同历史同噪声下，B33 与原生 B27 的关系能否决定要不要回读 | [条件预审 GO](docs/goal/E4_48/preflight.md)，须先过 E4.47 的噪声门 | 尚未运行 |
+| [E4.49](experiments/E4_49_sensor_challenge/design.md) | 已封存 [96 份提案](docs/goal/E4_49/inputs/record.json)，用历史 RGB-D 和逐帧名义命令检验原生模板能否被输出补图饱和。此对照有额外观测 | [预审 GO](docs/goal/E4_49/preflight.md)。评分待核实 | 0 / 9 加评分 |
 
 除特别注明，区间为按布局配对的 95% 百分位区间。41501–41512 是同一批开发样本。噪声只生成了 24 份，重复使用它们不增加独立布局。没有用这些区间证明总体等效或经过多重试验校正的发现。
 
