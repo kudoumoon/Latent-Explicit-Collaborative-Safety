@@ -22,7 +22,7 @@ from experiments.E4_41_image_shift import score as shift
 from experiments.E4_42_action_axis import metrics as axis
 from experiments.E4_45_revisit_bound import stats as revisit
 from experiments.E4_46_factorial import metrics as factorial
-from scripts import check_e427_join, check_e428_29, check_e442_bound, check_e443, check_e449
+from scripts import check_e427_join, check_e428_29, check_e442_bound, check_e443, check_e444, check_e449
 from scripts.check_goal_archive import DOC, ROOT, collect, summary
 
 
@@ -136,6 +136,7 @@ def main():
             ("34 crossed decoder", matrix),
             ("35–37, 39, 41 calibration and coverage", spatial),
             ("42, 43, 45, 46 numerical bounds", remaining),
+            ("44 identical-future codec", check_e444.replay),
             ("49 sensor challenge", check_e449.main)):
         with redirect_stdout(io.StringIO()):
             callback()
