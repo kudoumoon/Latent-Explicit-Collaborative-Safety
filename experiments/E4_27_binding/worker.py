@@ -25,7 +25,14 @@ def streamed_load(cls, cfg, checkpoint, dtype, action=False):
     from safetensors import safe_open
     from experiments.E4_01_dit import run as core
     if not action:
-        return core.load(cls, cfg, checkpoint, dtype, action)
+        net = core.load(cls, cfg, checkpoint, dtype, action)
+        if os.environ.get('E427_SHARED_UUID') and cfg == 'vae':
+            # Prediction calls encode only. Keep the full frozen decoder on the
+            # host and release its cached CUDA segments before video encoding.
+            net.decoder.cpu()
+            torch.cuda.empty_cache()
+            print('VAE decoder on host', torch.cuda.memory_reserved(), flush=True)
+        return net
     core.require(cfg == 'transformer/480p_i2v' and dtype == core.DT, 'native HY only')
     with torch.device('meta'):
         net = cls.from_config(cls.load_config(str(core.RUNTIME / cfg)))

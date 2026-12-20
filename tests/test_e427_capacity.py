@@ -143,3 +143,18 @@ class TestAdmission(unittest.TestCase):
                         replace(s, peers=((100, 111, 'R', 26*GIB),))):
                 with self.assertRaises(RuntimeError):
                     guard(s, bad)
+
+    def test_only_unused_decoder_moves_to_host(self):
+        import os
+        from unittest.mock import patch
+        if not os.environ.get('E427_CPU_TEST'):
+            self.skipTest('requires frozen HY imports')
+        import torch
+        from experiments.E4_01_dit import run as core
+        from experiments.E4_27_binding.worker import streamed_load
+        with patch.object(core, 'load') as load, patch.dict(os.environ, E427_SHARED_UUID='GPU-a'), \
+                patch.object(torch.cuda, 'empty_cache'), patch.object(torch.cuda, 'memory_reserved'):
+            result = streamed_load(None, 'vae', 'test', torch.float32)
+            self.assertIs(result, load.return_value)
+            result.decoder.cpu.assert_called_once_with()
+            result.encoder.cpu.assert_not_called()
