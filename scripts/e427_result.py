@@ -18,8 +18,8 @@ import re
 import sys
 
 base = Path.home()/'yuetao/World Model Safety'
-track = base/'workspace/incoming/slot27_3171e280b2'
-rev = '3171e280b236919f13d41fa39c838ea130c1b5c5'
+track = base/'workspace/incoming/io27_35040c2533'
+rev = '35040c2533619576e332973508bc5b18ebfa6e07'
 
 
 def check(valid, reason):
