@@ -22,7 +22,9 @@ from experiments.E4_41_image_shift import score as shift
 from experiments.E4_42_action_axis import metrics as axis
 from experiments.E4_45_revisit_bound import stats as revisit
 from experiments.E4_46_factorial import metrics as factorial
-from scripts import check_e427_join, check_e428_29, check_e442_bound, check_e443, check_e444, check_e449
+from experiments.E4_47_switch_bound import run as switch
+from scripts import (check_e427_join, check_e428_29, check_e438, check_e442_bound, check_e443,
+                     check_e444, check_e449, check_e450)
 from scripts.check_goal_archive import DOC, ROOT, collect, summary
 
 
@@ -114,6 +116,16 @@ def spatial():
     shift.replay(data(41))
 
 
+def switching():
+    pin = "671fb92bba844b03050b70dd0adb502cecd6df6e6d94cfb443cbec72dfba84cc"
+    saved = archived(47)
+    check(saved["score_record"] == pin, "E4.38 reviewed score record")
+    raw = switch.pinned(data(47) / "layouts.jsonl", saved["layouts_sha256"])
+    rows, stats = switch.analyze(pin)
+    switch.compare(rows, switch.lines(raw))
+    switch.compare(stats, {k: saved[k] for k in stats})
+
+
 def remaining():
     compare(json.loads(json.dumps(axis.summarize(lines(42, "pairs")), allow_nan=False)),
             archived(42)["statistics"], "E4.42")
@@ -135,9 +147,12 @@ def main():
             ("31–33 counterexamples and coverage", counterexamples),
             ("34 crossed decoder", matrix),
             ("35–37, 39, 41 calibration and coverage", spatial),
+            ("38 intervention and provenance", check_e438.audit),
             ("42, 43, 45, 46 numerical bounds", remaining),
             ("44 identical-future codec", check_e444.replay),
-            ("49 sensor challenge", check_e449.main)):
+            ("47 switching ceiling", switching),
+            ("49 sensor challenge", check_e449.main),
+            ("50 engineering only", check_e450.replay)):
         with redirect_stdout(io.StringIO()):
             callback()
         print("checked", title, flush=True)
