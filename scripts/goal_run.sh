@@ -11,6 +11,18 @@ export PANEL="$W/E4 v1/e4-15-revisit/outputs/E4_15_revisit/run_20261217_114116_3
 export E415="$W/E4 v1/e4-15-revisit/outputs/E4_15_revisit/run_20261217_114216_342296"
 export E418="$W/E4 v1/e4-18-denoise/outputs/E4_18_denoise/run_20261217_122405_752599"
 export ADDRESSES="$W/E4 v2/outputs/E4_27_binding/run_20261217_173429_528736/addresses.jsonl"
+if [[ "$1" == series ]]; then
+    shift
+    mkdir "$TRACK/once" "$HOME"
+    finish_series() {
+        rc=$?
+        date -u +%FT%TZ > "$TRACK/end"
+        echo "$rc" > "$TRACK/exit"
+    }
+    trap finish_series EXIT
+    "$A/.venv/bin/python" -B -m scripts.goal_series "$@"
+    exit 0
+fi
 stage=$1
 limit=$2
 shift 2
