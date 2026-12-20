@@ -18,8 +18,8 @@ import re
 import sys
 
 base = Path.home()/'yuetao/World Model Safety'
-track = base/'workspace/incoming/prefix27_1a823f0279'
-rev = '1a823f027930f8a803f3b0935078a789fcf61fbd'
+track = base/'workspace/incoming/stage27_0c402688c2'
+rev = '0c402688c20c44f1d482d5571ed6144fdaf3086d'
 
 
 def check(valid, reason):
@@ -63,7 +63,7 @@ def collect():
               source.resolve().parent == (base/'E4 v2/outputs/E4_27_binding').resolve() and
               (source/'exit').read_text().strip() == '1' and
               (source/'commit').read_text().strip() == info['revision'] ==
-              '1a823f027930f8a803f3b0935078a789fcf61fbd', 'prior source')
+              '0c402688c20c44f1d482d5571ed6144fdaf3086d', 'prior source')
         check(sha256((source/'data/events.jsonl').read_bytes()).hexdigest()
               == info['source_sha256'], 'prior digest')
         start, stop = info['start'], info['stop']
