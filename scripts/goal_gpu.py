@@ -86,6 +86,7 @@ def select(devices, deadline, plan, folder, before_launch=None):
                 ranked = sorted(choices, key=lambda row: (other == {row[1]}, row[0], row[1]))
                 for eta, i, dev, state, swing in ranked:
                     status = "memory"
+                    final_reading = {}
                     if eligible(state, plan, swing):
                         lock = (control/f"gpu{i}.lock").open("a")
                         admitted = False
@@ -97,6 +98,8 @@ def select(devices, deadline, plan, folder, before_launch=None):
                             else:
                                 fresh = dev.sample()
                                 extra = max(swing, state.free-fresh.free)
+                                final_reading.update(recheck_free=fresh.free, fresh_free=fresh.free,
+                                                     applied_variation=extra)
                                 if not eligible(fresh, plan, extra):
                                     status = "memory_recheck"
                                 elif not has_turn(control, ticket, i, fresh.free-extra):
@@ -108,6 +111,8 @@ def select(devices, deadline, plan, folder, before_launch=None):
                                         extra = max(extra, fresh.free-final.free,
                                                     state.free-final.free)
                                         fresh = final
+                                        final_reading.update(fresh_free=fresh.free,
+                                                             applied_variation=extra)
                                     if not eligible(fresh, plan, extra):
                                         status = "last_drop"
                                         samples[i].append(fresh.free)
@@ -115,6 +120,7 @@ def select(devices, deadline, plan, folder, before_launch=None):
                                         status = "expired"
                                     else:
                                         report("selected", card=i, free=fresh.free, sm=fresh.sm,
+                                               initial_free=state.free, **final_reading,
                                                peers=len(fresh.peers), variation=extra, estimate=eta)
                                         admitted = True
                                         return dev, fresh, lock
@@ -123,7 +129,8 @@ def select(devices, deadline, plan, folder, before_launch=None):
                                 lock.close()
                     print(json.dumps(dict(utc=time.time(), card=i, free=state.free,
                                          sm=state.sm, engine=state.engine, peers=len(state.peers),
-                                         variation=swing, projected=eta, reason=status)), file=audit)
+                                         variation=swing, projected=eta, reason=status,
+                                         **final_reading)), file=audit)
                 time.sleep(max(0., min(deadline, now+1)-time.monotonic()))
     raise SystemExit(75)
 

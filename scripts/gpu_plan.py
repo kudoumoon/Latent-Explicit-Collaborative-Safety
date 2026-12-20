@@ -25,42 +25,53 @@ class Plan:
     observed: tuple
     workspace: int
     source: str
+    reserve_floor: int = 0
+    overhead_floor: int = 0
 
     def __post_init__(self):
         allocated, reserved, sampled = self.observed
         if not (0 < allocated <= reserved and sampled > 0 and self.workspace >= 0
+                and self.reserve_floor >= 0 and self.overhead_floor >= 0
                 and 0 <= self.rank <= 3 and self.units > 0 and self.seconds > 0
                 and isfinite(self.seconds) and self.source):
             raise ValueError("invalid or unmeasured workload")
 
     @property
+    def reserve_basis(self):
+        return max(self.reserve_floor, self.observed[1]+self.workspace)
+
+    @property
+    def device_overhead(self):
+        return max(self.overhead_floor, self.observed[2]-self.observed[1])
+
+    @property
     def allocator(self):
         # Historical PyTorch peaks include all frozen native layers, not just weights.
-        return blocks((self.observed[1]+self.workspace)*1.10)
+        return blocks(self.reserve_basis*1.10)
 
     @property
     def cap(self):
         # Kernel/module overhead outside the allocator. A planning estimate.
-        _, reserved, sampled = self.observed
-        return max(self.allocator+blocks(max(0, sampled-reserved)+256*MIB), sampled)
+        return max(self.allocator+blocks(self.device_overhead+256*MIB), self.observed[2])
 
     @property
     def need(self):
         return self.cap+blocks(max(GIB, .06*self.cap))
 
     def record(self):
-        return dict(**asdict(self), allocator=self.allocator, cap=self.cap, need=self.need)
+        return dict(**asdict(self), reserve_basis=self.reserve_basis,
+                    device_overhead=self.device_overhead, allocator=self.allocator,
+                    cap=self.cap, need=self.need)
 
     def measured(self, seal, peak, seconds, run):
         """Only use a completed, checksum-verified shard of the identical workload."""
         values = (seal["allocated"], seal["reserved"], peak)
         if not 0 < values[0] <= values[1] or peak <= 0 or not seconds > 0:
             raise ValueError("missing measurement")
-        # Preserve the initial capacity estimate even when the first shard is cheaper.
-        r = max(self.observed[1]+self.workspace, values[1])
-        overhead = max(self.observed[2]-self.observed[1], peak-values[1])
-        return replace(self, observed=(max(self.observed[0], values[0]), r, r+overhead),
-                       workspace=0, seconds=seconds, source=run)
+        # Keep the exact source peaks separate from cross-run capacity estimates.
+        return replace(self, observed=values, reserve_floor=self.reserve_basis,
+                       overhead_floor=self.device_overhead, workspace=0,
+                       seconds=seconds, source=run)
 
 
 def profile(family, index=0):

@@ -42,6 +42,21 @@ class AdmissionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "unprofiled"):
             profile("unapproved")
 
+    def test_raw_peaks_separate_from_capacity_envelope(self):
+        low = dict(allocated=10*GIB, reserved=11*GIB)
+        peak = 11*GIB
+        p = self.plan.measured(low, peak, 405, "one")
+        self.assertEqual(p.record()["observed"], (10*GIB, 11*GIB, peak))
+        self.assertEqual(p.reserve_basis, STREAM[1]+self.plan.workspace)
+        self.assertEqual(p.need, self.plan.need)
+        # A short NVML sample can be below the allocator high water mark.
+        high = p.measured(dict(allocated=14*GIB, reserved=15*GIB), 14*GIB, 412, "two")
+        last = high.measured(low, peak, 410, "three")
+        self.assertEqual(last.observed, p.observed)
+        self.assertEqual(last.source, "three")
+        self.assertEqual(last.need, high.need)
+        self.assertGreater(last.need, p.need)
+
     def test_busy_device_selected_on_first_tick(self):
         dev = Mock()
         dev.sample.return_value = self.active
@@ -65,8 +80,10 @@ class AdmissionTests(unittest.TestCase):
         dev, _, lock = select([(0, a), (1, b)], time.monotonic()+2, self.plan, self.root)
         lock.close()
         self.assertIs(dev, a)
-        self.assertEqual(json.loads((self.root/"admission.jsonl").read_text())["reason"],
-                         "memory_recheck")
+        row = json.loads((self.root/"admission.jsonl").read_text())
+        self.assertEqual(row["reason"], "memory_recheck")
+        self.assertEqual((row["recheck_free"], row["fresh_free"], row["applied_variation"]),
+                         (0, 0, self.active.free))
 
     def test_poll_every_second_and_no_zero_window(self):
         a, b = Mock(), Mock()
@@ -92,8 +109,11 @@ class AdmissionTests(unittest.TestCase):
         lock.close()
         self.assertIs(dev, b)
         self.assertEqual(verify.call_count, 2)
-        self.assertEqual(json.loads((self.task/"admission.jsonl").read_text())["reason"],
-                         "last_drop")
+        row = json.loads((self.task/"admission.jsonl").read_text())
+        self.assertEqual(row["reason"], "last_drop")
+        self.assertEqual((row["free"], row["recheck_free"], row["fresh_free"],
+                          row["applied_variation"]),
+                         (idle.free, idle.free, self.active.free, 2*GIB))
         self.assertEqual(len(list(self.root.rglob("closed_ready_*.json"))), 1)
 
     def test_both_devices_mandatory_and_distinct(self):
