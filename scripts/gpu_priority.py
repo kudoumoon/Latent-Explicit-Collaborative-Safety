@@ -69,15 +69,18 @@ def release(control, tag):
             print(json.dumps(dict(tag=tag, end=time.time())), file=f)
 
 
-if __name__ == "__main__":
-    base = Path(os.environ["W"])/"workspace/research_control"
-    action, token, *args = sys.argv[1:]
-    if action == "claim":
-        print(claim(base, token, list(map(int, args[1:])), int(args[0])))
-    elif action == "release":
-        release(base, token)
-    elif action == "status":
+def main(base, argv):
+    action, *args = argv
+    if action == "claim" and len(args) >= 3:
+        print(claim(base, args[0], list(map(int, args[2:])), int(args[1])))
+    elif action == "release" and len(args) == 1:
+        release(base, args[0])
+    elif action == "status" and len(args) <= 1:
         with records(base) as folder:
             print(current(folder, time.time()))
     else:
         raise ValueError("unknown action")
+
+
+if __name__ == "__main__":
+    main(Path(os.environ["W"])/"workspace/research_control", sys.argv[1:])

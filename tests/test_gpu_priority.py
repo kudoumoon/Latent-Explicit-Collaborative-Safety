@@ -4,10 +4,22 @@ import time
 import unittest
 from unittest.mock import patch
 
-from scripts.gpu_priority import claim, permitted, release
+from scripts.gpu_priority import claim, main, permitted, release
 
 
 class PriorityTests(unittest.TestCase):
+    def test_cli_status_without_label(self):
+        with TemporaryDirectory() as d, patch("builtins.print", wraps=print) as log:
+            root = Path(d)
+            main(root, ["status"])
+            log.assert_called_with({})
+            main(root, ["claim", "a", str(int(time.time())+120), "1"])
+            main(root, ["status"])
+            log.assert_called_with({1: "a"})
+            main(root, ["release", "a"])
+            main(root, ["status"])
+            log.assert_called_with({})
+
     def test_active_project_and_other_queue(self):
         with TemporaryDirectory() as d:
             root = Path(d)
