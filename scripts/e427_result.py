@@ -18,7 +18,7 @@ import re
 import sys
 
 base = Path.home()/'yuetao/World Model Safety'
-track = base/'workspace/incoming/stage27_0c402688c2'
+track = base/'workspace/incoming/next27_0c402688c2'
 rev = '0c402688c20c44f1d482d5571ed6144fdaf3086d'
 
 
