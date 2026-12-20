@@ -28,6 +28,19 @@ class Admission(unittest.TestCase):
                     gate.worker_args(["formal", str(i)], family)
         self.assertEqual(total, 25800)
 
+    def test_real_pilot_telemetry(self):
+        from scripts.gpu_plan import profile
+        for name, units in (("write", [60]+[56]*5), ("display", [108]*4)):
+            for i, count in enumerate(units):
+                p = profile(name, i)
+                self.assertEqual((p.family, p.units, p.rank), (name, count, 0))
+                self.assertLessEqual(p.seconds, series.budget(name, i))
+                self.assertGreater(p.need, p.allocator)
+                self.assertGreater(p.allocator, p.observed[1])
+            with self.assertRaises(ValueError):
+                profile(name, len(units))
+        self.assertGreater(profile("write", 0).seconds, profile("write", 1).seconds)
+
     def test_missing_decision(self):
         with patch.dict(os.environ, {}, clear=True):
             for family in gate.FORMAL:

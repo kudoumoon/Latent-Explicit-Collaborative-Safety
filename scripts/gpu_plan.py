@@ -74,7 +74,52 @@ class Plan:
                        seconds=seconds, source=run)
 
 
+PILOT_PINS = {
+    "write": "dcf3fafe24a74923a4db441cb8c07b8a74c56c20bfbca62517c50fd24bd560ab",
+    "display": "5a1acc936d1c43e5f9c014687c7d0825ae5dfa7e393c74b6088ffee93ecf34b1",
+}
+
+
+def measured_write_plan(family, index):
+    """Use exactly the reviewed four-arm pilot and full-prefix VAE job."""
+    import json
+    from experiments.E4_50_write_order.formal import FORMAL, PILOT, SECONDS
+    from experiments.E4_50_write_order.protocol import check, pinned
+    if family not in FORMAL or index not in range(FORMAL[family]):
+        raise ValueError("unprofiled part")
+    root = PILOT/family/"0"
+    record = json.loads(pinned(root/"record.json", PILOT_PINS[family]))
+    seal = json.loads(pinned(root/"seal.json", record["files"]["seal.json"]))
+    job = record["child_exit"]
+    check(record["exit"] == job["code"] == 0 and 0 < job["seconds"] <= 900 and
+          seal["engineering"] and seal["shard"] == 0, "unverified workload")
+    if family == "write":
+        units = 60 if index == 0 else 56
+        raw = pinned(root/"events.jsonl", record["files"]["events.jsonl"])
+        stages = list(map(json.loads, raw.splitlines()))
+        calls = [r for r in stages if r.get("stage") in ("generation", "reverse")]
+        durations = {arm: max(r["seconds"] for r in calls if r["arm"] == arm)
+                     for arm in ("joint", "directed", "separate", "history")}
+        measured, = [r for r in stages if r.get("stage") == "measured"]
+        setup = job["seconds"]-sum(r["seconds"] for r in calls)-measured["seconds"]
+        seconds = setup+8*measured["seconds"]+sum(durations.values())*(16+(index == 0))
+        seconds -= 8*durations["history"]
+    else:
+        units = 108
+        records = json.loads(pinned(root/"natural.json", seal["natural"]))
+        natural, _ = map(json.loads, pinned(root/"videos.jsonl",
+                                                       seal["videos"]).splitlines())
+        # One observed startup, 96 natural and 12 control decodes. Charge the full
+        # second PID time 12 times, including reloading, as an ETA allowance.
+        seconds = records["seconds"]+95*natural["seconds"]+12*(job["seconds"]-records["seconds"])
+    check(0 < seconds <= SECONDS[family], "pilot extrapolation exceeds the deadline")
+    return Plan(family, 0, units, seconds, (seal["allocated"], seal["reserved"], job["peak"]),
+                0, record["run"])
+
+
 def profile(family, index=0):
+    if family in ("write", "display"):
+        return measured_write_plan(family, index)
     if family == "write_probe" and index == 0:
         # E4.38 generation 1, plus one more 54-block visual bank at peak
         # (A+joint), 8-frame activations, temporary two-branch checks and L2.
