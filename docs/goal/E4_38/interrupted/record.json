@@ -1,0 +1,45 @@
+{
+  "start": "2026-12-20T12:33:57Z",
+  "end": "2026-12-20T12:39:33Z",
+  "commit": "eaeecf70f1251844d5f847ede2ac4b5330338763",
+  "timeout": "2400",
+  "branch": "research/e4-v2",
+  "exit": 1,
+  "run": "run_20261220_123357_847281",
+  "stage": "E4_38_reread",
+  "track": "gen380_eaeecf70f1",
+  "files": {},
+  "log_sha256": "affdb44b56f27d15d7f1454dc6550f22e5cd119d900f9f7a8885f49f575534b9",
+  "packages_sha256": "19e97fd5a8c385b961313b783133879fb2e1023f66f8d3e282da27dfd4e8c2bd",
+  "command_sha256": "d3e89b9754b0ae129ded13d3ad8422db8352be5de1194add752b59e30933d6c5",
+  "launch.sh_sha256": "41c2f3d6e0f52ab7b2bc80981cb9221368c23e8fa7111ea24b0892e41a1469b4",
+  "devices_sha256": "9b65b973d6cf8ba8e4b0e497f43269c2f9258888f54fd3c93e88e2618ce644f2",
+  "status_sha256": "ba051334ebc33f3162a4fd5be48615e03c8dac8ec7977e7c2752dbc1cf981841",
+  "launch": {
+    "utc": "2026-12-20T12:38:54Z",
+    "event": "launch",
+    "shared": true,
+    "timeout": 2400,
+    "wait": 296.4930816049455,
+    "args": [
+      "experiments.E4_38_reread.run",
+      "0"
+    ],
+    "allocator_gib": 20
+  },
+  "capped": {
+    "utc": "2026-12-20T12:38:57Z",
+    "event": "capped",
+    "cap": 21474836480,
+    "total": 50876841984,
+    "torch": "2.8.0+cu128"
+  },
+  "child_exit": {
+    "utc": "2026-12-20T12:39:33Z",
+    "event": "child_exit",
+    "code": -9,
+    "seconds": 38.31170511606615,
+    "peak": 350224384,
+    "reserve": 32793755648
+  }
+}
