@@ -90,12 +90,12 @@ def shared_uuid():
 def same_slot(before, now):
     if not shared_uuid():
         return before.uuid == now.uuid and before.peers == now.peers
-    # A pre-existing job may switch between running and sleeping. Never
+    # A pre-existing job may switch between running, sleeping and I/O wait. Never
     # admit an unknown process, a reused PID or a changed allocation.
     def identities(state):
         return [(pid, start, used) for pid, start, status, used in state.peers]
     return (before.uuid == now.uuid == shared_uuid() and
-            all(start > 0 and status in ('R', 'S', 'T') and 0 < used < 2**64-1
+            all(start > 0 and status in ('R', 'S', 'D', 'T') and 0 < used < 2**64-1
                 for pid, start, status, used in now.peers) and
             identities(before) == identities(now))
 
@@ -188,7 +188,11 @@ def supervise(d, s, task, seconds, run):
         try:
             while child.poll() is None:
                 current = d.sample(child.pid)
-                guard(s, current)
+                try:
+                    guard(s, current)
+                except RuntimeError:
+                    report('guard_stop', task=task, **vars(current))
+                    raise
                 peak = max(peak, current.owned)
                 reserve = min(reserve, current.free)
                 elapsed = time.monotonic()-start

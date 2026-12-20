@@ -134,8 +134,10 @@ class TestAdmission(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 cap.select([gpu], float('inf'))
             self.assertFalse(permitted(replace(s, free=21*GIB)))
+            guard(s, replace(s, peers=((100, 111, 'D', 25*GIB),)))
             guard(s, replace(sleeping, owned=15*GIB, free=7*GIB))
-            for bad in (replace(s, free=6*GIB), replace(s, owned=16*GIB),
+            for bad in (replace(s, peers=((100, 111, '?', 25*GIB),)),
+                        replace(s, free=6*GIB), replace(s, owned=16*GIB),
                         replace(s, uuid='GPU-0'), replace(s, peers=s.peers*2),
                         replace(s, peers=((100, 112, 'R', 25*GIB),)),
                         replace(s, peers=((100, 111, 'R', 26*GIB),))):
