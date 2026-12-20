@@ -1,16 +1,14 @@
-"""D02a. A single finite allocation, with per-process NVML checks.
+"""V3. Finite execution on a shared card. Observe peers, supervise only our child.
 
 The lock coordinates LECS jobs only. No process outside our Popen handle is signalled.
 """
 import ctypes as c
-from dataclasses import dataclass
 import json
 from pathlib import Path
 import subprocess
 import time
 
 from experiments.E4_27_binding.capacity import Device, GIB, checked, report
-from scripts.goal_gpu import eligible
 
 NVML_NOT_FOUND = 6
 
@@ -65,102 +63,44 @@ class LiveDevice:
         return busy
 
 
-@dataclass
-class Policy:
-    shared: bool
-
-    @property
-    def allocator(self):
-        return 20 if self.shared else 35
-
-    @property
-    def cap(self):
-        return 22 if self.shared else 37
-
-    @property
-    def floor(self):
-        return 30 if self.shared else 42
-
-
-def index_peers(peers):
-    state = {}
-    for pid, birth, flag, memory in peers:
-        if (pid in state or pid <= 0 or birth <= 0 or flag not in ("R", "S", "D", "T")
-                or not 0 < memory < 2**64-1):
-            raise Conflict("unknown_identity_or_allocation")
-        state[pid] = (birth, flag, memory)
-    return state
-
-
 class Continuity:
-    def __init__(self, initial):
-        if not eligible(initial):
-            raise Conflict("not_admitted")
+    def __init__(self, initial, plan):
         self.uuid = initial.uuid
-        self.policy = Policy(bool(initial.peers))
-        self.live = index_peers(initial.peers)
+        self.plan = plan
+        self.live = initial.peers
         self.last_state = initial
-        self.since = sample_time()
+        self.samples = self.transitions = self.pressure = self.gaps = 0
         self.last = time.monotonic()
-        self.samples = 0
-        self.transitions = self.released = self.left = 0
+        if not self.ready(initial):
+            raise Conflict("not_admitted")
 
-    def check(self, state, busy):
+    def check(self, state):
+        self.last_state = state
         if self.uuid != state.uuid:
             raise Conflict("device_changed")
-        if state.free < 7*GIB:
-            raise Conflict("free_below_7_GiB")
-        if not 0 <= state.owned <= self.policy.cap*GIB:
-            raise Conflict("own_memory_cap")
-        peers = index_peers(state.peers)
-        if set(peers) - set(self.live):
-            raise Conflict("new_compute_process")
-        for pid, (birth, flag, used) in peers.items():
-            prior, old_flag, old_used = self.live[pid]
-            if prior != birth:
-                raise Conflict("reused_process_id")
-            if old_flag == "T" and flag != "T":
-                raise Conflict("parked_process_resumed")
-            if used > old_used:
-                raise Conflict("resident_allocation_grew")
-        if busy & self.live.keys():
-            raise Conflict("resident_device_activity")
-        if busy:
-            raise Conflict("unattributed_device_activity")
-        for pid, (_, flag, used) in peers.items():
-            _, old_flag, old_used = self.live[pid]
-            self.transitions += flag != old_flag
-            self.released += old_used-used
-        self.left += len(self.live)-len(peers)
-        self.live = peers
+        if not (0 <= state.owned < 2**64-1 and 0 <= state.free < 2**64-1):
+            raise Conflict("invalid_memory_sample")
+        self.transitions += self.live != state.peers
+        self.live = state.peers
+        # Allocator is bounded inside CUDA. Never infer failure from another
+        # process, utilization, or even temporary loss of our headroom.
+        self.pressure += state.free+state.owned < self.plan.cap
         self.samples += 1
 
     def poll(self, dev, owner=None):
-        now = sample_time()
-        if now < self.since:
-            raise Conflict("clock_regressed")
         state = dev.sample(owner)
-        self.last_state = state
-        # Use an overlapping interval, including the previous NVML update.
-        busy = dev.activity(max(0, self.since-1_500_000))
-        if owner is not None:
-            busy.discard(owner)
-        self.since = now
-        if time.monotonic() - self.last > 5:
-            raise Conflict("monitor_gap")
-        self.check(state, busy)
-        self.last = time.monotonic()
+        self.check(state)
+        now = time.monotonic()
+        self.gaps += now-self.last > 5
+        self.last = now
         return state
 
     def ready(self, state):
-        return (not state.owned and state.sm == state.engine == 0
-                and state.free >= self.policy.floor*GIB
-                and all(r[2] in ("T", "S") for r in state.peers))
+        return state.uuid == self.uuid and not state.owned and state.free >= self.plan.need
 
     def stats(self):
-        return dict(samples=self.samples, state_changes=self.transitions,
-                    released_bytes=self.released, resident_departures=self.left,
-                    resident_count=len(self.live))
+        return dict(samples=self.samples, peer_changes=self.transitions,
+                    pressure_samples=self.pressure, monitor_gaps=self.gaps, peers=len(self.live))
 
 
 def finish_own(proc):
@@ -177,7 +117,7 @@ def finish_own(proc):
 
 def progress(root):
     result = {"last_complete_checkpoint": None, "generation_rows": 0, "video_rows": 0,
-              "checked_groups": 0, "incomplete_last_record": False}
+              "checked_groups": 0, "physical_units": 0, "incomplete_last_record": False}
     path = Path(root)/"events.jsonl"
     if path.is_file():
         with path.open("rb") as f:
@@ -191,49 +131,65 @@ def progress(root):
                     result["last_complete_checkpoint"] = event["seed"]
                 if stage in ("video", "generation"):
                     result[stage+"_rows"] += 1
+                    result["physical_units"] += int("file" in event)
                 if stage == "checked":
                     result["checked_groups"] += 1
+                    result["physical_units"] += 1
     return result
 
 
-def supervise(dev, guard, cmd, env, budget, output, log, deadline=None):
-    """Keep per-child metrics for successful, failed and interrupted work."""
+def supervise(dev, guard, cmd, env, budget, output, log):
+    """Persist every child outcome. A failed shard always requires reconciliation."""
     state = guard.poll(dev)
     if not guard.ready(state):
         raise Conflict("lost_before_child")
     reserve, peak = state.free, 0
-    log_at = start = time.monotonic()
-    if deadline is not None and start >= deadline:
-        raise Conflict("handoff_limit_at_launch")
-    child = subprocess.Popen(cmd, env=env, stdout=log, stderr=subprocess.STDOUT)
-    try:
-        while child.poll() is None:
-            state = guard.poll(dev, child.pid)
-            reserve, peak = min(reserve, state.free), max(peak, state.owned)
-            now = time.monotonic()
-            if now-start >= budget:
-                raise Conflict("child_time_limit")
-            if now >= log_at:
-                report("watch", elapsed=now-start, peak=peak, reserve=reserve, sm=state.sm,
-                       **guard.stats())
-                log_at = now+30
-            time.sleep(.1)
-        finished = time.monotonic()
-        state = guard.poll(dev, child.pid)
-        if time.monotonic()-start > budget:
-            raise Conflict("child_time_limit_at_exit")
-        if child.returncode:
-            raise Conflict("child_failed")
-    except BaseException as error:
-        finish_own(child)
-        report("guard_stop", reason=str(error) if isinstance(error, Conflict) else type(error).__name__,
-               last_free=guard.last_state.free, last_owned=guard.last_state.owned,
-               shared=guard.policy.shared, **guard.stats(), **progress(output))
-        raise
-    finally:
-        code = child.returncode if child.returncode is not None else finish_own(child)
-        reserve = min(reserve, guard.last_state.free)
-        peak = max(peak, guard.last_state.owned)
-        report("child_exit", code=code, seconds=time.monotonic()-start,
-               peak=peak, reserve=reserve, **guard.stats())
-    return child.pid, finished
+    tick = start = time.monotonic()
+    prior = (start, 0, 0)
+    path = Path(output).parent/"nvml.jsonl"
+    with path.open("x", buffering=1) as trace:
+        child = subprocess.Popen(cmd, env=env, stdout=log, stderr=subprocess.STDOUT)
+        try:
+            while child.poll() is None:
+                state = guard.poll(dev, child.pid)
+                reserve, peak = min(reserve, state.free), max(peak, state.owned)
+                now = time.monotonic()
+                if now-start >= budget:
+                    raise Conflict("child_time_limit")
+                if now >= tick:
+                    counts = progress(output)
+                    elapsed = now-start
+                    n = counts["physical_units"]
+                    dt = now-prior[0]
+                    row = dict(utc=time.time(), elapsed=elapsed, peak=peak, free=state.free,
+                               owned=state.owned, sm=state.sm, engine=state.engine,
+                               growth_Bps=(state.owned-prior[1])/dt if dt else None,
+                               units_per_s=n/elapsed if elapsed else None,
+                               recent_units_per_s=(n-prior[2])/dt if dt else None,
+                               **counts, **guard.stats())
+                    print(json.dumps(row), file=trace)
+                    if elapsed < 1 or int(elapsed)//30 > int(prior[0]-start)//30:
+                        report("watch", elapsed=elapsed, peak=peak, reserve=reserve,
+                               owned=state.owned, sm=state.sm, units=n, **guard.stats())
+                    prior = (now, state.owned, n)
+                    tick = now+1
+                time.sleep(.1)
+            finished = time.monotonic()
+            guard.poll(dev, child.pid)
+            if finished-start > budget:
+                raise Conflict("child_time_limit_at_exit")
+            if child.returncode:
+                raise Conflict("child_failed")
+        except BaseException as error:
+            finish_own(child)
+            report("guard_stop", reason=str(error) if isinstance(error, Conflict)
+                   else type(error).__name__, last_free=guard.last_state.free,
+                   last_owned=guard.last_state.owned, **guard.stats(), **progress(output))
+            raise
+        finally:
+            code = child.returncode if child.returncode is not None else finish_own(child)
+            reserve = min(reserve, guard.last_state.free)
+            peak = max(peak, guard.last_state.owned)
+            report("child_exit", code=code, seconds=time.monotonic()-start,
+                   peak=peak, reserve=reserve, **guard.stats())
+    return peak, finished-start

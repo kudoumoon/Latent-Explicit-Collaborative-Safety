@@ -3,7 +3,7 @@
 Run via goal_run.sh series gen 0 5, series video 0 1 or series codec 0 0.
 Each stage is a new immutable run. Parent owns the device lock and never uses CUDA.
 """
-from concurrent.futures import ThreadPoolExecutor
+from dataclasses import replace
 from contextlib import redirect_stdout
 import ctypes as c
 from datetime import datetime, timezone
@@ -19,8 +19,9 @@ import traceback
 
 from experiments.E4_27_binding.capacity import checked, report
 from experiments.E4_29_increment.run import check, digest
-from scripts.goal_gpu import select, verify
-from scripts.gpu_allocation import Conflict, Continuity, LiveDevice, supervise
+from scripts.goal_gpu import child_env, devices_from_env, select, verify
+from scripts.gpu_plan import profile
+from scripts.gpu_allocation import Conflict, Continuity, supervise
 from scripts.series_check import fingerprint, verify_outputs
 
 STAGES = {"gen": "E4_38_reread", "video": "E4_38_reread", "codec": "E4_44_codec_null"}
@@ -31,7 +32,10 @@ LIMITS = {"gen": 6, "video": 2, "codec": 1}
 FIRST_STOP = "affdb44b56f27d15d7f1454dc6550f22e5cd119d900f9f7a8885f49f575534b9"
 ROUTE_PIN = "f5aa4e7a5648733a3cfd8c675a3b1cd801c3213c8a79bcf2e1fe3172f367d62d"
 PACKAGE = "19e97fd5a8c385b961313b783133879fb2e1023f66f8d3e282da27dfd4e8c2bd"
-HANDOFF = 60.
+MIGRATED = 'run_20261220_134254_948953'
+MIGRATION_LOG = '849dcb54ed1cad16ceee7baada44ce703b7b1ee3f44ecb5acb2831b6451b9462'
+MIGRATION_PARENT = '9a8d07cb319922256ac9dcc62b2ca4277815700a96f622826894aa504f7fd6c0'
+MIGRATION_REASON = '35289d80316f79bc4152cb3db5afddeccbc5eed42af504a3c41cadceee5f608f'
 
 
 def utc():
@@ -97,9 +101,20 @@ def history(folder, family, first, allowed):
         elif (kind, i) == ("gen", 0) and digest(raw) == FIRST_STOP:
             check(rc == 1 and not any((path/"data").iterdir()), "original stop")
             spent += 39.
+        elif path.name == MIGRATED:
+            source = Path(os.environ["W"])/"workspace/incoming/batch38_c0b81f88c4"
+            check((kind, i, rc) == ("gen", 0, 1) and get(source/"exit") == "130"
+                  and get(path/"commit") == "c0b81f88c4a7e0beab854fb433b7e16c6a667f44"
+                  and digest(raw) == MIGRATION_LOG == allowed.get(path.name)
+                  and fingerprint(source/"bootstrap.log") == MIGRATION_PARENT
+                  and fingerprint(source/"migration.json") == MIGRATION_REASON
+                  and raw.rstrip().endswith(b"KeyboardInterrupt")
+                  and not any((path/"data").iterdir()), "unverified D02a queue migration")
+            old_stops.add(path.name)
         else:
             check(rc == 75 and b'"event": "launch"' not in raw and
-                  b'"event": "child_exit"' not in raw and not any((path/"data").iterdir())
+                  b'"event": "child_exit"' not in raw and b'"event": "capped"' not in raw
+                  and not any((path/"data").iterdir())
                   and allowed.get(path.name) == digest(raw), "unreviewed interruption")
             old_stops.add(path.name)
     check(finished == set(range(first)), "incomplete predecessors")
@@ -152,37 +167,6 @@ def metadata(folder, track, family, i):
     return cmd
 
 
-def monitored(pool, guard, dev, owner, deadline, func, *args):
-    if guard is None:
-        return func(*args)
-    future = pool.submit(func, *args)
-    while not future.done():
-        guard.poll(dev, owner)
-        if time.monotonic() >= deadline:
-            raise Conflict("handoff_validation_timeout")
-        time.sleep(.1)
-    guard.poll(dev, owner)
-    if time.monotonic() >= deadline:
-        raise Conflict("handoff_validation_timeout")
-    return future.result()
-
-
-def release_window(guard, dev, owner, deadline, minimum_free):
-    """Only valid inside one continuous lease, never when acquiring a card."""
-    first = None
-    while time.monotonic() < deadline:
-        state = guard.poll(dev, owner)
-        now = time.monotonic()
-        if guard.ready(state) and state.free >= minimum_free:
-            first = now if first is None else first
-            if now-first >= 2 and now < deadline:
-                return
-        else:
-            first = None
-        time.sleep(.1)
-    raise Conflict("handoff_idle_timeout")
-
-
 def record_exit(track, folder, code):
     for path in (folder, track):
         put(path/"end", utc())
@@ -206,72 +190,65 @@ def partition(parent, base, i):
 
 
 def stage_loop(parent, base, devices, family, first, last, max_wait):
-    dev = guard = lock = owner = deadline = None
+    lock = None
     wall = time.monotonic()
     spent_wait = 0.
     waiting_since = None
     completed, launched = [], []
     reason = "completed"
+    measurement = None
     try:
-        with ThreadPoolExecutor(max_workers=1) as executor:
-            for i in range(first, last+1):
-                track, folder = partition(parent, base, i)
-                report("partition", family=family, index=i, run=folder.name)
-                rc = 1
-                try:
-                    with (folder/"log").open("x", buffering=1) as log, redirect_stdout(log):
-                        cmd = monitored(executor, guard, dev, owner, deadline, metadata,
-                                        folder, track, family, i)
-                        if guard is None:
-                            then = waiting_since = time.monotonic()
-                            dev, slot, lock = select(devices, then+max_wait-HANDOFF*(last-first))
-                            guard = Continuity(slot)
-                            initial_free = slot.free
-                            monitored(executor, guard, dev, None, time.monotonic()+10, verify)
-                        else:
-                            release_window(guard, dev, owner, deadline, initial_free)
-                        wait = time.monotonic()-waiting_since
-                        spent_wait += wait
-                        waiting_since = None
-                        check(spent_wait <= max_wait, "queue time limit")
-                        env = environment(family, i)
-                        env.update(CUDA_VISIBLE_DEVICES=dev.uuid, LECS_PARENT=str(os.getpid()),
-                                   LECS_LIMIT_GIB=str(guard.policy.allocator), TRACK=str(track),
-                                   E4_OUT=str(folder/"data"))
-                        if deadline and time.monotonic() >= deadline:
-                            raise Conflict("handoff_timeout")
-                        launched.append(i)
-                        report("launch", card=dev.index, uuid=dev.uuid, shared=guard.policy.shared,
-                               timeout=budget(family, i), wait=wait, args=args_for(family, i),
-                               allocator_gib=guard.policy.allocator, series=True)
-                        owner, finished = supervise(dev, guard, cmd, env, budget(family, i),
-                                                    folder/"data", log, deadline)
-                        deadline = finished+HANDOFF
-                        if i == last:
-                            # No further computation. Never hold a lock solely for a long CPU audit.
-                            guard.poll(dev, owner)
-                            lock.close()
-                            lock = None
-                            proof = verify_outputs(folder, family, i)
-                        else:
-                            waiting_since = finished
-                            proof = monitored(executor, guard, dev, owner, deadline,
-                                              verify_outputs, folder, family, i)
-                        report("files_verified", **proof)
-                        put(folder/"verified.json", json.dumps(proof))
-                        completed.append(i)
-                        rc = 0
-                except SystemExit as exc:
-                    if exc.code == 75:
-                        rc = 75
-                    raise
-                except BaseException:
-                    with (folder/"log").open("a") as f:
-                        traceback.print_exc(file=f)
-                    raise
-                finally:
-                    record_exit(track, folder, rc)
-                report("verified", family=family, index=i, **proof)
+        for i in range(first, last+1):
+            track, folder = partition(parent, base, i)
+            report("partition", family=family, index=i, run=folder.name)
+            rc = 1
+            try:
+                with (folder/"log").open("x", buffering=1) as log, redirect_stdout(log):
+                    cmd = metadata(folder, track, family, i)
+                    env = environment(family, i)
+                    plan = profile(family, i)
+                    if measurement is not None:
+                        plan = replace(measurement, units=plan.units,
+                                       seconds=measurement.seconds*plan.units/measurement.units)
+                    waiting_since = time.monotonic()
+                    dev, slot, lock = select(devices, waiting_since+max_wait-spent_wait,
+                                             plan, folder, lock)
+                    wait = time.monotonic()-waiting_since
+                    spent_wait += wait
+                    waiting_since = None
+                    guard = Continuity(slot, plan)
+                    verify()
+                    env = child_env(dict(env, TRACK=str(track)), folder, plan, slot)
+                    launched.append(i)
+                    report("launch", card=dev.index, uuid=dev.uuid, shared=bool(slot.peers),
+                           timeout=budget(family, i), wait=wait, args=args_for(family, i),
+                           allocator_bytes=plan.allocator, series=True)
+                    peak, seconds = supervise(dev, guard, cmd, env, budget(family, i),
+                                              folder/"data", log)
+                    if i == last:
+                        lock.close()
+                        lock = None
+                    proof = verify_outputs(folder, family, i)
+                    seal = json.loads((folder/"data"/("capture.json" if family == "codec"
+                                       else "seal.json")).read_bytes())
+                    check(0 < seal["allocated"] <= seal["reserved"] <= plan.allocator,
+                          "allocator accounting")
+                    measurement = plan.measured(seal, peak, seconds, folder.name)
+                    report("files_verified", **proof)
+                    put(folder/"verified.json", json.dumps(proof))
+                    completed.append(i)
+                    rc = 0
+            except SystemExit as exc:
+                if exc.code == 75:
+                    rc = 75
+                raise
+            except BaseException:
+                with (folder/"log").open("a") as f:
+                    traceback.print_exc(file=f)
+                raise
+            finally:
+                record_exit(track, folder, rc)
+            report("verified", family=family, index=i, **proof)
     except BaseException as error:
         reason = ("queue_timeout" if isinstance(error, SystemExit) and error.code == 75
                   else str(error) if isinstance(error, Conflict) else type(error).__name__)
@@ -305,11 +282,7 @@ def main(family, start, stop):
         lib = c.CDLL("libnvidia-ml.so.1")
         checked(lib.nvmlInit_v2())
         try:
-            devices = []
-            for item in os.environ["LECS_DEVICES"].split(","):
-                i, uuid = item.split("=")
-                check(i in ("0", "1") and uuid.startswith("GPU-"), "invalid device")
-                devices.append((int(i), LiveDevice(lib, int(i), uuid)))
+            devices = devices_from_env(lib)
             stage_loop(parent, base, devices, family, first, last, max_wait)
         finally:
             checked(lib.nvmlShutdown())

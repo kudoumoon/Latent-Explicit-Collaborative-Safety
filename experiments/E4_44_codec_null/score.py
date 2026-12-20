@@ -7,6 +7,8 @@ import time
 
 import numpy as np
 
+from scripts.gpu_plan import profile
+
 from experiments.E4_29_increment.run import LEDGERS, SEEDS, SIDES, WORLDS, check, digest, table, write
 from experiments.E4_30_decode.score import load_video, measure, references, template
 from .common import (BASE, BUDGET, CAPTURE, CELLS, DESIGN, GPU, GROUPS, NATIVE, PANEL, REFERENCE,
@@ -21,7 +23,7 @@ def sealed(folder, root):
           and pins['e430'] == CAPTURE and pins['roundtrip'] == ROUNDTRIP and pins['native'] == NATIVE
           and pins['gpu'] == GPU and pins['revision'] == (folder.parent/'commit').read_text().strip()
           and (folder.parent/'packages').read_bytes() == (root.parent/'packages').read_bytes()
-          and 0 < pins['seconds'] <= 2400 and 0 < pins['reserved'] <= 35 * 2**30
+          and 0 < pins['seconds'] <= 2400 and 0 < pins['reserved'] <= profile('codec').allocator
           and (pins['encoded'], pins['clips'], pins['reused']) == (96, 144, 48), 'capture lineage')
     blobs = list(folder.glob('*.npy'))
     check(len(blobs) == 240 and sum(p.stat().st_size for p in blobs) == pins['bytes'] < BUDGET,

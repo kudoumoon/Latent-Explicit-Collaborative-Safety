@@ -1,32 +1,25 @@
-"""One finite research task. No CUDA context before admission, no system-wide locks."""
+"""Finite, work-conserving LECS scheduling. No CUDA contexts while queued."""
+from collections import deque
 import ctypes as c
 import fcntl
 import hashlib
+import json
 import os
 from pathlib import Path
 import runpy
 import signal
 import subprocess
 import sys
+import threading
 import time
 
-from experiments.E4_27_binding.capacity import Device, GIB, checked, report
-from scripts.gpu_priority import permitted
+from experiments.E4_27_binding.capacity import checked, report
+from scripts.gpu_allocation import Continuity, LiveDevice, supervise
+from scripts.gpu_plan import efficiency, profile
+from scripts.gpu_priority import ready, has_turn
 
 PIN = '9ba83cbb113f4c6a0a05c5a53555309f70524e2948508765e9bfa0ae326a44e7'
 PINS = Path('E4 v1/outputs/E4_15_revisit/run_20261217_114216_342296/assets.sha256')
-
-
-def eligible(s):
-    return (s.sm == s.engine == 0 and s.free >= (30 if s.peers else 42)*GIB
-            and all(start > 0 and flag in ('T', 'S') and 0 < used < 2**64-1
-                    for _, start, flag, used in s.peers))
-
-
-def protect(slot, now):
-    if (slot.uuid != now.uuid or slot.peers != now.peers or now.free < 7*GIB
-            or now.owned > (22 if slot.peers else 37)*GIB):
-        raise RuntimeError('GPU membership, activity, reserve or process budget changed')
 
 
 def verify():
@@ -49,79 +42,93 @@ def verify():
     report('assets_verified', ledger=PIN)
 
 
-def select(devices, deadline):
-    first = {}
-    prev = {}
-    log_at = 0
-    while time.monotonic() < deadline:
-        now = time.monotonic()
-        for i, dev in devices:
-            s = dev.sample()
-            if now >= log_at:
-                report('admission', card=i, free=s.free, peers=len(s.peers), sm=s.sm, engine=s.engine)
-            if not eligible(s):
-                first.pop(i, None)
-                continue
-            if prev.get(i) != s.peers:
-                first[i] = now
-                prev[i] = s.peers
-            if now-first.setdefault(i, now) < (60 if s.peers else 10):
-                continue
-            lock = (Path(os.environ['W'])/f'workspace/research_control/gpu{i}.lock').open('a')
-            try:
-                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-            except BlockingIOError:
-                lock.close()
-                continue
-            if not permitted(Path(os.environ['W'])/'workspace/research_control', i,
-                             os.environ.get('LECS_PRIORITY', '')):
-                lock.close()
-                first.pop(i, None)
-                continue
-            state = dev.sample()
-            if eligible(state) and state.peers == s.peers and state.uuid == s.uuid:
-                return dev, state, lock
-            lock.close()
-            first.pop(i, None)
-        if now >= log_at:
-            log_at = now+60
-        time.sleep(1 if first else 5)
+def eligible(state, plan, variation=0):
+    return state.free >= plan.need+variation and not state.owned
+
+
+def devices_from_env(lib):
+    devices = []
+    for spec in os.environ["LECS_DEVICES"].split(","):
+        index, uuid = spec.split("=", 1)
+        if index not in ("0", "1") or not uuid.startswith("GPU-"):
+            raise ValueError("unknown device")
+        devices.append((int(index), LiveDevice(lib, int(index), uuid)))
+    if sorted(i for i, _ in devices) != [0, 1] or len({d.uuid for _, d in devices}) != 2:
+        raise ValueError("expected both approved devices with distinct UUIDs")
+    return devices
+
+
+def downward(samples):
+    # Account for recent drops, never penalize the release of memory.
+    return max([0]+[a-b for a, b in zip(samples, list(samples)[1:])])
+
+
+def select(devices, deadline, plan, folder, held=None):
+    control = Path(os.environ["W"])/"workspace/research_control"
+    tag = os.environ.get("LECS_PRIORITY", "")
+    samples = {i: deque(maxlen=9) for i, _ in devices}
+    report("ready", **plan.record())
+    with ready(control, folder.name, tag, plan.rank, plan.need, plan.seconds, samples) as ticket:
+        if held:
+            held.close()
+        with (folder/"admission.jsonl").open("x", buffering=1) as audit:
+            while time.monotonic() < deadline:
+                now = time.monotonic()
+                choices = []
+                for i, dev in devices:
+                    state = dev.sample()
+                    samples[i].append(state.free)
+                    swing = downward(samples[i])
+                    eta = efficiency(state, plan, swing)
+                    choices.append((eta, i, dev, state, swing))
+                for eta, i, dev, state, swing in sorted(choices):
+                    status = "memory"
+                    if eligible(state, plan, swing):
+                        lock = (control/f"gpu{i}.lock").open("a")
+                        admitted = False
+                        try:
+                            try:
+                                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                            except BlockingIOError:
+                                status = "project_lock"
+                            else:
+                                fresh = dev.sample()
+                                extra = max(swing, state.free-fresh.free)
+                                if not eligible(fresh, plan, extra):
+                                    status = "memory_recheck"
+                                elif not has_turn(control, ticket, i, fresh.free-extra):
+                                    status = "priority"
+                                elif time.monotonic() < deadline:
+                                    report("selected", card=i, free=fresh.free, sm=fresh.sm,
+                                           peers=len(fresh.peers), variation=extra, estimate=eta)
+                                    admitted = True
+                                    return dev, fresh, lock
+                        finally:
+                            if not admitted:
+                                lock.close()
+                    print(json.dumps(dict(utc=time.time(), card=i, free=state.free,
+                                         sm=state.sm, engine=state.engine, peers=len(state.peers),
+                                         variation=swing, projected=eta, reason=status)), file=audit)
+                time.sleep(max(0., min(deadline, now+1)-time.monotonic()))
     raise SystemExit(75)
 
 
-def supervised(device, slot, args, seconds, wait):
-    env = dict(os.environ, CUDA_VISIBLE_DEVICES=slot.uuid, LECS_PARENT=str(os.getpid()),
-               LECS_LIMIT_GIB='20' if slot.peers else '35')
-    cmd = [sys.executable, '-B', '-m', 'scripts.goal_gpu', 'child', *args]
-    verify()
-    initial = device.sample()
-    protect(slot, initial)
-    if not eligible(initial):
-        raise RuntimeError('lost slot')
-    report('launch', uuid=slot.uuid, shared=bool(slot.peers), timeout=seconds,
-           wait=wait, args=args, allocator_gib=int(env['LECS_LIMIT_GIB']))
-    start = time.monotonic()
-    peak, reserve, log_at = 0, slot.free, 0
-    proc = subprocess.Popen(cmd, env=env)
+def telemetry(cuda, path, stopping, stream):
+    """Read allocator counters on the one visible device. No stream or graph changes."""
+    def sample():
+        print(json.dumps(dict(utc=time.time(), allocated=cuda.memory_allocated(0),
+                              reserved=cuda.memory_reserved(0),
+                              peak_allocated=cuda.max_memory_allocated(0),
+                              peak_reserved=cuda.max_memory_reserved(0))), file=stream, flush=True)
     try:
-        while proc.poll() is None:
-            s = device.sample(proc.pid)
-            peak, reserve = max(peak, s.owned), min(reserve, s.free)
-            elapsed = time.monotonic()-start
-            protect(slot, s)
-            if elapsed >= seconds:
-                raise TimeoutError('GPU deadline')
-            if elapsed >= log_at:
-                report('watch', elapsed=elapsed, peak=peak, reserve=reserve, sm=s.sm)
-                log_at = elapsed+30
-            time.sleep(.1)
-    finally:
-        if proc.poll() is None:
-            proc.kill()
-        rc = proc.wait()
-        report('child_exit', code=rc, seconds=time.monotonic()-start, peak=peak, reserve=reserve)
-    if rc:
-        raise RuntimeError(f'GPU child exited {rc}')
+        sample()
+        while not stopping.wait(1.):
+            sample()
+        sample()
+    except Exception:
+        # Propagate through the future in worker. Never turn a sensor failure into data.
+        report("sensor_error", sensor=path.name)
+        raise
 
 
 def worker(module, args):
@@ -129,43 +136,71 @@ def worker(module, args):
             or os.getppid() != int(os.environ['LECS_PARENT'])):
         raise RuntimeError('missing supervisor')
     import torch
+    from concurrent.futures import ThreadPoolExecutor
     if torch.cuda.device_count() != 1 or torch.cuda.memory_reserved() != 0:
         raise RuntimeError('device state before allocation')
     total = torch.cuda.get_device_properties(0).total_memory
-    cap = int(os.environ['LECS_LIMIT_GIB'])*GIB
+    cap = int(os.environ["LECS_LIMIT_BYTES"])
+    root = Path(os.environ["E4_OUT"]).parent
+    plan = json.loads((root/"capacity.json").read_text())
+    if not 0 < cap == plan["allocator"] < plan["need"] <= total:
+        raise ValueError("unverified allocator plan")
     torch.cuda.set_per_process_memory_fraction(cap/total, 0)
     report('capped', cap=cap, total=total, torch=torch.__version__)
     sys.argv = [module, *args]
-    runpy.run_module(module, run_name='__main__')
+    stopping = threading.Event()
+    path = root/"torch.jsonl"
+    with path.open("x") as out, ThreadPoolExecutor(max_workers=1) as pool:
+        sensor = pool.submit(telemetry, torch.cuda, path, stopping, out)
+        try:
+            runpy.run_module(module, run_name="__main__")
+        except torch.cuda.OutOfMemoryError:
+            report("allocation_failure", **{k: v for k, v in torch.cuda.memory_stats().items()
+                                             if k in ("num_ooms", "num_alloc_retries")})
+            raise
+        finally:
+            stopping.set()
+            sensor.result()
+
+
+def child_env(env, folder, plan, slot):
+    with (folder/"capacity.json").open("x") as stream:
+        print(json.dumps(plan.record()), file=stream)
+    return dict(env, CUDA_VISIBLE_DEVICES=slot.uuid, LECS_PARENT=str(os.getpid()),
+                LECS_LIMIT_BYTES=str(plan.allocator), E4_OUT=str(folder/"data"))
 
 
 def main():
-    if sys.argv[1] == 'child':
+    if sys.argv[1] == "child":
         return worker(sys.argv[2], sys.argv[3:])
-    timeout = int((Path(os.environ['E4_OUT']).parent/'timeout').read_text())
-    max_wait = int(os.environ['LECS_WAIT'])
+    folder = Path(os.environ["E4_OUT"]).parent
+    timeout = int((folder/"timeout").read_text())
+    max_wait = int(os.environ["LECS_WAIT"])
     if not (0 < timeout <= 2400 and 0 < max_wait <= 7200):
-        raise ValueError('bounds')
+        raise ValueError("bounds")
+    family = {"experiments.E4_30_decode.run": "roundtrip",
+              "experiments.E4_34_prefix.run": "prefix"}.get(sys.argv[1])
+    if not family or len(sys.argv) != 2:
+        raise ValueError("use series for E4.38/44 or preflight a new native profile")
+    plan = profile(family)
     verify()
-    lib = c.CDLL('libnvidia-ml.so.1')
+    lib = c.CDLL("libnvidia-ml.so.1")
     checked(lib.nvmlInit_v2())
     try:
-        devices = []
-        for spec in os.environ['LECS_DEVICES'].split(','):
-            index, uuid = spec.split('=', 1)
-            if index not in ('0', '1'):
-                raise ValueError('unknown card')
-            device = Device(lib, int(index))
-            if device.uuid != uuid:
-                raise ValueError('GPU UUID mismatch')
-            devices.append((int(index), device))
+        devices = devices_from_env(lib)
         start = time.monotonic()
-        device, slot, lock = select(devices, start+max_wait)
+        device, slot, lock = select(devices, start+max_wait, plan, folder)
         with lock:
-            supervised(device, slot, sys.argv[1:], timeout, time.monotonic()-start)
+            verify()
+            cmd = [sys.executable, "-B", "-m", "scripts.goal_gpu", "child", *sys.argv[1:]]
+            env = child_env(os.environ, folder, plan, slot)
+            report("launch", uuid=slot.uuid, card=device.index, shared=bool(slot.peers),
+                   timeout=timeout, wait=time.monotonic()-start, args=sys.argv[1:],
+                   allocator_bytes=plan.allocator)
+            supervise(device, Continuity(slot, plan), cmd, env, timeout, folder/"data", sys.stdout)
     finally:
         checked(lib.nvmlShutdown())
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()

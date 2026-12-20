@@ -1,16 +1,18 @@
-"""Expiring queue priority for this project's participating launchers only.
+"""Expiring claims and live READY tickets for participating LECS launchers.
 
-No CUDA context or GPU memory. Scheduling records are append-only. No effect on
-other accounts or tools that do not implement this cooperative project protocol.
+No CUDA context or GPU memory. Claim history is append-only. Closed and stale
+tickets retain their original contents. Only local project locks are used.
 """
-from contextlib import contextmanager
+from contextlib import contextmanager, ExitStack
 import fcntl
 import json
+import math
 import os
 from pathlib import Path
 import re
 import sys
 import time
+from uuid import uuid4
 
 
 @contextmanager
@@ -46,6 +48,74 @@ def permitted(control, index, tag):
         return owner is None or tag == owner
 
 
+def _live(root):
+    """Read under order.lock. A separate open file description probes each lease."""
+    waiting = []
+    for path in root.glob("ready_*.json"):
+        with path.open("r+") as lease:
+            try:
+                fcntl.flock(lease, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except BlockingIOError:
+                waiting.append(json.load(lease))
+            else:
+                # The owner died, possibly halfway through registration. Keep
+                # even a partial record, but never let it block another job.
+                path.rename(root / ("stale_" + path.name))
+    return sorted(waiting, key=lambda row: (row["rank"], row["seconds"], row["order"]))
+
+
+@contextmanager
+def ready(control, task, tag, rank, need, seconds, cards):
+    """Keep one ticket live until allocation or cancellation, without a service."""
+    if tag != "":
+        valid(tag)
+    if not isinstance(task, str) or task in ("", ".", "..") or Path(task).name != task:
+        raise ValueError("run directory name required")
+    if type(rank) is not int or not 0 <= rank <= 3:
+        raise ValueError("priority must be P0 through P3")
+    if type(need) is not int or need <= 0:
+        raise ValueError("memory estimate must be positive integer bytes")
+    if type(seconds) not in (int, float) or not math.isfinite(seconds) or seconds <= 0:
+        raise ValueError("positive estimated seconds required")
+    cards = list(cards)
+    if not cards or any(type(i) is not int or i not in (0, 1) for i in cards):
+        raise ValueError("approved indices required")
+    ticket = uuid4().hex
+    with ExitStack() as stack:
+        with records(control) as root:
+            waiting = _live(root)
+            if any(row["task"] == task for row in waiting):
+                raise ValueError("run already queued")
+            # Serialize arrival order even when timestamps coincide or UTC steps back.
+            order = 1 + max((row["order"] for row in waiting), default=0)
+            row = dict(ticket=ticket, task=task, tag=tag, rank=rank, need=need,
+                       seconds=seconds, cards=sorted(set(cards)), start=time.time(), order=order)
+            path = root / f"ready_{ticket}.json"
+            lease = stack.enter_context(path.open("x"))
+            fcntl.flock(lease, fcntl.LOCK_EX)
+            print(json.dumps(row), file=lease, flush=True)
+        try:
+            yield ticket
+        finally:
+            with records(control) as root:
+                path.rename(root / ("closed_" + path.name))
+
+
+def has_turn(control, ticket, index, available):
+    """Caller holds the card lock and supplies free bytes less dynamic variation."""
+    if type(index) is not int or index not in (0, 1):
+        raise ValueError("unknown card")
+    if type(available) not in (int, float) or not math.isfinite(available):
+        raise ValueError("invalid available bytes")
+    with records(control) as root:
+        owner = current(root, time.time()).get(index)
+        for row in _live(root):
+            if (index in row["cards"] and row["need"] <= available
+                    and (owner is None or row["tag"] == owner)):
+                return row["ticket"] == ticket
+        return False
+
+
 def claim(control, tag, cards, until):
     valid(tag)
     now = time.time()
@@ -78,6 +148,12 @@ def main(base, argv):
     elif action == "status" and len(args) <= 1:
         with records(base) as folder:
             print(current(folder, time.time()))
+    elif action == "permitted" and len(args) in (1, 2) and args[0] in ("0", "1"):
+        print(permitted(base, int(args[0]), args[1] if len(args) == 2 else ""))
+    elif action == "ready" and not args:
+        with records(base) as folder:
+            waiting = _live(folder)
+        print(json.dumps(waiting))
     else:
         raise ValueError("unknown action")
 

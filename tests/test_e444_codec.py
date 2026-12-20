@@ -12,6 +12,8 @@ from unittest import TestCase, mock
 
 import numpy as np
 
+from scripts.gpu_plan import profile
+
 from experiments.E4_29_increment.run import SEEDS, SIDES, WORLDS, bits, digest
 from experiments.E4_30_decode import score as old_score
 from experiments.E4_34_prefix.score import estimate
@@ -141,13 +143,13 @@ class CodecTests(TestCase):
 
     def test_archive_guard(self):
         (self.capture.parent/'timeout').write_text('2400')
-        env = dict(LECS_PARENT=str(os.getppid()), LECS_LIMIT_GIB='20',
+        env = dict(LECS_PARENT=str(os.getppid()), LECS_LIMIT_BYTES=str(profile('codec').allocator),
                    CUDA_VISIBLE_DEVICES='GPU-test', LECS_DEVICES='0=GPU-test')
         with (mock.patch.dict(os.environ, env),
               mock.patch.object(run.shutil, 'disk_usage', return_value=SimpleNamespace(free=common.BUDGET))):
             run.admission(self.capture)
             for k, v in [('LECS_PARENT', '0'), ('CUDA_VISIBLE_DEVICES', 'GPU-other'),
-                         ('LECS_LIMIT_GIB', '25')]:
+                         ('LECS_LIMIT_BYTES', '25')]:
                 with mock.patch.dict(os.environ, {k: v}), self.assertRaises(ValueError):
                     run.admission(self.capture)
             (self.capture.parent/'timeout').write_text('2401')
@@ -204,7 +206,7 @@ class CodecTests(TestCase):
                                 cuda=SimpleNamespace(max_memory_reserved=lambda: 10,
                                                      max_memory_allocated=lambda: 9))
         codec = SyntheticCodec()
-        env = dict(REV='mock', PANEL=str(panel), LECS_LIMIT_GIB='20', E4_OUT=str(self.output),
+        env = dict(REV='mock', PANEL=str(panel), LECS_LIMIT_BYTES=str(profile('codec').allocator), E4_OUT=str(self.output),
                    DECODED=str(self.base), CODEC=str(self.capture), CUDA_VISIBLE_DEVICES='',
                    OMP_NUM_THREADS='1', OPENBLAS_NUM_THREADS='1', MKL_NUM_THREADS='1')
         with (mock.patch.dict(os.environ, env),

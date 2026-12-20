@@ -6,6 +6,8 @@ import time
 
 import numpy as np
 
+from scripts.gpu_plan import profile
+
 from experiments.E4_29_increment.run import LEDGERS, check, digest, write
 from .common import (BUDGET, CAPTURE, CELLS, DESIGN, GPU, GROUPS, NATIVE, PANEL, ROUNDTRIP,
                      Z_SHAPE, cell, encoded, inputs, sources, verify_group)
@@ -16,7 +18,7 @@ def admission(root):
     uuid = os.environ['CUDA_VISIBLE_DEVICES']
     check(0 < int((root.parent/'timeout').read_text()) <= 2400 and
           int(os.environ['LECS_PARENT']) == os.getppid() and
-          os.environ['LECS_LIMIT_GIB'] in ('20', '35') and uuid.startswith('GPU-') and
+          int(os.environ['LECS_LIMIT_BYTES']) == profile('codec').allocator and uuid.startswith('GPU-') and
           any(spec in ('0=' + uuid, '1=' + uuid) for spec in os.environ['LECS_DEVICES'].split(',')),
           'run via scripts.goal_gpu on an admitted card')
     check(144 * 82_000_000 + 96 * (2 * np.prod(Z_SHAPE) + 1024) + 16 * 2**20 < BUDGET,
@@ -81,7 +83,7 @@ def capture(vae, old, torch, codec, root, panel, past, targets, entries, start):
                  encoded=96, clips=144, reused=48, z_storage='uint16 BF16 bits [C,T,H,W], R=[:,4:]',
                  allocated=torch.cuda.max_memory_allocated(), reserved=torch.cuda.max_memory_reserved(),
                  seconds=time.monotonic()-start, bytes=sum(f.stat().st_size for f in files))
-    check(stats['seconds'] <= 2400 and stats['reserved'] <= int(os.environ['LECS_LIMIT_GIB'])*2**30
+    check(stats['seconds'] <= 2400 and stats['reserved'] <= int(os.environ['LECS_LIMIT_BYTES'])
           and sum(f.stat().st_size for f in root.iterdir()) < BUDGET - 2**20, 'resource budget')
     write(root, 'capture.json', stats)
     old.log(stage='end', **stats)
