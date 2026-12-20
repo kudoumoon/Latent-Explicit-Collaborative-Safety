@@ -13,7 +13,8 @@ FIELDS = ("seed", "world", "side", "n", "arm")
 WRITE = "experiments.E4_50_write_order.generate"
 DISPLAY = "experiments.E4_50_write_order.display"
 CALIBRATE = "experiments.E4_50_write_order.calibrate"
-STAGE = {"write_probe": "E4_50_write_probe", "display_probe": "E4_50_display_probe"}
+STAGE = {"write_probe": "E4_50_write_probe", "display_probe": "E4_50_display_probe",
+         "write": "E4_50_write_order", "display": "E4_50_display"}
 PROMPT = ["39b78f2bbb88d8cfc7ef65c692f472c38ba3814e3ba3390ff18a225545dbe75e",
           "12acb1cb21173810fd9d0a0e94a2652a92f44e35fd482038f841bb45b94a54e7"]
 

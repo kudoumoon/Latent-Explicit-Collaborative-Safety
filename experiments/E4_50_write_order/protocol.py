@@ -119,6 +119,9 @@ def admit(family):
     if family.endswith("_probe"):
         check(step["part"] == 0 and int((parent/"timeout").read_text()) == 900,
               "engineering budget")
+    else:
+        from .formal import SECONDS
+        check(int((parent/"timeout").read_text()) == SECONDS[family], "formal budget")
 
 
 def configurations(index, pilot, video=False):

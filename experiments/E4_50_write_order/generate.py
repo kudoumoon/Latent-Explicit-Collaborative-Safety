@@ -220,5 +220,5 @@ def run(index, engineering):
 
 
 if __name__ == "__main__":
-    require(sys.argv[1:] == ["probe", "0"], "only the reviewed engineering workload is open")
-    run(0, True)
+    from .formal import worker_args
+    run(*worker_args(sys.argv[1:], "write"))

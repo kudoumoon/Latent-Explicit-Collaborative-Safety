@@ -31,8 +31,9 @@ MODULES = {"gen": "experiments.E4_38_reread.run",
            "codec": "experiments.E4_44_codec_null.run"}
 LIMITS = {"gen": 6, "video": 2, "codec": 1}
 STAGES.update(jobs.STAGE)
-MODULES.update(write_probe=jobs.WRITE, display_probe=jobs.DISPLAY)
-LIMITS.update(write_probe=1, display_probe=1)
+MODULES.update(write_probe=jobs.WRITE, display_probe=jobs.DISPLAY,
+               write=jobs.WRITE, display=jobs.DISPLAY)
+LIMITS.update(write_probe=1, display_probe=1, write=6, display=4)
 FIRST_STOP = "affdb44b56f27d15d7f1454dc6550f22e5cd119d900f9f7a8885f49f575534b9"
 ROUTE_PIN = "f5aa4e7a5648733a3cfd8c675a3b1cd801c3213c8a79bcf2e1fe3172f367d62d"
 PACKAGE = "19e97fd5a8c385b961313b783133879fb2e1023f66f8d3e282da27dfd4e8c2bd"
@@ -68,12 +69,17 @@ def budget(family, i):
     check(family in LIMITS and 0 <= i < LIMITS[family], "part out of range")
     if family in ("write_probe", "display_probe"):
         return 900
+    if family in ("write", "display"):
+        from experiments.E4_50_write_order.formal import SECONDS
+        return SECONDS[family]
     return 2361 if (family, i) == ("gen", 0) else 2400
 
 
 def args_for(family, i):
     if family in ("write_probe", "display_probe"):
         return [MODULES[family], "probe", str(i)]
+    if family in ("write", "display"):
+        return [MODULES[family], "formal", str(i)]
     return [MODULES[family]] + ([] if family == "codec" else [str(i)])
 
 
@@ -287,6 +293,9 @@ def stage_loop(parent, base, devices, family, first, last, max_wait):
 def main(family, start, stop):
     first, last = int(start), int(stop)
     check(family in LIMITS and 0 <= first <= last < LIMITS[family], "finite series")
+    if family in ("write", "display"):
+        from experiments.E4_50_write_order.formal import accepted
+        accepted()
     parent = Path(os.environ["TRACK"])
     w = Path(os.environ["W"])
     base = w/"E4 v2/outputs"/STAGES[family]

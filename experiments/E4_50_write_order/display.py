@@ -90,5 +90,5 @@ def natural(index, pilot):
 
 
 if __name__ == "__main__":
-    check(sys.argv[1:] == ["probe", "0"], "engineering only")
-    natural(0, True)
+    from .formal import worker_args
+    natural(*worker_args(sys.argv[1:], "display"))

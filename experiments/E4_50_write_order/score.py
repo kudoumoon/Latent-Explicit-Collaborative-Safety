@@ -154,6 +154,8 @@ def replay_score(folder, private=False):
 
 
 def main():
+    from .formal import accepted
+    accepted()
     start = time.monotonic()
     root = Path(os.environ["E4_OUT"])
     check(not any(root.iterdir()) and os.environ["CUDA_VISIBLE_DEVICES"] == "" and

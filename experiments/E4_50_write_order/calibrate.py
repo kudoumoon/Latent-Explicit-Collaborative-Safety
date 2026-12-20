@@ -65,5 +65,5 @@ def controls(index, pilot):
 
 
 if __name__ == "__main__":
-    check(sys.argv[1:] == ["probe", "0"], "engineering only")
-    controls(0, True)
+    from .formal import worker_args
+    controls(*worker_args(sys.argv[1:], "display"))

@@ -16,6 +16,7 @@ OUTPUTS = DOC.parents[1]/"outputs"
 
 
 def capture(path, family, i, private):
+    from experiments.E4_50_write_order.formal import SECONDS
     pilot = family.endswith("_probe")
     rec = json.loads((path/"record.json").read_bytes())
     meta = rec["files"]
@@ -30,7 +31,7 @@ def capture(path, family, i, private):
     command = [module, "probe" if pilot else "formal", str(i)]
     check(rec["exit"] == job["code"] == 0 and rec["stage"] == jobs.STAGE[family] and
           rec["launch"]["args"] == command and
-          0 < job["seconds"] <= int(rec["timeout"]) <= (900 if pilot else 2400) and
+          0 < job["seconds"] <= int(rec["timeout"]) == (900 if pilot else SECONDS[family]) and
           0 < seal["allocated"] <= seal["reserved"] <= rec["capped"]["cap"] ==
           rec["launch"]["allocator_bytes"] and job["peak"] > 0 and
           events[-1] == dict(stage="end", **seal), "worker or scheduler record")
