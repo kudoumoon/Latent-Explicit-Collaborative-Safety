@@ -66,8 +66,17 @@ def verify_file(path, spec):
 
 def verify_weights(root, info):
     verified = 0
+    # Upstream resolves shared models at ckpt_dir before trying assets_dir.
+    require(not any((root/item).exists() for item in
+                    ("google/umt5-xxl", "Wan2.1_VAE.pth", "models_t5_umt5-xxl-enc-bf16.pth")),
+            "checkpoint root would shadow the pinned shared assets")
     for source in info["sources"]:
         folder = root/source["role"]
+        if source["role"] == "assets":
+            tokens = folder/"google/umt5-xxl"
+            require({p.name for p in tokens.glob("*")} ==
+                    {Path(p).name for p in source["files"] if p.startswith("google/umt5-xxl/")},
+                    "unexpected tokenizer content")
         for name, spec in source["files"].items():
             verified += verify_file(folder/name, spec)
         if source["role"] == "transformers":
@@ -111,6 +120,9 @@ def main():
                                            for f in s["files"].values()),
                   verified_asset_bytes=(verify_weights(args.weights, info) if args.weights else None),
                   model_execution=False)
+    if args.weights:
+        name = args.weights.name.lower()
+        report["run_fast_selects_1_3b"] = "1.3b" in name or "1p3b" in name
     print(json.dumps(report, indent=2))
 
 

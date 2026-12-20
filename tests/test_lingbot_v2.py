@@ -3,7 +3,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from scripts.check_lingbot_v2 import forecast, manifest, verify_file
+from scripts.check_lingbot_v2 import forecast, manifest, verify_file, verify_weights
 
 
 class LingBotTest(unittest.TestCase):
@@ -23,6 +23,12 @@ class LingBotTest(unittest.TestCase):
         self.assertEqual(forecast(480, 832, 269, 45, 3)["chunks"], 4)
         with self.assertRaises(ValueError):
             forecast(480, 832, 269, 45, gpus=8)
+
+    def test_shared_asset_precedence(self):
+        with TemporaryDirectory() as d:
+            (Path(d)/"Wan2.1_VAE.pth").touch()
+            with self.assertRaisesRegex(ValueError, "shadow"):
+                verify_weights(Path(d), manifest())
 
     def test_assets_and_integrity(self):
         info = manifest()

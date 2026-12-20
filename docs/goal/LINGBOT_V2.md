@@ -4,6 +4,8 @@
 
 [研究方案](../RESEARCH_PLAN.md#L123)将 LingBot 列为跨架构验证。先维持 HY 的开发与消融，再用 [1.3B Causal-Fast](https://huggingface.co/robbyant/lingbot-world-v2-1.3b-causal-fast/tree/7e36a5f919f86cb4255cc9bfc30adb44963fbde1) 验证观测接口和跨主干假设。14B 只在具有可区分的预测、资源预算及独立预审后做规模确认。两种规模的结果分报。第二主干不能补救同一开发集上缺少新场景、真值或公平对照的问题。
 
+复现负责人可按[推理交接单](LINGBOT_HANDOFF.md)准备环境和两份原始记录。
+
 ## 研究问题
 
 HY 在新预测之前对检索历史联合重算。[LingBot 的缓存](https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/wan/modules/model_fast.py#L119-L162)可保留旧条目并移动槽位，当前块在各步更新，结束还要用 [x0、零时间的前向](https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/wan/image2video.py#L803-L841)写回。若 HY 上保护旧观测的效果来自阻断后写影响，天然单向缓存中的历史项应在保留期间不随新块重算。应先跟踪来源相同的项。移槽、重新编码位置和驱逐要区分。先做不改结果的结构验证，若原生路径已满足约束，则同一约束只能做零干预对照。不能把两次相同调用充作有效处理与对照。
