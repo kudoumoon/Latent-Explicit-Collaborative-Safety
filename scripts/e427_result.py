@@ -54,6 +54,24 @@ def collect():
               x['same'] == dict(logits=True, risk=True, intent=True) for x in snapshots),
           'head drift')
     ledger = rows(features, 'events.jsonl')
+    link = features/'data/resume.json'
+    if link.exists():
+        from hashlib import sha256
+        info = json.loads(link.read_bytes())
+        source = base/'E4 v2/outputs/E4_27_binding'/info['source']
+        check(source.name == 'run_20261220_061450_146861' and
+              source.resolve().parent == (base/'E4 v2/outputs/E4_27_binding').resolve() and
+              (source/'exit').read_text().strip() == '1' and
+              (source/'commit').read_text().strip() == info['revision'] ==
+              'aed9565ac9cd2c6c16b5c496a5e53097c88ba8aa', 'prior source')
+        check(sha256((source/'data/events.jsonl').read_bytes()).hexdigest()
+              == info['source_sha256'], 'prior digest')
+        start, stop = info['start'], info['stop']
+        count = len(info['reused'])
+        check(0 < count < 12 and start == 51 and stop == 67+20*count and
+              info['reused']+info['recomputed'] == list(range(41501, 41513))
+              and len(info['files']) == 43*count, 'prior seeds')
+        ledger = ledger[:start]+rows(source, 'events.jsonl')[start:stop]+ledger[start:]
     stages = Counter(x.get('stage') for x in ledger)
     check(ledger[-1]['stage'] == 'end' and stages['write'] == 48 and
           stages['query'] == 192 and stages['reverse'] == 16, 'replay')

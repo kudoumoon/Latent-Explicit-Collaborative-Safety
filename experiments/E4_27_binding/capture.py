@@ -77,15 +77,31 @@ def layout(net, prompt, seed, state):
 
 @torch.no_grad()
 def replay(stream=False):
-    old.layout = layout
+    ref = [json.loads(r) for r in ledger.splitlines()]
+    prior = os.environ.get('E427_PRIOR_SHA')
+    if prior:
+        from .resume import prepare, verify_files
+        reused, offset, prefix = prepare(Path(os.environ['W']), OUT, ref, prior)
+
+        def remaining(net, prompt, seed, state):
+            if seed not in reused:
+                layout(net, prompt, seed, state)
+        old.layout = remaining
+    else:
+        old.layout = layout
     gate = 21 if stream and os.environ.get("E427_SHARED_UUID") else (27 if stream else 42)
     require(torch.cuda.device_count() == 1 and
             torch.cuda.mem_get_info()[0] >= gate*2**30, 'device gate')
     torch.manual_seed(402)
     old.initialize()
     old.predict()
-    ref = [json.loads(r) for r in ledger.splitlines()]
     actual = [json.loads(r) for r in (OUT/'events.jsonl').read_bytes().splitlines()]
+    if prior:
+        # The combined sequence exists only for checking. Never synthesize
+        # new raw events for a layout calculated by the earlier process.
+        actual = actual[:offset] + prefix + actual[offset:]
+        require(len(list(OUT.glob('*.npy'))) == 516, 'joint array count')
+        verify_files(OUT, old.SEEDS, ref)
     for a, b in zip(actual, ref[:len(actual)], strict=True):
         for k in b.keys() - {'seconds', 'allocated', 'reserved'}:
             require(a[k] == b[k], k)
