@@ -34,3 +34,16 @@
 同一 V3 来源给定后，问题缩小至模型是否还需要额外读这段记忆。模型本来就使用整个历史缓存。E4.38 只改变一处历史权重分布，保留其总量。均匀读取仍用到 DiT 的值向量及原历史质量，不能称作去掉了全部 DiT。错误来源、随机、最近、固定帧、零干预分别检验地址、内容、时序、索引和干预本身。[E4.38 预注册](../../experiments/E4_38_reread/design.md) 与 [E4.47 选择上限](../../experiments/E4_47_switch_bound/design.md) 分开判断。
 
 B27 块输出晚于 B27 内部的干预点。若等到该输出才能决定是否回读，线上需保留入块状态并重算至少该块，若还使用首步速度则需重算更长的后缀。必须将这部分成本与简单门对齐。直接从两条已完成轨迹选较优结果只能给上限。若连该上限也无法满足投入标准，停止为这一对操作训练头。若能满足，仍须先做整布局留一、同支持地址置换和同样本非 DiT 对照，再用新布局和能独立测量的真实运动确认。所有开发反例和负结果保留。
+
+
+## 历史在什么时候被重算
+
+2026-12-20 复核 [HY-WorldPlay 033ec31](https://github.com/Tencent-Hunyuan/HY-WorldPlay/tree/033ec318b275c5db8130459a964a1d6206f0bcab)。下列四个源文件在本地参考树与服务器资产中的 Git 对象一致。对前三个还核对了官方默认分支的 Git 对象。
+
+1. [选择函数](https://github.com/Tencent-Hunyuan/HY-WorldPlay/blob/033ec318b275c5db8130459a964a1d6206f0bcab/hyvideo/utils/retrieval_context.py#L216-L250) 在已提交的时间格不超过 20 时取全部旧格。因此 4 格观测加 4 格生成的实验无需研究长历史检索。
+2. [生成管线](https://github.com/Tencent-Hunyuan/HY-WorldPlay/blob/033ec318b275c5db8130459a964a1d6206f0bcab/hyvideo/pipelines/worldplay_video_pipeline.py#L1115-L1190)把选中潜码、条件、姿态与动作送入写入前向。[Transformer](https://github.com/Tencent-Hunyuan/HY-WorldPlay/blob/033ec318b275c5db8130459a964a1d6206f0bcab/hyvideo/models/transformers/worldplay_1_5_transformer.py#L1319-L1414) 继承文本，重新生成各层视觉 K/V。
+3. [视觉注意力](https://github.com/Tencent-Hunyuan/HY-WorldPlay/blob/033ec318b275c5db8130459a964a1d6206f0bcab/hyvideo/models/transformers/modules/attention.py#L216-L278)写入时保留当前 K/V，不拼入旧视觉 K/V，注意力不加因果掩码。逐层重算时，旧位置可能读到较新的生成位置。读出时则在新位置前拼入视觉缓存。单从这段代码无法判断重算是否有害。
+
+与 [ID-Forcing 摘要](https://arxiv.org/abs/2610.03120) 重合处是研究缓存如何产生。其独立写块是必要对照。与 [Policy Forcing 摘要](https://arxiv.org/abs/2612.03240) 重合处是同条件比较不同的缓存干预。与 [SedimentKV 摘要](https://arxiv.org/abs/2612.04959) 重合处是历史错误会延续，早期信息可能较有用。可检验的更具体问题是，当一段来自测量、另一段来自生成，阻断生成到观测的写入方向且保留反向读取，下一次重访是否优于完整重算、全拒生成块及独立写两个块。相邻工作已使“保留旧缓存”和“检查缓存来源”本身不足以证明新颖性。
+
+不直接将两次写入拆开交换键值并声称量化中介份额。设 C 和 R 是旧处与新处的缓存，两个自然样本均有 C=R。若读出是 C−R，自然差恒为零。交叉后可以产生任意大的差。此例由独立分析 counterfact50 提出。优先比较可实际执行的全程写入策略。
