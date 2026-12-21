@@ -16,6 +16,7 @@ import time
 from experiments.E4_27_binding.capacity import checked, report
 from scripts.gpu_allocation import Continuity, LiveDevice, supervise
 from scripts.gpu_plan import efficiency, profile
+from scripts.gpu_lease import available, released
 from scripts.gpu_priority import companion_slots, ready, has_turn
 
 PIN = '9ba83cbb113f4c6a0a05c5a53555309f70524e2948508765e9bfa0ae326a44e7'
@@ -74,7 +75,7 @@ def select(devices, deadline, plan, folder, before_launch=None):
                 now = time.monotonic()
                 choices = []
                 for i, dev in devices:
-                    state = dev.sample()
+                    state = available(control, i, dev.sample())
                     samples[i].append(state.free)
                     swing = downward(samples[i])
                     eta = efficiency(state, plan, swing)
@@ -87,7 +88,10 @@ def select(devices, deadline, plan, folder, before_launch=None):
                 for eta, i, dev, state, swing in ranked:
                     status = "memory"
                     final_reading = {}
-                    if eligible(state, plan, swing):
+                    if eligible(state, plan, swing) and not has_turn(
+                            control, ticket, i, state.free-swing):
+                        status = "priority"
+                    elif eligible(state, plan, swing):
                         lock = (control/f"gpu{i}.lock").open("a")
                         admitted = False
                         try:
@@ -96,6 +100,8 @@ def select(devices, deadline, plan, folder, before_launch=None):
                             except BlockingIOError:
                                 status = "project_lock"
                             else:
+                                if not released(control, i, deadline):
+                                    raise SystemExit(75)
                                 fresh = dev.sample()
                                 extra = max(swing, state.free-fresh.free)
                                 final_reading.update(recheck_free=fresh.free, fresh_free=fresh.free,
