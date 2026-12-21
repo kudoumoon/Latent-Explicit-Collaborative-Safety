@@ -78,7 +78,7 @@ def tables(result, rows):
     yield ""
     yield ("全部按 12 个已用开发布局等权。方向判定来自名义运动的外观模板，"
            "真实生成位姿未决，实际动作执行次数为零。"
-           "第二段使用同一新噪声，表中 0、1 是第一段噪声。平局计半分，严格修复不含平局。")
+           "同一布局第二段共用一份新噪声，图中 0、1 是第一段噪声。平局计半分，严格修复不含平局。")
     yield ""
     yield "![配对效应及全部请求](effects.png)"
     yield ""
@@ -97,7 +97,7 @@ def tables(result, rows):
     yield ""
     yield "## 各对照减单向写入"
     yield ""
-    yield ("第一列差值为局部 MSE 的均值差和 10,000 次整布局配对重采样的百分位 95% 区间。"
+    yield ("差值为局部 MSE 的均值差和 10,000 次整布局配对重采样的百分位 95% 区间。"
            "需要均值至少降低各对照的 1%，区间下界及每次删一均严格为正。"
            "六个对照各自判断，单项通过不等于总门通过。")
     yield ""
@@ -134,7 +134,7 @@ def tables(result, rows):
         count = c[BASE]["transitions"]["direction_counts"][name]
         yield f"| {label} | {count['wrong']} | {count['tie']} | {count['right']} |"
     yield ""
-    yield "## 代价与守门"
+    yield "## 对其他区域、时间和细节的影响"
     yield ""
     yield "| 量 | 联合 | 单向 | 单向相对变化 | 联合减单向及区间 | 通过 |"
     yield "|---|---:|---:|---:|---|---|"
@@ -143,6 +143,34 @@ def tables(result, rows):
         g = "是" if result["gates"][name] else "否"
         yield (f"| {TITLES[name]} | {a[BASE][name][0]:.8f} | {a[TARGET][name][0]:.8f} | "
                f"{percentage(diff)} | {estimate(r['delta'])} | {g} |")
+    yield ""
+    yield "## 完整画面与两种首段噪声"
+    yield ""
+    yield ("每个策略的前 4 列均为对名义参考计算的 MSE。每段 17 帧含接缝，后 16 帧为新增画面。"
+           "变化能量是输出相邻帧差值的均方，变小也可能来自运动减弱。"
+           "最后 3 列是更换首段噪声后同一策略两次输出间的 MSE，缺少对应量时以横线标明。")
+    yield ""
+    yield "| 策略 | 接缝帧 | 整段 | 后 16 帧 | 相邻帧变化误差 | 变化能量 | 终态差 | 整段差 | 后 16 帧差 |"
+    yield "|---|---:|---:|---:|---:|---:|---:|---:|---:|"
+    for arm in (*CONDITIONS, RT):
+        r = a[arm]
+        fields = ("first", "mse", "future_mse", "temporal_mse", "energy",
+                  "noise_z", "noise_rgb", "noise_future_rgb")
+        numbers = [f"{r[k][0]:.8f}" if k in r else "—" for k in fields]
+        yield "| " + " | ".join([NAMES[arm], *numbers]) + " |"
+    yield ""
+    yield "## 每种策略相对联合写入的副作用"
+    yield ""
+    yield ("严格修复按联合写入的原错计，严格损坏按原对计。局部去均色只去除各帧局部残差的分通道均值。"
+           "这些是预定记录量。只有单向写入作为候选接受完整门槛检验。")
+    yield ""
+    yield "| 策略 | 严格修复 | 严格损坏 | 保护区 MSE | 局部去均色 MSE |"
+    yield "|---|---:|---:|---:|---:|"
+    for arm in CONDITIONS:
+        r = a[arm]
+        t = result["versus_joint"][arm]
+        yield (f"| {NAMES[arm]} | {t['strict_repaired']} | {t['strict_damaged']} | "
+               f"{r['protected_mse'][0]:.8f} | {r['centered_mse'][0]:.8f} |")
     yield ""
     yield "## 按布局查看"
     yield ""
@@ -160,7 +188,7 @@ def tables(result, rows):
                f"{(delta>0).sum()}／{(delta==0).sum()}／{(delta<0).sum()} | "
                f"{step.count(1.)}／{step.count(-1.)} |")
     yield ""
-    yield ("图表使用封存的逐请求数据与全部门槛，复算方式见 "
+    yield ("图表使用封存的逐请求数据，完整判据见 [汇总](score/summary.json)，复算方式见 "
            "[脚本](../../../scripts/report_e450.py)。无权重、私有视频、真实动作或额外模型调用。")
 
 
@@ -236,7 +264,7 @@ def plot(folder, result, delta, rows):
         flags = case["before"]+case["after"]
         grid.text(j+.27, i, flags, ha="center", va="center", size=8.2, color=INK,
                   weight="bold" if flags[0] != flags[1] else "normal")
-    fig.text(.055, .078, "行是布局与运动方向。列是墙所在的一侧及第一段噪声编号。对错表示从判对变成判错。", size=10)
+    fig.text(.055, .078, "行是布局与运动方向。列是墙所在的一侧及第一段噪声编号。“错错”表示联合和单向均判错。", size=10)
     fig.text(.055, .053, "蓝绿色代表局部误差下降，橘红色代表误差上升。ε 表示绝对值低于显示精度的非零差。", size=10)
     fig.text(.055, .027, "判定基于两张参考模板。相机实际位姿、穿透、正常接触与真实推进均未判定。", size=10)
     with (folder/"effects.png").open("xb") as f:

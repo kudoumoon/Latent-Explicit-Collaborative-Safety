@@ -18,6 +18,8 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.50 · 单向写入的 96 个重访请求**](docs/goal/E4_50/report.md)　·　[六个对照与逐例图](docs/goal/E4_50/tables.md)　·　[执行与复算](docs/goal/E4_50/operations.md)
+
 [**E4.27–29 · 读出实验、失败案例与生成误差审计**](docs/E4_27_29.md)　·　[机制设计](docs/E4_V2.md)
 
 已核对 48 份写入与 192 份查询。[同一动作的首步选样](docs/goal/E4_29/report.md)未胜过简单对照。[解码复核](docs/goal/E4_30/report.md)显示，画面中的历史墙外观很难按命令位置辨认。显式记忆检查身体路径，DiT 负责画面生成。两者如何协同仍待检验。

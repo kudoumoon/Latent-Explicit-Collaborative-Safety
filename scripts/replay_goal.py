@@ -23,6 +23,7 @@ from experiments.E4_42_action_axis import metrics as axis
 from experiments.E4_45_revisit_bound import stats as revisit
 from experiments.E4_46_factorial import metrics as factorial
 from experiments.E4_47_switch_bound import run as switch
+from experiments.E4_50_write_order.score import replay_score
 from scripts import (check_e427_join, check_e428_29, check_e438, check_e442_bound, check_e443,
                      check_e444, check_e449, check_e450)
 from scripts.check_goal_archive import DOC, ROOT, collect, summary
@@ -152,7 +153,8 @@ def main():
             ("44 identical-future codec", check_e444.replay),
             ("47 switching ceiling", switching),
             ("49 sensor challenge", check_e449.main),
-            ("50 engineering only", check_e450.replay)):
+            ("50 engineering", check_e450.replay),
+            ("50 formal", lambda: replay_score(DOC / "E4_50/score"))):
         with redirect_stdout(io.StringIO()):
             callback()
         print("checked", title, flush=True)

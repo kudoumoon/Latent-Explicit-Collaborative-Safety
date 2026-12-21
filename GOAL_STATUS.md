@@ -2,7 +2,7 @@
 
 [项目全景](docs/goal/PROJECT_MAP.md) · [大型验证与工作量](docs/goal/VALIDATION.md) · [执行规范](LECS_Codex_Goal.md) · [证据矩阵](EVIDENCE_MATRIX.md) · [已结束作业](docs/goal/RUNS.md) · [调度 V3](docs/goal/GPU_SCHEDULER_V3.md) · [V3 证据](docs/V3_STATUS.md) · [E4 证据](docs/E4_27_29.md) · [封存失败](E4%20v1/docs/E4_DECISIONS.md) · [预审与接管](docs/goal/intake.md)
 
-2026-12-21 04:18 UTC。研究分支 research/e4-v2。任务书 3dfc041，初始研究证据 9531804。何月涛授权内部独立审查后连续执行受控选型，不含主干长训、扩大费用、动用旧留出或合入 main。旧登记的 E2 状态不覆盖 E4。
+2026-12-21 04:29 UTC。研究分支 research/e4-v2。任务书 3dfc041，初始研究证据 9531804。何月涛授权内部独立审查后连续执行受控选型，不含主干长训、扩大费用、动用旧留出或合入 main。旧登记的 E2 状态不覆盖 E4。
 
 [LingBot-World 2.0 第二主干](docs/goal/LINGBOT_V2.md)的代码与官方样例已静态核对。未下载权重，未执行推理。
 
@@ -36,27 +36,32 @@
 | PASS-NEGATIVE | [E4.47 选择上限](docs/goal/E4_47/report.md) | 0cbc83a，run_20261220_170851_257081，CPU 1 s。事后选较八臂固定最优 −0.005475%，严格修复 0。已[独审](docs/goal/E4_47/review.md) |
 | 未执行 | [E4.48 预测回读收益](docs/goal/E4_48/decision.md) | E4.47 未过门，D01 禁用。无取特征或拟合 |
 | PASS | [E4.49 历史传感器对照](experiments/E4_49_sensor_challenge/design.md) | [预审 GO](docs/goal/E4_49/preflight.md)。52e51e5 在 CPU 9 s 内[封存 96 份提案](docs/goal/E4_49/inputs/record.json)，cbab708 评分 run_20261220_144145_984967，[24 个评分批次](docs/goal/E4_49/report.md) 14:47:17 全部完成，332 s。[独审](docs/goal/E4_49/review.md)确认模板可饱和，接缝明显受损。无新 GPU 前向 |
-| 解码封存 | [E4.50 历史写入](docs/goal/WRITE_DIRECTION.md) | [工程独审](docs/goal/E4_50/engineering_postreview.md)与[正式签核](docs/goal/E4_50/formal_preflight.md)已完成。独立运行树 61fc49e，[回归记录](docs/goal/E4_50/regression_note.md)另列。6/6 片生成均完成。display50_61fc49e005 已核 4/4 片，384 段自然生成与 48 段往返标定。[最近核验片](docs/goal/E4_50/formal/display/3/record.json)。解码累计 5042.97 GPU 秒，等待 0.08 秒，峰值 19.836 GiB。尚未评分。 |
+| 待独审 | [E4.50 历史写入](docs/goal/WRITE_DIRECTION.md) | [工程独审](docs/goal/E4_50/engineering_postreview.md)与[正式签核](docs/goal/E4_50/formal_preflight.md)已完成。独立运行树 61fc49e，[回归记录](docs/goal/E4_50/regression_note.md)另列。6/6 片生成、4/4 片解码、[单线程 CPU 评分](docs/goal/E4_50/score/record.json)均已封存。384 段自然预测、48 段编解码标定，另有 3 个输出对照。正式 17,721.85 GPU 秒，CPU 346 秒。见[全部结果](docs/goal/E4_50/tables.md)与[执行核验](docs/goal/E4_50/operations.md)。 |
 | 已结束 | E4 v1 的候选方向性、V3 代替完整物理基准、从排序直接推安全 | 均无充分正向证据；保留既有负结果，不重开留出 |
 
-## 恢复顺序
+## 核对现场与恢复边界
 
-14:44 UTC 后 SSH 超时，14:53:44 恢复，原 tmux 和作业号连续，期间 CPU 评分正常退出。双卡队列 e971b49 和 CPU 评分 cbab708 均保持冻结。复核各轨迹出口、存活进程和内容封印。无退出码时保留完整目录并诊断。任何新计算都须排除重复提交。已执行 `python -B -m scripts.check_e449` 及完整公开归约。E4.44 两阶段已封存并独审，`python -B -m scripts.check_e444` 复核通过。
-
-## 资源及下一步
-
-WSL 负责调度与审计。服务器保存计算与私有原件。每次先查 tmux、runs、exit、log 和进程。无退出码不重启。项目锁不提供系统独占。允许活跃共享。UUID 变化、真实显存不足、资产或精度漂移、超时、非有限数、散列不符均停止自有任务。原始失败、等待和 GPU 时长见[运行清单](docs/goal/RUNS.md)。E4.38 最后生成至解码建档另有 773 s 人工编排间隔。付费余额未知，不扩额度。
-
-[主动共享策略与工程复审](docs/goal/GPU_SCHEDULER_V3.md)已启用。项目队列优先至 2026-12-21 11:22:42 UTC。卡 0 已按单次授权交接，等待脚本每秒查双卡。E4.38、44 和 47 都已核验并审查，禁止重启。E4.50 工程 482.04 秒，正式上限 24,000 秒，每片生成 2800 秒、解码 1800 秒，不回拨工程节余。先查下方命令。只用已核的 seal 和记录，复算时用冻结树 61fc49e 核对签核 SHA。不得改动活跃现场或依据未评分的局部结果选臂。
+先核对当前研究分支、[私有作业索引](docs/goal/RUNS.md)、tmux、工作区的 runs 与各目录的 exit。只读复算优先，禁止根据旧进度重启确认集或重新排队。E4.30 准入误启、E4.38 中断及排队、服务器短时连接中断和单测差异均保留。E4.38 最后生成至解码建档有 773 秒编排间隔。
 
 ```bash
 cd "$HOME/yuetao/World Model Safety"
+git -C "E4 v2" status --short --branch
+git -C "E4 v2" rev-parse HEAD
 tmux -L lecs ls
-for q in workspace/incoming/write50_61fc49e005 workspace/incoming/write50_61fc49e005p{0..5} workspace/incoming/bound47_0cbc83a5a5
+for q in workspace/incoming/{write50_61fc49e005p{0..5},display50_61fc49e005p{0..3},score50_61fc49e005}
 do
-    test -s "$q/runs" || continue
-    cat "$q/runs"
-    tail -5 "$(tail -1 "$q/runs")/log"
-    test ! -f "$q/exit" || cat "$q/exit"
+    test -s "$q/runs" || { printf 'missing %s\n' "$q"; continue; }
+    while IFS= read -r d
+    do
+        printf '%s\n' "$d"
+        cat "$d/commit" "$d/exit"
+    done < "$q/runs"
 done
 ```
+
+上面三类路径用于核对已有结果。任务退出后可能没有 tmux 服务。随后在 E4 v2 研究树按[公开复算入口](EVIDENCE_MATRIX.md)或[服务器核验](docs/goal/E4_50/operations.md)核验文件。若缺少退出码，应查存活进程和原始日志，先留证再处理。
+
+## 资源与时序
+
+- WSL 提供调度与审计，服务器保存权重、原始数组和日志。使用[主动共享策略](docs/goal/GPU_SCHEDULER_V3.md)。项目队列优先只在本项目内有效，已于 2026-12-21 04:19:17 UTC 提前结束。单独的双卡监测已按负责人指示停止。没有保留 GPU 或运行空占脚本。
+- E4.50 正式两阶段共 17,721.85 / 24,000 GPU 秒，工程 482.04 / 1,800 GPU 秒。剩余额度没有转为新任务，付费余额未知。最后解码于 2026-12-20 22:05:01 UTC 完成。直至次日 04:18 UTC 恢复人工编排有约 6 小时 13 分钟间隔。其间无本轮 GPU 占用。[成本与实现](docs/goal/E4_50/operations.md)区分推理、解码、工程校验、等待和空档。
