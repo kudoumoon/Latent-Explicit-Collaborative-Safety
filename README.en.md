@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.52 · Which history changes action risk?**](docs/goal/E4_52/report.md) · [Paired contrasts](docs/goal/E4_52/risk.svg) · [Independent checks](docs/goal/E4_52/review.md)
+
+In two selected failure cases, history changed the features and scores. Both heads still rated a long move through the obstacle safer than a short move that stopped before it. The Collision path ranked a safe alternative first in both rooms, then restored the unsafe command both times. This offline diagnostic tested neither executed motion nor the incremental benefit of V3.
+
 [**Direction decision (Chinese)**](DIRECTION_DECISION.md) · [Independent methodological review](FINAL_REVIEW.md) · [E4.50 results and failure cases](docs/goal/E4_50/report.md) · [Paired scores for all 96 requests](docs/goal/E4_50/cases.csv)
 
 **No mechanism selected.** On 12 development layouts, blocking generated history from updating the observed prefix changed the hidden states but repaired 0 of 48 missed wall templates on the next excursion. The directional write distinguished the two histories more than the joint write and less than the independent write. The test used commanded poses. Actual camera motion and collision outcomes remain unresolved.

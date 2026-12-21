@@ -1,5 +1,13 @@
 # LECS 显隐协同选型进度
 
+## 当前阶段 · 机制二
+
+2026-12-21 12:55 UTC 完成 [E4.52 历史编码与动作风险诊断](docs/goal/E4_52/report.md)，随后完成[独立终审](docs/goal/E4_52/review.md)。采用[机制二与机制四交接](LECS_M2_M4_Codex_Handoff.md)及负责人最新决定。保留冻结 V3，机制二优先，机制四储备。按轮次向负责人事前事后汇报，现已停止实验，等待研究讨论。独立设备预留不触发科研任务。
+
+两间已知失败房间中，四组完整对比均未同时满足危险长动作风险增加、且增幅超过安全短动作。Prediction 与 Collision 分别让 21/21 与 18/21 个危险候选过门。Collision 的两个安全首选又被原命令替换。仅接受开发样本诊断，尚无动作绑定或协同增益结论。[运行与复核](docs/goal/E4_52/operations.md) · [分段对比](docs/goal/E4_52/data/effects.csv)
+
+## E4.27–50 阶段记录
+
 [方向决议](DIRECTION_DECISION.md) · [最终横审](FINAL_REVIEW.md) · [项目全景](docs/goal/PROJECT_MAP.md) · [大型验证与工作量](docs/goal/VALIDATION.md) · [执行规范](LECS_Codex_Goal.md) · [证据矩阵](EVIDENCE_MATRIX.md) · [已结束作业](docs/goal/RUNS.md) · [调度 V3](docs/goal/GPU_SCHEDULER_V3.md) · [V3 证据](docs/V3_STATUS.md) · [E4 证据](docs/E4_27_29.md) · [封存失败](E4%20v1/docs/E4_DECISIONS.md) · [预审与接管](docs/goal/intake.md)
 
 2026-12-21 04:43 UTC。研究分支 research/e4-v2。任务书 3dfc041，初始研究证据 9531804。何月涛授权内部独立审查后连续执行受控选型，不含主干长训、扩大费用、动用旧留出或合入 main。旧登记的 E2 状态不覆盖 E4。

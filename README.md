@@ -18,6 +18,10 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.52 · 哪段历史改变了动作风险？**](docs/goal/E4_52/report.md)　·　[四组长短动作对照图](docs/goal/E4_52/risk.svg)　·　[独立复核](docs/goal/E4_52/review.md)
+
+在两间已知失败房间中，历史改变了内部特征与分数。面对同一方向上的障碍，两路风险头仍把会穿透的长动作评得比能停下的短动作更安全。Collision 两次首选安全替代，回选又两次返回危险原命令。仅作离线诊断，未执行动作或检验 V3 的协同收益。
+
 [**方向决议 · 暂不定型**](DIRECTION_DECISION.md)　·　[独立横审与回应](FINAL_REVIEW.md)　·　[**E4.50 · 单向写入的 96 个重访请求**](docs/goal/E4_50/report.md)　·　[六个对照与逐例图](docs/goal/E4_50/tables.md)　·　[执行与复算](docs/goal/E4_50/operations.md)
 
 [**E4.27–29 · 读出实验、失败案例与生成误差审计**](docs/E4_27_29.md)　·　[机制设计](docs/E4_V2.md)
