@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.55 · Can the model tell whether this step reaches an obstacle?**](docs/goal/E4_55/report.md) · [Two paths from the same history](docs/goal/E4_55/case.svg) · [Offline viewer](docs/goal/E4_55/explorer.html) · [Independent review](docs/goal/E4_55/review.md)
+
+Across 24 new layouts with variable camera speed, adding temporal information to frozen B33 scores raised paired warnings from 19/48 to 46/48. All 29 false alarms at 0.6 m occurred on paths that became dangerous only when extended to 0.8 m. The readout also missed 9/48 hazardous long actions on the existing UE maps. We retain B33 as the reference.
+
 [**E4.54 · Can frame alignment reduce missed warnings?**](docs/goal/E4_54/report.md) · [Paired risks](docs/goal/E4_54/phase.svg) · [Offline viewer](docs/goal/E4_54/explorer.html) · [Independent review](docs/goal/E4_54/review.md)
 
 Across 24 new synthetic layouts, the number of paths that triggered warnings before and after an off-path post moved rose from 12/48 to 40/48. Correct long-action decisions on the four existing UE maps fell from 96/96 to 76/96. The original B33 readout remains the reference. Framewise RGB and aligned VAE features showed similar synthetic performance.

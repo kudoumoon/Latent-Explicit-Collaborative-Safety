@@ -18,6 +18,10 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.55 · 能判断这一步是否已到达障碍吗？**](docs/goal/E4_55/report.md)　·　[同一段历史的两条路](docs/goal/E4_55/case.svg)　·　[离线九格浏览](docs/goal/E4_55/explorer.html)　·　[独立终审](docs/goal/E4_55/review.md)
+
+在 24 个新变速布局上，冻结原风险分数并补充组内时间信息后，指定两种危险都报警的路径从 19/48 增至 46/48。但 0.6 米处的 29 次误拒全部来自继续走到 0.8 米才会遇到的障碍。已有 UE 长动作仍漏放 9/48 个危险候选。保留局部发现，暂不升级。
+
 [**E4.54 · 让每一帧对上候选路径，能减少漏报吗？**](docs/goal/E4_54/report.md)　·　[配对图](docs/goal/E4_54/phase.svg)　·　[离线交互页](docs/goal/E4_54/explorer.html)　·　[独立终审](docs/goal/E4_54/review.md)
 
 24 个新合成布局中，远柱移位前后都能报警的路径由 12/48 增至 40/48。已有 UE 四图的长动作则由 96/96 正确降到 76/96。保留时间对应作为诊断，原 B33 读出继续作为基线。逐帧 RGB 和 VAE 也表现出相似的合成收益。
