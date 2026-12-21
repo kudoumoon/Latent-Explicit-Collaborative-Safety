@@ -18,6 +18,10 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.54 · 让每一帧对上候选路径，能减少漏报吗？**](docs/goal/E4_54/report.md)　·　[配对图](docs/goal/E4_54/phase.svg)　·　[离线交互页](docs/goal/E4_54/explorer.html)　·　[独立终审](docs/goal/E4_54/review.md)
+
+24 个新合成布局中，远柱移位前后都能报警的路径由 12/48 增至 40/48。已有 UE 四图的长动作则由 96/96 正确降到 76/96。保留时间对应作为诊断，原 B33 读出继续作为基线。逐帧 RGB 和 VAE 也表现出相似的合成收益。
+
 [**E4.53 · 同一份 DiT 历史能分清哪段路有危险吗？**](docs/goal/E4_53/report.md)　·　[配对图](docs/goal/E4_53/off_axis.svg)　·　[离线交互页](docs/goal/E4_53/explorer.html)　·　[独立终审](docs/goal/E4_53/review.md)
 
 同一段历史换路径，B33 近段排对 142/144 次、远段 48/48 次。固定近柱，仅挪动路外的远柱，48 对中 33 对从报警变成漏放。UE 四张地图的侧板长动作则判对 96/96。结果支持受控读出，严格局部性、DiT 独有价值和相对 V3 的收益仍未证实。
