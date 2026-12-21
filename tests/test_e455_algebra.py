@@ -8,7 +8,7 @@ from scipy.special import expit
 from experiments.E4_53_segment.kernel import fit, kernel, normalized
 from experiments.E4_54_phase.reader import decode_phase
 from experiments.E4_55_evidence import algebra as a
-from experiments.E4_55_evidence.reader import Readout, PRIMARY, CONTROLS, selected, sha
+from experiments.E4_55_evidence.reader import Readout, PRIMARY, CONTROLS, arrays, selected, sha
 
 
 class AlgebraTests(unittest.TestCase):
@@ -21,6 +21,20 @@ class AlgebraTests(unittest.TestCase):
             self.assertEqual(set(selected(entries, False)[0]), {"action", "support", "b33", "b33_bank"})
             with self.assertRaises(ValueError):
                 selected(entries, True)
+
+    def test_standalone_control_file_to_decoder(self):
+        for s in (2, 3):
+            data = dict(vae=self.r.normal(size=(2, s, 384)),
+                        vae_bank=self.r.normal(size=(2, s, 3, 3, 4, 32)))
+            with TemporaryDirectory() as tmp:
+                file = Path(tmp)/"test.npz"
+                np.savez(file, action=[1], support=[1], b33=[1], b33_bank=[1], **data)
+                ctrl = selected([(Path(tmp), "test", [sha(file)])], True)
+                self.assertEqual(set(ctrl[0]), set(data))
+                take = np.arange(2*s)[::-1]
+                m, z = arrays(ctrl, "vae", self.r.normal(size=(32, 12)), take)
+                np.testing.assert_array_equal(m, data["vae"].reshape(2*s, -1)[take])
+                self.assertEqual(z["c"].shape, (2*s, 27))
 
     def setUp(self):
         self.r = np.random.default_rng(455)

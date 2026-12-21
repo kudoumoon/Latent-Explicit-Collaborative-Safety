@@ -83,8 +83,8 @@ def arrays(blobs, key, decoder, take):
     for v in blobs:
         out.append(phase(v[key+"_bank"], decoder))
     aux = {k: np.concatenate([x[k] for x in out])[take] for k in out[0]}
-    s = blobs[0]["action"].shape[1]
-    mat = np.concatenate([v[key] for v in blobs]).reshape(sum(len(v[key])*s for v in blobs), -1)
+    joined = np.concatenate([v[key] for v in blobs])
+    mat = joined.reshape(joined.shape[0]*joined.shape[1], -1)
     check(mat.shape[1] == (24576 if key == "b33" else 384), "native dimension")
     return mat[take], aux
 
