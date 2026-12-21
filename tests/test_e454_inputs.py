@@ -7,6 +7,12 @@ from experiments.E4_54_phase import inputs
 
 
 class LockedPanelTests(unittest.TestCase):
+    def test_observation_contract(self):
+        spec = scene.make_layout(scene.LAYOUTS["dev"][0])
+        rgb, _ = scene.render(spec, "UV", scene.background(spec))
+        inputs.validate(dict(rgb=rgb, pose=inputs.to_ue(spec.poses),
+                             camera=inputs.K, commands=inputs.commands(spec)))
+
     def test_continuous_clearance(self):
         self.assertEqual(len(inputs.FRESH), 24)
         self.assertTrue(set(inputs.FRESH).isdisjoint(scene.LAYOUTS["main"]+scene.LAYOUTS["dev"]))

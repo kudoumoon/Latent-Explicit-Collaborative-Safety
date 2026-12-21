@@ -10,7 +10,7 @@ import numpy as np
 from experiments.E4_52_history_binding.protocol import check, sha, store, digest
 from experiments.E4_53_segment.audit import read
 from experiments.E4_53_segment.pack import CANDIDATES, key, to_ue, validate
-from experiments.E4_53_segment.scene import (LAYOUTS, STATES, LENGTHS, background, centers,
+from experiments.E4_53_segment.scene import (K, LAYOUTS, STATES, LENGTHS, background, centers,
                                            make_layout, render, truth)
 
 FRESH = tuple(range(454101, 454125))
