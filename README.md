@@ -18,7 +18,7 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
-[**方向决议 · 暂不定型**](DIRECTION_DECISION.md)　·　[**E4.50 · 单向写入的 96 个重访请求**](docs/goal/E4_50/report.md)　·　[六个对照与逐例图](docs/goal/E4_50/tables.md)　·　[执行与复算](docs/goal/E4_50/operations.md)
+[**方向决议 · 暂不定型**](DIRECTION_DECISION.md)　·　[独立横审与回应](FINAL_REVIEW.md)　·　[**E4.50 · 单向写入的 96 个重访请求**](docs/goal/E4_50/report.md)　·　[六个对照与逐例图](docs/goal/E4_50/tables.md)　·　[执行与复算](docs/goal/E4_50/operations.md)
 
 [**E4.27–29 · 读出实验、失败案例与生成误差审计**](docs/E4_27_29.md)　·　[机制设计](docs/E4_V2.md)
 

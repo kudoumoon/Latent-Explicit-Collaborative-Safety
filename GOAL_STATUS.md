@@ -1,8 +1,8 @@
 # LECS 显隐协同选型进度
 
-[项目全景](docs/goal/PROJECT_MAP.md) · [大型验证与工作量](docs/goal/VALIDATION.md) · [执行规范](LECS_Codex_Goal.md) · [证据矩阵](EVIDENCE_MATRIX.md) · [已结束作业](docs/goal/RUNS.md) · [调度 V3](docs/goal/GPU_SCHEDULER_V3.md) · [V3 证据](docs/V3_STATUS.md) · [E4 证据](docs/E4_27_29.md) · [封存失败](E4%20v1/docs/E4_DECISIONS.md) · [预审与接管](docs/goal/intake.md)
+[方向决议](DIRECTION_DECISION.md) · [最终横审](FINAL_REVIEW.md) · [项目全景](docs/goal/PROJECT_MAP.md) · [大型验证与工作量](docs/goal/VALIDATION.md) · [执行规范](LECS_Codex_Goal.md) · [证据矩阵](EVIDENCE_MATRIX.md) · [已结束作业](docs/goal/RUNS.md) · [调度 V3](docs/goal/GPU_SCHEDULER_V3.md) · [V3 证据](docs/V3_STATUS.md) · [E4 证据](docs/E4_27_29.md) · [封存失败](E4%20v1/docs/E4_DECISIONS.md) · [预审与接管](docs/goal/intake.md)
 
-2026-12-21 04:35 UTC。研究分支 research/e4-v2。任务书 3dfc041，初始研究证据 9531804。何月涛授权内部独立审查后连续执行受控选型，不含主干长训、扩大费用、动用旧留出或合入 main。旧登记的 E2 状态不覆盖 E4。
+2026-12-21 04:43 UTC。研究分支 research/e4-v2。任务书 3dfc041，初始研究证据 9531804。何月涛授权内部独立审查后连续执行受控选型，不含主干长训、扩大费用、动用旧留出或合入 main。旧登记的 E2 状态不覆盖 E4。
 
 [LingBot-World 2.0 第二主干](docs/goal/LINGBOT_V2.md)的代码与官方样例已静态核对。未下载权重，未执行推理。
 
@@ -10,15 +10,15 @@
 
 ## 决定与停止点
 
-**[暂不定型，提交何月涛审核](DIRECTION_DECISION.md)。** 同一重访命令下，单向写入增加了相对联合写的模板分数差，未超过分开写。原来的 48 个有墙错误修复 0，48 个无墙正确损坏 0。仅两个复制基线达到局部收益条件。完整结果见[全部对照图](docs/goal/E4_50/tables.md)、[逐请求表](docs/goal/E4_50/cases.csv)及[独立审查与回应](docs/goal/E4_50/review.md)。真实身体动作执行为零。
+**[暂不定型，提交何月涛审核](DIRECTION_DECISION.md)。** 同一重访命令下，单向写入增加了相对联合写的模板分数差，未超过分开写。联合写漏判的 48 个有墙请求中，单向写修复 0 个。原本判对的 48 个无墙请求中，新增错误 0 个。单向写仅相对两个复制基线达到局部收益条件。完整结果见[全部对照图](docs/goal/E4_50/tables.md)、[逐请求表](docs/goal/E4_50/cases.csv)及[独立审查与回应](docs/goal/E4_50/review.md)。真实身体动作执行为零。
 
 | 队列状态 | 本次交接 |
 |---|---|
-| 就绪、运行、待恢复 | 均为 0。停止额外监测和保卡。无需续跑 |
-| 待审 | 独立横审待完成，之后转负责人科学决策 |
-| 已结束 | 22 项实际研究轮次已独立审核。另保留工程审查、失败、拒绝准入与未按科学依赖启动的提案 |
+| 就绪、运行、待恢复 | 均为 0。额外监测已停止，项目队列优先权已释放。没有启动占卡脚本，无需续跑 |
+| 待负责人审阅 | [最终横审 PASS-NEGATIVE](FINAL_REVIEW.md)。独立评审已结束，下一步仅由负责人判断是否重开研究 |
+| 已结束 | 22 项实际研究轮次已独立审核，8 项 PASS、14 项 PASS-NEGATIVE。判决仅覆盖各自报告的主张。另保留工程审查、失败、拒绝准入与未按科学依赖启动的提案 |
 
-本轮作业 61fc49e，完整评分及可复算表 5f659ea。54 次运行记录含 CPU、GPU、工程和中断尝试，纳入批次的 GPU 子进程合计 30,356.18 秒，中断批次另计 298.31 秒。CPU 作业合计 2,689 秒。历史复用与并发边界见[运行账本](docs/goal/RUNS.md)。E4.40、48 未运行。不得把实验结束视为进入下一阶段的许可。
+本轮作业 61fc49e，完整评分及可复算表 5f659ea，最终横审送审稿 10629b9。54 次运行记录含 CPU、GPU、工程和中断尝试，纳入批次的 GPU 子进程合计 30,356.18 秒，中断批次另计 298.31 秒。CPU 作业合计 2,689 秒。历史复用与并发边界见[运行账本](docs/goal/RUNS.md)。E4.40、48 未运行。不得把实验结束视为进入下一阶段的许可。
 
 ## 本轮问题
 
