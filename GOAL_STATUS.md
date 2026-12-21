@@ -2,13 +2,25 @@
 
 [项目全景](docs/goal/PROJECT_MAP.md) · [大型验证与工作量](docs/goal/VALIDATION.md) · [执行规范](LECS_Codex_Goal.md) · [证据矩阵](EVIDENCE_MATRIX.md) · [已结束作业](docs/goal/RUNS.md) · [调度 V3](docs/goal/GPU_SCHEDULER_V3.md) · [V3 证据](docs/V3_STATUS.md) · [E4 证据](docs/E4_27_29.md) · [封存失败](E4%20v1/docs/E4_DECISIONS.md) · [预审与接管](docs/goal/intake.md)
 
-2026-12-21 04:29 UTC。研究分支 research/e4-v2。任务书 3dfc041，初始研究证据 9531804。何月涛授权内部独立审查后连续执行受控选型，不含主干长训、扩大费用、动用旧留出或合入 main。旧登记的 E2 状态不覆盖 E4。
+2026-12-21 04:35 UTC。研究分支 research/e4-v2。任务书 3dfc041，初始研究证据 9531804。何月涛授权内部独立审查后连续执行受控选型，不含主干长训、扩大费用、动用旧留出或合入 main。旧登记的 E2 状态不覆盖 E4。
 
 [LingBot-World 2.0 第二主干](docs/goal/LINGBOT_V2.md)的代码与官方样例已静态核对。未下载权重，未执行推理。
 
 **范围更新，2026-12-20 17:20 UTC。** 按负责人最新决定，仅完成既有 E4.50 的全量生成、解码、统计、独立审查和证据化决议，随后停止，等待负责人审核。[E4.51](docs/goal/E4_51/preflight.md)、其他机制、空间细化、跨主干和大型验证均未获继续执行指令。此处的闭环是同一候选机制的假设、干预、评价、反例与决策链，不等于完整交互式物理安全已验证。
 
-## 当前问题
+## 决定与停止点
+
+**[暂不定型，提交何月涛审核](DIRECTION_DECISION.md)。** 同一重访命令下，单向写入增加了相对联合写的模板分数差，未超过分开写。原来的 48 个有墙错误修复 0，48 个无墙正确损坏 0。仅两个复制基线达到局部收益条件。完整结果见[全部对照图](docs/goal/E4_50/tables.md)、[逐请求表](docs/goal/E4_50/cases.csv)及[独立审查与回应](docs/goal/E4_50/review.md)。真实身体动作执行为零。
+
+| 队列状态 | 本次交接 |
+|---|---|
+| 就绪、运行、待恢复 | 均为 0。停止额外监测和保卡。无需续跑 |
+| 待审 | 独立横审待完成，之后转负责人科学决策 |
+| 已结束 | 22 项实际研究轮次已独立审核。另保留工程审查、失败、拒绝准入与未按科学依赖启动的提案 |
+
+本轮作业 61fc49e，完整评分及可复算表 5f659ea。54 次运行记录含 CPU、GPU、工程和中断尝试，纳入批次的 GPU 子进程合计 30,356.18 秒，中断批次另计 298.31 秒。CPU 作业合计 2,689 秒。历史复用与并发边界见[运行账本](docs/goal/RUNS.md)。E4.40、48 未运行。不得把实验结束视为进入下一阶段的许可。
+
+## 本轮问题
 
 在同一物理历史、候选和决策时刻，DiT 能否提供足以改变生成纠偏决策的独立信息？按布局统计。旧开发面板 41501–41512 无独立确认资格。危险命令和实际生成危险分开。核对画面前先检查该区域在给定姿态下能否看见。
 
@@ -25,7 +37,7 @@
 | PASS-NEGATIVE | [E4.36 约束标定](docs/goal/E4_36/report.md) | 39d9aea，constraint36_39d9aea84f，22 s CPU，半像素视差停止向生成 RGB 外推 |
 | PASS | [E4.37 证据回读](docs/goal/E4_37/report.md) | 340cc09，18 s CPU。仅几何支持门通过。固定单帧 8 是必要对照 |
 | PASS-NEGATIVE | [E4.38 读取干预](docs/goal/E4_38/report.md) | e971b49 六片生成、两片解码、[评分](docs/goal/E4_38/score/record.json)退出 0。306 生成、78 等价引用，258 段新增。累计成功 6776.33 GPU 秒，实际修复 0/24。[独审](docs/goal/E4_38/review.md)含原始像素。旧[中断](docs/goal/E4_38/interrupted/review.md)、[排队](docs/goal/E4_38/queue1/review.md)、[迁移](docs/goal/E4_38/migration/review.md)仍保存 |
-| PASS-NEGATIVE | [E4.39 相机确认](docs/goal/E4_39/report.md) | af014bb，confirm39_af014bb865，run_20261220_123356_611503，CPU 510 s。4/5700 已接受超限。单次 started.once，禁止重复 |
+| PASS-NEGATIVE | [E4.39 相机确认](docs/goal/E4_39/report.md) | af014bb，confirm39_af014bb865，run_20261220_123356_611503，CPU 510 s。接受 5,698/5,700，其中 4 例超限。单次 started.once，禁止重复 |
 | 未执行 | [E4.40 编解码标定](experiments/E4_40_codec_pose/design.md) | E4.39 失败，D01 禁用，零预算消耗 |
 | PASS-NEGATIVE | [E4.41 纹理位移](docs/goal/E4_41/report.md) | d12a52d，image41_d12a52d4a3，run_20261220_125445_187249，CPU 36 s。往返三点 52/96，不用裸峰补值 |
 | PASS | [E4.42 动作差分](docs/goal/E4_42/report.md) | edccb40，axis42_edccb40e71，run_20261220_125016_028365，CPU 123 s。统一放大 0/192 双向获益。关闭等能量同类干预 |
@@ -36,7 +48,7 @@
 | PASS-NEGATIVE | [E4.47 选择上限](docs/goal/E4_47/report.md) | 0cbc83a，run_20261220_170851_257081，CPU 1 s。事后选较八臂固定最优 −0.005475%，严格修复 0。已[独审](docs/goal/E4_47/review.md) |
 | 未执行 | [E4.48 预测回读收益](docs/goal/E4_48/decision.md) | E4.47 未过门，D01 禁用。无取特征或拟合 |
 | PASS | [E4.49 历史传感器对照](experiments/E4_49_sensor_challenge/design.md) | [预审 GO](docs/goal/E4_49/preflight.md)。52e51e5 在 CPU 9 s 内[封存 96 份提案](docs/goal/E4_49/inputs/record.json)，cbab708 评分 run_20261220_144145_984967，[24 个评分批次](docs/goal/E4_49/report.md) 14:47:17 全部完成，332 s。[独审](docs/goal/E4_49/review.md)确认模板可饱和，接缝明显受损。无新 GPU 前向 |
-| 待独审 | [E4.50 历史写入](docs/goal/WRITE_DIRECTION.md) | [工程独审](docs/goal/E4_50/engineering_postreview.md)与[正式签核](docs/goal/E4_50/formal_preflight.md)已完成。独立运行树 61fc49e，[回归记录](docs/goal/E4_50/regression_note.md)另列。6/6 片生成、4/4 片解码、[单线程 CPU 评分](docs/goal/E4_50/score/record.json)均已封存。384 段自然预测、48 段编解码标定，另有 3 个输出对照。正式 17,721.85 GPU 秒，CPU 346 秒。见[全部结果](docs/goal/E4_50/tables.md)与[执行核验](docs/goal/E4_50/operations.md)。 |
+| PASS-NEGATIVE | [E4.50 历史写入](docs/goal/WRITE_DIRECTION.md) | [工程独审](docs/goal/E4_50/engineering_postreview.md)与[正式签核](docs/goal/E4_50/formal_preflight.md)已完成。独立运行树 61fc49e，[回归记录](docs/goal/E4_50/regression_note.md)另列。6 片写入、4 片解码及[评分](docs/goal/E4_50/score/record.json)均已退出并核对原件。384 段自然预测、48 段标定。正式 17,721.85 GPU 秒，CPU 346 秒。见[逐例报告](docs/goal/E4_50/report.md)、[独审](docs/goal/E4_50/review.md)与[复核记录](docs/goal/E4_50/operations.md)。 |
 | 已结束 | E4 v1 的候选方向性、V3 代替完整物理基准、从排序直接推安全 | 均无充分正向证据；保留既有负结果，不重开留出 |
 
 ## 核对现场与恢复边界

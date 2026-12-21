@@ -99,3 +99,17 @@ python -B -m scripts.check_e450 --formal --server
 python -B -m scripts.check_e450_pixels \
   "../E4 v1/e4-15-revisit/outputs/E4_15_revisit/run_20261217_114116_301349"
 ```
+
+## 证据核对记录
+
+2026-12-21 UTC。完整记录与两份 CPU 核验程序归档于 [5f659ea](https://github.com/kudoumoon/Latent-Explicit-Collaborative-Safety/commit/5f659eafaf27f58c85c8237b65d995289e90aeae)。[正式评分](score/record.json)由冻结作业 run_20261221_042236_462191 完成。04:22:36 到 04:28:22，墙钟 346 秒，程序记录 345.14 秒，退出 0。私有 E4.50 目录合计约 33.20 GiB，限额 65 GiB。此次只读复核没有调用 GPU。
+
+| 项目 | 结果 |
+|---|---|
+| 公共算术、绑定与归档 | 研究分支完整克隆，各轮复算通过。54 条运行登记的 180 个导出与 438 项私有元数据散列通过服务器核查。此数覆盖已登记的新旧批次，非 54 轮科学实验 |
+| 服务器原件 | 6 片写入和 4 片解码的完整私有文件封印、终态与绑定通过。评分摘要 SHA256 为 `0d417bec1c15c586cafa2d78fe9204da3d35dc4a719d413c342139e91d0dfada` |
+| 第二份像素实现 | 四个模型臂和三个输出对照各 96 行，标定 48 行。主窗局部误差和中点误差最大绝对差均为 0，方向分的最大绝对差 1.11×10⁻¹⁶，符号一致。日志 window_replay_1797827412.log，SHA256 为 `f7afcd895e9d826c5d2c7c29ffb03fb52b486502731aeb669f7916f742a26816` |
+| WSL 测试 | Python 3.10，637 项，624 通过、13 项环境跳过，日志 archive50-test-20261221_043026.log |
+| 服务器 CPU 测试 | 按[单测环境说明](regression_note.md)使用隔离导入路径，637 项全部通过，日志 fulltest_1797827417.log，SHA256 为 `836a0954c1ac4fd3ea9b57073a5e18bf23031b72a0d27e6252f82b3e9b392847`。远端开始后 SSH 客户端退出 255，重新连接核实原日志末尾 Ran 637 tests、OK、637 项逐例通过记录。未将 SSH 状态视为测试进程的退出码 |
+
+服务器两份复核日志在 workspace/incoming/score50arch_5f659eafaf/。WSL 日志在研究工作树同级。先前失败和原因仍见[原始签核](formal_preflight.md)与[回归记录](regression_note.md)。以上是执行者的复算，独立事后审查另行记录。

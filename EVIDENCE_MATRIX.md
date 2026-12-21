@@ -2,7 +2,7 @@
 
 [进度](GOAL_STATUS.md) · [逐次运行与代码](docs/goal/RUNS.md) · [研究边界与相邻工作](docs/goal/RELATED_WORK.md) · [任务书](LECS_Codex_Goal.md)
 
-**待独审，2026-12-21 UTC。** 已审研究轮次 21 项。E4.38 与 E4.47 的负结果均获独审，E4.48 未准入。E4.50 已完成全部生成、解码和评分，待独立事后审查。
+**本次选型暂不定型。** E4.27–50 共 24 个编号。22 项实际执行并独立审查，E4.40、48 未执行。E4.50 整段单向写未满足预定收益条件。见[方向决议](DIRECTION_DECISION.md)与[逐项复算](docs/goal/E4_50/operations.md)。
 
 每行实验号链接到报告、协议和数据，判决链接到单独的模拟方法学审查与回应。PASS 表示支持该行限定的解释，PASS-NEGATIVE 表示可采信该负面结论。技术退出 0 与假设通过分开。耗时列为本轮新增 GPU 子进程秒和 CPU 作业墙钟秒。采集中的载入及核验包含在 GPU 子进程内，排队另计。复用资产的历史成本和异常结束见[运行账本](docs/goal/RUNS.md)与[起始记录](docs/goal/intake.md)。
 
@@ -48,7 +48,7 @@ A 的命令安全与生成安全、B 的历史通行与生成后通行均缺两�
 | [E4.47](docs/goal/E4_47/report.md) | 即使逐例事后开关，较最佳固定八臂 −0.005475% [−0.037087%, +0.013442%]，严格修复 0/24 | [PASS-NEGATIVE](docs/goal/E4_47/review.md) | 0 / 1 |
 | [E4.48](experiments/E4_48_read_value/design.md) | 用 B33 和 B27 预测是否回读 | [上游未过门](docs/goal/E4_48/decision.md)，未提特征、未拟合 | 未运行 |
 | [E4.49](docs/goal/E4_49/report.md) | 仅输出填色，四种方法均改正 95/95 原错，无新增。名义投影局部差 .033592 [.028044, .038926]，平均接缝误差增至 33.59 倍。额外深度与逐帧姿态 | [PASS](docs/goal/E4_49/review.md)，只支持指标反证 | 0 / 341 |
-| [E4.50](docs/goal/E4_50/tables.md) | 12 个布局、96 请求、四种写入、三个输出对照、48 段标定。逐项数值见[表](docs/goal/E4_50/score/summary.json) | [工程 PASS](docs/goal/E4_50/engineering_postreview.md)，[正式签核](docs/goal/E4_50/formal_preflight.md)后在 61fc49e 运行，正式结果待独审 | 18,203.88 含工程 / 346 |
+| [E4.50](docs/goal/E4_50/report.md) | 12 布局，96 请求。单向写比联合写的局部误差降低量 −0.00002170 [−0.00021636, +0.00022376]。同侧分数差比联合写多 0.00021821，比分开写少 0.00095928。原错修复 0/48，新增错误 0/48。只读 H 的 2 次修复共用 1 个终态 | [PASS-NEGATIVE](docs/goal/E4_50/review.md)，六个局部对照只胜两个复制基线。[工程 PASS](docs/goal/E4_50/engineering_postreview.md)、[六项对照](docs/goal/E4_50/tables.md)与[成本](docs/goal/E4_50/operations.md) | 18,203.88 含工程 / 346 |
 
 除特别注明，区间为按布局配对的 95% 百分位区间。41501–41512 是同一批开发样本。首段的 24 份噪声跨世界复用，E4.50 第二段另有 12 份新噪声。使用它们不增加独立布局。没有用这些区间证明总体等效或经过多重试验校正的发现。
 

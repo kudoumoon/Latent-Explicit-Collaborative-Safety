@@ -18,9 +18,11 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
-[**E4.50 · 单向写入的 96 个重访请求**](docs/goal/E4_50/report.md)　·　[六个对照与逐例图](docs/goal/E4_50/tables.md)　·　[执行与复算](docs/goal/E4_50/operations.md)
+[**方向决议 · 暂不定型**](DIRECTION_DECISION.md)　·　[**E4.50 · 单向写入的 96 个重访请求**](docs/goal/E4_50/report.md)　·　[六个对照与逐例图](docs/goal/E4_50/tables.md)　·　[执行与复算](docs/goal/E4_50/operations.md)
 
 [**E4.27–29 · 读出实验、失败案例与生成误差审计**](docs/E4_27_29.md)　·　[机制设计](docs/E4_V2.md)
+
+**E4.50 结果**　原生和单向写入都漏判了 48/48 个同侧墙模板。单向写对两类历史的分数差大于原生、小于分开写入。12 个开发布局未验证生成纠错或真实动作安全。保留底层接口，停止扩展这一版策略。
 
 已核对 48 份写入与 192 份查询。[同一动作的首步选样](docs/goal/E4_29/report.md)未胜过简单对照。[解码复核](docs/goal/E4_30/report.md)显示，画面中的历史墙外观很难按命令位置辨认。显式记忆检查身体路径，DiT 负责画面生成。两者如何协同仍待检验。
 
