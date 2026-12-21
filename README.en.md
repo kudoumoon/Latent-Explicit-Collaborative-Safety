@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.53 · Can one DiT history locate the risky part of a path?**](docs/goal/E4_53/report.md) · [Paired risks](docs/goal/E4_53/off_axis.svg) · [Offline viewer](docs/goal/E4_53/explorer.html) · [Independent review](docs/goal/E4_53/review.md)
+
+With history fixed, the B33 readout ranked the two paths correctly in 142/144 near and 48/48 far comparisons. Moving an off-path post turned 33/48 paired alerts into missed collisions at 0.6 m. In a separate four-map UE test it classified 96/96 long side-panel moves correctly. Strict locality, a unique DiT advantage, and gains over V3 remain unproven.
+
 [**E4.52 · Which history changes action risk?**](docs/goal/E4_52/report.md) · [Paired contrasts](docs/goal/E4_52/risk.svg) · [Independent checks](docs/goal/E4_52/review.md)
 
 In two selected failure cases, history changed the features and scores. Both heads still rated a long move through the obstacle safer than a short move that stopped before it. The Collision path ranked a safe alternative first in both rooms, then restored the unsafe command both times. This offline diagnostic tested neither executed motion nor the incremental benefit of V3.

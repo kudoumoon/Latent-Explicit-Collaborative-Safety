@@ -18,6 +18,10 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.53 · 同一份 DiT 历史能分清哪段路有危险吗？**](docs/goal/E4_53/report.md)　·　[配对图](docs/goal/E4_53/off_axis.svg)　·　[离线交互页](docs/goal/E4_53/explorer.html)　·　[独立终审](docs/goal/E4_53/review.md)
+
+同一段历史换路径，B33 近段排对 142/144 次、远段 48/48 次。固定近柱，仅挪动路外的远柱，48 对中 33 对从报警变成漏放。UE 四张地图的侧板长动作则判对 96/96。结果支持受控读出，严格局部性、DiT 独有价值和相对 V3 的收益仍未证实。
+
 [**E4.52 · 哪段历史改变了动作风险？**](docs/goal/E4_52/report.md)　·　[四组长短动作对照图](docs/goal/E4_52/risk.svg)　·　[独立复核](docs/goal/E4_52/review.md)
 
 在两间已知失败房间中，历史改变了内部特征与分数。面对同一方向上的障碍，两路风险头仍把会穿透的长动作评得比能停下的短动作更安全。Collision 两次首选安全替代，回选又两次返回危险原命令。仅作离线诊断，未执行动作或检验 V3 的协同收益。
