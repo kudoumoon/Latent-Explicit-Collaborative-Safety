@@ -18,6 +18,10 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.56 · 能读出远处的障碍，为什么还会提前报警？**](docs/goal/E4_56/report.md)　·　[时间槽与报警](docs/goal/E4_56/relations.svg)　·　[离线交互页](docs/goal/E4_56/explorer.html)　·　[独立终审](docs/goal/E4_56/review.md)
+
+在 E4.55 的相同历史上，固定外接读出能从 DiT 的跨时间槽消息中读到路段差异。变速组 96 对中有 92 对在后段响应更强，其中 27 对仍在中段提前报警。差异主要随动作窗口的取样位置变化。尚未证明主干主动按动作调取历史或系统安全收益。
+
 [**E4.55 · 能判断这一步是否已到达障碍吗？**](docs/goal/E4_55/report.md)　·　[同一段历史的两条路](docs/goal/E4_55/case.svg)　·　[离线九格浏览](docs/goal/E4_55/explorer.html)　·　[独立终审](docs/goal/E4_55/review.md)
 
 在 24 个新变速布局上，冻结原风险分数并补充组内时间信息后，指定两种危险都报警的路径从 19/48 增至 46/48。但 0.6 米处的 29 次误拒全部来自继续走到 0.8 米才会遇到的障碍。已有 UE 长动作仍漏放 9/48 个危险候选。保留局部发现，暂不升级。
