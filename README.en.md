@@ -18,7 +18,7 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
-[**E4.57 · Does changing the path change which historical locations matter? (Launch record)**](docs/goal/E4_57/status.md)
+[**E4.57 · Which historical location matters when the candidate path changes?**](docs/goal/E4_57/report.md)
 
 [**E4.56 · Why does the readout warn too early about a distant obstacle?**](docs/goal/E4_56/report.md) · [Temporal slots and early alarms](docs/goal/E4_56/relations.svg) · [Offline viewer](docs/goal/E4_56/explorer.html) · [Independent review](docs/goal/E4_56/review.md)
 
