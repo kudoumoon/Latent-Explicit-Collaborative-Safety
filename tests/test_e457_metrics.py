@@ -2,10 +2,16 @@ import unittest
 import numpy as np
 
 from experiments.E4_56_flow.paths import Field
-from experiments.E4_57_pair.metrics import contrast, normalize, rescore, maps
+from experiments.E4_57_pair.metrics import contrast, normalize, rescore, maps, cumulative
 
 
 class Metrics(unittest.TestCase):
+    def test_prefix_per_path(self):
+        h = np.array([[.4, .2, .1], [.1, .1, .1]])
+        np.testing.assert_allclose(cumulative(h), [[.4, .52, .568], [.1, .19, .271]])
+        with self.assertRaises(ValueError):
+            cumulative([.1, np.nan, .2])
+
     def test_kernel_replay(self):
         rng = np.random.default_rng(457)
         for use_action in (True, False):

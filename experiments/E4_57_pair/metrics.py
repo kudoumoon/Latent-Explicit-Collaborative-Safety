@@ -72,3 +72,10 @@ def bootstrap(x):
     idx = np.random.default_rng(457).integers(0, len(x), size=(10000, len(x)))
     lo, hi = np.percentile(x[idx].mean(1), [2.5, 97.5])
     return dict(mean=float(x.mean()), lo=float(lo), hi=float(hi), positive=int((x > 0).sum()))
+
+
+def cumulative(h):
+    """E4.55 stores conditional segment hazards. Restart survival for each path."""
+    h = np.asarray(h, dtype=np.float64)
+    check(h.shape[-1] == 3 and ((h >= 0.) & (h <= 1.)).all(), "conditional hazard")
+    return 1.-np.cumprod(1.-h, axis=-1)

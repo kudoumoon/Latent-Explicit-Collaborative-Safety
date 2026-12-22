@@ -12,7 +12,7 @@ from experiments.E4_53_segment.audit import read
 from experiments.E4_55_evidence.inputs import motion, LAYOUTS, PANELS
 from experiments.E4_56_flow.gradients import labels, old_table
 from experiments.E4_56_flow.manifest import previous
-from .metrics import bootstrap, contrast, maps, ownership, rescore
+from .metrics import bootstrap, contrast, maps, ownership, rescore, cumulative
 
 PREP = "fff51ef8e965a4e2161d47fb08a21fdeb230e4f6e4495e152b52145fdb421770"
 
@@ -59,17 +59,21 @@ def endpoints(z, rows, uid, case, truth, scores, delta):
     prefix = (1.-np.cumprod(1.-expit(y.reshape(3, 2, 3)), axis=2)).reshape(3, 6)
     check(np.isfinite(y).all() and np.allclose(prefix[0], risk, atol=1e-10, rtol=0), "head drift")
     for k, path in enumerate("UV"):
+        refs = [scores[case+(path, length)] for length in scene.LENGTHS]
+        prior = {m: cumulative([float(row[m]) for row in refs]) for m in ("offset_c", "rgb", "vae")}
         for s, end in enumerate(scene.LENGTHS):
             j = 3*k+s
             old = scores[case+(path, end)]
             block = int(s >= truth[k]["target"])
-            check(int(old["block"]) == block and abs(float(old["offset_c"])-risk[j]) < 2.e-6,
+            check(int(old["block"]) == block and abs(float(old["offset_c"])-expit(logit[j])) < 2.e-6
+                  and abs(prior["offset_c"][s]-risk[j]) < 2.e-6
+                  and (prior["offset_c"][s] >= .5) == (risk[j] >= .5),
                   "score binding")
             rows.append(dict(panel=case[0], layout=case[1], state=case[2], path=path, end_m=end,
                              block=block, eligible=int(s <= truth[k]["target"]),
                              logit=y[0, j], plus_logit=y[1, j], minus_logit=y[2, j],
                              original=prefix[0, j], plus=prefix[1, j], minus=prefix[2, j],
-                             rgb=float(old["rgb"]), vae=float(old["vae"])))
+                             rgb=prior["rgb"][s], vae=prior["vae"][s]))
 
 
 def locate(rows, case, truth, stencil, current, null):

@@ -85,6 +85,7 @@ def recount(folder):
         rows = []
         for i, a, b, path in itertools.product(layouts, "UVX", "UVX", "UV"):
             survival = np.ones(3)
+            prior_survival = dict(offset_c=1., rgb=1., vae=1.)
             event = 1 if a == path else 2 if b == path else 3
             for j, end in enumerate((.4, .6, .8)):
                 key = (group, i, a+b, path, end)
@@ -96,7 +97,11 @@ def recount(folder):
                 probs = [float(r[k]) for k in ("original", "plus", "minus")]
                 np.testing.assert_allclose(probs, 1.-survival, atol=1e-10, rtol=0)
                 for col, orig in [("original", "offset_c"), ("rgb", "rgb"), ("vae", "vae")]:
-                    require(abs(float(r[col])-float(prior[key][orig])) < 2e-6, "old score")
+                    h = float(prior[key][orig])
+                    if orig == "offset_c":
+                        require(abs(h-1./(1.+math.exp(-y[0]))) < 2e-6, "conditional hazard")
+                    prior_survival[orig] *= 1.-h
+                    require(abs(float(r[col])-(1.-prior_survival[orig])) < 2e-6, "old prefix")
                 rows.append(r)
         for method in ("original", "plus", "minus", "rgb", "vae"):
             errors = [0]*6
