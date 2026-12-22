@@ -10,6 +10,7 @@ from experiments.E4_54_phase.project import save
 from experiments.E4_55_evidence.inputs import LAYOUTS
 from .gradients import labels
 from .manifest import NAMES, PANELS, STREAMS, SUB, TAPS, histories
+from .queries import pair_indices, cross_dots, verify_exchange
 
 GRADIENTS = "9282fa5392e3dba7f52a75f1453e02641c61e29234f32335675e994670e07721"
 FORMAL = "5873007edf87b3a6f5a3841e785056fe4c7804bf"
@@ -100,7 +101,7 @@ def load_part(path, uid, record, target):
         err = z["split_error"]
         diag = dict(uid=uid, endpoint=d, closure=close, av=max(record["av"]),
                     projected=max(record["branch"]), head=float((m[:, :, 3]/m[:, :, 4]).max()**.5),
-                    marginal=float(m[:, :, 1:3].max()), elapsed=record["seconds"],
+                    marginal=float(m[:, :, 1:3].max()), elapsed_from_start=record["seconds"],
                     branch_b=np.sqrt(err[:, 0].sum(1)/err[:, 2].sum(1)).tolist(),
                     branch_c=np.sqrt(err[:, 1].sum(1)/err[:, 3].sum(1)).tolist())
         check(np.isfinite(diag["branch_b"]+diag["branch_c"]).all(), "B or C not observable")
@@ -116,6 +117,9 @@ def run(out, panel, jobs, frozen, source, pin):
     n = len(selected)
     check(n == 1728, "pair count")
     score, crossed = [np.zeros((n, len(NAMES), 4, 2)) for _ in range(2)]
+    pairs = pair_indices(table)
+    exchanged = np.empty((n, 2, len(NAMES), 4, 2))
+    exchange_order = 0.
     remap = {i: j for j, i in enumerate(selected)}
     visited, diagnostics, volumes, order = set(), [], [], 0.
     for layout in LAYOUTS:
@@ -136,6 +140,8 @@ def run(out, panel, jobs, frozen, source, pin):
             check(all(r["right"] % 6 == slot for r in edges), "mixed path")
             idx = np.array([remap[i] for i in rows])
             score[idx], crossed[idx], diff = attribute(edges, block[:, :, slot], rows, grad)
+            exchanged[idx], err = cross_dots(edges, block[:, :, slot], pairs[rows], grad, view)
+            exchange_order = max(exchange_order, err)
             order = max(order, diff)
             visited.update(rows)
         del block
@@ -147,14 +153,18 @@ def run(out, panel, jobs, frozen, source, pin):
     close = float(abs(np.cumsum(actual, axis=1)-delta).max())
     for group in GROUPS:
         children = [NAMES.index(group+"."+key) for key in SUB]
-        for z in (score, crossed):
+        for z in (score, crossed, exchanged[:, 0], exchanged[:, 1]):
             close = max(close, float(abs(z[:, children].sum(1)-z[:, NAMES.index(group)]).max()))
+    check_exchange = verify_exchange(table, selected, pairs, xy["features"], grad, exchanged, CORE)
+    identity = np.array([table[i]["segment"] == 0 for i in selected])
+    check(abs(exchanged[identity, 0]-score[identity]).max() < 1e-7, "identity exchange")
     check(close < 1e-7 and not score[:, :, 0, 1].any(), "logit accounting")
     store(out/"audit.json", diagnostics)
     data = save(out/"contributions.npz", dict(rows=np.array(selected), score=score, other=crossed,
-                                             volumes=np.stack(volumes)))
+                                             exchanged=exchanged, volumes=np.stack(volumes)))
     store(out/"components.json", dict(panel=panel, flow=pin, gradients=GRADIENTS, terms=NAMES,
                                         coverage=n, closure=close, quadrature=order, data=data,
+                                        exchange_closure=check_exchange, exchange_order=exchange_order,
                                         audit=sha(out/"audit.json")))
     print("logit check", close, order, flush=True)
 
