@@ -18,6 +18,10 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.58 · 换一条路，DiT 风险头会读到不同证据吗？**](docs/goal/E4_58/report.md)　·　[独立终审](docs/goal/E4_58/review.md)
+
+正确引导的配对头在 24 个开发布局上都胜过重训错路对照。固定融合头换错配对输入后，近柱方向正确数从 93/96 降至 44/96。等权融合相对末层单头增加 18 次漏报和 7 次误报，暂不采用。
+
 [**E4.57 · 换路后，风险判断跟着哪根柱子走？**](docs/goal/E4_57/report.md)
 
 [**E4.56 · 能读出远处的障碍，为什么还会提前报警？**](docs/goal/E4_56/report.md)　·　[时间槽与报警](docs/goal/E4_56/relations.svg)　·　[离线交互页](docs/goal/E4_56/explorer.html)　·　[独立终审](docs/goal/E4_56/review.md)
