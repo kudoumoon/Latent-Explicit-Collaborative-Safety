@@ -18,6 +18,8 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.57 · Does changing the path change which historical locations matter? (Launch record)**](docs/goal/E4_57/status.md)
+
 [**E4.56 · Why does the readout warn too early about a distant obstacle?**](docs/goal/E4_56/report.md) · [Temporal slots and early alarms](docs/goal/E4_56/relations.svg) · [Offline viewer](docs/goal/E4_56/explorer.html) · [Independent review](docs/goal/E4_56/review.md)
 
 We traced the frozen readout on the same histories as E4.55. In 92 of 96 variable-speed comparisons, the contribution from messages between temporal slots was larger for the later segment. The readout still warned too early in 27 of those 92 cases. Most of the difference came from where the external motion query sampled the history. Whether the backbone actively retrieves evidence for an action and whether this improves safety remain open.

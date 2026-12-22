@@ -18,6 +18,8 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.57 · 换路时，风险判断依赖的历史位置会跟着换吗？（启动记录）**](docs/goal/E4_57/status.md)
+
 [**E4.56 · 能读出远处的障碍，为什么还会提前报警？**](docs/goal/E4_56/report.md)　·　[时间槽与报警](docs/goal/E4_56/relations.svg)　·　[离线交互页](docs/goal/E4_56/explorer.html)　·　[独立终审](docs/goal/E4_56/review.md)
 
 在 E4.55 的相同历史上，固定外接读出能从 DiT 的跨时间槽消息中读到路段差异。变速组 96 对中有 92 对在后段响应更强，其中 27 对仍在中段提前报警。差异主要随动作窗口的取样位置变化。尚未证明主干主动按动作调取历史或系统安全收益。
