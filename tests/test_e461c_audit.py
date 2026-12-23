@@ -79,3 +79,13 @@ class Attrition(unittest.TestCase):
         self.assertEqual(reason(r), "voxel")
         r.update(surface=1)
         self.assertEqual(reason(r), "capacity")
+
+
+class UeAudit(unittest.TestCase):
+    def test_ue_routes(self):
+        from experiments.E4_61C_audit.audit import ue_actions
+        for n in (1, 2):
+            cmd = np.tile(np.eye(4), (n*2, 34, 5, 1, 1))
+            cmd[:, :, -1, 0, 3] = np.tile([.46, .92], n)[:, None]
+            axes = ue_actions({"commands": cmd, "pose": np.eye(4)[None]}, "ue")
+            self.assertEqual(axes.shape, (n, 2, 4))

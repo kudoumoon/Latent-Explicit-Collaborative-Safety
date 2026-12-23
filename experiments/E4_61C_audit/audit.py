@@ -10,6 +10,7 @@ import torch
 
 from experiments.E4_52_history_binding.protocol import check, sha, store
 from experiments.E4_53_segment.pack import UE_DIGEST, key
+from experiments.E4_53_segment.features import actions as ue_actions
 
 PACK = Path("outputs/E4_53_segment/run_20261221_152212_814449/pack")
 HIDDEN = Path("outputs/E4_53_segment/run_20261221_152306_891451")
@@ -46,7 +47,9 @@ def cache(uid, inputs, records):
               v.dtype == torch.bfloat16 and torch.isfinite(v).all() for v in data.values()), "cache")
     verified(PHASE/(uid+".controls.npz"), c[uid][1])
     with np.load(verified(PHASE/(uid+".npz"), c[uid][0])) as f:
-        check(f["b33"].shape == (2, 2, 24576) and f["action"].shape == (2, 2, 4)
+        expected = ue_actions(inputs, "ue")
+        check(f["b33"].shape == (*expected.shape[:2], 24576)
+              and np.array_equal(f["action"], expected)
               and np.isfinite(f["b33"]).all() and np.isfinite(f["action"]).all(), "phase")
 
 
