@@ -2,6 +2,8 @@
 
 [进度](GOAL_STATUS.md) · [最终横审](FINAL_REVIEW.md) · [逐次运行与代码](docs/goal/RUNS.md) · [研究边界与相邻工作](docs/goal/RELATED_WORK.md) · [任务书](LECS_Codex_Goal.md)
 
+2026-12-23 · [E4.62 新环境 HY 冻结迁移](docs/goal/E4_62/report.md) · [独立复核](docs/goal/E4_62/review.md) · [运行登记](docs/goal/E4_62/runs.csv) · [版本管理](docs/SPATIAL_MEMORY_VERSIONS.md)。AV 冲突回读 215/252，纯轨迹 252/252。正常接触误报 985/1,008，空窗口危险全漏。旧见证直接否决会在移除组另损害 1,295 次通行。V3 冻结，冲突目录为实验候选，未证实协同安全收益。下一阶段待审。
+
 2026-12-23 · [E4.61-C 双路归因](docs/goal/E4_61C/report.md) · [独立复核](docs/goal/E4_61C/review.md) · [运行登记](docs/goal/E4_61C/runs.csv)。旧数据上风险主随上下文，局部配对更影响地址。新环境 252 次细柱误放的穿透见证均在深度冲突环节最后归零。UE 仅核对输入和旧缓存。保留冻结 V3，协同净收益待验证，下一阶段待审。
 
 **本次选型暂不定型。** E4.27–50 共 24 个编号。22 项实际执行并独立审查，E4.40、48 未执行。E4.50 整段单向写未满足预定收益条件。见[方向决议](DIRECTION_DECISION.md)与[逐项复算](docs/goal/E4_50/operations.md)。

@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.62 · Do warnings and their historical evidence transfer together?**](docs/goal/E4_62/report.md) · [Internal review](docs/goal/E4_62/review.md) · [Spatial memory versions](docs/SPATIAL_MEMORY_VERSIONS.md)
+
+On synthetic C1, the frozen HY readout flagged all 252 unsafe passes. AV recovered 215 historical witnesses, while trajectory projection over the same conflict set recovered 252. Old witnesses can wrongly block motion after removal. V3 remains frozen.
+
 [**E4.61-C · Risk attribution and loss of thin-obstacle evidence**](docs/goal/E4_61C/report.md) · [Internal review](docs/goal/E4_61C/review.md)
 
 Risk followed B33 context on the original panel. In a separate geometry study, the last penetration points disappeared during depth conflict checks in all 252 false passes. Joint safety gains remain untested.

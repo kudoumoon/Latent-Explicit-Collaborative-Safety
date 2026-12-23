@@ -18,6 +18,10 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.62 · 新场景里，报警和历史证据能一起迁移吗？**](docs/goal/E4_62/report.md)　·　[独立审查](docs/goal/E4_62/review.md)　·　[显式版本](docs/SPATIAL_MEMORY_VERSIONS.md)
+
+HY 迁移到合成 C1。252 次误放均有报警，AV 找回 215 个旧见证，冲突范围内纯轨迹找回 252 个。目标移走后旧见证可能误伤通行。保留 V3。
+
 [**E4.61-C · 风险判断靠什么，细柱证据为何消失？**](docs/goal/E4_61C/report.md)　·　[独立审查](docs/goal/E4_61C/review.md)
 
 旧面板的风险主要随 B33 上下文变化。新环境中，252 次细柱误放均曾保留穿透点，最后一次失效均发生在深度冲突检查。两组数据分开评价。
