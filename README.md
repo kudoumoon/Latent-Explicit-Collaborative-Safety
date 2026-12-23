@@ -18,6 +18,8 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.61 B1 · 有限记忆下，历史证据应该存在哪里？**](docs/goal/E4_61/explicit.md)
+
 [**E4.60 · 两侧选了不同的历史块，能互相补上吗？**](docs/goal/E4_60/report.md)　·　[独立审查](docs/goal/E4_60/review.md)
 
 首选深度槽无法回读时，显式备用来源命中 276/480，隐式单独检索命中 437，结合两侧命中 446。额外四点几何索引命中 480。保留跨视角复核发现，尚无系统净安全收益证据。
