@@ -52,3 +52,43 @@ class Transfer(unittest.TestCase):
     def test_pose_labels(self):
         from experiments.E4_62_conflict.transfer import cameras
         self.assertEqual(len(cameras()), 6)
+
+    def test_selection(self):
+        from experiments.E4_62_conflict.score import select, LOCATORS
+        z = {k: np.arange(300.) for k in LOCATORS}
+        m = np.zeros(300, bool)
+        self.assertEqual(select(z, m)["AV"], -1)
+        m[[13, 24]] = True
+        picked = select(z, m)
+        self.assertEqual(picked["free_AV"], 299)
+        self.assertEqual(picked["AV"], 24)
+        np.testing.assert_array_equal(np.where(m)[0], [13, 24])
+
+    def test_other_side_does_not_swap_windows(self):
+        from experiments.E4_62_conflict.transfer import apply
+        from unittest.mock import patch
+        h = np.zeros((2, 3, 8))
+        window = np.ones((2, 3, 300, 1))
+        window[1] *= 7
+        pair = np.zeros((2, 2, 3, 300, 48))
+        pair[0, 1] = 5
+        with patch("experiments.E4_62_conflict.transfer.forward") as f:
+            apply(({}, (0, 1, 0, 1), None), "other", h, window, pair)
+            a = f.call_args.args[-1]
+            np.testing.assert_array_equal(a[..., :1], window)
+            np.testing.assert_array_equal(a[..., 1:], pair[0, ::-1])
+
+
+class Versioning(unittest.TestCase):
+    def test_parent_is_frozen(self):
+        from scripts.check_spatial_memory import verify
+        from wms.cover import LIMIT
+        from experiments.E4_62_conflict.conflict import LIMIT as budget
+        spec = verify("E4.62-conflict")
+        self.assertEqual(spec["status"], "experimental")
+        self.assertEqual(spec["index_limit_bytes"], budget)
+        parent = verify(spec["parent"])
+        self.assertEqual(parent["status"], "frozen")
+        self.assertEqual(parent["payload_limit_bytes"], LIMIT)
+        with self.assertRaises(ValueError):
+            verify("../V3")
