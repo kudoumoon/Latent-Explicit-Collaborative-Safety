@@ -67,3 +67,15 @@ class Replay(unittest.TestCase):
                     np.testing.assert_allclose(l, loc.detach().numpy(), atol=1e-12)
                 else:
                     self.assertIsNone(l)
+
+
+class Attrition(unittest.TestCase):
+    def test_terminal_stage(self):
+        from experiments.E4_61C_audit.trace import reason
+        r = dict(raw=2, old=1, sensor=0, write=2, inside_loss=0, left=0, denied=1,
+                 expired=0, joined=0, surface=0, retained=0)
+        self.assertEqual(reason(r), "write+denied")
+        r.update(write=1, joined=1)
+        self.assertEqual(reason(r), "voxel")
+        r.update(surface=1)
+        self.assertEqual(reason(r), "capacity")

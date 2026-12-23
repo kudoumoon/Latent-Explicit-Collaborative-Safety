@@ -46,7 +46,7 @@ case "$name" in
             --cards "$CARD" --rank 0 --need-mib "$NEED_MIB" --estimate "$ESTIMATE" \
             -- env PYTHONPATH="$PYTHONPATH" "${cmd[@]}"
         ;;
-    environment|audit|replay)
+    environment|audit|replay|trace)
         nice -n 10 "${cmd[@]}"
         ;;
     *) exit 64 ;;
