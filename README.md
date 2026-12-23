@@ -18,6 +18,8 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.63-R · 反向转身如何改变风险判断？**](docs/goal/E4_63R/report.md)　·　[物理追踪](docs/goal/E4_63R/physical.md)　·　[独立复核](docs/goal/E4_63R/review.md)
+
 [**E4.63 · 高风险从哪一段开始？**](docs/goal/E4_63/report.md)　·　[冲突时间线](docs/goal/E4_63/physical.md)　·　[独立审查](docs/goal/E4_63/review.md)
 
 2,640 次正常误报中有 2,638 次本段分数已经过线。匹配自由动作的两侧报警不对称。252 次静态误放在最终冲突帧均有目标 RGB 像素，深度已采不到目标。
