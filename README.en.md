@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.61 · Risk prediction and historical evidence retrieval**](docs/goal/E4_61/report.md) · [Internal review](docs/goal/E4_61/final_review.md)
+
+The main risk ranking controls all reached ceiling. With the preferred depth slot unavailable, the paired locator found 448 of 480 first penetrations. Adding the patch index raised this to 478, matching a column index at the same index byte budget. V3 remains unchanged.
+
 [**E4.61 B1 · Historical evidence under a fixed index budget**](docs/goal/E4_61/explicit.md)
 
 [**E4.60 · Can the two readers recover each other’s missing evidence?**](docs/goal/E4_60/report.md) · [Independent review](docs/goal/E4_60/review.md)
