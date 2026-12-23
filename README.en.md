@@ -18,6 +18,8 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.64 · Can the head classify both actions from one history?**](docs/goal/E4_64/report.md) · [Internal review](docs/goal/E4_64/review.md)
+
 [**E4.63-R · How does reversing a turn change risk scores?**](docs/goal/E4_63R/report.md) · [Physical traces](docs/goal/E4_63R/physical.md) · [Internal review](docs/goal/E4_63R/review.md)
 
 [**E4.63 · Where do false alarms begin?**](docs/goal/E4_63/report.md) · [Conflict timeline](docs/goal/E4_63/physical.md) · [Internal review](docs/goal/E4_63/review.md)
