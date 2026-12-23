@@ -282,3 +282,15 @@ class Training(unittest.TestCase):
         for a, b in (left, other):
             self.assertTrue(len(a) > 0 and block[a].all() and not block[b].any())
             self.assertTrue(all(rows[i]["end_m"] == rows[j]["end_m"] for i, j in zip(a, b)))
+
+    def test_full_layout_fold_pairs(self):
+        from experiments.E4_61_exchange.train import paired_routes
+        folds = np.tile(np.repeat(np.arange(24) % 6, 18), 2)
+        for f in range(6):
+            ix = np.flatnonzero(folds == f)
+            self.assertEqual(len(ix), 144)
+            self.assertTrue(paired_routes(ix))
+            self.assertTrue(paired_routes(np.flatnonzero(folds != f)))
+            self.assertFalse(paired_routes(ix[:-1]))
+            ix[[1, 3]] = ix[[3, 1]]
+            self.assertFalse(paired_routes(ix))

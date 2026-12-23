@@ -113,6 +113,11 @@ def objective(logit, ranked, arm, y, valid, target, rate):
     return loss
 
 
+def paired_routes(indices):
+    return (len(indices) % 2 == 0 and not (indices[::2] % 2).any()
+            and np.array_equal(indices[::2]+1, indices[1::2]))
+
+
 def train(out, base, archive, digest):
     torch.use_deterministic_algorithms(True)
     torch.cuda.set_per_process_memory_fraction(
@@ -127,7 +132,7 @@ def train(out, base, archive, digest):
     for f in range(6):
         tr, te = [np.flatnonzero(z) for z in (folds != f, folds == f)]
         check((len(tr), len(te), int(valid[tr].sum()), int(y[tr].sum())) == (720, 144, 1920, 400)
-              and np.all(te[::2]+1 == te[1:]) and not (te[::2]%2).any(), "fold")
+              and paired_routes(te) and paired_routes(tr), "fold")
         rate = target[tr].mean()
         for arm in ARMS:
             torch.manual_seed(461+f)
