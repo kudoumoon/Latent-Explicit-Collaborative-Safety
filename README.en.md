@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.60 · Can the two readers recover each other’s missing evidence?**](docs/goal/E4_60/report.md) · [Independent review](docs/goal/E4_60/review.md)
+
+With the preferred depth slot unavailable for verification, alternate geometry located 276 of 480 first penetrations, the implicit reader located 437, and the combination located 446. An additional four-point-per-column index located 480. Net safety gains remain unverified.
+
 [**E4.59 · Can a silent risk head still locate an obstacle?**](docs/goal/E4_59/report.md) · [Independent reviews](docs/goal/E4_59/review.md)
 
 At first penetration the selected patch contained a physical witness in 451 of 480 cases, including 115 without an alarm. V3 rejected all unsafe prefixes and left all safe prefixes unresolved. This panel cannot establish a net safety gain.
