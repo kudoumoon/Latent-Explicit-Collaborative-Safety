@@ -2,6 +2,8 @@
 
 [进度](GOAL_STATUS.md) · [最终横审](FINAL_REVIEW.md) · [逐次运行与代码](docs/goal/RUNS.md) · [研究边界与相邻工作](docs/goal/RELATED_WORK.md) · [任务书](LECS_Codex_Goal.md)
 
+2026-12-23 · [E4.61-C 双路归因](docs/goal/E4_61C/report.md) · [独立复核](docs/goal/E4_61C/review.md) · [运行登记](docs/goal/E4_61C/runs.csv)。旧数据上风险主随上下文，局部配对更影响地址。新环境 252 次细柱误放的穿透见证均在深度冲突环节最后归零。UE 仅核对输入和旧缓存。保留冻结 V3，协同净收益待验证，下一阶段待审。
+
 **本次选型暂不定型。** E4.27–50 共 24 个编号。22 项实际执行并独立审查，E4.40、48 未执行。E4.50 整段单向写未满足预定收益条件。见[方向决议](DIRECTION_DECISION.md)与[逐项复算](docs/goal/E4_50/operations.md)。
 
 每行实验号链接到报告、协议和数据，判决链接到单独的模拟方法学审查与回应。PASS 表示支持该行限定的解释，PASS-NEGATIVE 表示可采信该负面结论。技术退出 0 与假设通过分开。耗时列为本轮新增 GPU 子进程秒和 CPU 作业墙钟秒。采集中的载入及核验包含在 GPU 子进程内，排队另计。复用资产的历史成本和异常结束见[运行账本](docs/goal/RUNS.md)与[起始记录](docs/goal/intake.md)。

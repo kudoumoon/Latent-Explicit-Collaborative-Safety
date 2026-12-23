@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.61-C · Risk attribution and loss of thin-obstacle evidence**](docs/goal/E4_61C/report.md) · [Internal review](docs/goal/E4_61C/review.md)
+
+Risk followed B33 context on the original panel. In a separate geometry study, the last penetration points disappeared during depth conflict checks in all 252 false passes. Joint safety gains remain untested.
+
 [**E4.61 · Risk prediction and historical evidence retrieval**](docs/goal/E4_61/report.md) · [Internal review](docs/goal/E4_61/final_review.md)
 
 The main risk ranking controls all reached ceiling. With the preferred depth slot unavailable, the paired locator found 448 of 480 first penetrations. Adding the patch index raised this to 478, matching a column index at the same index byte budget. V3 remains unchanged.

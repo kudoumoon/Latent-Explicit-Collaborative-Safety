@@ -18,6 +18,10 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.61-C · 风险判断靠什么，细柱证据为何消失？**](docs/goal/E4_61C/report.md)　·　[独立审查](docs/goal/E4_61C/review.md)
+
+旧面板的风险主要随 B33 上下文变化。新环境中，252 次细柱误放均曾保留穿透点，最后一次失效均发生在深度冲突检查。两组数据分开评价。
+
 [**E4.61 · 能找到历史证据，是否也能判断动作风险？**](docs/goal/E4_61/report.md)　·　[独立审查](docs/goal/E4_61/final_review.md)
 
 同长度风险排序在主要对照上饱和。禁读首选槽时，独立配对定位命中 448/480，加入显式索引后命中 478，与同预算列索引持平。保留定位研究，未升级 V3。
