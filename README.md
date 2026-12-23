@@ -18,6 +18,10 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.63 · 高风险从哪一段开始？**](docs/goal/E4_63/report.md)　·　[冲突时间线](docs/goal/E4_63/physical.md)　·　[独立审查](docs/goal/E4_63/review.md)
+
+2,640 次正常误报中有 2,638 次本段分数已经过线。匹配自由动作的两侧报警不对称。252 次静态误放在最终冲突帧均有目标 RGB 像素，深度已采不到目标。
+
 [**E4.62 · 新场景里，报警和历史证据能一起迁移吗？**](docs/goal/E4_62/report.md)　·　[独立审查](docs/goal/E4_62/review.md)　·　[显式版本](docs/SPATIAL_MEMORY_VERSIONS.md)
 
 HY 迁移到合成 C1。252 次误放均有报警，AV 找回 215 个旧见证，冲突范围内纯轨迹找回 252 个。目标移走后旧见证可能误伤通行。保留 V3。

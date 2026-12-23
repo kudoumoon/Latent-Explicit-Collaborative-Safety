@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.63 · Where do false alarms begin?**](docs/goal/E4_63/report.md) · [Conflict timeline](docs/goal/E4_63/physical.md) · [Internal review](docs/goal/E4_63/review.md)
+
+The current segment alone crossed the threshold in 2,638 of 2,640 false alarms. Alerts differed across paired directions. At the final conflict, all 252 missed obstacles still had RGB pixels but no depth samples. Counts refer to candidate actions.
+
 [**E4.62 · Do warnings and their historical evidence transfer together?**](docs/goal/E4_62/report.md) · [Internal review](docs/goal/E4_62/review.md) · [Spatial memory versions](docs/SPATIAL_MEMORY_VERSIONS.md)
 
 On synthetic C1, the frozen HY readout flagged all 252 unsafe passes. AV recovered 215 historical witnesses, while trajectory projection over the same conflict set recovered 252. Old witnesses can wrongly block motion after removal. V3 remains frozen.
