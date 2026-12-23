@@ -194,3 +194,29 @@ class Projection(unittest.TestCase):
             ref = implicit.paired_blocks(a, p, v, receiver, slot, ids, 300)
             z = compact(a, p, v, receiver, slot, ids, torch.bincount(ids[ids >= 0]))
             torch.testing.assert_close(ref, z, rtol=1e-11, atol=1e-11)
+
+
+class Budget(unittest.TestCase):
+    def test_streaming_and_batched_index_match(self):
+        from experiments.E4_61_exchange import bench
+        from experiments.E4_59_recheck.physical import RAYS
+        d = np.random.default_rng(461).uniform(.5, 3., (13, 60, 80))
+        poses = np.tile(np.eye(4), (13, 1, 1))
+        poses[:, 1, 3] = np.linspace(-1., 0., 13)
+        all_rows = bench.patches(d, poses)
+        records = np.empty(0, memory.RECORD)
+        for t in range(1, 13):
+            eye = poses[t, :3, 3]
+            for i in range(100):
+                u, v = divmod(i, 10)
+                k = np.s_[6*u:6*u+6, 8*v:8*v+8]
+                p = (d[t][k][..., None] * RAYS[k]).reshape(-1, 3) + eye
+                records = memory.write(records, p, t, (t-1)*100+i, 3000, eye)
+        np.testing.assert_array_equal(records, bench.retain(all_rows, poses, 3000))
+        full = bench.column_storage(d, poses)
+        for b in bench.BUDGETS:
+            points, ids = bench.subsample(full, b)
+            self.assertTrue(len(points) <= b//25 and np.all((ids >= 0) & (ids < 300)))
+        d[1, 1, 1] = np.nan
+        with self.assertRaises(ValueError):
+            bench.patches(d, poses)
