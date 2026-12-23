@@ -23,6 +23,23 @@ B33 = Path("docs/goal/E4_58/data/predictions.csv")
 BPIN = "0e24a45cbfc3be22b023d43f87a772460aaa57c8568d086ecfdc63153b47b026"
 
 
+def align(rows, reference):
+    def key(r):
+        return tuple(str(r[k]) for k in ("panel", "layout", "state", "path", "end_m"))
+    lookup = {}
+    for row in reference:
+        k = key(row)
+        check(k not in lookup, "duplicate B33 reference")
+        lookup[k] = row
+    aligned = []
+    for row in rows:
+        k = key(row)
+        check(k in lookup, "missing B33 reference")
+        aligned.append(lookup.pop(k))
+    check(not lookup, "extra B33 reference")
+    return aligned
+
+
 def bind(base, first):
     check(sha(base/"prepared.json") == PIN and sha(first/"done.json") == FIRST and
           (base/"exit").read_text().strip() == (first/"exit").read_text().strip() == "0",
@@ -32,7 +49,7 @@ def bind(base, first):
     check(sha(PARENT) == sha(first/"cases.csv") == CASES and sha(B33) == BPIN, "reference")
     index, rows, x = load(base)
     with PARENT.open() as f, B33.open() as b:
-        for j, (r, ref, old) in enumerate(zip(rows, csv.DictReader(f), csv.DictReader(b), strict=True)):
+        for j, (r, ref, old) in enumerate(zip(rows, csv.DictReader(f), align(rows, csv.DictReader(b)), strict=True)):
             check(all(str(v) == ref[k] for k, v in r.items()), "case binding")
             check(all(str(r[k]) == old[k] for k in r if k != "uid"), "B33 case binding")
             check(int(ref["direct_tile"]) == x["direct"][j] and x["direct"][j] >= 0, "V3 source")

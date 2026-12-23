@@ -2,7 +2,7 @@ import unittest
 import numpy as np
 import torch
 from experiments.E4_59_recheck.train import objective
-from experiments.E4_60_dual.train import design, choices, loss
+from experiments.E4_60_dual.train import align, design, choices, loss
 
 
 class Dual(unittest.TestCase):
@@ -13,6 +13,14 @@ class Dual(unittest.TestCase):
         old = objective(z, y, hits, hits.mean())
         new = loss(z, "L", hits, hits.mean()) + loss(z, "R", y)
         torch.testing.assert_close(old, new)
+
+    def test_identity_not_order(self):
+        a = dict(panel="warp", layout=1, state="UV", path="U", end_m=.4)
+        b = dict(a, panel="uniform")
+        self.assertEqual(align([a, b], [b, a]), [a, b])
+        for refs in ([a, a], [a], [a, b, dict(b, path="V")]):
+            with self.assertRaises(ValueError):
+                align([a, b], refs)
 
     def test_whole_slot(self):
         z = np.arange(900).reshape(3, 300)
