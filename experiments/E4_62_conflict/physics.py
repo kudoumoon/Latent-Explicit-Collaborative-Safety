@@ -36,6 +36,10 @@ def run(job):
             w = changed(w)
             data[7:] = [scene.observe(w, t) for t in range(7, 13)]
         rgb, depth, pose = map(np.stack, zip(*data))
+        if not removal:
+            prior_rgb, prior_depth = rgb, depth
+        rgb_changed = not np.array_equal(prior_rgb, rgb)
+        depth_changed = not np.array_equal(prior_depth, depth)
         snap, frames = observe(depth, pose)
         if not removal:
             check(hashlib.sha256(depth.tobytes()).hexdigest() == depth_hash and
@@ -56,6 +60,7 @@ def run(job):
             if removal:
                 check(np.all(scene.gap(w, path[0, :2], path[1, :2]) > EPS), "removal truth")
             record = dict(case=6*i+j, removed=removal, v3=verdict, bytes=rows.nbytes,
+                          new_rgb=int(rgb_changed), new_depth=int(depth_changed),
                           admissible=int(mask.sum()), delayed=int(stale))
             for key, tile in chosen.items():
                 record[key] = tile
