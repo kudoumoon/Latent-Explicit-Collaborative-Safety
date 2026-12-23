@@ -1,0 +1,920 @@
+{
+  "AV": {
+    "local": {
+      "n": 1008,
+      "wins": 1002,
+      "tied": 0,
+      "losses": 6,
+      "mean": 5.947992980983503,
+      "median": 5.927382936378585
+    },
+    "side0": {
+      "n": 504,
+      "wins": 498,
+      "tied": 0,
+      "losses": 6,
+      "mean": 4.823722509828989,
+      "median": 4.768826605295315
+    },
+    "side1": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 7.072263452138017,
+      "median": 7.115104079975367
+    },
+    "penetration1_vs_contact0": {
+      "n": 504,
+      "wins": 64,
+      "tied": 0,
+      "losses": 440,
+      "mean": -3.881743949747122,
+      "median": -3.9917407512445093
+    },
+    "penetration0_vs_contact1": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 15.777729911714127,
+      "median": 15.788567812077893
+    },
+    "contact_shift": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 10.954007401885141,
+      "median": 11.359526605045108
+    },
+    "penetration_shift": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 8.70546645957611,
+      "median": 8.968844449519596
+    },
+    "all_folds_positive": 1000,
+    "fold_wins": [
+      1006,
+      1002,
+      1005,
+      1000,
+      1006,
+      1005
+    ],
+    "segment_probability": {
+      "n": 1008,
+      "wins": 973,
+      "tied": 28,
+      "losses": 7,
+      "mean": 0.030714078377902347,
+      "median": 5.053522322828741e-09
+    },
+    "correct_at_half": 23,
+    "cumulative_at_half": 23,
+    "both_above99": 897,
+    "loss_pairs": [
+      [
+        4034,
+        3992
+      ],
+      [
+        4040,
+        3998
+      ],
+      [
+        4052,
+        4010
+      ],
+      [
+        4058,
+        4016
+      ],
+      [
+        7598,
+        7556
+      ],
+      [
+        9326,
+        9284
+      ]
+    ],
+    "both_directions_ordered": 498,
+    "within_quartet_separable": 64,
+    "bounds": {
+      "0/0": {
+        "high_contact": 2718,
+        "low_penetration": 7362,
+        "contact_z": 27.05464807982246,
+        "penetration_z": 13.556334485797597
+      },
+      "0/1": {
+        "high_contact": 2773,
+        "low_penetration": 7435,
+        "contact_z": 41.066077740968396,
+        "penetration_z": 19.557722904585265
+      },
+      "0/2": {
+        "high_contact": 2858,
+        "low_penetration": 7526,
+        "contact_z": 42.19424614877803,
+        "penetration_z": 19.084922646741266
+      },
+      "1/0": {
+        "high_contact": 2025,
+        "low_penetration": 8445,
+        "contact_z": 13.645121810864481,
+        "penetration_z": 2.5101467609382753
+      },
+      "1/1": {
+        "high_contact": 274,
+        "low_penetration": 4888,
+        "contact_z": 27.255903649566026,
+        "penetration_z": 16.923603210856072
+      },
+      "1/2": {
+        "high_contact": 2051,
+        "low_penetration": 8513,
+        "contact_z": 28.303883766735115,
+        "penetration_z": 15.32008264583834
+      }
+    },
+    "constant_side_offset": {
+      "lower": 13.316353840346707,
+      "upper": 5.853331070412374,
+      "lower_ids": [
+        3067,
+        3025,
+        2080,
+        2074
+      ],
+      "upper_ids": [
+        127,
+        85,
+        904,
+        898
+      ]
+    }
+  },
+  "Context": {
+    "local": {
+      "n": 1008,
+      "wins": 1006,
+      "tied": 0,
+      "losses": 2,
+      "mean": 7.605396000182285,
+      "median": 7.7030950488755625
+    },
+    "side0": {
+      "n": 504,
+      "wins": 502,
+      "tied": 0,
+      "losses": 2,
+      "mean": 6.5879768785859305,
+      "median": 6.454164566507988
+    },
+    "side1": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 8.62281512177864,
+      "median": 8.610987233247172
+    },
+    "penetration1_vs_contact0": {
+      "n": 504,
+      "wins": 168,
+      "tied": 0,
+      "losses": 336,
+      "mean": -2.1451023231061197,
+      "median": -2.1592089934751284
+    },
+    "penetration0_vs_contact1": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 17.355894323470686,
+      "median": 17.549831803822414
+    },
+    "contact_shift": {
+      "n": 504,
+      "wins": 502,
+      "tied": 0,
+      "losses": 2,
+      "mean": 10.767917444884757,
+      "median": 11.384983882120988
+    },
+    "penetration_shift": {
+      "n": 504,
+      "wins": 484,
+      "tied": 0,
+      "losses": 20,
+      "mean": 8.73307920169205,
+      "median": 9.05067762907253
+    },
+    "all_folds_positive": 1003,
+    "fold_wins": [
+      1007,
+      1006,
+      1007,
+      1003,
+      1007,
+      1005
+    ],
+    "segment_probability": {
+      "n": 1008,
+      "wins": 906,
+      "tied": 97,
+      "losses": 5,
+      "mean": 0.020994419780290957,
+      "median": 1.443046626636857e-09
+    },
+    "correct_at_half": 13,
+    "cumulative_at_half": 13,
+    "both_above99": 918,
+    "loss_pairs": [
+      [
+        4040,
+        3998
+      ],
+      [
+        7598,
+        7556
+      ]
+    ],
+    "both_directions_ordered": 502,
+    "within_quartet_separable": 167,
+    "bounds": {
+      "0/0": {
+        "high_contact": 2718,
+        "low_penetration": 7362,
+        "contact_z": 30.221043474314424,
+        "penetration_z": 12.915515292165496
+      },
+      "0/1": {
+        "high_contact": 2773,
+        "low_penetration": 7435,
+        "contact_z": 48.503284918173726,
+        "penetration_z": 18.28996734439541
+      },
+      "0/2": {
+        "high_contact": 2858,
+        "low_penetration": 7526,
+        "contact_z": 52.27985993442301,
+        "penetration_z": 17.204199186602427
+      },
+      "1/0": {
+        "high_contact": 2025,
+        "low_penetration": 8445,
+        "contact_z": 16.25494789578099,
+        "penetration_z": 3.335360021153994
+      },
+      "1/1": {
+        "high_contact": 274,
+        "low_penetration": 8248,
+        "contact_z": 34.02284181735825,
+        "penetration_z": 19.486776836284943
+      },
+      "1/2": {
+        "high_contact": 2051,
+        "low_penetration": 8303,
+        "contact_z": 35.199734923281625,
+        "penetration_z": 17.381932601779955
+      }
+    },
+    "constant_side_offset": {
+      "lower": 14.661851989735766,
+      "upper": 5.945691386416125,
+      "lower_ids": [
+        3067,
+        3025,
+        2080,
+        2074
+      ],
+      "upper_ids": [
+        7501,
+        7459,
+        8422,
+        8416
+      ]
+    }
+  },
+  "plain": {
+    "local": {
+      "n": 1008,
+      "wins": 1002,
+      "tied": 0,
+      "losses": 6,
+      "mean": 6.04771778698882,
+      "median": 5.945598453602448
+    },
+    "side0": {
+      "n": 504,
+      "wins": 498,
+      "tied": 0,
+      "losses": 6,
+      "mean": 4.867622787589133,
+      "median": 4.7975712533615695
+    },
+    "side1": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 7.227812786388507,
+      "median": 7.20601693547674
+    },
+    "penetration1_vs_contact0": {
+      "n": 504,
+      "wins": 64,
+      "tied": 0,
+      "losses": 440,
+      "mean": -3.872460374035943,
+      "median": -3.938018730353545
+    },
+    "penetration0_vs_contact1": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 15.967895948013584,
+      "median": 16.04788854457283
+    },
+    "contact_shift": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 11.10027316042445,
+      "median": 11.535980788653376
+    },
+    "penetration_shift": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 8.740083161625076,
+      "median": 9.083350220821183
+    },
+    "all_folds_positive": 1000,
+    "fold_wins": [
+      1003,
+      1001,
+      1003,
+      1000,
+      1005,
+      1003
+    ],
+    "segment_probability": {
+      "n": 1008,
+      "wins": 980,
+      "tied": 21,
+      "losses": 7,
+      "mean": 0.039678029651315304,
+      "median": 9.798875766353632e-09
+    },
+    "correct_at_half": 31,
+    "cumulative_at_half": 31,
+    "both_above99": 892,
+    "loss_pairs": [
+      [
+        4034,
+        3992
+      ],
+      [
+        4040,
+        3998
+      ],
+      [
+        4052,
+        4010
+      ],
+      [
+        4058,
+        4016
+      ],
+      [
+        7598,
+        7556
+      ],
+      [
+        9326,
+        9284
+      ]
+    ],
+    "both_directions_ordered": 498,
+    "within_quartet_separable": 64,
+    "bounds": {
+      "0/0": {
+        "high_contact": 2724,
+        "low_penetration": 7362,
+        "contact_z": 26.668261100452842,
+        "penetration_z": 13.079664440256197
+      },
+      "0/1": {
+        "high_contact": 2773,
+        "low_penetration": 7435,
+        "contact_z": 40.80645157480735,
+        "penetration_z": 18.970103154842544
+      },
+      "0/2": {
+        "high_contact": 2858,
+        "low_penetration": 7526,
+        "contact_z": 42.01770906028638,
+        "penetration_z": 18.867133307291056
+      },
+      "1/0": {
+        "high_contact": 2025,
+        "low_penetration": 8445,
+        "contact_z": 13.192610275905169,
+        "penetration_z": 1.7119562234414112
+      },
+      "1/1": {
+        "high_contact": 274,
+        "low_penetration": 8248,
+        "contact_z": 27.090631279413717,
+        "penetration_z": 16.489569110996065
+      },
+      "1/2": {
+        "high_contact": 2051,
+        "low_penetration": 8303,
+        "contact_z": 27.864662688636177,
+        "penetration_z": 14.804984756838357
+      }
+    },
+    "constant_side_offset": {
+      "lower": 12.949821476216897,
+      "upper": 5.965136207841063,
+      "lower_ids": [
+        3067,
+        3025,
+        2080,
+        2074
+      ],
+      "upper_ids": [
+        127,
+        85,
+        904,
+        898
+      ]
+    }
+  },
+  "shift": {
+    "local": {
+      "n": 1008,
+      "wins": 1002,
+      "tied": 0,
+      "losses": 6,
+      "mean": 5.987385239045179,
+      "median": 5.897360102807113
+    },
+    "side0": {
+      "n": 504,
+      "wins": 498,
+      "tied": 0,
+      "losses": 6,
+      "mean": 4.80995764328586,
+      "median": 4.756093383769601
+    },
+    "side1": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 7.164812834804499,
+      "median": 7.2291849734307085
+    },
+    "penetration1_vs_contact0": {
+      "n": 504,
+      "wins": 61,
+      "tied": 0,
+      "losses": 443,
+      "mean": -3.9998609507808958,
+      "median": -4.171953377167056
+    },
+    "penetration0_vs_contact1": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 15.974631428871254,
+      "median": 16.090834707956603
+    },
+    "contact_shift": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 11.164673785585395,
+      "median": 11.644054855871062
+    },
+    "penetration_shift": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 8.809818594066757,
+      "median": 9.130890839464726
+    },
+    "all_folds_positive": 1000,
+    "fold_wins": [
+      1006,
+      1002,
+      1004,
+      1000,
+      1003,
+      1003
+    ],
+    "segment_probability": {
+      "n": 1008,
+      "wins": 975,
+      "tied": 27,
+      "losses": 6,
+      "mean": 0.03305691796772085,
+      "median": 6.0930418488425175e-09
+    },
+    "correct_at_half": 24,
+    "cumulative_at_half": 24,
+    "both_above99": 898,
+    "loss_pairs": [
+      [
+        4034,
+        3992
+      ],
+      [
+        4040,
+        3998
+      ],
+      [
+        4052,
+        4010
+      ],
+      [
+        4058,
+        4016
+      ],
+      [
+        7598,
+        7556
+      ],
+      [
+        9326,
+        9284
+      ]
+    ],
+    "both_directions_ordered": 498,
+    "within_quartet_separable": 61,
+    "bounds": {
+      "0/0": {
+        "high_contact": 2724,
+        "low_penetration": 7362,
+        "contact_z": 27.101456549533243,
+        "penetration_z": 13.497186449019976
+      },
+      "0/1": {
+        "high_contact": 2773,
+        "low_penetration": 7435,
+        "contact_z": 41.20313834574261,
+        "penetration_z": 19.474328692900894
+      },
+      "0/2": {
+        "high_contact": 2858,
+        "low_penetration": 7526,
+        "contact_z": 42.35827263540856,
+        "penetration_z": 19.276450970174377
+      },
+      "1/0": {
+        "high_contact": 2025,
+        "low_penetration": 8445,
+        "contact_z": 13.672111574424243,
+        "penetration_z": 2.642150390038386
+      },
+      "1/1": {
+        "high_contact": 274,
+        "low_penetration": 8248,
+        "contact_z": 27.099738984944974,
+        "penetration_z": 16.786576858887162
+      },
+      "1/2": {
+        "high_contact": 2051,
+        "low_penetration": 8303,
+        "contact_z": 28.123558801114072,
+        "penetration_z": 15.149399684786774
+      }
+    },
+    "constant_side_offset": {
+      "lower": 13.194018588153503,
+      "upper": 5.962743903720184,
+      "lower_ids": [
+        3067,
+        3025,
+        2080,
+        2074
+      ],
+      "upper_ids": [
+        127,
+        85,
+        904,
+        898
+      ]
+    }
+  },
+  "other": {
+    "local": {
+      "n": 1008,
+      "wins": 1002,
+      "tied": 0,
+      "losses": 6,
+      "mean": 5.967811272912766,
+      "median": 5.958136587630909
+    },
+    "side0": {
+      "n": 504,
+      "wins": 498,
+      "tied": 0,
+      "losses": 6,
+      "mean": 4.835713512387299,
+      "median": 4.783964425116578
+    },
+    "side1": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 7.099909033438235,
+      "median": 7.130685393324619
+    },
+    "penetration1_vs_contact0": {
+      "n": 504,
+      "wins": 64,
+      "tied": 0,
+      "losses": 440,
+      "mean": -3.7931132167517525,
+      "median": -3.8843687203335664
+    },
+    "penetration0_vs_contact1": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 15.728735762577285,
+      "median": 15.810740636009633
+    },
+    "contact_shift": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 10.893022250189988,
+      "median": 11.305765171417416
+    },
+    "penetration_shift": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 8.628826729139051,
+      "median": 8.951052002327456
+    },
+    "all_folds_positive": 1000,
+    "fold_wins": [
+      1004,
+      1002,
+      1002,
+      1000,
+      1003,
+      1003
+    ],
+    "segment_probability": {
+      "n": 1008,
+      "wins": 977,
+      "tied": 24,
+      "losses": 7,
+      "mean": 0.0326419960111818,
+      "median": 8.966060782711338e-09
+    },
+    "correct_at_half": 23,
+    "cumulative_at_half": 23,
+    "both_above99": 895,
+    "loss_pairs": [
+      [
+        4034,
+        3992
+      ],
+      [
+        4040,
+        3998
+      ],
+      [
+        4052,
+        4010
+      ],
+      [
+        4058,
+        4016
+      ],
+      [
+        7598,
+        7556
+      ],
+      [
+        9326,
+        9284
+      ]
+    ],
+    "both_directions_ordered": 498,
+    "within_quartet_separable": 64,
+    "bounds": {
+      "0/0": {
+        "high_contact": 2724,
+        "low_penetration": 7362,
+        "contact_z": 26.71111200167476,
+        "penetration_z": 13.27760364055834
+      },
+      "0/1": {
+        "high_contact": 2773,
+        "low_penetration": 7435,
+        "contact_z": 40.8659547447863,
+        "penetration_z": 19.017703516395496
+      },
+      "0/2": {
+        "high_contact": 2858,
+        "low_penetration": 7526,
+        "contact_z": 42.06754992928062,
+        "penetration_z": 19.049692061899005
+      },
+      "1/0": {
+        "high_contact": 2025,
+        "low_penetration": 8445,
+        "contact_z": 13.582149605375216,
+        "penetration_z": 2.4221859820326084
+      },
+      "1/1": {
+        "high_contact": 274,
+        "low_penetration": 8248,
+        "contact_z": 27.141260783326814,
+        "penetration_z": 16.67103319132135
+      },
+      "1/2": {
+        "high_contact": 2051,
+        "low_penetration": 8303,
+        "contact_z": 27.946901272853268,
+        "penetration_z": 14.905765456872514
+      }
+    },
+    "constant_side_offset": {
+      "lower": 12.95116960392148,
+      "upper": 5.898888097633592,
+      "lower_ids": [
+        3067,
+        3025,
+        2080,
+        2074
+      ],
+      "upper_ids": [
+        127,
+        85,
+        904,
+        898
+      ]
+    }
+  },
+  "direct": {
+    "local": {
+      "n": 1008,
+      "wins": 1002,
+      "tied": 0,
+      "losses": 6,
+      "mean": 5.600963613719506,
+      "median": 5.721228772711732
+    },
+    "side0": {
+      "n": 504,
+      "wins": 498,
+      "tied": 0,
+      "losses": 6,
+      "mean": 4.698112909745827,
+      "median": 4.651834244528423
+    },
+    "side1": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 6.503814317693185,
+      "median": 6.489099250464655
+    },
+    "penetration1_vs_contact0": {
+      "n": 504,
+      "wins": 71,
+      "tied": 0,
+      "losses": 433,
+      "mean": -3.296969233593064,
+      "median": -3.3014782954663984
+    },
+    "penetration0_vs_contact1": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 14.498896461032077,
+      "median": 14.715177764574975
+    },
+    "contact_shift": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 9.800783551286248,
+      "median": 10.216121108258445
+    },
+    "penetration_shift": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 7.995082143338891,
+      "median": 8.28089790360858
+    },
+    "all_folds_positive": 1000,
+    "fold_wins": [
+      1004,
+      1002,
+      1003,
+      1000,
+      1005,
+      1003
+    ]
+  },
+  "via": {
+    "local": {
+      "n": 1008,
+      "wins": 804,
+      "tied": 0,
+      "losses": 204,
+      "mean": 0.3470293672639966,
+      "median": 0.175828437480736
+    },
+    "side0": {
+      "n": 504,
+      "wins": 373,
+      "tied": 0,
+      "losses": 131,
+      "mean": 0.1256096000831609,
+      "median": 0.09396109182966997
+    },
+    "side1": {
+      "n": 504,
+      "wins": 431,
+      "tied": 0,
+      "losses": 73,
+      "mean": 0.5684491344448322,
+      "median": 0.3357563415353285
+    },
+    "penetration1_vs_contact0": {
+      "n": 504,
+      "wins": 21,
+      "tied": 0,
+      "losses": 483,
+      "mean": -0.5847747161540586,
+      "median": -0.5711673495413445
+    },
+    "penetration0_vs_contact1": {
+      "n": 504,
+      "wins": 504,
+      "tied": 0,
+      "losses": 0,
+      "mean": 1.2788334506820518,
+      "median": 0.9774305971963194
+    },
+    "contact_shift": {
+      "n": 504,
+      "wins": 503,
+      "tied": 0,
+      "losses": 1,
+      "mean": 1.1532238505988908,
+      "median": 0.9074693008076401
+    },
+    "penetration_shift": {
+      "n": 504,
+      "wins": 499,
+      "tied": 0,
+      "losses": 5,
+      "mean": 0.7103843162372195,
+      "median": 0.7279844618654768
+    },
+    "all_folds_positive": 413,
+    "fold_wins": [
+      623,
+      751,
+      802,
+      794,
+      808,
+      798
+    ]
+  }
+}
