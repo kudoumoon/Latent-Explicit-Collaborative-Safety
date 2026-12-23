@@ -220,3 +220,65 @@ class Budget(unittest.TestCase):
         d[1, 1, 1] = np.nan
         with self.assertRaises(ValueError):
             bench.patches(d, poses)
+
+
+class Training(unittest.TestCase):
+    def test_paired_branch_and_counterfactual(self):
+        from experiments.E4_61_exchange.train import predict, objective
+        with torch.random.fork_rng():
+            torch.manual_seed(461)
+            head = implicit.Reader(2, 3, 4).double()
+            h = torch.randn(4, 3, 2, dtype=torch.double)
+            x = torch.randn(4, 3, 5, 3, dtype=torch.double)
+            ref, loc, _ = head(h, x, torch.ones(4, 3, 5, dtype=torch.bool))
+            z, peaks = predict(head, h, x, "AV")
+            torch.testing.assert_close(1-(1-z.sigmoid()).cumprod(1), ref)
+            torch.testing.assert_close(peaks, loc)
+            sw, alt = predict(head, h, x, "SwapWeights")
+            torch.testing.assert_close(alt, loc)
+            ctx = head.context(h)
+            latent = (head.local(x)+ctx.unsqueeze(2)).tanh()
+            w = head.where(latent).softmax(2)
+            other = w[[1, 0, 3, 2]]
+            direct = head.risk(torch.cat((ctx, (other*latent).sum(2)), dim=2))
+            torch.testing.assert_close(sw, direct[..., 0])
+            self.assertGreater((sw-z).abs().max().item(), 0)
+            y = torch.zeros_like(z)
+            y[:, 1] = 1
+            valid = 1-y.cumsum(1)+y
+            target = (x[..., 0] > 0).double()
+            loss = objective(z, peaks, "AV", y, valid, target, target.mean())
+            loss.backward()
+            self.assertTrue(all(torch.isfinite(p.grad).all() for p in head.parameters()))
+
+    def test_cpu_replay_and_ranking(self):
+        from experiments.E4_61_exchange.train import predict, ARMS, EXTRA
+        from experiments.E4_61_exchange.verify import forward
+        from experiments.E4_61_exchange.metrics import comparisons
+        with torch.random.fork_rng():
+            torch.manual_seed(461)
+            model = implicit.Reader(2, 49, 4).double()
+            h = torch.randn(4, 3, 2, dtype=torch.double)
+            z = torch.randn(2, 4, 3, 300, 48, dtype=torch.double)
+            w = torch.randn(4, 3, 300, 1, dtype=torch.double)
+            state = dict(model=model.state_dict(), norm=[torch.zeros(2), torch.ones(()),
+                                                       torch.zeros(49), torch.ones(49)])
+            for key in ARMS+EXTRA:
+                ctx = torch.zeros_like(h) if key == "Trajectory" else h
+                v = z[int(key == "Shift")]
+                if key == "Wrong":
+                    v = v[[1, 0, 3, 2]]
+                if key in ("Trajectory", "Context", "Window"):
+                    v = torch.zeros_like(v)
+                x = torch.cat((w, v), dim=3)
+                logit, loc = predict(model, ctx, x if key != "Context" else x*0, key)
+                p, a = forward(state, [t.numpy() for t in (h, w, z)], np.arange(4), key)
+                np.testing.assert_allclose(p, 1-(1-logit.sigmoid()).cumprod(1).detach().numpy())
+                np.testing.assert_allclose(a, loc.detach().numpy())
+        from experiments.E4_58_reader.fit import design
+        rows = design()
+        block = np.array([bool(r["block"]) for r in rows])
+        left, other = comparisons(rows, block)
+        for a, b in (left, other):
+            self.assertTrue(len(a) > 0 and block[a].all() and not block[b].any())
+            self.assertTrue(all(rows[i]["end_m"] == rows[j]["end_m"] for i, j in zip(a, b)))
