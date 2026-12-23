@@ -46,3 +46,9 @@ class Directory(unittest.TestCase):
         self.assertEqual(len(rows), 150)
         choices, mask, delayed = query(rows, np.array([[0., 0., -1.], [.4, 0., -1.]]), 462)
         self.assertTrue(delayed and mask.any() and all(mask[k] for k in choices.values()))
+
+
+class Transfer(unittest.TestCase):
+    def test_pose_labels(self):
+        from experiments.E4_62_conflict.transfer import cameras
+        self.assertEqual(len(cameras()), 6)
