@@ -49,6 +49,12 @@ def sources(z):
     return item
 
 
+def endpoints(commands):
+    # Slice the pose first. Mixed list and integer indexing can reorder the axes.
+    pos = commands[:, :, -1, :3, 3]
+    return np.take(pos, [3, 2, 0], axis=1).reshape(6, 3)
+
+
 def history(job):
     out, panel, layout, state, uid, pack, pin, maps, seal = job
     check(sha(pack) == pin and sha(maps) == seal, "historical data drift "+uid)
@@ -59,7 +65,7 @@ def history(job):
     with np.load(pack, allow_pickle=False) as x:
         poses = x["pose"]
         check(np.array_equal(poses, to_ue(spec.poses)), "pose link")
-        end = x["commands"][:, [3, 2, 0], -1, :3, 3].reshape(6, 3)
+        end = endpoints(x["commands"])
         expect = (spec.axes[:, None]*np.asarray(LENGTHS)[None, :, None]).reshape(6, 2)
         check(np.allclose(end[:, :2], expect, rtol=0, atol=1e-6), "command link")
     paths = np.stack((np.broadcast_to(poses[-1, :3, 3], end.shape), end), 1)

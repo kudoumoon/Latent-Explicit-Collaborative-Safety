@@ -3,10 +3,15 @@ import unittest
 import numpy as np
 
 from experiments.E4_59_recheck.physical import tile, block, verify, supervision, K
-from experiments.E4_59_recheck.prepare import aggregate
+from experiments.E4_59_recheck.prepare import aggregate, endpoints
 
 
 class Physical(unittest.TestCase):
+    def test_route_before_distance(self):
+        bank = np.zeros((2, 34, 5, 4, 4))
+        bank[:, :, -1, 0, 3] = np.arange(68).reshape(2, 34)
+        np.testing.assert_array_equal(endpoints(bank)[:, 0], [3, 2, 0, 37, 36, 34])
+
     def test_inverse(self):
         for n in range(300):
             t, y, x = block(n)
