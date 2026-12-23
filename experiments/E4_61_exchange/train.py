@@ -92,7 +92,7 @@ def predict(model, h, x, arm):
     ranked = torch.stack(peak, dim=1)
     weights = score
     if arm == "SwapWeights":
-        weights = score.reshape(-1, 2, 3, 300).flip(1).flatten(0, 1)
+        weights = score.unflatten(0, (-1, 2)).flip(1).flatten(0, 1)
     if arm in ("Uniform", "FlatWeights"):
         weights = torch.zeros_like(score)
     pooled = (latent * weights.softmax(-1).unsqueeze(-1)).sum(2)
