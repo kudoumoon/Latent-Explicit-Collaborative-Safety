@@ -40,3 +40,31 @@ class TestSampling(unittest.TestCase):
         from experiments.E4_65_feedback.memory import point, F
         p = point(np.eye(4), 415, 2.)
         np.testing.assert_allclose(p, [-1./F, 1./F, -2.])
+
+    def test_removal(self):
+        from experiments.E4_65_feedback.memory import scene, changed, routes, removed_free
+        for view in ("turn", "occlusion"):
+            w = changed(scene.make((.32, .72), view=view))
+            paths = routes(w.axes)
+            removed_free(w, paths, view == "occlusion")
+            with self.assertRaises(ValueError):
+                removed_free(w, paths, view != "occlusion")
+            paths[0][1, 0] = 3.
+            with self.assertRaises(ValueError):
+                removed_free(w, paths, view == "occlusion")
+
+    def test_no_retroactive_mixing(self):
+        from experiments.E4_65_feedback.memory import TEMP, ENTRY
+        from experiments.E4_65_feedback.combine import options, select
+        bank = np.zeros(TEMP+26, dtype=ENTRY)
+        bank["valid"][TEMP:] = 1
+        sets = options(bank, 1)
+        self.assertFalse((sets["fixed"] & sets["edge"]).any())
+        d = np.ones((len(bank), 6))
+        d[0, 0], d[-1, 1] = 0., 0.
+        scores = np.ones((6, 2))
+        scores[1, 1] = 2.
+        rows = [r for r in select(bank, 1, d, np.ones(6, bool), scores)
+                if r[:2] == ["merged", "late"]]
+        self.assertEqual([r[-1] for r in rows], [1, 2])
+        self.assertEqual([r[4] for r in rows], [1, 1])

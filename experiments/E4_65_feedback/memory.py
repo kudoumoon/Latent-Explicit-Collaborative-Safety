@@ -52,6 +52,15 @@ def routes(axes):
             for a in axes for length in (.4, .6, .8)]
 
 
+def removed_free(alt, paths, occluded):
+    require(len(alt.centers) == len(alt.radii) == int(occluded), "removal count")
+    for p in paths:
+        require(np.max(abs(p[:, :2]))+Body.radius+EPS < 3.
+                and np.all(p[:, 2] > Body.half+Body.radius+EPS)
+                and np.all(p[:, 2]+Body.half+Body.radius+EPS < 2.6), "room boundary")
+        require(np.all(scene.gap(alt, p[0, :2], p[1, :2]) > EPS), "remaining posts")
+
+
 def replay(job):
     h, flip, cfg, source, decisions = job
     a, b, radii, view, first = cfg
@@ -73,7 +82,7 @@ def replay(job):
             require(uid == source and dec == decisions, f"input or V3 mismatch {h}")
             original = depth
         else:
-            require(all(scene.gap(alt, p[0, :2], p[1, :2]).min() > EPS for p in paths), "removal")
+            removed_free(alt, paths, view == "occlusion")
         rows = np.empty(0, dtype=ENTRY)
         for t, frame in enumerate(frames):
             denied = frame["s"][frame["denied"]]
