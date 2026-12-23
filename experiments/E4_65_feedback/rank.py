@@ -62,7 +62,7 @@ def train(x, y, passed, mode):
                 z.T @ (omega*(expit(v)-t))+penalty)
 
     result = minimize(objective, np.zeros(z.shape[1]), jac=True, method="L-BFGS-B",
-                      bounds=[(None, None)]*z.shape[1]+[(1.e-6, None)],
+                      bounds=[(None, None)]*(z.shape[1]-1)+[(1.e-6, None)],
                       options=dict(gtol=1e-9, ftol=1e-14, maxiter=500))
     require(result.success and np.isfinite(result.fun), str(result.message))
     return dict(w=result.x.tolist(), mean=mu.tolist(), sd=sd.tolist(), steps=result.nit,
