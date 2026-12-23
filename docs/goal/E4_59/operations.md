@@ -19,8 +19,8 @@ set -eo pipefail
 cd docs/goal/E4_59
 (cd data && sha256sum --check --quiet SHA256SUMS)
 (cd post && sha256sum --check --quiet SHA256SUMS)
-python3 -B recount.py | diff -u data/summary.json -
-python3 -B recount_post.py | diff -u post/summary.json -
+python3 -B recount.py | python3 -B verify_summary.py data/summary.json
+python3 -B recount_post.py | python3 -B verify_summary.py post/summary.json
 python3 -B cross_check.py
 ```
 
@@ -43,3 +43,7 @@ done
 python3 -B docs/goal/E4_59/check_readout.py "$b"/s59prep2/run_* "$b"/s59train/run_*
 python3 -B docs/goal/E4_59/check_post.py "$b"/s59prep2/run_* "$b"/s59train/run_* "$b"/s59post/run_*
 ```
+
+## 跨机器复算说明
+
+WSL 与服务器均用 NumPy 1.26.4。原始表与收据的 SHA-256 完全一致。初次在服务器逐字比较重新生成的统计 JSON 时，浮点末位差异使 diff 提前结束。重新完整输出后逐字段检查，所有计数与键一致，首轮、补充最大绝对差分别为 2.78×10⁻¹⁷、1.04×10⁻¹⁷。新增复核脚本仅对重算统计中的浮点数采用 10⁻¹⁴ 绝对容差，计数和结构要求完全一致。未改任何存档数据、评分阈值、实验通过条件或训练过程。
