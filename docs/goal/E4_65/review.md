@@ -19,8 +19,10 @@
 set -eo pipefail
 sha256sum --check --quiet experiments/E4_65_feedback/inputs.sha256
 (cd docs/goal/E4_65/data && sha256sum --check --quiet SHA256SUMS)
-PYTHONPATH=. python -B docs/goal/E4_65/metrics.py | diff - docs/goal/E4_65/data/results.json
+PYTHONPATH=. python -B docs/goal/E4_65/verify.py
 PYTHONPATH=. python -B docs/goal/E4_65/boundary.py | diff - docs/goal/E4_65/data/boundary.json
 ```
 
 风险表中的 stable 为负对数生存概率，其他五列是 logit。结果中 rank 是保序比较，all.win 是按概率的比较。memory 键首项 0、1 对应原向、反向。写入表 support 为六个候选的位集，低位起依次为方向 0 的三个长度，再是方向 1 的三个长度。prior 使用轨迹邻近度，late 只看 PASS 且实测穿透的动作。same=0 的移除记录仅有 geometry。记录时间列 tick 对冲突点是撤销帧，源帧可由 address 整除 100 加一还原。补采点直接用采样帧和列。所有时间索引从零起。
+
+WSL 与服务器逐字节比较时有 16 个 Brier 值末位不同，最大差 2.7755575615628914×10⁻¹⁷，未改原表。服务器差异副本随任务保留。复核程序在发现此现象后增加仅用于跨平台复算的 Brier 绝对误差检查（1e−14），同时打印全部差异的项数和最大值。原始哈希、计数、边界分析和选址仍要求一致。该检查不参与训练或评价。
