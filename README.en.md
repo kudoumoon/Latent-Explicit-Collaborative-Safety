@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.59 · Can a silent risk head still locate an obstacle?**](docs/goal/E4_59/report.md) · [Independent reviews](docs/goal/E4_59/review.md)
+
+At first penetration the selected patch contained a physical witness in 451 of 480 cases, including 115 without an alarm. V3 rejected all unsafe prefixes and left all safe prefixes unresolved. This panel cannot establish a net safety gain.
+
 [**E4.58 · Does a different path change which DiT evidence the risk head reads?**](docs/goal/E4_58/report.md) · [Independent review](docs/goal/E4_58/review.md)
 
 The path-guided pairing head beat the retrained opposite-path control on all 24 development layouts. Swapping only the paired input in the fitted joint head reduced correct near-post rankings from 93/96 to 44/96. Equal weighting added 18 misses and 7 false alarms relative to the final-block readout alone. We retained the existing baseline.
