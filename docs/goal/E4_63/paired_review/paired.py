@@ -1,6 +1,7 @@
 """Post-hoc recount of frozen E4.63 tables. Run from the project root."""
 from collections import defaultdict
 import csv
+from decimal import Decimal, localcontext
 import gzip
 import hashlib
 import json
@@ -57,6 +58,15 @@ def describe(v):
                 losses=int((v < 0).sum()), mean=float(v.mean()), median=float(np.median(v)))
 
 
+def probability(x):
+    # Use exact input doubles and deterministic decimal arithmetic for this secondary comparison.
+    # Alarm counts still refer to the frozen FP64 outputs.
+    with localcontext() as ctx:
+        ctx.prec = 60
+        return [sum(1 / (1 + (-Decimal.from_float(float(z))).exp()) for z in row) / 6
+                for row in x]
+
+
 def recount():
     table, values, addresses = load()
     ix = np.array([[r[(s, d)] for s in (0, 1) for d in (0, 8)] for r in table.values()])
@@ -77,7 +87,8 @@ def recount():
         if model in models[:5]:
             c, p = v[ix[:, ::2].T.reshape(-1)], v[ix[:, 1::2].T.reshape(-1)]
             prob = lambda z: np.exp(-np.logaddexp(0., -z)).mean(1)
-            stats["segment_probability"] = describe(prob(p)-prob(c))
+            precise = [float(a-b) for a, b in zip(probability(p), probability(c), strict=True)]
+            stats["segment_probability_decimal60"] = describe(np.array(precise))
             stats["correct_at_half"] = int(((prob(c) < .5) & (prob(p) >= .5)).sum())
             stats["cumulative_at_half"] = int(sum(
                 float(addresses[i]["p_"+model]) < .5 <= float(addresses[j]["p_"+model])
