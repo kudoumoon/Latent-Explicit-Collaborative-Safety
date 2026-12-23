@@ -63,5 +63,7 @@ class Replay(unittest.TestCase):
                 params = {k: v.numpy() for k, v in m.state_dict().items()}
                 r, l = replay.forward(mode, params, h.numpy(), x.numpy())
                 np.testing.assert_allclose(r, f.probability(z, mode).detach().numpy(), atol=1e-12)
-                if loc is not None:
+                if mode in f.SHARED:
                     np.testing.assert_allclose(l, loc.detach().numpy(), atol=1e-12)
+                else:
+                    self.assertIsNone(l)
