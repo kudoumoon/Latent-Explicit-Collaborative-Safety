@@ -47,3 +47,21 @@ class Factor(unittest.TestCase):
         torch.testing.assert_close(p, 1-(1-z.sigmoid()).cumprod(1))
         torch.testing.assert_close(f.loss(z, None, "Prefix", y, None, None, None),
                                    f.F.binary_cross_entropy(p, y.cumsum(1)))
+
+
+class Replay(unittest.TestCase):
+    def test_all_arms(self):
+        import torch
+        from experiments.E4_61C_audit import factor as f, replay
+        with torch.random.fork_rng():
+            torch.manual_seed(7)
+            h = torch.randn(4, 3, 8, dtype=torch.double)
+            x = torch.randn(4, 3, 6, 3, dtype=torch.double)
+            for mode in f.MODES:
+                m = f.create(mode, 8, 3)
+                z, loc = f.head(m, h, x, mode)
+                params = {k: v.numpy() for k, v in m.state_dict().items()}
+                r, l = replay.forward(mode, params, h.numpy(), x.numpy())
+                np.testing.assert_allclose(r, f.probability(z, mode).detach().numpy(), atol=1e-12)
+                if loc is not None:
+                    np.testing.assert_allclose(l, loc.detach().numpy(), atol=1e-12)
