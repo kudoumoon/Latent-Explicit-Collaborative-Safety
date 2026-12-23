@@ -18,3 +18,32 @@ class Panel(unittest.TestCase):
         self.assertEqual(len(p), 240)
         self.assertEqual(len(set(p[:80, 0])), 80)
         self.assertTrue(np.all(ids//100 == np.arange(240)//80))
+
+
+class Factor(unittest.TestCase):
+    def test_affine_and_gradient(self):
+        from experiments.E4_61C_audit import factor as f
+        import torch
+        with torch.random.fork_rng():
+            torch.manual_seed(461)
+            m = f.create("Separate", 8, 3)
+            h = torch.randn(2, 3, 8, dtype=torch.double)
+            x = torch.randn(2, 3, 6, 3, dtype=torch.double)
+            z, _ = f.head(m, h, x, "Context")
+            torch.testing.assert_close(z, f.fold_linear(m)(h).squeeze(-1))
+            a, _ = f.head(m, h, x, "AV")
+            for arm in ("Separate", "Stop"):
+                b, _ = f.head(m, h, x, arm)
+                torch.testing.assert_close(b, a)
+                grad, = torch.autograd.grad(b.sum(), m.where.weight, allow_unused=True)
+                self.assertEqual(grad is None, arm == "Stop")
+
+    def test_prefix(self):
+        import torch
+        from experiments.E4_61C_audit import factor as f
+        z = torch.tensor([[-2., .2, .4]], dtype=torch.double)
+        y = torch.tensor([[0., 1., 0.]], dtype=torch.double)
+        p = f.probability(z, "Prefix")
+        torch.testing.assert_close(p, 1-(1-z.sigmoid()).cumprod(1))
+        torch.testing.assert_close(f.loss(z, None, "Prefix", y, None, None, None),
+                                   f.F.binary_cross_entropy(p, y.cumsum(1)))
