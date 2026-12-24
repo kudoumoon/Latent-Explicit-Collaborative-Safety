@@ -18,6 +18,10 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.67-C4 · 从证据定位到决策纠错**](docs/goal/E4_67C4/report.md) · [结果图](docs/goal/E4_67C4/evidence.png) · [独立复核](docs/goal/E4_67C4/review.md)
+
+物证监督使同构头首选命中从 72/139 提升至 87/139。可控复看中，局部补证按联合变化选址纠正 9/32 次误放，稀疏优先纠正 32/32。误放仅对应 8 个不同动作，稀疏规则始终选中细柱。V3 保持冻结。
+
 [**E4.67-C3 · 跨视角表征与动作证据**](docs/goal/E4_67C3/report.md) · [结果图](docs/goal/E4_67C3/views.png) · [独立复核](docs/goal/E4_67C3/review.md)
 
 跨视角表面关联由简单几何占优。动作复核命中从 87 增至 89，直接特征逐例相同，新增均来自同组。89 次命中仅 15 次首选块满足严格跨视角对应。

@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C4 · From retrieval to decision value**](docs/goal/E4_67C4/report.md) · [Figure](docs/goal/E4_67C4/evidence.png) · [Review](docs/goal/E4_67C4/review.md)
+
+Evidence supervision improved localization from 72 to 87 hits in 139 blocked actions. In controlled revisits, a fresh depth patch corrected 9 of 32 false passes with joint selection and 32 with sparse-first selection. The errors represent eight distinct actions. Sparse selection always chose the thinner post.
+
 [**E4.67-C3 · Cross-view features and action evidence**](docs/goal/E4_67C3/report.md) · [Results chart](docs/goal/E4_67C3/views.png) · [Independent review](docs/goal/E4_67C3/review.md)
 
 A geometric baseline led surface matching. Historical retrieval improved from 87 to 89 hits, identical to direct feature comparisons. Both gains came from one group. Only 15 of the 89 selected patches met the strict correspondence criterion.
