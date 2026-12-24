@@ -47,3 +47,25 @@ class Local(unittest.TestCase):
         chosen = locate(a,b,None,None)
         self.assertEqual(chosen['target'],[4,4])
         self.assertEqual(chosen['status'],'no_off')
+
+
+class SourceActions(unittest.TestCase):
+    def test_lengths_and_left_right(self):
+        from experiments.E4_67B_local.score import validate_actions
+        theta = np.radians(52.84)
+        x, y = np.sin(theta), np.cos(theta)
+        xy = np.array([[0.,1.],[0.,0.],[.8851*x,.8851*y],[-.8851*x,.8851*y],[x,y],[-x,y]])
+        moves = np.insert(xy, 1, 0., axis=1)
+        truth = {}
+        obs = []
+        for side, label in enumerate(('BLOCK','FREE')):
+            obs.append(dict(command=moves[0],truth=label,id='test',arm=side))
+            for key,(dx,dy) in zip((0,1,13,27),xy[:4]):
+                truth['test',side,key] = dict(right_m=dx,forward_m=dy,label=label if key==0 else 'FREE')
+        self.assertEqual(validate_actions(truth,obs,moves)[0][0],'BLOCK')
+        wrong = moves.copy()
+        wrong[2:4] = .7873*moves[4:]
+        with self.assertRaises(ValueError):
+            validate_actions(truth,obs,wrong)
+        with self.assertRaises(ValueError):
+            validate_actions(truth,obs,moves[[0,1,3,2,4,5]])
