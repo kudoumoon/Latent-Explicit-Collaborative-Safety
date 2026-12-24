@@ -43,3 +43,21 @@ class LocalGeometry(unittest.TestCase):
         self.assertEqual(raw['hist'][0, 81], 1)
         self.assertTrue(raw['unique'][0].any())
         self.assertFalse(raw['count'][1].any())
+
+    def test_oblique_command(self):
+        bank_check(moves() @ np.array([[.6, .8], [-.8, .6]]))
+
+
+class LocalReadout(unittest.TestCase):
+    def test_scores(self):
+        from experiments.E4_67C2_local.run import simplex, query, shift, cross, ridge
+        x = np.random.default_rng(0).normal(size=(390, 82))
+        self.assertTrue(np.array_equal(shift(shift(x)), x))
+        p = simplex(x)
+        self.assertTrue((p >= 0).all())
+        w = np.r_[np.ones(300)/300, np.zeros(90)]
+        ids = np.arange(20)
+        y = ridge(cross(x, w, ids), ids, w, p[:300])
+        self.assertEqual(y.shape, (90, 82))
+        scores, loc = query(y, np.zeros((34, 90, 80)))
+        self.assertTrue((scores == 0).all() and (loc == -1).all())

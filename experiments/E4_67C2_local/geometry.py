@@ -11,7 +11,9 @@ def bank_check(moves):
     check(moves.shape == (34, 2) and np.isfinite(moves).all(), 'moves')
     check(np.array_equal(np.where(np.linalg.norm(moves, axis=1) == 0)[0], [1]), 'stop')
     a, b = moves[6:20], moves[20:34]
-    check(np.allclose(a * [-1, 1], b, atol=1e-6) and (a[:, 0] > 0).all()
+    axis = moves[0]/np.linalg.norm(moves[0])
+    mirror = 2*(a @ axis)[:, None]*axis-a
+    check(np.allclose(mirror, b, atol=1e-6) and (a @ [axis[1], -axis[0]] > 0).all()
           and np.allclose(np.linalg.norm(a, axis=1), np.linalg.norm(b, axis=1), atol=1e-6),
           'mirror')
 
