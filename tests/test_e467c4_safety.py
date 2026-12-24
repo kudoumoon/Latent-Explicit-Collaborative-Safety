@@ -54,3 +54,13 @@ class TestSafety(unittest.TestCase):
             self.assertTrue(np.isfinite(loss).all())
             self.assertEqual(len(loss), 80)
             self.assertEqual('H' in model, key not in ('geometry', 'vae', 'command'))
+
+    def test_common_mask(self):
+        from experiments.E4_67C4_safety.score import comparison, summary
+        s = np.eye(2)
+        self.assertIsNone(comparison(0, 1, s > 0, s > 0, s))
+        both = np.ones_like(s, bool)
+        self.assertEqual(comparison(0, 1, s > 0, both, s), 1.)
+        self.assertEqual(comparison(0, 1, s > 0, both, -s), 0.)
+        rows = [dict(g=k, values=dict(joint=float(k), risk=0.)) for k in (0, 1, 1)]
+        self.assertEqual(summary(rows)['methods']['risk']['leave'], [0., 1.])
