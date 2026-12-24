@@ -20,3 +20,15 @@ class Calibration(unittest.TestCase):
             np.testing.assert_allclose(x[-1,:3,3],[.4,0,-.8])
             with self.assertRaises(ValueError):
                 path_cv(p,np.arange(n)/12)
+
+    def test_uniform_prefix_attention(self):
+        import torch
+        from experiments.E4_66C_hy.tap import mass
+        q = torch.zeros(2,16,1560,128,dtype=torch.bfloat16)
+        x = dict(q=q,k=q,v=torch.ones_like(q),attention=torch.ones(2,1560,2048),
+                 k_txt=q[0,:,:40],v_txt=torch.ones_like(q[0,:,:40]),
+                 input=q[0].view(1560,2048),hidden=q[0].view(1560,2048),
+                 post_attention=q[0].view(1560,2048))
+        self.assertLess(max(mass(x,1,'cpu')),1e-10)
+        self.assertEqual(tuple(x['mass'].shape),(2,16,1,5,2))
+        np.testing.assert_allclose(x['mass'][...,0].numpy(),40/1600)
