@@ -2,6 +2,10 @@
 
 [进度](GOAL_STATUS.md) · [最终横审](FINAL_REVIEW.md) · [逐次运行与代码](docs/goal/RUNS.md) · [研究边界与相邻工作](docs/goal/RELATED_WORK.md) · [任务书](LECS_Codex_Goal.md)
 
+2026-12-25 · [**E4.67-C3 · 跨视角表征与动作证据**](docs/goal/E4_67C3/report.md) · [结果图](docs/goal/E4_67C3/views.png) · [独立复核](docs/goal/E4_67C3/review.md)
+
+跨视角表面关联由简单几何占优。动作复核命中从 87 增至 89，直接特征逐例相同，新增均来自同组。89 次命中仅 15 次首选块满足严格跨视角对应。
+
 2026-12-25 · [**E4.67-C2 · 动作查询与历史表面定位**](docs/goal/E4_67C2/report.md) · [结果图](docs/goal/E4_67C2/retrieval.png) · [独立复核](docs/goal/E4_67C2/review.md)
 
 139 个受阻候选中，内容结合显式相机条件首选命中 87 个，直接隐藏状态 86 个，内部配对 84 个。55 对等长动作中，内部配对排对 35 对，同时定位成功 19 对。仅为历史检索证据。

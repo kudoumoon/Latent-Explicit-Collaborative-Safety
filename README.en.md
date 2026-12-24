@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C3 · Cross-view features and action evidence**](docs/goal/E4_67C3/report.md) · [Results chart](docs/goal/E4_67C3/views.png) · [Independent review](docs/goal/E4_67C3/review.md)
+
+A geometric baseline led surface matching. Historical retrieval improved from 87 to 89 hits, identical to direct feature comparisons. Both gains came from one group. Only 15 of the 89 selected patches met the strict correspondence criterion.
+
 [**E4.67-C2 · Action queries and local historical evidence**](docs/goal/E4_67C2/report.md) · [Results chart](docs/goal/E4_67C2/retrieval.png) · [Independent review](docs/goal/E4_67C2/review.md)
 
 Top-ranked patches contained historical evidence for 87 of 139 blocked candidates with content and camera cues, 86 with hidden states and 84 with the internal pairing. The pairing ranked 35 of 55 matched pairs correctly and also localized evidence in 19. Decision benefits remain open.
