@@ -12,6 +12,7 @@ def schedule(decisions, gap, scores):
     eligible = np.flatnonzero(np.asarray(decisions) == 'PASS')
     priorities = {'gap': -np.asarray(gap), 'length': LENGTHS}
     for name, values in scores.items():
+        values = np.asarray(values, dtype=float)
         if name not in HEADS or not np.isfinite(values).all():
             raise ValueError('unknown or nonfinite head')
         priorities[name] = values

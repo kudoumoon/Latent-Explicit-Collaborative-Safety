@@ -39,3 +39,12 @@ class Correction(unittest.TestCase):
         self.assertEqual(metrics['metrics']['one_length']['false_pass'],1)
         self.assertEqual(metrics['metrics']['all_hold']['thin8_correct'],0)
         self.assertAlmostEqual(metrics['uniform_danger'],1/6)
+
+    def test_json_round_trip(self):
+        import json
+        scores = {'feedback': [1.0, 2.0, 3.0, 4.0, 5.0, 6.0]}
+        v = ['PASS']*6
+        first = schedule(v, [0.]*6, {'feedback': np.asarray(scores['feedback'])})
+        second = schedule(v, [0.]*6, json.loads(json.dumps(scores)))
+        self.assertEqual(first, second)
+        self.assertEqual(first['feedback'], 5)
