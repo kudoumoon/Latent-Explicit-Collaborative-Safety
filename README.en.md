@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C1 · Content, viewpoint and history**](docs/goal/E4_67C1/report.md) · [Results chart](docs/goal/E4_67C1/relations.png) · [Independent review](docs/goal/E4_67C1/review.md)
+
+The primary additive comparison was inconclusive. Interaction kernels reduced representation error, including with camera inputs. Direct history readout retained better early spatial accuracy, and the command alone gave lower overall risk error.
+
 [**E4.67-C0-R · Reading HY features**](docs/goal/E4_67CR/report.md) · [Inventory](docs/goal/E4_67CR/inventory.png) · [Internal review](docs/goal/E4_67CR/review.md)
 
 Adding the last B33 slot reduced early inverse-depth MSE by 9.83% across 14 development groups. With the same feature combination, the risk probe reversed all four matched history pairs. Reliance on historical safety evidence remains unverified.
