@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C2 · Action queries and local historical evidence**](docs/goal/E4_67C2/report.md) · [Results chart](docs/goal/E4_67C2/retrieval.png) · [Independent review](docs/goal/E4_67C2/review.md)
+
+Top-ranked patches contained historical evidence for 87 of 139 blocked candidates with content and camera cues, 86 with hidden states and 84 with the internal pairing. The pairing ranked 35 of 55 matched pairs correctly and also localized evidence in 19. Decision benefits remain open.
+
 [**E4.67-C1 · Content, viewpoint and history**](docs/goal/E4_67C1/report.md) · [Results chart](docs/goal/E4_67C1/relations.png) · [Independent review](docs/goal/E4_67C1/review.md)
 
 The primary additive comparison was inconclusive. Interaction kernels reduced representation error, including with camera inputs. Direct history readout retained better early spatial accuracy, and the command alone gave lower overall risk error.

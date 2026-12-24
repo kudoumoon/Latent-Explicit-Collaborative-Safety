@@ -18,6 +18,10 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.67-C2 · 动作查询与历史表面定位**](docs/goal/E4_67C2/report.md) · [结果图](docs/goal/E4_67C2/retrieval.png) · [独立复核](docs/goal/E4_67C2/review.md)
+
+139 个受阻候选中，内容结合显式相机条件首选命中 87 个，直接隐藏状态 86 个，内部配对 84 个。55 对等长动作中，内部配对排对 35 对，同时定位成功 19 对。仅为历史检索证据。
+
 [**E4.67-C1 · 内容与观察条件如何共同预测历史表征**](docs/goal/E4_67C1/report.md) · [读出图](docs/goal/E4_67C1/relations.png) · [独立复核](docs/goal/E4_67C1/review.md)
 
 加性主比较不稳定。交互降低历史向量预测误差，相机对照也取得相近结果。直接历史槽的早期空间读出优于分解，整体受阻读出未优于仅命令。
