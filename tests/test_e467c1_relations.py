@@ -59,3 +59,14 @@ class RelationTest(unittest.TestCase):
         self.g[-1] = 1
         with self.assertRaises(ValueError):
             fit(self.x, self.g, self.n, self.tr, ~self.tr)
+
+    def test_interaction_control(self):
+        from experiments.E4_67C1_relations.controls import maps
+        tr = self.tr
+        w = weights(self.g[tr])
+        c, p, g = [gram(self.x[k], tr, w) for k in ('C', 'P', 'G')]
+        k = maps(c, p, g, p, tr, w)
+        for name in ('interactionWrong', 'allWrong'):
+            np.testing.assert_array_equal(k['aligned'], k[name])
+        np.testing.assert_allclose(k['scaled']*3, k['CP']*2)
+        np.testing.assert_allclose(k['identity'] @ w, 0, atol=1e-12)
