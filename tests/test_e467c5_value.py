@@ -48,3 +48,11 @@ class ValueTests(unittest.TestCase):
         r = compare(np.arange(48), np.arange(48)[::-1])
         self.assertEqual(r['wins'], 24)
         self.assertEqual(r['fold'], [0., 0., 0., 1., 1., 1.])
+
+    def test_vae_alignment(self):
+        z = torch.zeros(1, 32, 4, 30, 52, dtype=torch.bfloat16)
+        z[0, 5, 2, 28, 50] = 1.
+        v = pool(z[0].permute(1, 2, 3, 0))
+        self.assertEqual(v.shape, (4, 390, 32))
+        self.assertEqual(v[2, 389, 5], .25)
+        self.assertEqual(v.sum(), .25)

@@ -54,8 +54,7 @@ def main(out, geo, gpu, model):
         h = tensor(gpu/f'{i:03d}.pt', record['file'], (4, 30, 52, 2048))
         z = tensor(gpu/f'z{i:03d}.pt', record['zfile'], (1, 32, 4, 30, 52))
         a, b = pool(h[1:3])
-        latent = z[0].permute(1, 2, 3, 0).double().reshape(4, 15, 2, 2, 26, 2, 2, 32)
-        latent = latent.mean((2, 3, 5, 6)).reshape(4, 390, 32).numpy()
+        latent = pool(z[0].permute(1, 2, 3, 0))
         values = differences(early[addr], a[addr], b[addr], proj)
         values['vae'] = norm(latent[2, addr]-latent[1, addr])[:, None]
         prepared.append({k: v.tolist() for k, v in values.items()})
