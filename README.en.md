@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C · Cross-view surface correspondence**](docs/goal/E4_67C/report.md) · [Internal review](docs/goal/E4_67C/review.md)
+
+Camera rotation solved all 15,667 sampled development pairings. None of the 1,840,647 eligible combinations defeated both geometric baselines. The prespecified gate stopped the study before testing cross-layer features.
+
 [**E4.67-B · Local history swaps and action risk**](docs/goal/E4_67B/report.md) · [Internal review and correction](docs/goal/E4_67B/review.md)
 
 [**E4.67-A · How earlier HY inputs affect the final slot**](docs/goal/E4_67A/report.md) · [Internal review](docs/goal/E4_67A/review.md)

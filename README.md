@@ -18,6 +18,10 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.67-C · 跨视角表面配对**](docs/goal/E4_67C/report.md) · [独立复核](docs/goal/E4_67C/review.md) · [运行登记](docs/goal/E4_67C/runs.csv)
+
+开发抽样中，旋转基线排对 15,667 / 15,667 组。全部 1,840,647 个可选组合中，位置与旋转同时未排对的组合为 0。C0 按预案停止，未测跨层表征增量。
+
 [**E4.67-B · 局部历史交换与动作风险读出**](docs/goal/E4_67B/report.md) · [独立复核及勘误](docs/goal/E4_67B/review.md)
 
 [**E4.67-A · 早期历史如何影响 HY 末槽**](docs/goal/E4_67A/report.md) · [独立复核](docs/goal/E4_67A/review.md)
