@@ -61,3 +61,11 @@ class LocalReadout(unittest.TestCase):
         self.assertEqual(y.shape, (90, 82))
         scores, loc = query(y, np.zeros((34, 90, 80)))
         self.assertTrue((scores == 0).all() and (loc == -1).all())
+
+    def test_equal_groups(self):
+        from experiments.E4_67C2_local.score import compare, rank
+        rows = [dict(group=k, value=dict(CP=float(k), H=1.)) for k in (0, 1, 1)]
+        result = compare(rows, ['CP', 'H'])['by_method']
+        self.assertEqual(result['CP']['macro'], .5)
+        self.assertEqual(result['H']['leave'], [-1., 0.])
+        self.assertEqual(rank(0, 0), .5)
