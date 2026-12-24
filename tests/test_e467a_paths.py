@@ -40,3 +40,21 @@ class Paths(unittest.TestCase):
             mix([self.make(8,0),self.make(12,1)], '100')
         with self.assertRaises(ValueError):
             mix([self.make(4,0),self.make(4,1)], '100')
+
+
+class Contrasts(unittest.TestCase):
+    def test_projection(self):
+        from experiments.E4_67A_paths.score import contrasts
+        x = torch.tensor([[1., float(int(k, 2))] for k in CELLS], dtype=torch.float64)
+        out = contrasts(x @ x.T)
+        for side in '01':
+            self.assertAlmostEqual(out['natural']['P'+side]['projection'], 2/7)
+        self.assertEqual(out['interactions']['SPR']['l2'], 0)
+        self.assertEqual(out['edges']['S_000']['l2'], 4)
+
+    def test_null_and_interaction(self):
+        from experiments.E4_67A_paths.score import contrasts
+        x = torch.tensor([[1., float(k[:2]=='11')] for k in CELLS], dtype=torch.float64)
+        self.assertEqual(contrasts(x @ x.T)['interactions']['SP']['l2'], 1.)
+        out = contrasts(torch.ones(8,8,dtype=torch.float64))
+        self.assertIsNone(out['natural']['P0']['projection'])
