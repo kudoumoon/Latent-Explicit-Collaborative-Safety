@@ -28,3 +28,14 @@ class Correction(unittest.TestCase):
         for gap, expected in [(0., -1), (-EPS/2,-1), (-2*EPS,0)]:
             self.assertEqual(witness(np.array([[0., .6+Body.radius+gap, 1.]]),p), expected)
         self.assertEqual(witness(np.empty((0,3)),p), -1)
+
+    def test_measures(self):
+        from experiments.E4_66B_correction.evaluate import evaluate_panel
+        sample = dict(v3=['PASS']*6, physical=['CONTACT']*6, hit=[1,-1,-1,-1,-1,-1],
+                      selected={'gap':0, 'length':2})
+        truth = np.array([['PENETRATION','CONTACT','FREE','CONTACT','FREE','FREE']])
+        metrics = evaluate_panel([sample],truth,truth=='PENETRATION',np.array([0]),False)
+        self.assertEqual(metrics['metrics']['one_gap']['thin8_correct'],1)
+        self.assertEqual(metrics['metrics']['one_length']['false_pass'],1)
+        self.assertEqual(metrics['metrics']['all_hold']['thin8_correct'],0)
+        self.assertAlmostEqual(metrics['uniform_danger'],1/6)
