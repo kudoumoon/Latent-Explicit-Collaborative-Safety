@@ -2,6 +2,10 @@
 
 [进度](GOAL_STATUS.md) · [最终横审](FINAL_REVIEW.md) · [逐次运行与代码](docs/goal/RUNS.md) · [研究边界与相邻工作](docs/goal/RELATED_WORK.md) · [任务书](LECS_Codex_Goal.md)
 
+2026-12-24 · [E4.67-B 局部历史与候选动作](docs/goal/E4_67B/report.md) · [独立复核及勘误](docs/goal/E4_67B/review.md) · [运行登记](docs/goal/E4_67B/runs.csv)
+
+冻结 Prediction 对原始命令的受阻侧排序正确 1/8 对。自然扰动匹配 3 对，主差分 2 对为正，中位数 +0.001198，均值 −0.002465。未证实动作条件空间选择性。保留一次评分校验失败与修正。
+
 2026-12-24 · [E4.67-A 早期历史与近期状态](docs/goal/E4_67A/report.md) · [独立复核](docs/goal/E4_67A/review.md) · [运行登记](docs/goal/E4_67A/runs.csv)
 
 固定首帧和末四槽输入，仅替换早期槽，8 对 B33 末槽相对变化中位数为 7.93%。5 对在两个方向上都更接近供体。确认输入传播，安全含义和动作选择性未测。
