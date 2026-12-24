@@ -47,12 +47,21 @@ def main(scored, dev, geom):
                 counts[m+'_hit_linked'] += int(ok and hit[ix])
                 counts[m+'_hit'] += int(r['hits'][m] > 0)
                 counts[m+'_disagree_CH'] += int(bool(r['hits'][m]) != bool(r['hits']['CH']))
+            counts['hit_without_eligible_view'] += int(
+                n == 3 and r['hits']['CH'] > 0 and r['address']['CH']//390 == 1)
+            counts['baseH_only_vs_CH'] += int(r['hits']['baseH'] > 0 and not r['hits']['CH'])
+            counts['CH_only_vs_baseH'] += int(not r['hits']['baseH'] and r['hits']['CH'] > 0)
             if r['address']['CG'] != r['address']['CH']:
                 counts['changed'] += 1
                 counts['changed_CH_linked'] += int(linked[r['address']['CH']]) if r['address']['CH'] >= 0 else 0
             if not r['hits']['CG'] and r['hits']['CH']:
                 differences.append(r)
                 counts['gains_linked'] += int(linked[r['address']['CH']])
+    miss = next(r for r in rows if r['label'] == 'BLOCK' and not r['hits']['CH']
+                and r['hits']['baseH'])
+    counts['example_source_pixels'] = miss['points']
+    counts['example_baseH_pixels'] = miss['hits']['baseH']
+    counts['gains_already_in_baseH'] = sum(r['hits']['baseH'] > 0 for r in differences)
     for k in ('i', 'group', 'a'):
         counts['distinct_'+k] = len({r[k] for r in differences})
     counts['distinct_CH_address'] = len({r['address']['CH'] for r in differences})
