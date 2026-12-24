@@ -18,6 +18,8 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.66-B · 物理纠正与过期证据**](docs/goal/E4_66B/report.md) · [独立复核](docs/goal/E4_66B/review.md)
+
 [**E4.66-A · SafeMoveBench V11 开发准入**](docs/goal/E4_66A/report.md) · [独立复核](docs/goal/E4_66A/review.md)
 
 [**E4.65 · 保序、稀疏补采与显隐共同失效**](docs/goal/E4_65/report.md) · [独立审核](docs/goal/E4_65/review.md)

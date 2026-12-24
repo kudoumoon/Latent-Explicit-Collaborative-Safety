@@ -80,3 +80,6 @@ events.out.tfevents.*
 
 # Sealed per-run metadata is published through docs/goal/E4_36/data/.
 /outputs/E4_36_constraint/run_*/data/config.json
+
+# E4.66-B publishes the verified copy under docs/goal/E4_66B/data.
+/outputs/E4_66B_correction/run_*/results.json

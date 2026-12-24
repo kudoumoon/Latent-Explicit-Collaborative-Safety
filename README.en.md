@@ -18,6 +18,8 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.66-B · Physical correction and stale evidence**](docs/goal/E4_66B/report.md) · [Internal review](docs/goal/E4_66B/review.md)
+
 [**E4.66-A · SafeMoveBench V11 development audit**](docs/goal/E4_66A/report.md) · [Internal review](docs/goal/E4_66A/review.md)
 
 [**E4.65 · Risk order, sparse sensing and shared failures**](docs/goal/E4_65/report.md) · [Internal review](docs/goal/E4_65/review.md)

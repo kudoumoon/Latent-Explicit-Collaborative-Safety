@@ -2,6 +2,10 @@
 
 [进度](GOAL_STATUS.md) · [最终横审](FINAL_REVIEW.md) · [逐次运行与代码](docs/goal/RUNS.md) · [研究边界与相邻工作](docs/goal/RELATED_WORK.md) · [任务书](LECS_Codex_Goal.md)
 
+2026-12-24 · [E4.66-B 物理纠正与过期证据](docs/goal/E4_66B/report.md) · [独立复核](docs/goal/E4_66B/review.md) · [运行登记](docs/goal/E4_66B/runs.csv)
+
+反向细柱难例的 45 对旧 AV 排序错误中，V3 已修复 34 对，单次反馈调度仍为 34 对。全量几何复核在静态面板修复 45 对，移除后误拒从 1,694 增至 3,024。尚无动态协同结论。
+
 2026-12-24 · [E4.66-A 数据接入验收](docs/goal/E4_66A/report.md) · [独立复核](docs/goal/E4_66A/review.md) · [运行登记](docs/goal/E4_66A/runs.csv)
 
 V11 主训练和开发 1,576 次 RGB-D 输入可核查。纯 RGB 接口受限，原批次失败保留。148 组历史依赖中 113 组最近 13 帧完全一致。开发动作库没有接触候选。尚未验证 HY、V3 或协同收益。
