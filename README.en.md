@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C0-R · Reading HY features**](docs/goal/E4_67CR/report.md) · [Inventory](docs/goal/E4_67CR/inventory.png) · [Internal review](docs/goal/E4_67CR/review.md)
+
+Adding the last B33 slot reduced early inverse-depth MSE by 9.83% across 14 development groups. With the same feature combination, the risk probe reversed all four matched history pairs. Reliance on historical safety evidence remains unverified.
+
 [**E4.67-C · Cross-view surface correspondence**](docs/goal/E4_67C/report.md) · [Internal review](docs/goal/E4_67C/review.md)
 
 Camera rotation solved all 15,667 sampled development pairings. None of the 1,840,647 eligible combinations defeated both geometric baselines. The prespecified gate stopped the study before testing cross-layer features.

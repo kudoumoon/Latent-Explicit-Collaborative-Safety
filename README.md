@@ -18,6 +18,10 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.67-C0-R · HY 内部信息清点**](docs/goal/E4_67CR/report.md) · [读出图](docs/goal/E4_67CR/inventory.png) · [独立复核](docs/goal/E4_67CR/review.md)
+
+加入 B33 末槽后，早期四象限逆深度均方误差下降 9.83%，14 个开发组中 10 组改善。同样的组合在四对同命令历史中全部排反。风险判断对来源的实际依赖仍待验证。
+
 [**E4.67-C · 跨视角表面配对**](docs/goal/E4_67C/report.md) · [独立复核](docs/goal/E4_67C/review.md) · [运行登记](docs/goal/E4_67C/runs.csv)
 
 开发抽样中，旋转基线排对 15,667 / 15,667 组。全部 1,840,647 个可选组合中，位置与旋转同时未排对的组合为 0。C0 按预案停止，未测跨层表征增量。
