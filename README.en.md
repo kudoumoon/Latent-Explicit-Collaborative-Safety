@@ -18,6 +18,8 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-A · How earlier HY inputs affect the final slot**](docs/goal/E4_67A/report.md) · [Internal review](docs/goal/E4_67A/review.md)
+
 [**E4.66-C · Full V11 histories and HY internal states**](docs/goal/E4_66C/report.md) · [Internal review](docs/goal/E4_66C/review.md)
 
 [**E4.66-B · Physical correction and stale evidence**](docs/goal/E4_66B/report.md) · [Internal review](docs/goal/E4_66B/review.md)

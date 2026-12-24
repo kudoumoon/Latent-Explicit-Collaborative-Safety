@@ -18,6 +18,8 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.67-A · 早期历史如何影响 HY 末槽**](docs/goal/E4_67A/report.md) · [独立复核](docs/goal/E4_67A/review.md)
+
 [**E4.66-C · V11 完整历史与 HY 内部表征**](docs/goal/E4_66C/report.md) · [独立复核](docs/goal/E4_66C/review.md)
 
 [**E4.66-B · 物理纠正与过期证据**](docs/goal/E4_66B/report.md) · [独立复核](docs/goal/E4_66B/review.md)
