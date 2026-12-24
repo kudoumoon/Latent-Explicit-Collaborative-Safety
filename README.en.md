@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C5 · Predicting the value of a review**](docs/goal/E4_67C5/report.md) · [Figure](docs/goal/E4_67C5/value.png) · [Review](docs/goal/E4_67C5/review.md)
+
+Explicit and joint selectors each corrected 24 of 28 false passes. The four remaining errors had witnesses outside the original patches. Earlier DiT states changed with subsequent observations even when the VAE prefix matched exactly.
+
 [**E4.67-C4 · From retrieval to decision value**](docs/goal/E4_67C4/report.md) · [Figure](docs/goal/E4_67C4/evidence.png) · [Review](docs/goal/E4_67C4/review.md)
 
 Evidence supervision improved localization from 72 to 87 hits in 139 blocked actions. In controlled revisits, a fresh depth patch corrected 9 of 32 false passes with joint selection and 32 with sparse-first selection. The errors represent eight distinct actions. Sparse selection always chose the thinner post.

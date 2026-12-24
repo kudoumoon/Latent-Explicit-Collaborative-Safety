@@ -18,6 +18,10 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.67-C5 · 哪次复核能纠正误判**](docs/goal/E4_67C5/report.md) · [结果图](docs/goal/E4_67C5/value.png) · [独立复核](docs/goal/E4_67C5/review.md)
+
+纯显式与联合读出均纠正 24/28 次危险误放。剩余 4 次的物证落在旧块外。VAE 早期编码一致，DiT 早槽仍随后续观察改变。
+
 [**E4.67-C4 · 从证据定位到决策纠错**](docs/goal/E4_67C4/report.md) · [结果图](docs/goal/E4_67C4/evidence.png) · [独立复核](docs/goal/E4_67C4/review.md)
 
 物证监督使同构头首选命中从 72/139 提升至 87/139。可控复看中，局部补证按联合变化选址纠正 9/32 次误放，稀疏优先纠正 32/32。误放仅对应 8 个不同动作，稀疏规则始终选中细柱。V3 保持冻结。
