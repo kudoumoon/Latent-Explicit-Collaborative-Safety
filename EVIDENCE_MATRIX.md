@@ -2,6 +2,10 @@
 
 [进度](GOAL_STATUS.md) · [最终横审](FINAL_REVIEW.md) · [逐次运行与代码](docs/goal/RUNS.md) · [研究边界与相邻工作](docs/goal/RELATED_WORK.md) · [任务书](LECS_Codex_Goal.md)
 
+2026-12-24 · [E4.66-A 数据接入验收](docs/goal/E4_66A/report.md) · [独立复核](docs/goal/E4_66A/review.md) · [运行登记](docs/goal/E4_66A/runs.csv)
+
+V11 主训练和开发 1,576 次 RGB-D 输入可核查。纯 RGB 接口受限，原批次失败保留。148 组历史依赖中 113 组最近 13 帧完全一致。开发动作库没有接触候选。尚未验证 HY、V3 或协同收益。
+
 2026-12-24 · [E4.65 保序与稀疏测深](docs/goal/E4_65/report.md) · [风险头](docs/goal/E4_65/head.md) · [独立复核](docs/goal/E4_65/review.md) · [运行登记](docs/goal/E4_65/runs.csv)
 
 反向保序在细柱穿透 8 cm 对粗柱接触时仅 27/72。V3 反馈相对正类对照共同漏报 38 → 31，正常误报 744 → 874。补采七项来自同一射线。移除后几何合并仍提示 1,244/5,362 个放行动作。未证明隐式时效或闭环安全收益，冻结 V3。
