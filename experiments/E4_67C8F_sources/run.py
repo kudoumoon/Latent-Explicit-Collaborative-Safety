@@ -154,6 +154,26 @@ def outcome(ids, decision, points):
                 tie=decision['tie'], positive=bool(positive))
 
 
+def common_reference(old, new, actions):
+    """Evaluate both histories under the same old gap, using anchor position scores."""
+    take = np.asarray(actions)
+    gap_old = old['h'][:, 1]-old['h'][:, 0]
+    d = old['d'][take]
+    width = d.sum(2)
+    q2 = np.divide(d[:, :, 1], width, out=np.zeros_like(width, float), where=width > 0)
+    control, restored = [], []
+    for state in (old, new):
+        h = state['h'].copy()
+        h[:, 1] = h[:, 0]
+        values, _, local = frozen_scores(h, state['cam'], state['d'], state['bias'])
+        control.append(values[take])
+        # Adding q2*g_old to both sides changes the pooling weights at each address.
+        scores = local[take]+q2*gap_old
+        restored.append(state['bias'][take]+np.logaddexp.reduce(scores, axis=1)
+                        -np.log((width > 0).sum(1)))
+    return control[1]-control[0], restored[1]-restored[0]
+
+
 def matched(store, records, truth):
     def panel(x, y, actions):
         source, target = index[x], index[y]
@@ -166,7 +186,10 @@ def matched(store, records, truth):
         deltas = {m: [values[j]-source['logits'][m][j] for j in actions]
                   for m, values in target['logits'].items()}
         agrees(response['delta'], deltas['original'])
-        agrees(np.subtract(response['delta'], response['all']['drop']), deltas['anchor'])
+        anchor, restored = common_reference(store[x], store[y], actions)
+        agrees(anchor, deltas['anchor'])
+        agrees(np.subtract(response['delta'], response['all']['drop']), restored)
+        response['old_gap_both'] = restored.tolist()
         response['ablations'] = deltas
         return response
     index = {r['i']: r for r in records}
