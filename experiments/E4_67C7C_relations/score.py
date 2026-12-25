@@ -24,15 +24,33 @@ def totals(rows, names):
             for name, u in zip(names, values.T, strict=True)}
 
 
+def withdraw(full, base, delta, support, cover):
+    gain = np.logaddexp.reduce(base+delta)-np.logaddexp.reduce(base)
+    record = evidence(base, delta, full-gain, support, cover)
+    close(full-record['drop'], record['without'])
+    if 'ctrl' in record:
+        close(full-record['ctrl_drop'], record['ctrl'])
+    return record
+
+
+def at_source(support, top):
+    check((top >= -1).all() and (top < support.shape[1]).all(), 'address')
+    valid = top >= 0
+    hit = np.zeros_like(valid)
+    m, j = np.nonzero(valid)
+    hit[m, j] = support[j, top[m, j]]
+    return hit
+
+
 def per_history(i, g, p, y, metrics, cases):
     z = np.stack([p[m] for m in ARMS])
     top = np.stack([p[m+'_loc'].argmax(1) for m in ARMS]+[p['cg']])
     mask = p['cover'] > 0
     support, labels = y['count'] > 0, y['labels']
     check(np.isfinite(z[:, USE]).all() and np.isnan(z[:, 1]).all(), 'finite')
-    check((top[:, USE] >= 0).all() and (top[:, USE] < mask.shape[1]).all(), 'address')
+    check((top[:-1, USE] >= 0).all(), 'reader address')
     check(mask[np.arange(34), top][:len(ARMS), USE].all(), 'top projection')
-    hit = support[np.arange(34), top]
+    hit = at_source(support, top)
     alarm = z >= 0
     for m in ('shared', 'independent', 'tied'):
         s, d = p[m+'_base'], p[m+'_delta']
@@ -52,6 +70,7 @@ def per_history(i, g, p, y, metrics, cases):
         name = str(labels[j])
         block = name == 'BLOCK'
         brier = (prob(z[:, j])-block)**2
+        add('available', j, top[:, j] >= 0)
         add('brier', j, brier)
         add('brier_'+name, j, brier)
         add(name, j, alarm[:, j])
@@ -75,7 +94,7 @@ def per_history(i, g, p, y, metrics, cases):
                 add('with_alarm', j, alarm[:, j])
                 check((support[j] & mask[j]).any(), 'unreadable witness')
                 for m in ('shared', 'independent', 'tied'):
-                    row[m] = evidence(p[m+'_base'][j], p[m+'_delta'][j], p[m][j],
+                    row[m] = withdraw(p[m][j], p[m+'_base'][j], p[m+'_delta'][j],
                                       support[j], p['cover'][j])
             else:
                 add('missing_alarm', j, alarm[:, j])
@@ -85,12 +104,14 @@ def per_history(i, g, p, y, metrics, cases):
         if {labels[a], labels[b]} == {'BLOCK', 'FREE'}:
             if labels[b] == 'BLOCK':
                 a, b = b, a
+            add('mirror_both', a, (top[:, a] >= 0) & (top[:, b] >= 0))
             gap = z[:, a]-z[:, b]
             add('rank', a, (gap > 0)+.5*(gap == 0))
             add('margin', a, gap)
         if labels[a] == labels[b] == 'BLOCK':
             x, v = support[a] & ~support[b], support[b] & ~support[a]
-            right = x[top[:, a]] & v[top[:, b]]
+            right = (top[:, a] >= 0) & (top[:, b] >= 0)
+        right[right] = x[top[right, a]] & v[top[right, b]]
             add('dual', a, right)
             if x.any() and v.any():
                 add('exclusive', a, right)
@@ -160,7 +181,8 @@ def main(out, geom, pred, prev, pin):
         for key in ('total', 'macro'):
             close(stats[k]['c4'][key], ref[k]['full'][key])
     check(stats['fixed_miss']['c4']['total'] == 47 and stats['top']['cg']['total'] == 87
-          and stats['exclusive']['cg']['total'] == 15, 'reference')
+          and stats['exclusive']['cg']['total'] == 15
+          and stats['mirror_both']['cg']['total'] == 42, 'reference')
     audit = {m: effects(cases, m) for m in ('shared', 'tied', 'independent')}
     tables = {m: paired(cases, m) for m in ARMS[1:]}
     rows = {k: [[g, i, j, v.tolist()] for g, i, j, v in values] for k, values in metrics.items()}

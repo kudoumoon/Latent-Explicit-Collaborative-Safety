@@ -1,11 +1,27 @@
 import unittest
 import numpy as np
 
-from experiments.E4_67C7C_relations.score import totals, paired, close
+from experiments.E4_67C7C_relations.score import totals, paired, close, withdraw, at_source
 from experiments.E4_67C7C_relations.physical import labels, EVENTS, values, summarize
 
 
 class TestCompare(unittest.TestCase):
+    def test_axis_baseline(self):
+        s = np.array([0., 0., -np.inf])
+        d = np.array([2., 0., 0.])
+        full = -1+np.logaddexp(2, 0)-np.log(2)
+        r = withdraw(full, s, d, np.array([True, False, False]), np.array([3, 3, 0]))
+        close(r['without'], -1.)
+        close(r['only'], full)
+        close(r['ctrl'], full)
+
+    def test_no_cg_location(self):
+        sup = np.array([[False, True], [True, True]])
+        top = np.array([[1, 0], [-1, -1]])
+        self.assertEqual(at_source(sup, top).tolist(), [[True, True], [False, False]])
+        with self.assertRaises(ValueError):
+            at_source(sup, np.array([[1, -2]]))
+
     def test_group_contrast(self):
         rows = [('A', 'i', 0, [1, 0]), ('B', 'j', 0, [0, 1]), ('B', 'j', 1, [0, 1])]
         stats = totals(rows, ['main', 'ref'])
