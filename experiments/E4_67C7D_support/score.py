@@ -85,8 +85,13 @@ def per_history(p, y, g, i, prior, records, pairs, dimensions, metrics):
     for m in READERS:
         if m in ARMS:
             vu = p[m]
-            logits.append(np.logaddexp(vu[:, 0], vu[:, 1]))
-            conditional.append(prob(vu[:, 0]-vu[:, 1]))
+            check(np.isnan(vu[1]).all() and np.isfinite(vu[USE]).all(), 'STOP and active')
+            risk = np.full(len(USE), np.nan)
+            witness = np.full(len(USE), np.nan)
+            risk[USE] = np.logaddexp(vu[USE, 0], vu[USE, 1])
+            witness[USE] = prob(vu[USE, 0]-vu[USE, 1])
+            logits.append(risk)
+            conditional.append(witness)
         elif m in RISK:
             logits.append(p[m])
         if m == 'cg':
