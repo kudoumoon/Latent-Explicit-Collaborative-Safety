@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C8-F · Which historical locations should we check first?**](docs/goal/E4_67C8F/report.md) · [Proposals and hits](docs/goal/E4_67C8F/response.svg) · [Independent checks and recovery](docs/goal/E4_67C8F/review.md)
+
+With up to two depth summaries and one detailed check, the frozen C4 joint head found historical evidence for 92 of 139 blocked actions. A separately fitted geometry head found evidence for 69. Their top-two lists differed by 22 in coverage. Restricting access to the most recent half of the old slots cost the joint head 24 prior hits. In 22 of those cases no supporting point remained accessible. Two ways of removing the response gap between bins both hurt localization but changed alarms in opposite directions. This V11 development panel lacks matched V3 decisions.
+
 [**E4.67-C8-E · Which historical block deserves a detailed check?**](docs/goal/E4_67C8E/report.md) · [Matched comparisons](docs/goal/E4_67C8E/response.svg) · [Review and recovery](docs/goal/E4_67C8E/review.md)
 
 Reading depth summaries for up to two shortlisted blocks before checking one raised evidence hits from 87/139 to 92/139 or 93/139. Both shortlists gained four net hits among the 92 missed alarms. The frozen head stays in place. Closed-loop safety remains untested.
