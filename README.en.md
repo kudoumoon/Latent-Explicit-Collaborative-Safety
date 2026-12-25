@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C7-B · Does an alarm depend on the evidence retrieved?**](docs/goal/E4_67C7B/report.md) · [Figure](docs/goal/E4_67C7B/residual.svg) · [Independent audit](docs/goal/E4_67C7B/review.md)
+
+Adding the local residual raised 7 additional alarms for 139 blocked candidates and 18 more false alarms for 617 free candidates. Of those 7, three gained a first hit but still triggered after withdrawal, two needed the residual at previously identified supporting blocks, and two lacked a witness. Frozen readout on development data only. V3 remains frozen.
+
 [**E4.67-C7-A · Where does spatial alignment help?**](docs/goal/E4_67C7A/report.md) · [Figure](docs/goal/E4_67C7A/registration.svg) · [Review](docs/goal/E4_67C7A/review.md)
 
 The aligned readout located historical witnesses for 87 of 139 blocked candidates, compared with 58 for a position template. A row-plus-column approximation retained 85 hits and lowered Brier error but missed seven more blocked candidates.
