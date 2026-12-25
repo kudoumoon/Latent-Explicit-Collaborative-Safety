@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C6 · How much does the risk head use historical evidence?**](docs/goal/E4_67C6/report.md) · [Figure](docs/goal/E4_67C6/readout.svg) · [Review](docs/goal/E4_67C6/review.md)
+
+Of 37 initial alarms in the matched subset, replacing hidden states at all witness blocks removed 18 alarms. Control replacements removed three. Replacing the top block removed none. Relative performance against NoPeWorld Prediction varied across groups.
+
 [**E4.67-C5 · Predicting the value of a review**](docs/goal/E4_67C5/report.md) · [Figure](docs/goal/E4_67C5/value.png) · [Review](docs/goal/E4_67C5/review.md)
 
 Explicit and joint selectors each corrected 24 of 28 false passes. The four remaining errors had witnesses outside the original patches. Earlier DiT states changed with subsequent observations even when the VAE prefix matched exactly.

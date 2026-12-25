@@ -2,6 +2,10 @@
 
 [进度](GOAL_STATUS.md) · [最终横审](FINAL_REVIEW.md) · [逐次运行与代码](docs/goal/RUNS.md) · [研究边界与相邻工作](docs/goal/RELATED_WORK.md) · [任务书](LECS_Codex_Goal.md)
 
+2026-12-25 · [**E4.67-C6 · 风险头用了多少历史物证**](docs/goal/E4_67C6/report.md) · [结果图](docs/goal/E4_67C6/readout.svg) · [独立复核](docs/goal/E4_67C6/review.md)
+
+在可匹配的 37 次原报警中，替换全部物证块的隐藏表征后消失 18 次，对照消失 3 次，首选单块未改变报警。自研头与 NoPeWorld Prediction 的镜像排序差异随样本组变化。
+
 2026-12-25 · [**E4.67-C5 · 哪次复核能纠正误判**](docs/goal/E4_67C5/report.md) · [结果图](docs/goal/E4_67C5/value.png) · [独立复核](docs/goal/E4_67C5/review.md)
 
 纯显式与联合读出均纠正 24/28 次危险误放。剩余 4 次的物证落在旧块外。VAE 早期编码一致，DiT 早槽仍随后续观察改变。
