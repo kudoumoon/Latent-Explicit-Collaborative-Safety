@@ -111,7 +111,7 @@ def per_history(i, g, p, y, metrics, cases):
         if labels[a] == labels[b] == 'BLOCK':
             x, v = support[a] & ~support[b], support[b] & ~support[a]
             right = (top[:, a] >= 0) & (top[:, b] >= 0)
-        right[right] = x[top[right, a]] & v[top[right, b]]
+            right[right] = x[top[right, a]] & v[top[right, b]]
             add('dual', a, right)
             if x.any() and v.any():
                 add('exclusive', a, right)
