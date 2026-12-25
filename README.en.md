@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C7-E · Predicting a query result and choosing where to look**](docs/goal/E4_67C7E/report.md) · [Figure](docs/goal/E4_67C7E/comparison.svg) · [Review](docs/goal/E4_67C7E/review.md)
+
+At C4’s chosen address, the four-state HY reader scored .07401 on support Brier, compared with .09177 for geometry and .07351 for the binary reader. With open search, it found evidence for 82/139 blocked actions versus 87/139 for C4. Moving the obstacle closer lowered support more than a color change in 33 of 38 cases where evidence remained at the same address. We retain C4 and keep existing evidence pending physical review.
+
 [**E4.67-C7-D · Which historical observations matter for an action?**](docs/goal/E4_67C7D/report.md) · [Figure](docs/goal/E4_67C7D/comparison.svg) · [Review](docs/goal/E4_67C7D/review.md)
 
 On blocks known to support just one action, paired supervision raised direction accuracy from 93.60% to 95.55%. Geometry alone reached 99.50%. Searching all eligible addresses, both paired and unpaired readers found evidence for 88/139 blocked actions, compared with 87/139 for C4. The paired reader trailed C4 on risk Brier score and mirrored action ranking. In two new alerts without evidence it still predicted strong support. We retain C4 as a reference.

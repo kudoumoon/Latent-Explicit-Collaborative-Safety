@@ -18,6 +18,10 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.67-C7-E · 能预测查到什么，能否选对先查哪里？**](docs/goal/E4_67C7E/report.md) · [结果图](docs/goal/E4_67C7E/comparison.svg) · [独立复核](docs/goal/E4_67C7E/review.md)
+
+在 C4 的同一首选位置，HY 四态头的物证预测 Brier 为 .07401，优于几何的 .09177，略逊于二态的 .07351。自主选址命中 82/139，C4 为 87/139。移近后，旧址仍有物证的 38 次中有 33 次支持降幅超过改色。保留 C4，不以分数下降撤销旧证据。
+
 [**E4.67-C7-D · 哪条历史证据对动作有用？**](docs/goal/E4_67C7D/report.md) · [结果图](docs/goal/E4_67C7D/comparison.svg) · [独立复核](docs/goal/E4_67C7D/review.md)
 
 在已知有单侧物证的历史块上，配对监督把方向正确率从 93.60% 提至 95.55%，纯几何达到 99.50%。从全部可查地址定位，配对与去配对都命中 88/139，C4 为 87/139。配对后的风险 Brier 和镜像排序均弱于 C4。两次新增缺证报警仍高度相信存在物证。暂不替换 C4。
