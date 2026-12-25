@@ -34,7 +34,7 @@ def nominations(s, r, cg):
             'cg': [first, second] if score[second] > 0 else [first]}
 
 
-def predict_one(i, feat, geom, direct, joint, params, w):
+def inputs(i, feat, geom, params, w):
     f, fi = feat
     g, gi = geom
     check(gi[i]['split'] == 'dev' and gi[i]['source'] == fi[i]['source'], 'identity')
@@ -47,6 +47,12 @@ def predict_one(i, feat, geom, direct, joint, params, w):
     x = standard(data, params)
     h, cam = [x[k] @ w[k] for k in ('H', 'G')]
     bias = data['cmd'] @ w['cmd']
+    return dict(h=h, cam=cam, rays=rays, d=d, bias=bias)
+
+
+def predict_one(i, feat, geom, direct, joint, params, w):
+    state = inputs(i, feat, geom, params, w)
+    h, cam, rays, d, bias = [state[k] for k in ('h', 'cam', 'rays', 'd', 'bias')]
     cg = read(direct[0], i+'.npz', direct[1]['predictions'][i])['CG']
     old = read(joint[0], i+'.npz', joint[1]['predictions'][i])
     logits, top, pairs = {}, {}, {}
@@ -60,7 +66,7 @@ def predict_one(i, feat, geom, direct, joint, params, w):
         logits[name] = [float(x) if u else None for x, u in zip(l, USE)]
         top[name] = j.tolist()
     pred = dict(logits=logits, top=top, pairs=pairs)
-    return pred, dict(h=h, cam=cam, rays=rays, d=d, bias=bias)
+    return pred, state
 
 
 def seal_histograms(out, store, geometry, keys):
@@ -222,7 +228,39 @@ def exits(records, risk, location):
     return result
 
 
-def main(out):
+def read_predictions(root, pins, keys):
+    records = {}
+    for i in keys:
+        name = i+'.json'
+        check(sha(root/name) == pins[name], 'episode hash')
+        records[i] = json.loads((root/name).read_bytes())
+        check({'top', 'logits'} <= records[i].keys(), 'C8-D per-episode schema')
+    return records
+
+
+def restore(folder, out, keys):
+    """Recover only the completed address selections from the first archived attempt."""
+    receipt = folder/'manifest.sha256'
+    check(sha(receipt) == 'f3bc1d1544d0ae6f7d2b78176fb994aae8f7919b1d2954103d087a38ddaf9871',
+          'recovery source')
+    pins = {name: h for h, name in (line.split(maxsplit=1) for line in receipt.read_text().splitlines())}
+    check(all(sha(folder/k) == h for k, h in pins.items()), 'failed-run integrity')
+    predictions = json.loads((folder/'predictions.json').read_bytes())
+    reviews = json.loads((folder/'reviews.json').read_bytes())
+    check(set(predictions) == set(keys) == set(reviews) and
+          all(set(row) == set(map(str, np.flatnonzero(USE))) for row in reviews.values()),
+          'sealed scopes')
+    for i, pin in predictions.items():
+        check(pin == pins[i+'.json'], 'sealed prediction')
+    for name in [i+'.json' for i in keys]+['predictions.json', 'reviews.json']:
+        with (out/name).open('xb') as f:
+            f.write((folder/name).read_bytes())
+        check(sha(out/name) == pins[name], 'copy')
+    dump(out/'parent.json', dict(run=folder.name, manifest=sha(receipt)))
+    print('restored 23 sealed predictions and 759 choices, scoring only', flush=True)
+
+
+def main(out, parent=None):
     check(os.environ['CUDA_VISIBLE_DEVICES'] == '', 'CPU')
     joint = archive('C4', 'safety', 's67c4fit1', 'index.json')
     feat = archive('C2', 'local', 's67c2feat1', 'index.json')
@@ -232,18 +270,22 @@ def main(out):
     check(len(keys) == 23 and len({geometry[1][i]['group'] for i in keys}) == 11, 'dev')
     params = read(joint[0], 'fitted.npz', joint[1]['model'])
     weights = {k.split('__')[1]: v for k, v in params.items() if k.startswith('joint__')}
-    store = {}
-    for i in keys:
-        pred, store[i] = predict_one(i, feat, geometry, direct, joint, params, weights)
-        dump(out/(i+'.json'), pred)
-        print('sealed history', len(store), flush=True)
-    dump(out/'predictions.json', {i: sha(out/(i+'.json')) for i in keys})
-    seal_histograms(out, store, geometry, keys)
+    if parent is None:
+        store = {}
+        for i in keys:
+            pred, store[i] = predict_one(i, feat, geometry, direct, joint, params, weights)
+            dump(out/(i+'.json'), pred)
+            print('sealed history', len(store), flush=True)
+        dump(out/'predictions.json', {i: sha(out/(i+'.json')) for i in keys})
+        seal_histograms(out, store, geometry, keys)
+    else:
+        restore(parent, out, keys)
+        store = {i: inputs(i, feat, geometry, params, weights) for i in keys}
     root, _ = archive('C8D', 'channels', 's67c8dscore1', 'summary.json')
     pins = {name: h for h, name in (x.split(maxsplit=1) for x in
                                    (root/'manifest.sha256').read_text().splitlines())}
     check(sha(root/'private.json') == pins['private.json'], 'replay pin')
-    prior = {r['i']: r for r in json.loads((root/'private.json').read_bytes())}
+    prior = read_predictions(root, pins, keys)
     check(set(prior) == set(keys), 'replay episodes')
     records, truth, reviewed, checks, coverage, mirror = evaluation(out, store, geometry, keys, prior)
     risk = score_panel(records)
@@ -269,4 +311,4 @@ def main(out):
 
 
 if __name__ == '__main__':
-    main(Path(sys.argv[1]))
+    main(*map(Path, sys.argv[1:]))
