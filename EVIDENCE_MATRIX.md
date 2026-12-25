@@ -2,6 +2,10 @@
 
 [进度](GOAL_STATUS.md) · [最终横审](FINAL_REVIEW.md) · [逐次运行与代码](docs/goal/RUNS.md) · [研究边界与相邻工作](docs/goal/RELATED_WORK.md) · [任务书](LECS_Codex_Goal.md)
 
+2026-12-25 · [**E4.67-C7-D · 哪条历史证据对动作有用？**](docs/goal/E4_67C7D/report.md) · [结果图](docs/goal/E4_67C7D/comparison.svg) · [独立复核](docs/goal/E4_67C7D/review.md)
+
+在已知有单侧物证的历史块上，配对监督把方向正确率从 93.60% 提至 95.55%，纯几何达到 99.50%。从全部可查地址定位，配对与去配对都命中 88/139，C4 为 87/139。配对后的风险 Brier 和镜像排序均弱于 C4。两次新增缺证报警仍高度相信存在物证。暂不替换 C4。
+
 2026-12-25 · [**E4.67-C7-C · 风险与物证独立读取，共享训练有用吗？**](docs/goal/E4_67C7C/report.md) · [结果图](docs/goal/E4_67C7C/outputs.svg) · [独立复核](docs/goal/E4_67C7C/review.md)
 
 两个出口在 759 个候选上可独立调用。共享相对独立编码多报 30 个受阻和 50 个自由动作，首选物证少命中 5 个。短柱移除响应仍有 44/48 次强于改色。暂不替换旧头，V3 冻结。

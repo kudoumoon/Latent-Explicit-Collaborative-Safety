@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C7-D · Which historical observations matter for an action?**](docs/goal/E4_67C7D/report.md) · [Figure](docs/goal/E4_67C7D/comparison.svg) · [Review](docs/goal/E4_67C7D/review.md)
+
+On blocks known to support just one action, paired supervision raised direction accuracy from 93.60% to 95.55%. Geometry alone reached 99.50%. Searching all eligible addresses, both paired and unpaired readers found evidence for 88/139 blocked actions, compared with 87/139 for C4. The paired reader trailed C4 on risk Brier score and mirrored action ranking. In two new alerts without evidence it still predicted strong support. We retain C4 as a reference.
+
 [**E4.67-C7-C · Can risk and evidence readers share features and still work independently?**](docs/goal/E4_67C7C/report.md) · [Figure](docs/goal/E4_67C7C/outputs.svg) · [Review](docs/goal/E4_67C7C/review.md)
 
 Disabling either private branch left the other output unchanged across 759 candidates. Sharing raised 30 more alarms on blocked candidates and 50 more false alarms on free candidates, with 5 fewer first hits. V3 stays frozen.
