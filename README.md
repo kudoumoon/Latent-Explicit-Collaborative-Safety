@@ -18,6 +18,10 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.67-C7-C · 风险与物证独立读取，共享训练有用吗？**](docs/goal/E4_67C7C/report.md) · [结果图](docs/goal/E4_67C7C/outputs.svg) · [独立复核](docs/goal/E4_67C7C/review.md)
+
+两个出口在 759 个候选上可独立调用。共享相对独立编码多报 30 个受阻和 50 个自由动作，首选物证少命中 5 个。短柱移除响应仍有 44/48 次强于改色。暂不替换旧头，V3 冻结。
+
 [**E4.67-C7-B · 找到物证后，报警真的依赖它吗？**](docs/goal/E4_67C7B/report.md) · [结果图](docs/goal/E4_67C7B/residual.svg) · [独立审核](docs/goal/E4_67C7B/review.md)
 
 加入局部残差后，受阻报警增加 7/139，自由误警增加 18/617。7 次里，3 次新命中物证但撤回相应残差仍报警，2 次撤回失警且原先已命中，2 次缺证。仅限冻结读出开发诊断。V3 继续冻结。

@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C7-C · Can risk and evidence readers share features and still work independently?**](docs/goal/E4_67C7C/report.md) · [Figure](docs/goal/E4_67C7C/outputs.svg) · [Review](docs/goal/E4_67C7C/review.md)
+
+Disabling either private branch left the other output unchanged across 759 candidates. Sharing raised 30 more alarms on blocked candidates and 50 more false alarms on free candidates, with 5 fewer first hits. V3 stays frozen.
+
 [**E4.67-C7-B · Does an alarm depend on the evidence retrieved?**](docs/goal/E4_67C7B/report.md) · [Figure](docs/goal/E4_67C7B/residual.svg) · [Independent audit](docs/goal/E4_67C7B/review.md)
 
 Adding the local residual raised 7 additional alarms for 139 blocked candidates and 18 more false alarms for 617 free candidates. Of those 7, three gained a first hit but still triggered after withdrawal, two needed the residual at previously identified supporting blocks, and two lacked a witness. Frozen readout on development data only. V3 remains frozen.
