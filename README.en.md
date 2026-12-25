@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C8-A · Which route responds more to a change in history?**](docs/goal/E4_67C8A/report.md) · [Figure](docs/goal/E4_67C8A/response.svg) · [Review](docs/goal/E4_67C8A/review.md)
+
+The frozen C4 head raised alarms in all three blocked cells and in four of nine free cells. The two cases with a stronger response on the blocked route share a history pair. In the other pair the free route changed more. These are development diagnostics. No actions were executed.
+
 [**E4.67-C7-F · Does matching a historical source improve risk estimates?**](docs/goal/E4_67C7F/report.md) · [Figure](docs/goal/E4_67C7F/comparison.svg) · [Review](docs/goal/E4_67C7F/review.md)
 
 Of 1,031 matched action–source pairs with physical support, 983 also had support in the other view. The response code retrieved evidence for 69/139 blocked candidates, compared with 87/139 for C4. Feedback and static CG follow-up both reached 95/139 on development data. C4 and V3 remain frozen.

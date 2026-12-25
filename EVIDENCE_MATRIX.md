@@ -2,6 +2,10 @@
 
 [进度](GOAL_STATUS.md) · [最终横审](FINAL_REVIEW.md) · [逐次运行与代码](docs/goal/RUNS.md) · [研究边界与相邻工作](docs/goal/RELATED_WORK.md) · [任务书](LECS_Codex_Goal.md)
 
+2026-12-25 · [**E4.67-C8-A · 历史变化后，哪条路的风险升得更多？**](docs/goal/E4_67C8A/report.md) · [逐例图](docs/goal/E4_67C8A/response.svg) · [独立复核](docs/goal/E4_67C8A/review.md)
+
+C4 在三个受阻格都报警，九个自由格有四次误警。受阻侧变化更强的两例共用同一对历史，另一例中绕开侧升幅更大。仅限开发诊断，未执行动作。
+
 2026-12-25 · [**E4.67-C7-F · 找到同一处历史物证，风险判断就会更好吗？**](docs/goal/E4_67C7F/report.md) · [结果图](docs/goal/E4_67C7F/comparison.svg) · [独立复核](docs/goal/E4_67C7F/review.md)
 
 跨视角严格匹配的 1,031 个有证动作地址中，983 个目的块也有同动作穿透点。响应编码首选命中 69/139，C4 为 87/139。真实首查反馈和静态 CG 补查均为 95/139。保留旧头与 V3。
