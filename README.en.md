@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C7-A · Where does spatial alignment help?**](docs/goal/E4_67C7A/report.md) · [Figure](docs/goal/E4_67C7A/registration.svg) · [Review](docs/goal/E4_67C7A/review.md)
+
+The aligned readout located historical witnesses for 87 of 139 blocked candidates, compared with 58 for a position template. A row-plus-column approximation retained 85 hits and lowered Brier error but missed seven more blocked candidates.
+
 [**E4.67-C6 · How much does the risk head use historical evidence?**](docs/goal/E4_67C6/report.md) · [Figure](docs/goal/E4_67C6/readout.svg) · [Review](docs/goal/E4_67C6/review.md)
 
 Of 37 initial alarms in the matched subset, replacing hidden states at all witness blocks removed 18 alarms. Control replacements removed three. Replacing the top block removed none. Relative performance against NoPeWorld Prediction varied across groups.

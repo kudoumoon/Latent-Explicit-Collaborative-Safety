@@ -2,6 +2,10 @@
 
 [进度](GOAL_STATUS.md) · [最终横审](FINAL_REVIEW.md) · [逐次运行与代码](docs/goal/RUNS.md) · [研究边界与相邻工作](docs/goal/RELATED_WORK.md) · [任务书](LECS_Codex_Goal.md)
 
+2026-12-25 · [**E4.67-C7-A · 历史位置对风险与定位的影响**](docs/goal/E4_67C7A/report.md) · [结果图](docs/goal/E4_67C7A/registration.svg) · [独立复核](docs/goal/E4_67C7A/review.md) · [C7 研究方向](docs/goal/E4_67C7A/direction.md)
+
+首选历史物证命中 87/139，固定位置模板 58/139。行列加性对照命中 85/139，平均预测误差下降，危险漏警增加 7 次。V3 继续冻结，V4 预留。
+
 2026-12-25 · [**E4.67-C6 · 风险头用了多少历史物证**](docs/goal/E4_67C6/report.md) · [结果图](docs/goal/E4_67C6/readout.svg) · [独立复核](docs/goal/E4_67C6/review.md)
 
 在可匹配的 37 次原报警中，替换全部物证块的隐藏表征后消失 18 次，对照消失 3 次，首选单块未改变报警。自研头与 NoPeWorld Prediction 的镜像排序差异随样本组变化。
