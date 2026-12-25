@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C8-E · Which historical block deserves a detailed check?**](docs/goal/E4_67C8E/report.md) · [Matched comparisons](docs/goal/E4_67C8E/response.svg) · [Review and recovery](docs/goal/E4_67C8E/review.md)
+
+Reading depth summaries for up to two shortlisted blocks before checking one raised evidence hits from 87/139 to 92/139 or 93/139. Both shortlists gained four net hits among the 92 missed alarms. The frozen head stays in place. Closed-loop safety remains untested.
+
 [**E4.67-C8-D · Which local responses separate two candidate actions?**](docs/goal/E4_67C8D/report.md) · [Depth comparison](docs/goal/E4_67C8D/response.svg) · [Review](docs/goal/E4_67C8D/review.md)
 
 The frozen C4 head queried only the first three of eight bins. Swapping bins one and three improved mirrored rankings from 28/55 to 34/55. First-choice evidence hits fell from 87/139 to 79/139 and false alarms on free actions rose from 49/617 to 67/617. The original head remains frozen.
