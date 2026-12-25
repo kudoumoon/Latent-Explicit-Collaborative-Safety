@@ -2,6 +2,10 @@
 
 [进度](GOAL_STATUS.md) · [最终横审](FINAL_REVIEW.md) · [逐次运行与代码](docs/goal/RUNS.md) · [研究边界与相邻工作](docs/goal/RELATED_WORK.md) · [任务书](LECS_Codex_Goal.md)
 
+2026-12-25 · [**E4.67-C8-C · 同一份历史变化，哪一步让两条路的判断分开？**](docs/goal/E4_67C8C/report.md) · [逐例图](docs/goal/E4_67C8C/response.svg) · [独立复核](docs/goal/E4_67C8C/review.md)
+
+在两对开发历史上，均匀汇总仍保留三个四格的差异方向。Q1 的绕开侧原分数为 68.01%，只换位置权重为 30.51%，只换深度权重为 35.53%，两项都换为 50.93%。离线交换出现顺序依赖。
+
 2026-12-25 · [**E4.67-C8-B · 两条动作的风险，是被同一组历史证据推高的吗？**](docs/goal/E4_67C8B/report.md) · [逐例图](docs/goal/E4_67C8B/response.svg) · [独立复核](docs/goal/E4_67C8B/review.md)
 
 交换 7 个有物证位置的隐藏状态后，Q1 绕开侧仍误警。Q2、Q3 的受阻侧下降约 19 至 20 个百分点，仍报警。反向移入匹配对照也会触发报警。三例仅来自两对开发历史。

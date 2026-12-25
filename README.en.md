@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C8-C · How do depth and address weights shape the response to history?**](docs/goal/E4_67C8C/report.md) · [Figure](docs/goal/E4_67C8C/response.svg) · [Review](docs/goal/E4_67C8C/review.md)
+
+Uniform address weighting preserved the contrast sign in three cases from two development history pairs. In Q1, the free route scored 68.01% originally, 30.51% after swapping address weights, 35.53% after swapping depth weights and 50.93% after swapping both. These are offline readout diagnostics.
+
 [**E4.67-C8-B · Do the same historical sources raise both risk scores?**](docs/goal/E4_67C8B/report.md) · [Figure](docs/goal/E4_67C8B/response.svg) · [Review](docs/goal/E4_67C8B/review.md)
 
 The false alarm on the free route in Q1 persisted after swapping seven evidence-bearing states. In Q2 and Q3, scores on the blocked route fell by about 19–20 percentage points but remained above threshold. In the reverse exchange, matched controls also triggered alarms. The three cases come from two development history pairs.
