@@ -25,7 +25,7 @@ def nominations(s, r, cg):
     """Original first and top distinct alternate. Do not invent a missing CG score."""
     check(np.isfinite(s).sum() >= 2, 'C4 two eligible')
     first = int(s.argmax())
-    other = s.copy()
+    other = np.array(s, dtype=np.float64, copy=True)
     other[first] = -np.inf
     score = np.einsum('ij,ij->i', r, cg[:, :80])/4
     score[first] = -np.inf
