@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C7-F · Does matching a historical source improve risk estimates?**](docs/goal/E4_67C7F/report.md) · [Figure](docs/goal/E4_67C7F/comparison.svg) · [Review](docs/goal/E4_67C7F/review.md)
+
+Of 1,031 matched action–source pairs with physical support, 983 also had support in the other view. The response code retrieved evidence for 69/139 blocked candidates, compared with 87/139 for C4. Feedback and static CG follow-up both reached 95/139 on development data. C4 and V3 remain frozen.
+
 [**E4.67-C7-E · Predicting a query result and choosing where to look**](docs/goal/E4_67C7E/report.md) · [Figure](docs/goal/E4_67C7E/comparison.svg) · [Review](docs/goal/E4_67C7E/review.md)
 
 At C4’s chosen address, the four-state HY reader scored .07401 on support Brier, compared with .09177 for geometry and .07351 for the binary reader. With open search, it found evidence for 82/139 blocked actions versus 87/139 for C4. Moving the obstacle closer lowered support more than a color change in 33 of 38 cases where evidence remained at the same address. We retain C4 and keep existing evidence pending physical review.

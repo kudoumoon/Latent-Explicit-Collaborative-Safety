@@ -18,6 +18,10 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.67-C7-F · 找到同一处历史物证，风险判断就会更好吗？**](docs/goal/E4_67C7F/report.md) · [结果图](docs/goal/E4_67C7F/comparison.svg) · [独立复核](docs/goal/E4_67C7F/review.md)
+
+跨视角严格匹配的 1,031 个有证动作地址中，983 个目的块也有同动作穿透点。响应编码首选命中 69/139，C4 为 87/139。真实首查反馈和静态 CG 补查均为 95/139。保留旧头与 V3。
+
 [**E4.67-C7-E · 能预测查到什么，能否选对先查哪里？**](docs/goal/E4_67C7E/report.md) · [结果图](docs/goal/E4_67C7E/comparison.svg) · [独立复核](docs/goal/E4_67C7E/review.md)
 
 在 C4 的同一首选位置，HY 四态头的物证预测 Brier 为 .07401，优于几何的 .09177，略逊于二态的 .07351。自主选址命中 82/139，C4 为 87/139。移近后，旧址仍有物证的 38 次中有 33 次支持降幅超过改色。保留 C4，不以分数下降撤销旧证据。
