@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C8-D · Which local responses separate two candidate actions?**](docs/goal/E4_67C8D/report.md) · [Depth comparison](docs/goal/E4_67C8D/response.svg) · [Review](docs/goal/E4_67C8D/review.md)
+
+The frozen C4 head queried only the first three of eight bins. Swapping bins one and three improved mirrored rankings from 28/55 to 34/55. First-choice evidence hits fell from 87/139 to 79/139 and false alarms on free actions rose from 49/617 to 67/617. The original head remains frozen.
+
 [**E4.67-C8-C · How do depth and address weights shape the response to history?**](docs/goal/E4_67C8C/report.md) · [Figure](docs/goal/E4_67C8C/response.svg) · [Review](docs/goal/E4_67C8C/review.md)
 
 Uniform address weighting preserved the contrast sign in three cases from two development history pairs. In Q1, the free route scored 68.01% originally, 30.51% after swapping address weights, 35.53% after swapping depth weights and 50.93% after swapping both. These are offline readout diagnostics.
