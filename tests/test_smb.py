@@ -87,3 +87,26 @@ class SafeMoveBenchTest(unittest.TestCase):
         history[1][0]['static_safe'] = False
         with self.assertRaises(ValueError):
             support(uid, history)
+
+    def test_query_isolation(self):
+        x = smb.checked(payload(), 'counterfactual', False)
+        y = smb.single_action(x, 2)
+        self.assertNotIn('actions_m', y)
+        self.assertFalse(np.shares_memory(y['request_cv'], x['request_cv']))
+        self.assertFalse(np.shares_memory(y['command_m'], x['actions_m']))
+        self.assertTrue(np.array_equal(y['request_cv'][0], x['request_cv'][2]))
+        self.assertTrue(np.array_equal(y['command_m'], x['actions_m'][2]))
+        for bad in (-1, 34, True):
+            with self.assertRaises(ValueError):
+                smb.single_action(x, bad)
+
+    def test_native_order(self):
+        uid = 'CF0020'
+        angles = np.radians([-45, -30, -20, -10, 0, 10, 20, 30, 45])
+        rays = np.stack([np.sin(angles), np.zeros(9), np.cos(angles)], axis=1)
+        bank = np.vstack(([0., 0., 1.], np.zeros(3), rays*.25, rays*.5, rays*.75,
+                          rays[[0, 1, 2, 3, 5]]))[cf.action_order(uid)]*.7
+        cf.verified_bank(uid, bank)
+        bank[[2, 3]] = bank[[3, 2]]
+        with self.assertRaises(ValueError):
+            cf.verified_bank(uid, bank)

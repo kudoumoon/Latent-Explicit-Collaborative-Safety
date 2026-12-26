@@ -2,6 +2,8 @@
 from collections import Counter
 import csv
 import hashlib
+import io
+from pathlib import Path
 import re
 
 import numpy as np
@@ -49,6 +51,29 @@ def action_order(uid):
     return [0, 1] + sorted(range(2, 34), key=key)
 
 
+def verified_bank(uid, bank):
+    """Cross-check direction, length, STOP and the native-to-served permutation."""
+    require(bank.shape == (34, 3) and bank[0, 2] > 0, 'CF bank')
+    base = [[0., 0., 1.], [0., 0., 0.]]
+    for scale in (.25, .50, .75, 1.):
+        for angle in (-45, -30, -20, -10, 0, 10, 20, 30, 45):
+            if scale == 1 and angle == 0:
+                continue
+            rad = np.deg2rad(angle)
+            base.append([scale*np.sin(rad), 0., scale*np.cos(rad)])
+    expected = np.asarray(base)[action_order(uid)]*bank[0, 2]
+    require(np.allclose(bank, expected, atol=1e-10, rtol=1e-10), 'CF candidate geometry')
+
+
+def input_digest(root, uid):
+    """Ordered by the locked group table, omitting all holdout rows."""
+    raw = Path(__file__).with_suffix('.sha256').read_bytes()
+    require(hashlib.sha256(raw).hexdigest() == 'cd605242a7de8a98595668aeafdbf5392097dec981d28c3701269f17f8a91e6b', 'CF input manifest')
+    ids = [r['id'] for r in _rows(root/'dynamic/counterfactual', 'groups.csv')
+           if r['split'] in ('train', 'dev')]
+    return dict(zip(ids, raw.decode().splitlines(), strict=True))[uid]
+
+
 def load(root, row, *, depth):
     require(row['split'] in ('train', 'dev') and row['protocol'] == 'counterfactual',
             'counterfactual development only')
@@ -56,8 +81,11 @@ def load(root, row, *, depth):
     uid, arm = row['group'], row['arm']
     require(re.fullmatch(r'CF[0-9]{4}', uid) and arm in ('A', 'B', 'C'), 'branch')
     path = root/'dynamic/counterfactual/observations'/(uid+'.npz')
-    with np.load(path, allow_pickle=False) as f:
+    raw = path.read_bytes()
+    require(hashlib.sha256(raw).hexdigest() == input_digest(root, uid), 'CF raw input')
+    with np.load(io.BytesIO(raw), allow_pickle=False) as f:
         x = {k: f[k] for k in ('camera_cv', 'K_rgb', 't_s', 'actions_m')}
+        verified_bank(uid, x['actions_m'])
         x['rgb'] = f['rgb_'+arm]
         require(x['rgb'].shape == (49, 360, 624, 3)
                 and np.allclose(x['t_s'], np.arange(49)/24, rtol=0, atol=1e-7), 'history')

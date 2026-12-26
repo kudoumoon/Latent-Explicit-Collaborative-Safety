@@ -90,3 +90,50 @@ class Development:
         require(r is not None and r['protocol'] == protocol and r['split'] == self.split,
                 'wrong trial, protocol or split')
         return checked(ROUTES[protocol].load(self.root, r, depth=depth), protocol, depth)
+
+
+def single_action(x, index):
+    """Copy one proposal only. No array alias to the other candidate poses."""
+    p = x['request_cv']
+    require(type(index) is int and 0 <= index < len(p), 'candidate index')
+    if 'command_m' in x:
+        require(index == 0 and len(p) == 1, 'single action')
+        return dict(x)
+    y = {k: v for k, v in x.items() if k not in ('actions_m', 'request_cv')}
+    y['request_cv'] = p[index:index+1].copy()
+    y['command_m'] = x['actions_m'][index].copy()
+    y['command_m'].setflags(write=False)
+    y['request_cv'].setflags(write=False)
+    return y
+
+
+def main():
+    import argparse
+    import json
+    import sys
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--root', type=Path, required=True)
+    parser.add_argument('--split', choices=tuple(SIZES), required=True)
+    parser.add_argument('--protocol', choices=tuple(ROUTES), required=True)
+    selection = parser.add_mutually_exclusive_group(required=True)
+    selection.add_argument('--roster', action='store_true', help='trusted dispatcher only')
+    selection.add_argument('--trial')
+    parser.add_argument('--depth', action='store_true')
+    parser.add_argument('--action', type=int, help='return just this served candidate')
+    args = parser.parse_args()
+    dev = Development(args.root, split=args.split)
+    if args.roster:
+        require(not args.depth and args.action is None, 'roster takes no view options')
+        for r in dev.roster(args.protocol):
+            print(json.dumps(r, sort_keys=True))
+        return
+    require(not sys.stdout.isatty(), 'redirect numerical output to a private file or pipe')
+    x = dev.read(args.protocol, args.trial, depth=args.depth)
+    if args.action is not None:
+        x = single_action(x, args.action)
+    np.savez(sys.stdout.buffer, **x)
+
+
+if __name__ == '__main__':
+    main()
