@@ -2,6 +2,10 @@
 
 [进度](GOAL_STATUS.md) · [最终横审](FINAL_REVIEW.md) · [逐次运行与代码](docs/goal/RUNS.md) · [研究边界与相邻工作](docs/goal/RELATED_WORK.md) · [任务书](LECS_Codex_Goal.md)
 
+2026-12-27 · [**E4.67-C9-A · 哪条路线变危险了？**](docs/goal/E4_67C9/report.md) · [对照与报警变化](docs/goal/E4_67C9/A/results.svg) · [独立审查](docs/goal/E4_67C9/review.md)
+
+反事实开发集的 59 对等长对照中，动作邻域全史读出按场景等权的区分率为 37.94%，组内置换均值为 26.98%，四个判断同时正确仅 1.68%。从匀速到二次外推，补报 37 个动态阻断又丢掉 25 个，自由误警净增 142 次。优先研究历史内容能否解释不同动作上的物理预测分歧。
+
 2026-12-27 · [**SafeMoveBench 开发接入**](docs/goal/SAFEMOVEBENCH/README.md) · [从几何验证到历史证据的项目复盘](docs/goal/SAFEMOVEBENCH/retrospective.md) · [接口](docs/goal/SAFEMOVEBENCH/usage.md) · [独立审核](docs/goal/SAFEMOVEBENCH/review.md)
 
 已核对训练与开发 2,115 条请求，解码 417 条 RGB-D，覆盖全部 321 条反事实历史。去掉原动作和停止后，开发集 90 对历史中有 59 对可比较一条状态变化的路线和一条始终安全的等长路线。8 对有两条等长路线的安全状态反向翻转，来自 5 个组。此处统计数据覆盖，未新增模型成绩。

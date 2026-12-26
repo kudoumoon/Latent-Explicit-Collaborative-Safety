@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C9-A · Which route becomes risky?**](docs/goal/E4_67C9/report.md) · [Results](docs/goal/E4_67C9/A/results.svg) · [Independent review](docs/goal/E4_67C9/review.md)
+
+On 59 matched development history pairs, the full local depth readout passed the action-specific change test in 37.94% of cases under scene weighting. Its within-group permutation mean was 26.98%. Only 1.68% passed all four binary decisions. Quadratic extrapolation caught 37 additional dynamic blocks, missed 25 previously detected ones and added a net 142 false alarms on free moves.
+
 [**SafeMoveBench development data**](docs/goal/SAFEMOVEBENCH/README.md) · [Research retrospective](docs/goal/SAFEMOVEBENCH/retrospective.md) · [Reader](docs/goal/SAFEMOVEBENCH/usage.md) · [Verification](docs/goal/SAFEMOVEBENCH/review.md)
 
 We checked 2,115 training and development requests and decoded 417 RGB-D histories, including all 321 counterfactual histories. Excluding the original action and stop, 59 of 90 development history pairs offer a changing route and an equally long route that stays free. In eight pairs from five groups, two routes switch safety in opposite directions. These counts describe dataset coverage. Model performance remains untested on the new interface.

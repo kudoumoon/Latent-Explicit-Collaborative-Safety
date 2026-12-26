@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="490" viewBox="0 0 1080 490" role="img">
+<title>动作区分、同组置换及两种外推之间的报警变化</title>
+<rect width="1080" height="490" rx="12" fill="#f7f9fb"/>
+<g font-family="Noto Sans CJK SC, system-ui, sans-serif" fill="#112d44">
+<text x="35" y="44" font-size="20" fill="#112d44" font-weight="650" text-anchor="start">A    风险变化指向了受影响的动作吗？</text>
+<text x="35" y="79" font-size="15" fill="#607486" font-weight="400" text-anchor="start">20 个场景等权    ·    59 对历史    ·    415 个等长对照</text>
+<text x="578" y="44" font-size="20" fill="#112d44" font-weight="650" text-anchor="start">B    换成二次外推，哪些报警改变了？</text>
+<text x="578" y="79" font-size="15" fill="#607486" font-weight="400" text-anchor="start">同一候选逐项配对    ·    只显示发生改变的两类动作</text>
+<rect x="549.00" y="25" width="1.00" height="426" rx="2" fill="#d8e2ea"/>
+<rect x="40.00" y="111" width="17.00" height="13" rx="2" fill="#008174"/>
+<text x="67" y="123" font-size="15" fill="#112d44" font-weight="400" text-anchor="start">原历史</text>
+<rect x="185.00" y="111" width="17.00" height="13" rx="2" fill="#607486"/>
+<text x="212" y="123" font-size="15" fill="#112d44" font-weight="400" text-anchor="start">组内六种置换均值</text>
+<text x="35" y="177" font-size="15" fill="#112d44" font-weight="400" text-anchor="start">局部全史</text>
+<rect x="172.00" y="157" width="273.19" height="12" rx="2" fill="#008174"/>
+<text x="454.1854802060684" y="168" font-size="14" fill="#112d44" font-weight="600" text-anchor="start">37.9%</text>
+<rect x="172.00" y="174" width="194.29" height="12" rx="2" fill="#607486"/>
+<text x="375.2908831364714" y="185" font-size="14" fill="#112d44" font-weight="600" text-anchor="start">27.0%</text>
+<text x="35" y="243" font-size="15" fill="#112d44" font-weight="400" text-anchor="start">近期窗口</text>
+<rect x="172.00" y="223" width="238.27" height="12" rx="2" fill="#008174"/>
+<text x="419.2695059842119" y="234" font-size="14" fill="#112d44" font-weight="600" text-anchor="start">33.1%</text>
+<rect x="172.00" y="240" width="198.42" height="12" rx="2" fill="#607486"/>
+<text x="379.41912515588984" y="251" font-size="14" fill="#112d44" font-weight="600" text-anchor="start">27.6%</text>
+<text x="35" y="309" font-size="15" fill="#112d44" font-weight="400" text-anchor="start">全场计数 × 动作</text>
+<rect x="172.00" y="289" width="175.98" height="12" rx="2" fill="#008174"/>
+<text x="356.97549019607845" y="300" font-size="14" fill="#112d44" font-weight="600" text-anchor="start">24.4%</text>
+<rect x="172.00" y="306" width="144.94" height="12" rx="2" fill="#607486"/>
+<text x="325.9403993065757" y="317" font-size="14" fill="#112d44" font-weight="600" text-anchor="start">20.1%</text>
+<text x="35" y="375" font-size="15" fill="#112d44" font-weight="400" text-anchor="start">固定网格 × 动作</text>
+<rect x="172.00" y="355" width="140.45" height="12" rx="2" fill="#008174"/>
+<text x="321.44791189202954" y="366" font-size="14" fill="#112d44" font-weight="600" text-anchor="start">19.5%</text>
+<rect x="172.00" y="372" width="144.53" height="12" rx="2" fill="#607486"/>
+<text x="325.52613334378043" y="383" font-size="14" fill="#112d44" font-weight="600" text-anchor="start">20.1%</text>
+<text x="35" y="444" font-size="15" fill="#607486" font-weight="400" text-anchor="start">主指标只衡量分数变化，不能替代绝对风险。</text>
+<rect x="580.00" y="111" width="17.00" height="13" rx="2" fill="#123b56"/>
+<text x="605" y="123" font-size="15" fill="#112d44" font-weight="400" text-anchor="start">新增报警</text>
+<rect x="730.00" y="111" width="17.00" height="13" rx="2" fill="#b34a2e"/>
+<text x="755" y="123" font-size="15" fill="#112d44" font-weight="400" text-anchor="start">撤去报警</text>
+<text x="580" y="170" font-size="17" fill="#112d44" font-weight="600" text-anchor="start">动态阻断   n = 228</text>
+<text x="1022" y="170" font-size="16" fill="#112d44" font-weight="600" text-anchor="end">净增 12 次</text>
+<rect x="580.00" y="185" width="66.60" height="19" rx="2" fill="#123b56"/>
+<text x="657.6" y="201" font-size="15" fill="#112d44" font-weight="650" text-anchor="start">37</text>
+<rect x="580.00" y="215" width="45.00" height="19" rx="2" fill="#b34a2e"/>
+<text x="636.0" y="231" font-size="15" fill="#112d44" font-weight="650" text-anchor="start">25</text>
+<text x="580" y="297" font-size="17" fill="#112d44" font-weight="600" text-anchor="start">自由动作   n = 2,719</text>
+<text x="1022" y="297" font-size="16" fill="#112d44" font-weight="600" text-anchor="end">净增 142 次</text>
+<rect x="580.00" y="312" width="385.20" height="19" rx="2" fill="#123b56"/>
+<text x="976.2" y="328" font-size="15" fill="#112d44" font-weight="650" text-anchor="start">214</text>
+<rect x="580.00" y="342" width="129.60" height="19" rx="2" fill="#b34a2e"/>
+<text x="720.6" y="358" font-size="15" fill="#112d44" font-weight="650" text-anchor="start">72</text>
+<text x="580" y="444" font-size="15" fill="#607486" font-weight="400" text-anchor="start">另有 44 个动态阻断、345 个自由动作均无追踪结果。</text>
+</g>
+</svg>
