@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**SafeMoveBench development data**](docs/goal/SAFEMOVEBENCH/README.md) · [Research retrospective](docs/goal/SAFEMOVEBENCH/retrospective.md) · [Reader](docs/goal/SAFEMOVEBENCH/usage.md) · [Verification](docs/goal/SAFEMOVEBENCH/review.md)
+
+We checked 2,115 training and development requests and decoded 417 RGB-D histories, including all 321 counterfactual histories. Excluding the original action and stop, 59 of 90 development history pairs offer a changing route and an equally long route that stays free. In eight pairs from five groups, two routes switch safety in opposite directions. These counts describe dataset coverage. Model performance remains untested on the new interface.
+
 [**E4.67-C8-H · Can a path stay blocked after an obstacle leaves its old location?**](docs/goal/E4_67C8H/report.md) · [Overall and paired results](docs/goal/E4_67C8H/response.svg) · [Independent checks](docs/goal/E4_67C8H/review.md)
 
 In C5, all previously penetrating rays measured greater depths for 93 candidates. Of these, 33 still penetrated an obstacle. Rechecking geometry in the old patch reduced misses from 28 to 4 among 396 penetrations, with all 612 normal actions passing. B33 differences distinguished changes hidden from two local snapshots. Single-slot and global controls could do so too. The joint policy gained no support for the 48 unresolved blocked candidates in V11. The incremental decision benefit of hidden features remains open. V3 stays frozen.

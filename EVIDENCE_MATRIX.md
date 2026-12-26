@@ -2,6 +2,10 @@
 
 [进度](GOAL_STATUS.md) · [最终横审](FINAL_REVIEW.md) · [逐次运行与代码](docs/goal/RUNS.md) · [研究边界与相邻工作](docs/goal/RELATED_WORK.md) · [任务书](LECS_Codex_Goal.md)
 
+2026-12-27 · [**SafeMoveBench 开发接入**](docs/goal/SAFEMOVEBENCH/README.md) · [从几何验证到历史证据的项目复盘](docs/goal/SAFEMOVEBENCH/retrospective.md) · [接口](docs/goal/SAFEMOVEBENCH/usage.md) · [独立审核](docs/goal/SAFEMOVEBENCH/review.md)
+
+已核对训练与开发 2,115 条请求，解码 417 条 RGB-D，覆盖全部 321 条反事实历史。去掉原动作和停止后，开发集 90 对历史中有 59 对可比较一条状态变化的路线和一条始终安全的等长路线。8 对有两条等长路线的安全状态反向翻转，来自 5 个组。此处统计数据覆盖，未新增模型成绩。
+
 2026-12-26 · [**E4.67-C8-H · 旧物证消失以后，动作还危险吗？**](docs/goal/E4_67C8H/report.md) · [整体与难例](docs/goal/E4_67C8H/response.svg) · [独立复核](docs/goal/E4_67C8H/review.md)
 
 C5 的 93 个候选中，旧穿透点的射线全部变深，仍有 33 个会穿透。原块几何复核将 396 个穿透中的漏放从 28 降至 4，612 个正常候选全通过。B33 差向量能读出两帧局部观测未能区分的变化，单槽和全局对照也能读出。V11 的 48 个受阻未决候选中，联合策略仍无新增支持。隐式侧对最终决策的增量尚未证实，保留冻结 V3。
