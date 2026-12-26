@@ -68,3 +68,13 @@ class TestHistoryReview(unittest.TestCase):
                       [.194, .3, .3], [0., .4, .5], [0., .8, 0.]])
         native = next(v3.sweep(p, moves))
         np.testing.assert_array_equal(native, np.flatnonzero(v3.strict(p, self.move)))
+
+
+class StartFrameTest(unittest.TestCase):
+    def test_pose_origin_does_not_depend_on_future_translation(self):
+        path = np.tile(np.eye(4), (3, 1, 1))
+        path[:, 1, 3] = [-1., -.5, 0.]
+        local = v3.start_frame(path)
+        path[:, :3, 3] += [2., 3., 4.]
+        np.testing.assert_array_equal(local, v3.start_frame(path))
+        np.testing.assert_array_equal(local[:, 1, 3], [0., .5, 1.])

@@ -43,13 +43,20 @@ def reduced(k, depth):
     return sub, depth[:, V[:, None], U]
 
 
+def start_frame(world):
+    """Remove the trial's terminal translation before discretizing the V3 grid."""
+    poses = world @ CV_GL
+    poses[:, :3, 3] -= poses[0, :3, 3].copy()
+    return poses
+
+
 def baseline(k, world, clock, depth, moves):
     """Only issued motions update the snapshot. Query candidates on a shared frozen state."""
     check(Body.radius == .2 and Body.half == .3 and EPS == .001, 'V3 body')
     check(len(world) == len(clock) == len(depth) and np.allclose(world[-1, :3, 3], 0.),
           'decision origin')
     intrinsic, sub = reduced(k, depth)
-    poses = world @ CV_GL
+    poses = start_frame(world)
     dz = float(abs(poses[:, 2, 3]).max())
     valid = (sub > .05) & (sub < 100.)
     empty = np.flatnonzero(~valid.any((1, 2))).tolist()
@@ -90,7 +97,8 @@ def baseline(k, world, clock, depth, moves):
     log.update(peak=max(payloads), last=payloads[-1], headings=headings, state=identity)
     results = {}
     for a in ACTIONS:
-        query = state.query(str(a), np.array([[0., 0., 1.], [*moves[a], 1.]]))
+        start = poses[-1, :3, 3]
+        query = state.query(str(a), np.stack((start, start+np.r_[moves[a], 0.])))
         if query['decision'] == 'PASS':
             check(query['sufficient'] and not query['missing'] and query['reason'] == 'sampled_free',
                   'V3 free coverage')
