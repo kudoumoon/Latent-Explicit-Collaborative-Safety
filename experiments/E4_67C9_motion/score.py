@@ -59,7 +59,7 @@ def dispatch(d, prep):
 
 
 def absolute(s, y, gate, margin):
-    stop = np.broadcast_to(np.arange(34) == 1, y.shape)
+    stop = np.broadcast_to(np.arange(y.shape[-1]) == 1, y.shape)
     valid = np.isfinite(s)
     warn = s > 0 if margin else s >= 0
     def counts(mask):
