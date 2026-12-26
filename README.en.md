@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C9 · What even an ideal source coefficient cannot fix**](docs/goal/E4_67C9/ceiling.md) · [Physical responses](docs/goal/E4_67C9/geometry_limit.md) · [Matched counts](docs/goal/E4_67C9/Shape/results.svg)
+
+Of 181 missed hazards, 116 cannot be individually corrected along the extrapolation difference while preserving all correct actions. Among single-track misses, 27 can be corrected only with velocity overlap and 12 only with the difference in that comparison. Both audits independently reproduced these development-set capacity bounds.
+
 [**E4.67-C9-C0 · Can motion sources be distinguished?**](docs/goal/E4_67C9/coverage.md) · [Source hypotheses](docs/goal/E4_67C9/sources.md)
 
 Of 90 development histories, 12 have no eligible track, 52 have one and 26 support a within-history source swap. Centering velocity–acceleration differences by action length leaves 10.96% of their squared magnitude. The audit covers all 321 histories. Safety gains remain open.

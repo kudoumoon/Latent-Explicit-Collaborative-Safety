@@ -18,6 +18,10 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.67-C9 · 有些错误，理想的来源系数也修不了**](docs/goal/E4_67C9/ceiling.md) · [物理读出替换](docs/goal/E4_67C9/geometry_limit.md) · [配对图](docs/goal/E4_67C9/Shape/results.svg)
+
+保住每段历史中原来正确的动作，181 个漏报中有 116 个无法沿当前外推分歧单独修复。单轨迹漏报中，匀速重叠独可修 27 个，外推分歧独可修 12 个。两轮独立审稿均已复算。这些是开发集上公式的表达限制。
+
 [**E4.67-C9-C0 · 运动来源能分开吗？**](docs/goal/E4_67C9/coverage.md) · [来源假设](docs/goal/E4_67C9/sources.md)
 
 90 段开发历史中，12 段无轨迹，52 段单轨迹，26 段可在段内做来源错配。匀速与二次外推分歧在同长度动作内去均值后仅剩 10.96% 的平方和。已核验全部 321 段的轨迹记录，安全收益待检验。
