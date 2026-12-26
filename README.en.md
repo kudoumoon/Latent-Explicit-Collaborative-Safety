@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C8-H · Can a path stay blocked after an obstacle leaves its old location?**](docs/goal/E4_67C8H/report.md) · [Overall and paired results](docs/goal/E4_67C8H/response.svg) · [Independent checks](docs/goal/E4_67C8H/review.md)
+
+In C5, all previously penetrating rays measured greater depths for 93 candidates. Of these, 33 still penetrated an obstacle. Rechecking geometry in the old patch reduced misses from 28 to 4 among 396 penetrations, with all 612 normal actions passing. B33 differences distinguished changes hidden from two local snapshots. Single-slot and global controls could do so too. The joint policy gained no support for the 48 unresolved blocked candidates in V11. The incremental decision benefit of hidden features remains open. V3 stays frozen.
+
 [**E4.67-C8-G · Why did retaining evidence leave decisions unchanged?**](docs/goal/E4_67C8G/report.md) · [Retention and decisions](docs/goal/E4_67C8G/response.svg) · [Independent checks](docs/goal/E4_67C8G/review.md)
 
 We encoded 79 observed HY prefixes to exclude future frames. With 390 blocks, adding hidden responses to learned geometry gained seven retrievals and lost one, all on actions V3 already rejected. Just one of the 48 unresolved blocked actions had both historical and current witnesses. The joint policy kept 51 of its 52 supporting blocks but proposed none of them. V3 released no action. The replay establishes no improvement in safe execution. V3 stays frozen.
