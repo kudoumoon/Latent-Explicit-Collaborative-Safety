@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C8-G · Why did retaining evidence leave decisions unchanged?**](docs/goal/E4_67C8G/report.md) · [Retention and decisions](docs/goal/E4_67C8G/response.svg) · [Independent checks](docs/goal/E4_67C8G/review.md)
+
+We encoded 79 observed HY prefixes to exclude future frames. With 390 blocks, adding hidden responses to learned geometry gained seven retrievals and lost one, all on actions V3 already rejected. Just one of the 48 unresolved blocked actions had both historical and current witnesses. The joint policy kept 51 of its 52 supporting blocks but proposed none of them. V3 released no action. The replay establishes no improvement in safe execution. V3 stays frozen.
+
 [**E4.67-C8-F · Which historical locations should we check first?**](docs/goal/E4_67C8F/report.md) · [Proposals and hits](docs/goal/E4_67C8F/response.svg) · [Independent checks and recovery](docs/goal/E4_67C8F/review.md)
 
 With up to two depth summaries and one detailed check, the frozen C4 joint head found historical evidence for 92 of 139 blocked actions. A separately fitted geometry head found evidence for 69. Their top-two lists differed by 22 in coverage. Restricting access to the most recent half of the old slots cost the joint head 24 prior hits. In 22 of those cases no supporting point remained accessible. Two ways of removing the response gap between bins both hurt localization but changed alarms in opposite directions. This V11 development panel lacks matched V3 decisions.
