@@ -99,6 +99,8 @@ def predict(geo, labels, how, implicit):
     elif how == 'B':
         address = cross(implicit['address'], gate, n)[0]
         yield one('address', local, address)
+        for name in ('template_local', 'template_side'):
+            yield one(name, local, address, cross(implicit[name], gate, n)[0])
         for key in ('H', 'Z'):
             for tag, alt in [('global', None), ('local', 'shift'), ('shift', None),
                              ('side', 'side_shift'), ('side_shift', None), ('side_global', None)]:

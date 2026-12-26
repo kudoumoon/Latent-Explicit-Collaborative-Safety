@@ -60,6 +60,10 @@ def main(data, prep, out, stage, folders):
     n = 3 if stage == 'A' else 4
     require(len(folders) == n and stage in ('A', 'B'), 'feature inputs')
     geo = load(ledger(folders[:3], info['geo']), exclude=('sites',))
+    if stage == 'B':
+        bound = json.loads((folders[3]/'done.json').read_bytes())
+        require(bound['geo'] == info['geo'] and
+                bound['sites'] == [sha(p/'done.json') for p in folders[:3]], 'address mismatch')
     extra = {} if n == 3 else load(ledger(folders[3:], info['vision']))
     labels = supervise(data, prep, geo['actions'])
     scores, coef = {}, {}
