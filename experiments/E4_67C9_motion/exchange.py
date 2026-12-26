@@ -92,6 +92,7 @@ def main(data, prep, support, fit_a, fit_c, fit_r, out, *tracks):
                 d.append((tr['accel']-tr['velocity'])[keep])
     require(size.shape == (321,) and size.sum() == 424 and size[:231].sum() == 318, 'C0')
     scores = {}
+    replay = {}
     for folder, stage, meta in [(fit_c, 'C', c_meta), (fit_r, 'R', r_meta)]:
         orig = read_scores(folder, info, stage)
         require(meta['coeff'] == sha(folder/'coeff.npz'), 'coefficient integrity')
@@ -106,7 +107,16 @@ def main(data, prep, support, fit_a, fit_c, fit_r, out, *tracks):
                     a, d, rows, strict=True)], axis=1)
                 require(np.array_equal(out3[0], orig[k]), 'frozen score replay '+k)
                 if k == 'H_local':
-                    require(np.array_equal(out3[1], orig['H_local_roll']), 'frozen roll')
+                    # The original intervention rolls the feature matrix before
+                    # dot products. Use its archived coefficients for exact replay.
+                    stored = np.split(f['H_local_roll'], size.cumsum()[:-1])[231:]
+                    rolled = np.stack([b + v @ dj for b, dj, v in zip(a, d, stored, strict=True)])
+                    require(np.array_equal(rolled, orig['H_local_roll']), 'frozen roll')
+                    replay['max_roll_difference'] = float(np.max(np.abs(out3[1]-rolled)))
+                    replay['different_cells'] = int(np.sum(out3[1] != rolled))
+                    require(replay['max_roll_difference'] < 1e-10 and
+                            np.array_equal(rolled >= 0, out3[1] >= 0), 'coefficient roll drift')
+                    out3[1] = rolled
                 key = stage+'_'+k if stage == 'C' else k
                 require(key not in scores, 'name collision')
                 scores[key] = out3
@@ -119,8 +129,10 @@ def main(data, prep, support, fit_a, fit_c, fit_r, out, *tracks):
     summary = {k: review(v.reshape(3, -1)[:, ix], a.ravel()[ix], y, gate, scenes, multi)
                for k, v in scores.items()}
     save(out/'exchange.json', summary)
+    save(out/'replay.json', replay)
     save(out/'done.json', dict(inputs=[sha(p/'done.json') for p in (support, fit_a, fit_c, fit_r)],
-                               variants=sha(out/'variants.npz'), exchange=sha(out/'exchange.json')))
+                               replay=sha(out/'replay.json'), variants=sha(out/'variants.npz'),
+                               exchange=sha(out/'exchange.json')))
     print('verified', len(scores), 'assignments')
 
 
