@@ -18,6 +18,10 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C9-C0 · Can motion sources be distinguished?**](docs/goal/E4_67C9/coverage.md) · [Source hypotheses](docs/goal/E4_67C9/sources.md)
+
+Of 90 development histories, 12 have no eligible track, 52 have one and 26 support a within-history source swap. Centering velocity–acceleration differences by action length leaves 10.96% of their squared magnitude. The audit covers all 321 histories. Safety gains remain open.
+
 [**E4.67-C9-A · Which route becomes risky?**](docs/goal/E4_67C9/report.md) · [Results](docs/goal/E4_67C9/A/results.svg) · [Independent review](docs/goal/E4_67C9/review.md)
 
 On 59 matched development history pairs, the full local depth readout passed the action-specific change test in 37.94% of cases under scene weighting. Its within-group permutation mean was 26.98%. Only 1.68% passed all four binary decisions. Quadratic extrapolation caught 37 additional dynamic blocks, missed 25 previously detected ones and added a net 142 false alarms on free moves.
