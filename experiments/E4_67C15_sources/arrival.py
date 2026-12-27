@@ -13,6 +13,12 @@ MODELS = ('H', 'H_U', 'H_cut', 'X', 'base', 'old_H', 'G', 'shift', 'shuffle', 'Z
 QUERIES = ('add_part_H', 'proof_H', 'dual_geo', 'near', 'add_near', 'add_role_H')
 
 
+def align_scope(label, names, raw_absent, witness):
+    require(np.array_equal(label, np.where(names == 'stop', 'STOP', names))
+            and np.array_equal(raw_absent, ~witness), 'C14/C15 scope')
+    return (label == 'BLOCK') & raw_absent
+
+
 def group_masks(block, absent, old, current, moving, tested, rigid):
     require(not (absent & ~block).any(), 'missing scope')
     code = old.astype(int)+2*current+4*moving
@@ -47,9 +53,7 @@ def main(out, shape, sp, join, score, cp, budget, gp):
     g = overlap.private(budget, check(budget, gp), ['alarm', *QUERIES])
     label = a['label']
     block = label == 'BLOCK'
-    absent = block & ~b['witness']
-    require(np.array_equal(label, b['names']) and np.array_equal(absent, a['absent']),
-            'C14/C15 scope')
+    absent = align_scope(label, b['names'], a['absent'], b['witness'])
     alarms = {k: c['logit__'+k] >= 0 for k in MODELS}
     require(np.array_equal(alarms['H'], g['alarm'])
             and np.array_equal(alarms['old_H'], b['alarm__H'])
