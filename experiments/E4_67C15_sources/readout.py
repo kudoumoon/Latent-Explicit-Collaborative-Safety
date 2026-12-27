@@ -100,7 +100,7 @@ def main(out, fit, pin, target, original, clock, table, bridge):
     for k, v in z.items():
         raw['logit__'+k] = v
     summary = dict(population=scope, risk=report, location=ranks)
-    memory.save(out, dict(fit=pin, target=transport.A, d2=memory.D2, clock=s.CLOCK,
+    memory.save(out, dict(readout_script=digest(__file__), fit=pin, target=transport.A, d2=memory.D2, clock=s.CLOCK,
                           table=s.EVAL, bridge=s.D3), summary, raw)
 
 
