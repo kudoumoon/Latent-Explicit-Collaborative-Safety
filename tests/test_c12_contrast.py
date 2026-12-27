@@ -6,6 +6,15 @@ from experiments.E4_67C12_diagnosis.contrast import diff, equal_bits, exact, rea
 
 
 class ContrastTest(unittest.TestCase):
+    def test_scatter(self):
+        from experiments.E4_67C12_diagnosis.contrast import scatter, COUNT
+        x = np.arange(5*COUNT*9, dtype=np.uint8).reshape(5, COUNT, 9)
+        ids = np.array([100, 8, COUNT-1])
+        p = scatter(dict(hit=x, supported=255-x), ids)
+        np.testing.assert_array_equal(p[..., 0][:, ids], x[:, ids])
+        np.testing.assert_array_equal(p[..., 1][:, ids], 255-x[:, ids])
+        self.assertFalse(p[:, 12].any())
+
     def test_signed_identity(self):
         raw = np.array(list(product([0, 1], repeat=4)), dtype=np.uint8)
         for width in (2, 4):

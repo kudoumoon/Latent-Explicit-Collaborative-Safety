@@ -59,6 +59,12 @@ def equal_bits(packed, rows):
     return np.asarray(same)
 
 
+def scatter(data, idx):
+    p = np.zeros((5, COUNT, 9, 2), np.uint8)
+    p[:, idx] = np.stack([data[k][:, idx] for k in ('hit', 'supported')], axis=-1)
+    return p
+
+
 def response(folder, pins, actions, plan, expected):
     # Slot/pixel IDs remain fixed within a matched triad, not object identities.
     bits = np.empty((90, 34, COUNT*18//8), dtype=np.uint8)
@@ -67,9 +73,7 @@ def response(folder, pins, actions, plan, expected):
         require(np.array_equal(data['actions'], act), 'action alignment')
         idx = plan[i] if plan is not None else np.arange(COUNT)
         require(np.array_equal(counts(data, idx), expected[i]), 'D3 tally replay')
-        p = np.zeros((5, COUNT, 9, 2), np.uint8)
-        p[:, idx, :, 0] = data['hit'][:, idx]
-        p[:, idx, :, 1] = data['supported'][:, idx]
+        p = scatter(data, idx)
         raw = np.unpackbits(p, axis=0, count=34).reshape(34, 3, -1, 9, 2)
         require(np.array_equal(raw.sum(2).reshape(34, 54), expected[i]), 'address reconstruction')
         bits[i] = np.packbits(raw.reshape(34, -1), axis=1)
