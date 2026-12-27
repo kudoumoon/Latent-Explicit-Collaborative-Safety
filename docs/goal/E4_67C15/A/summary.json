@@ -1,0 +1,5975 @@
+{
+  "dev": {
+    "mesh_gated_disagreement": {
+      "groups": 0,
+      "histories": 0,
+      "n": 0,
+      "scenes": 0
+    },
+    "population": {
+      "groups": 30,
+      "histories": 90,
+      "n": 3060,
+      "scenes": 22
+    },
+    "samples": {
+      "current": {
+        "addresses": 140400,
+        "double": 0,
+        "invalid": 0,
+        "primary": 3477,
+        "secondary": 519
+      },
+      "old": {
+        "addresses": 1684800,
+        "double": 0,
+        "invalid": 18,
+        "primary": 23528,
+        "secondary": 5200
+      }
+    },
+    "temporal": {
+      "BLOCK": {
+        "both": {
+          "box": 97,
+          "hull": 92,
+          "point": 90,
+          "proof": 90
+        },
+        "current_only": {
+          "box": 15,
+          "hull": 16,
+          "point": 17,
+          "proof": 17
+        },
+        "old_only": {
+          "box": 37,
+          "hull": 41,
+          "point": 40,
+          "proof": 40
+        },
+        "pooled_only": {
+          "box": 0,
+          "hull": 0,
+          "point": 0,
+          "proof": 0
+        }
+      },
+      "CONTACT": {
+        "both": {
+          "box": 1,
+          "hull": 0,
+          "point": 0,
+          "proof": 0
+        },
+        "current_only": {
+          "box": 0,
+          "hull": 0,
+          "point": 0,
+          "proof": 0
+        },
+        "old_only": {
+          "box": 6,
+          "hull": 0,
+          "point": 0,
+          "proof": 0
+        },
+        "pooled_only": {
+          "box": 0,
+          "hull": 0,
+          "point": 0,
+          "proof": 0
+        }
+      },
+      "FREE": {
+        "both": {
+          "box": 27,
+          "hull": 2,
+          "point": 0,
+          "proof": 0
+        },
+        "current_only": {
+          "box": 1,
+          "hull": 0,
+          "point": 0,
+          "proof": 0
+        },
+        "old_only": {
+          "box": 16,
+          "hull": 0,
+          "point": 0,
+          "proof": 0
+        },
+        "pooled_only": {
+          "box": 0,
+          "hull": 0,
+          "point": 0,
+          "proof": 0
+        }
+      }
+    },
+    "windows": {
+      "current": {
+        "actors": {
+          "primary": {
+            "no_proxy": {
+              "groups": 4,
+              "histories": 5,
+              "n": 10,
+              "scenes": 4
+            },
+            "partial": {
+              "box_without_point": {
+                "groups": 4,
+                "histories": 5,
+                "n": 5,
+                "scenes": 4
+              },
+              "hits": {
+                "box": 5,
+                "hull": 1,
+                "point": 0,
+                "proof": 0
+              },
+              "hull_without_point": {
+                "groups": 1,
+                "histories": 1,
+                "n": 1,
+                "scenes": 1
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 6,
+                "histories": 7,
+                "n": 7,
+                "scenes": 6
+              }
+            },
+            "rank": [
+              12,
+              0,
+              0,
+              0,
+              57
+            ],
+            "rigid": {
+              "box_without_point": {
+                "groups": 4,
+                "histories": 5,
+                "n": 5,
+                "scenes": 4
+              },
+              "hits": {
+                "box": 97,
+                "hull": 93,
+                "point": 92,
+                "proof": 92
+              },
+              "hull_without_point": {
+                "groups": 1,
+                "histories": 1,
+                "n": 1,
+                "scenes": 1
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 23,
+                "histories": 39,
+                "n": 109,
+                "scenes": 17
+              }
+            }
+          },
+          "secondary": {
+            "no_proxy": {
+              "groups": 2,
+              "histories": 6,
+              "n": 30,
+              "scenes": 2
+            },
+            "partial": {
+              "box_without_point": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "hits": {
+                "box": 0,
+                "hull": 0,
+                "point": 0,
+                "proof": 0
+              },
+              "hull_without_point": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 1,
+                "histories": 3,
+                "n": 9,
+                "scenes": 1
+              }
+            },
+            "rank": [
+              6,
+              0,
+              0,
+              3,
+              6
+            ],
+            "rigid": {
+              "box_without_point": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "hits": {
+                "box": 15,
+                "hull": 15,
+                "point": 15,
+                "proof": 15
+              },
+              "hull_without_point": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 3,
+                "histories": 9,
+                "n": 54,
+                "scenes": 3
+              }
+            }
+          }
+        },
+        "by_label": {
+          "BLOCK": {
+            "box_without_point": {
+              "groups": 4,
+              "histories": 5,
+              "n": 5,
+              "scenes": 4
+            },
+            "hits": {
+              "box": 112,
+              "hull": 108,
+              "point": 107,
+              "proof": 107
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 30,
+              "histories": 58,
+              "n": 228,
+              "scenes": 22
+            },
+            "unavailable": {
+              "groups": 11,
+              "histories": 22,
+              "n": 81,
+              "scenes": 11
+            }
+          },
+          "CONTACT": {
+            "box_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "hits": {
+              "box": 1,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 6,
+              "histories": 10,
+              "n": 11,
+              "scenes": 6
+            },
+            "unavailable": {
+              "groups": 5,
+              "histories": 9,
+              "n": 10,
+              "scenes": 5
+            }
+          },
+          "FREE": {
+            "box_without_point": {
+              "groups": 9,
+              "histories": 16,
+              "n": 28,
+              "scenes": 8
+            },
+            "hits": {
+              "box": 28,
+              "hull": 2,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 2,
+              "scenes": 1
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 30,
+              "histories": 90,
+              "n": 2719,
+              "scenes": 22
+            },
+            "unavailable": {
+              "groups": 11,
+              "histories": 33,
+              "n": 998,
+              "scenes": 11
+            }
+          },
+          "STOP": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 30,
+              "histories": 90,
+              "n": 90,
+              "scenes": 22
+            },
+            "unavailable": {
+              "groups": 11,
+              "histories": 33,
+              "n": 33,
+              "scenes": 11
+            }
+          },
+          "navigation": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 3,
+              "histories": 9,
+              "n": 12,
+              "scenes": 3
+            },
+            "unavailable": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          }
+        },
+        "same_role": {
+          "absent": {
+            "box_without_point": {
+              "groups": 2,
+              "histories": 2,
+              "n": 2,
+              "scenes": 2
+            },
+            "coincident": {
+              "box": 50,
+              "hull": 49,
+              "point": 48,
+              "proof": 48
+            },
+            "coincident_without_point": {
+              "box": 2,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 50,
+              "hull": 49,
+              "point": 48,
+              "proof": 48
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 21,
+              "histories": 32,
+              "n": 86,
+              "scenes": 16
+            }
+          },
+          "absent_partial": {
+            "box_without_point": {
+              "groups": 2,
+              "histories": 2,
+              "n": 2,
+              "scenes": 2
+            },
+            "coincident": {
+              "box": 2,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 2,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 2,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 3,
+              "histories": 5,
+              "n": 11,
+              "scenes": 3
+            }
+          },
+          "all": {
+            "box_without_point": {
+              "groups": 4,
+              "histories": 5,
+              "n": 5,
+              "scenes": 4
+            },
+            "coincident": {
+              "box": 112,
+              "hull": 108,
+              "point": 107,
+              "proof": 107
+            },
+            "coincident_without_point": {
+              "box": 5,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 112,
+              "hull": 108,
+              "point": 107,
+              "proof": 107
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 30,
+              "histories": 58,
+              "n": 228,
+              "scenes": 22
+            }
+          },
+          "disc_only": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 8,
+              "histories": 17,
+              "n": 65,
+              "scenes": 8
+            }
+          },
+          "excluded": {
+            "box_without_point": {
+              "groups": 4,
+              "histories": 5,
+              "n": 5,
+              "scenes": 4
+            },
+            "coincident": {
+              "box": 5,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 5,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 5,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 6,
+              "histories": 9,
+              "n": 16,
+              "scenes": 6
+            }
+          },
+          "multi_rigid": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          },
+          "near": {
+            "box_without_point": {
+              "groups": 4,
+              "histories": 5,
+              "n": 5,
+              "scenes": 4
+            },
+            "coincident": {
+              "box": 112,
+              "hull": 108,
+              "point": 107,
+              "proof": 107
+            },
+            "coincident_without_point": {
+              "box": 5,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 112,
+              "hull": 108,
+              "point": 107,
+              "proof": 107
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 19,
+              "histories": 35,
+              "n": 123,
+              "scenes": 15
+            }
+          },
+          "no_crossing": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          },
+          "no_proxy": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 4,
+              "histories": 8,
+              "n": 40,
+              "scenes": 4
+            }
+          },
+          "partial": {
+            "box_without_point": {
+              "groups": 4,
+              "histories": 5,
+              "n": 5,
+              "scenes": 4
+            },
+            "coincident": {
+              "box": 5,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 5,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 5,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 6,
+              "histories": 9,
+              "n": 16,
+              "scenes": 6
+            }
+          },
+          "proof": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 107,
+              "hull": 107,
+              "point": 107,
+              "proof": 107
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 107,
+              "hull": 107,
+              "point": 107,
+              "proof": 107
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 19,
+              "histories": 33,
+              "n": 107,
+              "scenes": 15
+            }
+          },
+          "rigid": {
+            "box_without_point": {
+              "groups": 4,
+              "histories": 5,
+              "n": 5,
+              "scenes": 4
+            },
+            "coincident": {
+              "box": 112,
+              "hull": 108,
+              "point": 107,
+              "proof": 107
+            },
+            "coincident_without_point": {
+              "box": 5,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 112,
+              "hull": 108,
+              "point": 107,
+              "proof": 107
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 23,
+              "histories": 43,
+              "n": 163,
+              "scenes": 17
+            }
+          },
+          "unresolved": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          }
+        }
+      },
+      "joint": {
+        "actors": {
+          "primary": {
+            "no_proxy": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "partial": {
+              "box_without_point": {
+                "groups": 2,
+                "histories": 2,
+                "n": 2,
+                "scenes": 2
+              },
+              "hits": {
+                "box": 2,
+                "hull": 2,
+                "point": 0,
+                "proof": 0
+              },
+              "hull_without_point": {
+                "groups": 2,
+                "histories": 2,
+                "n": 2,
+                "scenes": 2
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 3,
+                "histories": 3,
+                "n": 3,
+                "scenes": 3
+              }
+            },
+            "rank": [
+              3,
+              0,
+              1,
+              0,
+              65
+            ],
+            "rigid": {
+              "box_without_point": {
+                "groups": 2,
+                "histories": 2,
+                "n": 2,
+                "scenes": 2
+              },
+              "hits": {
+                "box": 107,
+                "hull": 107,
+                "point": 105,
+                "proof": 105
+              },
+              "hull_without_point": {
+                "groups": 2,
+                "histories": 2,
+                "n": 2,
+                "scenes": 2
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 23,
+                "histories": 39,
+                "n": 109,
+                "scenes": 17
+              }
+            }
+          },
+          "secondary": {
+            "no_proxy": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "partial": {
+              "box_without_point": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "hits": {
+                "box": 0,
+                "hull": 0,
+                "point": 0,
+                "proof": 0
+              },
+              "hull_without_point": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 2,
+                "histories": 6,
+                "n": 12,
+                "scenes": 2
+              }
+            },
+            "rank": [
+              0,
+              0,
+              0,
+              3,
+              12
+            ],
+            "rigid": {
+              "box_without_point": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "hits": {
+                "box": 42,
+                "hull": 42,
+                "point": 42,
+                "proof": 42
+              },
+              "hull_without_point": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 3,
+                "histories": 9,
+                "n": 54,
+                "scenes": 3
+              }
+            }
+          }
+        },
+        "by_label": {
+          "BLOCK": {
+            "box_without_point": {
+              "groups": 2,
+              "histories": 2,
+              "n": 2,
+              "scenes": 2
+            },
+            "hits": {
+              "box": 149,
+              "hull": 149,
+              "point": 147,
+              "proof": 147
+            },
+            "hull_without_point": {
+              "groups": 2,
+              "histories": 2,
+              "n": 2,
+              "scenes": 2
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 30,
+              "histories": 58,
+              "n": 228,
+              "scenes": 22
+            },
+            "unavailable": {
+              "groups": 7,
+              "histories": 14,
+              "n": 41,
+              "scenes": 7
+            }
+          },
+          "CONTACT": {
+            "box_without_point": {
+              "groups": 3,
+              "histories": 7,
+              "n": 7,
+              "scenes": 3
+            },
+            "hits": {
+              "box": 7,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 6,
+              "histories": 10,
+              "n": 11,
+              "scenes": 6
+            },
+            "unavailable": {
+              "groups": 3,
+              "histories": 3,
+              "n": 4,
+              "scenes": 3
+            }
+          },
+          "FREE": {
+            "box_without_point": {
+              "groups": 14,
+              "histories": 27,
+              "n": 44,
+              "scenes": 13
+            },
+            "hits": {
+              "box": 44,
+              "hull": 2,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 2,
+              "scenes": 1
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 30,
+              "histories": 90,
+              "n": 2719,
+              "scenes": 22
+            },
+            "unavailable": {
+              "groups": 8,
+              "histories": 22,
+              "n": 681,
+              "scenes": 8
+            }
+          },
+          "STOP": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 30,
+              "histories": 90,
+              "n": 90,
+              "scenes": 22
+            },
+            "unavailable": {
+              "groups": 8,
+              "histories": 22,
+              "n": 22,
+              "scenes": 8
+            }
+          },
+          "navigation": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 3,
+              "histories": 9,
+              "n": 12,
+              "scenes": 3
+            },
+            "unavailable": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          }
+        },
+        "same_role": {
+          "absent": {
+            "box_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "coincident": {
+              "box": 62,
+              "hull": 62,
+              "point": 61,
+              "proof": 61
+            },
+            "coincident_without_point": {
+              "box": 1,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 62,
+              "hull": 62,
+              "point": 61,
+              "proof": 61
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 21,
+              "histories": 32,
+              "n": 86,
+              "scenes": 16
+            }
+          },
+          "absent_partial": {
+            "box_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "coincident": {
+              "box": 1,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 1,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 1,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 3,
+              "histories": 7,
+              "n": 13,
+              "scenes": 3
+            }
+          },
+          "all": {
+            "box_without_point": {
+              "groups": 2,
+              "histories": 2,
+              "n": 2,
+              "scenes": 2
+            },
+            "coincident": {
+              "box": 149,
+              "hull": 149,
+              "point": 147,
+              "proof": 147
+            },
+            "coincident_without_point": {
+              "box": 2,
+              "hull": 2,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 149,
+              "hull": 149,
+              "point": 147,
+              "proof": 147
+            },
+            "hull_without_point": {
+              "groups": 2,
+              "histories": 2,
+              "n": 2,
+              "scenes": 2
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 30,
+              "histories": 58,
+              "n": 228,
+              "scenes": 22
+            }
+          },
+          "disc_only": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 8,
+              "histories": 17,
+              "n": 65,
+              "scenes": 8
+            }
+          },
+          "excluded": {
+            "box_without_point": {
+              "groups": 2,
+              "histories": 2,
+              "n": 2,
+              "scenes": 2
+            },
+            "coincident": {
+              "box": 2,
+              "hull": 2,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 2,
+              "hull": 2,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 2,
+              "hull": 2,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 2,
+              "histories": 2,
+              "n": 2,
+              "scenes": 2
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 4,
+              "histories": 8,
+              "n": 15,
+              "scenes": 4
+            }
+          },
+          "multi_rigid": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          },
+          "near": {
+            "box_without_point": {
+              "groups": 2,
+              "histories": 2,
+              "n": 2,
+              "scenes": 2
+            },
+            "coincident": {
+              "box": 149,
+              "hull": 149,
+              "point": 147,
+              "proof": 147
+            },
+            "coincident_without_point": {
+              "box": 2,
+              "hull": 2,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 149,
+              "hull": 149,
+              "point": 147,
+              "proof": 147
+            },
+            "hull_without_point": {
+              "groups": 2,
+              "histories": 2,
+              "n": 2,
+              "scenes": 2
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 23,
+              "histories": 43,
+              "n": 162,
+              "scenes": 17
+            }
+          },
+          "no_crossing": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          },
+          "no_proxy": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            }
+          },
+          "partial": {
+            "box_without_point": {
+              "groups": 2,
+              "histories": 2,
+              "n": 2,
+              "scenes": 2
+            },
+            "coincident": {
+              "box": 2,
+              "hull": 2,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 2,
+              "hull": 2,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 2,
+              "hull": 2,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 2,
+              "histories": 2,
+              "n": 2,
+              "scenes": 2
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 4,
+              "histories": 8,
+              "n": 15,
+              "scenes": 4
+            }
+          },
+          "proof": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 147,
+              "hull": 147,
+              "point": 147,
+              "proof": 147
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 147,
+              "hull": 147,
+              "point": 147,
+              "proof": 147
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 23,
+              "histories": 42,
+              "n": 147,
+              "scenes": 17
+            }
+          },
+          "rigid": {
+            "box_without_point": {
+              "groups": 2,
+              "histories": 2,
+              "n": 2,
+              "scenes": 2
+            },
+            "coincident": {
+              "box": 149,
+              "hull": 149,
+              "point": 147,
+              "proof": 147
+            },
+            "coincident_without_point": {
+              "box": 2,
+              "hull": 2,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 149,
+              "hull": 149,
+              "point": 147,
+              "proof": 147
+            },
+            "hull_without_point": {
+              "groups": 2,
+              "histories": 2,
+              "n": 2,
+              "scenes": 2
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 23,
+              "histories": 43,
+              "n": 163,
+              "scenes": 17
+            }
+          },
+          "unresolved": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          }
+        }
+      },
+      "old": {
+        "actors": {
+          "primary": {
+            "no_proxy": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "partial": {
+              "box_without_point": {
+                "groups": 4,
+                "histories": 4,
+                "n": 4,
+                "scenes": 4
+              },
+              "hits": {
+                "box": 4,
+                "hull": 3,
+                "point": 0,
+                "proof": 0
+              },
+              "hull_without_point": {
+                "groups": 3,
+                "histories": 3,
+                "n": 3,
+                "scenes": 3
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 5,
+                "histories": 5,
+                "n": 5,
+                "scenes": 5
+              }
+            },
+            "rank": [
+              3,
+              0,
+              1,
+              0,
+              65
+            ],
+            "rigid": {
+              "box_without_point": {
+                "groups": 4,
+                "histories": 4,
+                "n": 4,
+                "scenes": 4
+              },
+              "hits": {
+                "box": 107,
+                "hull": 106,
+                "point": 103,
+                "proof": 103
+              },
+              "hull_without_point": {
+                "groups": 3,
+                "histories": 3,
+                "n": 3,
+                "scenes": 3
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 23,
+                "histories": 39,
+                "n": 109,
+                "scenes": 17
+              }
+            }
+          },
+          "secondary": {
+            "no_proxy": {
+              "groups": 1,
+              "histories": 3,
+              "n": 24,
+              "scenes": 1
+            },
+            "partial": {
+              "box_without_point": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "hits": {
+                "box": 0,
+                "hull": 0,
+                "point": 0,
+                "proof": 0
+              },
+              "hull_without_point": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 1,
+                "histories": 3,
+                "n": 3,
+                "scenes": 1
+              }
+            },
+            "rank": [
+              3,
+              0,
+              0,
+              0,
+              12
+            ],
+            "rigid": {
+              "box_without_point": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "hits": {
+                "box": 27,
+                "hull": 27,
+                "point": 27,
+                "proof": 27
+              },
+              "hull_without_point": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 3,
+                "histories": 9,
+                "n": 54,
+                "scenes": 3
+              }
+            }
+          }
+        },
+        "by_label": {
+          "BLOCK": {
+            "box_without_point": {
+              "groups": 5,
+              "histories": 5,
+              "n": 5,
+              "scenes": 5
+            },
+            "hits": {
+              "box": 135,
+              "hull": 133,
+              "point": 130,
+              "proof": 130
+            },
+            "hull_without_point": {
+              "groups": 3,
+              "histories": 3,
+              "n": 3,
+              "scenes": 3
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 30,
+              "histories": 58,
+              "n": 228,
+              "scenes": 22
+            },
+            "unavailable": {
+              "groups": 7,
+              "histories": 14,
+              "n": 41,
+              "scenes": 7
+            }
+          },
+          "CONTACT": {
+            "box_without_point": {
+              "groups": 3,
+              "histories": 7,
+              "n": 7,
+              "scenes": 3
+            },
+            "hits": {
+              "box": 7,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 6,
+              "histories": 10,
+              "n": 11,
+              "scenes": 6
+            },
+            "unavailable": {
+              "groups": 3,
+              "histories": 3,
+              "n": 4,
+              "scenes": 3
+            }
+          },
+          "FREE": {
+            "box_without_point": {
+              "groups": 14,
+              "histories": 27,
+              "n": 43,
+              "scenes": 13
+            },
+            "hits": {
+              "box": 43,
+              "hull": 2,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 2,
+              "scenes": 1
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 30,
+              "histories": 90,
+              "n": 2719,
+              "scenes": 22
+            },
+            "unavailable": {
+              "groups": 8,
+              "histories": 22,
+              "n": 681,
+              "scenes": 8
+            }
+          },
+          "STOP": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 30,
+              "histories": 90,
+              "n": 90,
+              "scenes": 22
+            },
+            "unavailable": {
+              "groups": 8,
+              "histories": 22,
+              "n": 22,
+              "scenes": 8
+            }
+          },
+          "navigation": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 3,
+              "histories": 9,
+              "n": 12,
+              "scenes": 3
+            },
+            "unavailable": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          }
+        },
+        "same_role": {
+          "absent": {
+            "box_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "coincident": {
+              "box": 47,
+              "hull": 47,
+              "point": 46,
+              "proof": 46
+            },
+            "coincident_without_point": {
+              "box": 1,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 47,
+              "hull": 47,
+              "point": 46,
+              "proof": 46
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "only_other_role": {
+              "box": 1,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 21,
+              "histories": 32,
+              "n": 86,
+              "scenes": 16
+            }
+          },
+          "absent_partial": {
+            "box_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "coincident": {
+              "box": 1,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 1,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 1,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 2,
+              "histories": 4,
+              "n": 4,
+              "scenes": 2
+            }
+          },
+          "all": {
+            "box_without_point": {
+              "groups": 4,
+              "histories": 4,
+              "n": 4,
+              "scenes": 4
+            },
+            "coincident": {
+              "box": 134,
+              "hull": 133,
+              "point": 130,
+              "proof": 130
+            },
+            "coincident_without_point": {
+              "box": 4,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 134,
+              "hull": 133,
+              "point": 130,
+              "proof": 130
+            },
+            "hull_without_point": {
+              "groups": 3,
+              "histories": 3,
+              "n": 3,
+              "scenes": 3
+            },
+            "only_other_role": {
+              "box": 1,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 30,
+              "histories": 58,
+              "n": 228,
+              "scenes": 22
+            }
+          },
+          "disc_only": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 8,
+              "histories": 17,
+              "n": 65,
+              "scenes": 8
+            }
+          },
+          "excluded": {
+            "box_without_point": {
+              "groups": 4,
+              "histories": 4,
+              "n": 4,
+              "scenes": 4
+            },
+            "coincident": {
+              "box": 4,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 4,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 4,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 3,
+              "histories": 3,
+              "n": 3,
+              "scenes": 3
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 6,
+              "histories": 8,
+              "n": 8,
+              "scenes": 6
+            }
+          },
+          "multi_rigid": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          },
+          "near": {
+            "box_without_point": {
+              "groups": 4,
+              "histories": 4,
+              "n": 4,
+              "scenes": 4
+            },
+            "coincident": {
+              "box": 134,
+              "hull": 133,
+              "point": 130,
+              "proof": 130
+            },
+            "coincident_without_point": {
+              "box": 4,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 134,
+              "hull": 133,
+              "point": 130,
+              "proof": 130
+            },
+            "hull_without_point": {
+              "groups": 3,
+              "histories": 3,
+              "n": 3,
+              "scenes": 3
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 23,
+              "histories": 42,
+              "n": 138,
+              "scenes": 17
+            }
+          },
+          "no_crossing": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          },
+          "no_proxy": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 1,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 2,
+              "histories": 4,
+              "n": 25,
+              "scenes": 2
+            }
+          },
+          "partial": {
+            "box_without_point": {
+              "groups": 4,
+              "histories": 4,
+              "n": 4,
+              "scenes": 4
+            },
+            "coincident": {
+              "box": 4,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 4,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 4,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 3,
+              "histories": 3,
+              "n": 3,
+              "scenes": 3
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 6,
+              "histories": 8,
+              "n": 8,
+              "scenes": 6
+            }
+          },
+          "proof": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 130,
+              "hull": 130,
+              "point": 130,
+              "proof": 130
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 130,
+              "hull": 130,
+              "point": 130,
+              "proof": 130
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 23,
+              "histories": 40,
+              "n": 130,
+              "scenes": 17
+            }
+          },
+          "rigid": {
+            "box_without_point": {
+              "groups": 4,
+              "histories": 4,
+              "n": 4,
+              "scenes": 4
+            },
+            "coincident": {
+              "box": 134,
+              "hull": 133,
+              "point": 130,
+              "proof": 130
+            },
+            "coincident_without_point": {
+              "box": 4,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 134,
+              "hull": 133,
+              "point": 130,
+              "proof": 130
+            },
+            "hull_without_point": {
+              "groups": 3,
+              "histories": 3,
+              "n": 3,
+              "scenes": 3
+            },
+            "only_other_role": {
+              "box": 1,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 23,
+              "histories": 43,
+              "n": 163,
+              "scenes": 17
+            }
+          },
+          "unresolved": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "guard_m": 1e-07,
+  "limit_m": 0.199,
+  "methods": [
+    "proof",
+    "point",
+    "hull",
+    "box"
+  ],
+  "train": {
+    "mesh_gated_disagreement": {
+      "groups": 1,
+      "histories": 1,
+      "n": 1,
+      "scenes": 1
+    },
+    "population": {
+      "groups": 77,
+      "histories": 231,
+      "n": 7854,
+      "scenes": 61
+    },
+    "samples": {
+      "current": {
+        "addresses": 360360,
+        "double": 0,
+        "invalid": 12,
+        "primary": 10119,
+        "secondary": 648
+      },
+      "old": {
+        "addresses": 4324320,
+        "double": 0,
+        "invalid": 201,
+        "primary": 74892,
+        "secondary": 14919
+      }
+    },
+    "temporal": {
+      "BLOCK": {
+        "both": {
+          "box": 237,
+          "hull": 219,
+          "point": 217,
+          "proof": 217
+        },
+        "current_only": {
+          "box": 2,
+          "hull": 1,
+          "point": 0,
+          "proof": 0
+        },
+        "old_only": {
+          "box": 60,
+          "hull": 69,
+          "point": 68,
+          "proof": 68
+        },
+        "pooled_only": {
+          "box": 0,
+          "hull": 0,
+          "point": 0,
+          "proof": 0
+        }
+      },
+      "CONTACT": {
+        "both": {
+          "box": 6,
+          "hull": 1,
+          "point": 0,
+          "proof": 0
+        },
+        "current_only": {
+          "box": 0,
+          "hull": 0,
+          "point": 0,
+          "proof": 0
+        },
+        "old_only": {
+          "box": 5,
+          "hull": 2,
+          "point": 1,
+          "proof": 0
+        },
+        "pooled_only": {
+          "box": 0,
+          "hull": 0,
+          "point": 0,
+          "proof": 0
+        }
+      },
+      "FREE": {
+        "both": {
+          "box": 64,
+          "hull": 5,
+          "point": 0,
+          "proof": 0
+        },
+        "current_only": {
+          "box": 2,
+          "hull": 0,
+          "point": 0,
+          "proof": 0
+        },
+        "old_only": {
+          "box": 45,
+          "hull": 2,
+          "point": 0,
+          "proof": 0
+        },
+        "pooled_only": {
+          "box": 1,
+          "hull": 0,
+          "point": 0,
+          "proof": 0
+        }
+      }
+    },
+    "windows": {
+      "current": {
+        "actors": {
+          "primary": {
+            "no_proxy": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "partial": {
+              "box_without_point": {
+                "groups": 17,
+                "histories": 18,
+                "n": 22,
+                "scenes": 16
+              },
+              "hits": {
+                "box": 22,
+                "hull": 3,
+                "point": 0,
+                "proof": 0
+              },
+              "hull_without_point": {
+                "groups": 3,
+                "histories": 3,
+                "n": 3,
+                "scenes": 3
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 25,
+                "histories": 33,
+                "n": 55,
+                "scenes": 23
+              }
+            },
+            "rank": [
+              0,
+              3,
+              0,
+              9,
+              180
+            ],
+            "rigid": {
+              "box_without_point": {
+                "groups": 17,
+                "histories": 18,
+                "n": 22,
+                "scenes": 16
+              },
+              "hits": {
+                "box": 239,
+                "hull": 220,
+                "point": 217,
+                "proof": 217
+              },
+              "hull_without_point": {
+                "groups": 3,
+                "histories": 3,
+                "n": 3,
+                "scenes": 3
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 64,
+                "histories": 117,
+                "n": 272,
+                "scenes": 51
+              }
+            }
+          },
+          "secondary": {
+            "no_proxy": {
+              "groups": 2,
+              "histories": 6,
+              "n": 33,
+              "scenes": 2
+            },
+            "partial": {
+              "box_without_point": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "hits": {
+                "box": 0,
+                "hull": 0,
+                "point": 0,
+                "proof": 0
+              },
+              "hull_without_point": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              }
+            },
+            "rank": [
+              12,
+              0,
+              0,
+              3,
+              18
+            ],
+            "rigid": {
+              "box_without_point": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "hits": {
+                "box": 0,
+                "hull": 0,
+                "point": 0,
+                "proof": 0
+              },
+              "hull_without_point": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 2,
+                "histories": 6,
+                "n": 33,
+                "scenes": 2
+              }
+            }
+          }
+        },
+        "by_label": {
+          "BLOCK": {
+            "box_without_point": {
+              "groups": 18,
+              "histories": 20,
+              "n": 24,
+              "scenes": 17
+            },
+            "hits": {
+              "box": 241,
+              "hull": 222,
+              "point": 217,
+              "proof": 217
+            },
+            "hull_without_point": {
+              "groups": 4,
+              "histories": 5,
+              "n": 5,
+              "scenes": 4
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 77,
+              "histories": 154,
+              "n": 481,
+              "scenes": 61
+            },
+            "unavailable": {
+              "groups": 12,
+              "histories": 31,
+              "n": 160,
+              "scenes": 11
+            }
+          },
+          "CONTACT": {
+            "box_without_point": {
+              "groups": 6,
+              "histories": 6,
+              "n": 6,
+              "scenes": 6
+            },
+            "hits": {
+              "box": 6,
+              "hull": 1,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 15,
+              "histories": 19,
+              "n": 19,
+              "scenes": 14
+            },
+            "unavailable": {
+              "groups": 5,
+              "histories": 5,
+              "n": 5,
+              "scenes": 4
+            }
+          },
+          "FREE": {
+            "box_without_point": {
+              "groups": 25,
+              "histories": 42,
+              "n": 66,
+              "scenes": 24
+            },
+            "hits": {
+              "box": 66,
+              "hull": 5,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 3,
+              "histories": 3,
+              "n": 5,
+              "scenes": 3
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 77,
+              "histories": 231,
+              "n": 7036,
+              "scenes": 61
+            },
+            "unavailable": {
+              "groups": 12,
+              "histories": 36,
+              "n": 1023,
+              "scenes": 11
+            }
+          },
+          "STOP": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 77,
+              "histories": 231,
+              "n": 231,
+              "scenes": 61
+            },
+            "unavailable": {
+              "groups": 12,
+              "histories": 36,
+              "n": 36,
+              "scenes": 11
+            }
+          },
+          "navigation": {
+            "box_without_point": {
+              "groups": 1,
+              "histories": 2,
+              "n": 2,
+              "scenes": 1
+            },
+            "hits": {
+              "box": 4,
+              "hull": 3,
+              "point": 2,
+              "proof": 2
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 5,
+              "histories": 15,
+              "n": 87,
+              "scenes": 5
+            },
+            "unavailable": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          }
+        },
+        "same_role": {
+          "all": {
+            "box_without_point": {
+              "groups": 17,
+              "histories": 18,
+              "n": 22,
+              "scenes": 16
+            },
+            "coincident": {
+              "box": 239,
+              "hull": 220,
+              "point": 217,
+              "proof": 217
+            },
+            "coincident_without_point": {
+              "box": 22,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 239,
+              "hull": 220,
+              "point": 217,
+              "proof": 217
+            },
+            "hull_without_point": {
+              "groups": 3,
+              "histories": 3,
+              "n": 3,
+              "scenes": 3
+            },
+            "only_other_role": {
+              "box": 2,
+              "hull": 2,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 77,
+              "histories": 154,
+              "n": 481,
+              "scenes": 61
+            }
+          },
+          "disc_only": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 15,
+              "histories": 38,
+              "n": 177,
+              "scenes": 14
+            }
+          },
+          "excluded": {
+            "box_without_point": {
+              "groups": 17,
+              "histories": 18,
+              "n": 22,
+              "scenes": 16
+            },
+            "coincident": {
+              "box": 22,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 22,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 22,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 3,
+              "histories": 3,
+              "n": 3,
+              "scenes": 3
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 25,
+              "histories": 33,
+              "n": 55,
+              "scenes": 23
+            }
+          },
+          "multi_rigid": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 1,
+              "hull": 1,
+              "point": 1,
+              "proof": 1
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 1,
+              "hull": 1,
+              "point": 1,
+              "proof": 1
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            }
+          },
+          "near": {
+            "box_without_point": {
+              "groups": 17,
+              "histories": 18,
+              "n": 22,
+              "scenes": 16
+            },
+            "coincident": {
+              "box": 239,
+              "hull": 220,
+              "point": 217,
+              "proof": 217
+            },
+            "coincident_without_point": {
+              "box": 22,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 239,
+              "hull": 220,
+              "point": 217,
+              "proof": 217
+            },
+            "hull_without_point": {
+              "groups": 3,
+              "histories": 3,
+              "n": 3,
+              "scenes": 3
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 64,
+              "histories": 117,
+              "n": 272,
+              "scenes": 51
+            }
+          },
+          "no_crossing": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          },
+          "no_proxy": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 2,
+              "hull": 2,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 2,
+              "histories": 6,
+              "n": 32,
+              "scenes": 2
+            }
+          },
+          "partial": {
+            "box_without_point": {
+              "groups": 17,
+              "histories": 18,
+              "n": 22,
+              "scenes": 16
+            },
+            "coincident": {
+              "box": 22,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 22,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 22,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 3,
+              "histories": 3,
+              "n": 3,
+              "scenes": 3
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 25,
+              "histories": 33,
+              "n": 55,
+              "scenes": 23
+            }
+          },
+          "proof": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 217,
+              "hull": 217,
+              "point": 217,
+              "proof": 217
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 217,
+              "hull": 217,
+              "point": 217,
+              "proof": 217
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 58,
+              "histories": 102,
+              "n": 217,
+              "scenes": 49
+            }
+          },
+          "rigid": {
+            "box_without_point": {
+              "groups": 17,
+              "histories": 18,
+              "n": 22,
+              "scenes": 16
+            },
+            "coincident": {
+              "box": 239,
+              "hull": 220,
+              "point": 217,
+              "proof": 217
+            },
+            "coincident_without_point": {
+              "box": 22,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 239,
+              "hull": 220,
+              "point": 217,
+              "proof": 217
+            },
+            "hull_without_point": {
+              "groups": 3,
+              "histories": 3,
+              "n": 3,
+              "scenes": 3
+            },
+            "only_other_role": {
+              "box": 2,
+              "hull": 2,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 65,
+              "histories": 120,
+              "n": 304,
+              "scenes": 52
+            }
+          },
+          "unresolved": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          }
+        }
+      },
+      "joint": {
+        "actors": {
+          "primary": {
+            "no_proxy": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "partial": {
+              "box_without_point": {
+                "groups": 8,
+                "histories": 8,
+                "n": 8,
+                "scenes": 8
+              },
+              "hits": {
+                "box": 8,
+                "hull": 1,
+                "point": 0,
+                "proof": 0
+              },
+              "hull_without_point": {
+                "groups": 1,
+                "histories": 1,
+                "n": 1,
+                "scenes": 1
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 8,
+                "histories": 8,
+                "n": 10,
+                "scenes": 8
+              }
+            },
+            "rank": [
+              0,
+              0,
+              0,
+              0,
+              192
+            ],
+            "rigid": {
+              "box_without_point": {
+                "groups": 8,
+                "histories": 8,
+                "n": 8,
+                "scenes": 8
+              },
+              "hits": {
+                "box": 270,
+                "hull": 263,
+                "point": 262,
+                "proof": 262
+              },
+              "hull_without_point": {
+                "groups": 1,
+                "histories": 1,
+                "n": 1,
+                "scenes": 1
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 64,
+                "histories": 117,
+                "n": 272,
+                "scenes": 51
+              }
+            }
+          },
+          "secondary": {
+            "no_proxy": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "partial": {
+              "box_without_point": {
+                "groups": 1,
+                "histories": 3,
+                "n": 6,
+                "scenes": 1
+              },
+              "hits": {
+                "box": 6,
+                "hull": 3,
+                "point": 0,
+                "proof": 0
+              },
+              "hull_without_point": {
+                "groups": 1,
+                "histories": 3,
+                "n": 3,
+                "scenes": 1
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 1,
+                "histories": 3,
+                "n": 9,
+                "scenes": 1
+              }
+            },
+            "rank": [
+              0,
+              0,
+              0,
+              0,
+              33
+            ],
+            "rigid": {
+              "box_without_point": {
+                "groups": 1,
+                "histories": 3,
+                "n": 6,
+                "scenes": 1
+              },
+              "hits": {
+                "box": 30,
+                "hull": 27,
+                "point": 24,
+                "proof": 24
+              },
+              "hull_without_point": {
+                "groups": 1,
+                "histories": 3,
+                "n": 3,
+                "scenes": 1
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 2,
+                "histories": 6,
+                "n": 33,
+                "scenes": 2
+              }
+            }
+          }
+        },
+        "by_label": {
+          "BLOCK": {
+            "box_without_point": {
+              "groups": 9,
+              "histories": 11,
+              "n": 15,
+              "scenes": 9
+            },
+            "hits": {
+              "box": 300,
+              "hull": 289,
+              "point": 285,
+              "proof": 285
+            },
+            "hull_without_point": {
+              "groups": 2,
+              "histories": 4,
+              "n": 4,
+              "scenes": 2
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 77,
+              "histories": 154,
+              "n": 481,
+              "scenes": 61
+            },
+            "unavailable": {
+              "groups": 11,
+              "histories": 28,
+              "n": 140,
+              "scenes": 10
+            }
+          },
+          "CONTACT": {
+            "box_without_point": {
+              "groups": 8,
+              "histories": 10,
+              "n": 10,
+              "scenes": 8
+            },
+            "hits": {
+              "box": 11,
+              "hull": 3,
+              "point": 1,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 2,
+              "histories": 2,
+              "n": 2,
+              "scenes": 2
+            },
+            "point_without_proof": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "scope": {
+              "groups": 15,
+              "histories": 19,
+              "n": 19,
+              "scenes": 14
+            },
+            "unavailable": {
+              "groups": 5,
+              "histories": 5,
+              "n": 5,
+              "scenes": 4
+            }
+          },
+          "FREE": {
+            "box_without_point": {
+              "groups": 39,
+              "histories": 73,
+              "n": 112,
+              "scenes": 32
+            },
+            "hits": {
+              "box": 112,
+              "hull": 7,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 4,
+              "histories": 5,
+              "n": 7,
+              "scenes": 4
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 77,
+              "histories": 231,
+              "n": 7036,
+              "scenes": 61
+            },
+            "unavailable": {
+              "groups": 11,
+              "histories": 33,
+              "n": 944,
+              "scenes": 10
+            }
+          },
+          "STOP": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 77,
+              "histories": 231,
+              "n": 231,
+              "scenes": 61
+            },
+            "unavailable": {
+              "groups": 11,
+              "histories": 33,
+              "n": 33,
+              "scenes": 10
+            }
+          },
+          "navigation": {
+            "box_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "hits": {
+              "box": 4,
+              "hull": 3,
+              "point": 3,
+              "proof": 3
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 5,
+              "histories": 15,
+              "n": 87,
+              "scenes": 5
+            },
+            "unavailable": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          }
+        },
+        "same_role": {
+          "all": {
+            "box_without_point": {
+              "groups": 9,
+              "histories": 11,
+              "n": 14,
+              "scenes": 9
+            },
+            "coincident": {
+              "box": 299,
+              "hull": 289,
+              "point": 285,
+              "proof": 285
+            },
+            "coincident_without_point": {
+              "box": 14,
+              "hull": 4,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 299,
+              "hull": 289,
+              "point": 285,
+              "proof": 285
+            },
+            "hull_without_point": {
+              "groups": 2,
+              "histories": 4,
+              "n": 4,
+              "scenes": 2
+            },
+            "only_other_role": {
+              "box": 1,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 77,
+              "histories": 154,
+              "n": 481,
+              "scenes": 61
+            }
+          },
+          "disc_only": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 1,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 15,
+              "histories": 38,
+              "n": 177,
+              "scenes": 14
+            }
+          },
+          "excluded": {
+            "box_without_point": {
+              "groups": 9,
+              "histories": 11,
+              "n": 14,
+              "scenes": 9
+            },
+            "coincident": {
+              "box": 14,
+              "hull": 4,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 14,
+              "hull": 4,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 14,
+              "hull": 4,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 2,
+              "histories": 4,
+              "n": 4,
+              "scenes": 2
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 9,
+              "histories": 11,
+              "n": 19,
+              "scenes": 9
+            }
+          },
+          "multi_rigid": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 1,
+              "hull": 1,
+              "point": 1,
+              "proof": 1
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 1,
+              "hull": 1,
+              "point": 1,
+              "proof": 1
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            }
+          },
+          "near": {
+            "box_without_point": {
+              "groups": 9,
+              "histories": 11,
+              "n": 14,
+              "scenes": 9
+            },
+            "coincident": {
+              "box": 299,
+              "hull": 289,
+              "point": 285,
+              "proof": 285
+            },
+            "coincident_without_point": {
+              "box": 14,
+              "hull": 4,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 299,
+              "hull": 289,
+              "point": 285,
+              "proof": 285
+            },
+            "hull_without_point": {
+              "groups": 2,
+              "histories": 4,
+              "n": 4,
+              "scenes": 2
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 65,
+              "histories": 120,
+              "n": 304,
+              "scenes": 52
+            }
+          },
+          "no_crossing": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          },
+          "no_proxy": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          },
+          "partial": {
+            "box_without_point": {
+              "groups": 9,
+              "histories": 11,
+              "n": 14,
+              "scenes": 9
+            },
+            "coincident": {
+              "box": 14,
+              "hull": 4,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 14,
+              "hull": 4,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 14,
+              "hull": 4,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 2,
+              "histories": 4,
+              "n": 4,
+              "scenes": 2
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 9,
+              "histories": 11,
+              "n": 19,
+              "scenes": 9
+            }
+          },
+          "proof": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 285,
+              "hull": 285,
+              "point": 285,
+              "proof": 285
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 285,
+              "hull": 285,
+              "point": 285,
+              "proof": 285
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 64,
+              "histories": 118,
+              "n": 285,
+              "scenes": 52
+            }
+          },
+          "rigid": {
+            "box_without_point": {
+              "groups": 9,
+              "histories": 11,
+              "n": 14,
+              "scenes": 9
+            },
+            "coincident": {
+              "box": 299,
+              "hull": 289,
+              "point": 285,
+              "proof": 285
+            },
+            "coincident_without_point": {
+              "box": 14,
+              "hull": 4,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 299,
+              "hull": 289,
+              "point": 285,
+              "proof": 285
+            },
+            "hull_without_point": {
+              "groups": 2,
+              "histories": 4,
+              "n": 4,
+              "scenes": 2
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 65,
+              "histories": 120,
+              "n": 304,
+              "scenes": 52
+            }
+          },
+          "unresolved": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          }
+        }
+      },
+      "old": {
+        "actors": {
+          "primary": {
+            "no_proxy": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "partial": {
+              "box_without_point": {
+                "groups": 6,
+                "histories": 6,
+                "n": 6,
+                "scenes": 6
+              },
+              "hits": {
+                "box": 6,
+                "hull": 0,
+                "point": 0,
+                "proof": 0
+              },
+              "hull_without_point": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 8,
+                "histories": 8,
+                "n": 10,
+                "scenes": 8
+              }
+            },
+            "rank": [
+              0,
+              0,
+              0,
+              0,
+              192
+            ],
+            "rigid": {
+              "box_without_point": {
+                "groups": 6,
+                "histories": 6,
+                "n": 6,
+                "scenes": 6
+              },
+              "hits": {
+                "box": 268,
+                "hull": 262,
+                "point": 262,
+                "proof": 262
+              },
+              "hull_without_point": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 64,
+                "histories": 117,
+                "n": 272,
+                "scenes": 51
+              }
+            }
+          },
+          "secondary": {
+            "no_proxy": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "partial": {
+              "box_without_point": {
+                "groups": 1,
+                "histories": 3,
+                "n": 6,
+                "scenes": 1
+              },
+              "hits": {
+                "box": 6,
+                "hull": 3,
+                "point": 0,
+                "proof": 0
+              },
+              "hull_without_point": {
+                "groups": 1,
+                "histories": 3,
+                "n": 3,
+                "scenes": 1
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 1,
+                "histories": 3,
+                "n": 9,
+                "scenes": 1
+              }
+            },
+            "rank": [
+              0,
+              0,
+              0,
+              0,
+              33
+            ],
+            "rigid": {
+              "box_without_point": {
+                "groups": 1,
+                "histories": 3,
+                "n": 6,
+                "scenes": 1
+              },
+              "hits": {
+                "box": 30,
+                "hull": 27,
+                "point": 24,
+                "proof": 24
+              },
+              "hull_without_point": {
+                "groups": 1,
+                "histories": 3,
+                "n": 3,
+                "scenes": 1
+              },
+              "point_without_proof": {
+                "groups": 0,
+                "histories": 0,
+                "n": 0,
+                "scenes": 0
+              },
+              "scope": {
+                "groups": 2,
+                "histories": 6,
+                "n": 33,
+                "scenes": 2
+              }
+            }
+          }
+        },
+        "by_label": {
+          "BLOCK": {
+            "box_without_point": {
+              "groups": 7,
+              "histories": 9,
+              "n": 13,
+              "scenes": 7
+            },
+            "hits": {
+              "box": 298,
+              "hull": 288,
+              "point": 285,
+              "proof": 285
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 3,
+              "n": 3,
+              "scenes": 1
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 77,
+              "histories": 154,
+              "n": 481,
+              "scenes": 61
+            },
+            "unavailable": {
+              "groups": 11,
+              "histories": 28,
+              "n": 140,
+              "scenes": 10
+            }
+          },
+          "CONTACT": {
+            "box_without_point": {
+              "groups": 8,
+              "histories": 10,
+              "n": 10,
+              "scenes": 8
+            },
+            "hits": {
+              "box": 11,
+              "hull": 3,
+              "point": 1,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 2,
+              "histories": 2,
+              "n": 2,
+              "scenes": 2
+            },
+            "point_without_proof": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "scope": {
+              "groups": 15,
+              "histories": 19,
+              "n": 19,
+              "scenes": 14
+            },
+            "unavailable": {
+              "groups": 5,
+              "histories": 5,
+              "n": 5,
+              "scenes": 4
+            }
+          },
+          "FREE": {
+            "box_without_point": {
+              "groups": 38,
+              "histories": 70,
+              "n": 109,
+              "scenes": 32
+            },
+            "hits": {
+              "box": 109,
+              "hull": 7,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 4,
+              "histories": 5,
+              "n": 7,
+              "scenes": 4
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 77,
+              "histories": 231,
+              "n": 7036,
+              "scenes": 61
+            },
+            "unavailable": {
+              "groups": 11,
+              "histories": 33,
+              "n": 944,
+              "scenes": 10
+            }
+          },
+          "STOP": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 77,
+              "histories": 231,
+              "n": 231,
+              "scenes": 61
+            },
+            "unavailable": {
+              "groups": 11,
+              "histories": 33,
+              "n": 33,
+              "scenes": 10
+            }
+          },
+          "navigation": {
+            "box_without_point": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            },
+            "hits": {
+              "box": 4,
+              "hull": 3,
+              "point": 3,
+              "proof": 3
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 5,
+              "histories": 15,
+              "n": 87,
+              "scenes": 5
+            },
+            "unavailable": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          }
+        },
+        "same_role": {
+          "all": {
+            "box_without_point": {
+              "groups": 7,
+              "histories": 9,
+              "n": 12,
+              "scenes": 7
+            },
+            "coincident": {
+              "box": 297,
+              "hull": 288,
+              "point": 285,
+              "proof": 285
+            },
+            "coincident_without_point": {
+              "box": 12,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 297,
+              "hull": 288,
+              "point": 285,
+              "proof": 285
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 3,
+              "n": 3,
+              "scenes": 1
+            },
+            "only_other_role": {
+              "box": 1,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 77,
+              "histories": 154,
+              "n": 481,
+              "scenes": 61
+            }
+          },
+          "disc_only": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 1,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 15,
+              "histories": 38,
+              "n": 177,
+              "scenes": 14
+            }
+          },
+          "excluded": {
+            "box_without_point": {
+              "groups": 7,
+              "histories": 9,
+              "n": 12,
+              "scenes": 7
+            },
+            "coincident": {
+              "box": 12,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 12,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 12,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 3,
+              "n": 3,
+              "scenes": 1
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 9,
+              "histories": 11,
+              "n": 19,
+              "scenes": 9
+            }
+          },
+          "multi_rigid": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 1,
+              "hull": 1,
+              "point": 1,
+              "proof": 1
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 1,
+              "hull": 1,
+              "point": 1,
+              "proof": 1
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 1,
+              "histories": 1,
+              "n": 1,
+              "scenes": 1
+            }
+          },
+          "near": {
+            "box_without_point": {
+              "groups": 7,
+              "histories": 9,
+              "n": 12,
+              "scenes": 7
+            },
+            "coincident": {
+              "box": 297,
+              "hull": 288,
+              "point": 285,
+              "proof": 285
+            },
+            "coincident_without_point": {
+              "box": 12,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 297,
+              "hull": 288,
+              "point": 285,
+              "proof": 285
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 3,
+              "n": 3,
+              "scenes": 1
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 65,
+              "histories": 120,
+              "n": 304,
+              "scenes": 52
+            }
+          },
+          "no_crossing": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          },
+          "no_proxy": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          },
+          "partial": {
+            "box_without_point": {
+              "groups": 7,
+              "histories": 9,
+              "n": 12,
+              "scenes": 7
+            },
+            "coincident": {
+              "box": 12,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 12,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 12,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 3,
+              "n": 3,
+              "scenes": 1
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 9,
+              "histories": 11,
+              "n": 19,
+              "scenes": 9
+            }
+          },
+          "proof": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 285,
+              "hull": 285,
+              "point": 285,
+              "proof": 285
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 285,
+              "hull": 285,
+              "point": 285,
+              "proof": 285
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 64,
+              "histories": 118,
+              "n": 285,
+              "scenes": 52
+            }
+          },
+          "rigid": {
+            "box_without_point": {
+              "groups": 7,
+              "histories": 9,
+              "n": 12,
+              "scenes": 7
+            },
+            "coincident": {
+              "box": 297,
+              "hull": 288,
+              "point": 285,
+              "proof": 285
+            },
+            "coincident_without_point": {
+              "box": 12,
+              "hull": 3,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 297,
+              "hull": 288,
+              "point": 285,
+              "proof": 285
+            },
+            "hull_without_point": {
+              "groups": 1,
+              "histories": 3,
+              "n": 3,
+              "scenes": 1
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 65,
+              "histories": 120,
+              "n": 304,
+              "scenes": 52
+            }
+          },
+          "unresolved": {
+            "box_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "coincident": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "coincident_without_point": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hits": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "hull_without_point": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "only_other_role": {
+              "box": 0,
+              "hull": 0,
+              "point": 0,
+              "proof": 0
+            },
+            "point_without_proof": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            },
+            "scope": {
+              "groups": 0,
+              "histories": 0,
+              "n": 0,
+              "scenes": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "windows": [
+    "old",
+    "current",
+    "joint"
+  ]
+}

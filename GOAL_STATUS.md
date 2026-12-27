@@ -2,6 +2,8 @@
 
 ## 当前阶段 · 机制二
 
+2026-12-28 · [**E4.67-C15 · 历史物理关系与动作安全**](docs/goal/E4_67C15/README.md)　[配对与干预](docs/goal/E4_67C15/results_risk.md) · [复核与到达时物证](docs/goal/E4_67C15/results_review.md) · [审查与失败](docs/goal/E4_67C15/audit.md)　配对改变风险读出，未带来稳定的物证特异增量。固定四址方案可证 63 个危险候选，仅报警时查询会漏掉其中 37 个。保留独立复核入口，V3 冻结。
+
 2026-12-27 · [**E4.67-C14 · 历史来源与运动**](docs/goal/E4_67C14/README.md)　[来源绑定反例](docs/goal/E4_67C14/reliance.md) · [物证与作用部位](docs/goal/E4_67C14/support.md)　同槽轮换让 60 个危险候选的首位命中发生变化，全部 3,060 个候选的风险分数始终不变。
 
 2026-12-27 · [**E4.67-C13 · 动作到达时的物证**](docs/goal/E4_67C13/README.md)　[运动核验](docs/goal/E4_67C13/arrival.md) · [风险修正](docs/goal/E4_67C13/risk.md) · [历史定位](docs/goal/E4_67C13/localization.md) · [审查](docs/goal/E4_67C13/audit.md)　180 对同末帧动作的危险侧均在后半秒穿透。去重后 111 个危险候选，混合清单可核验 80、73 个，双 H 可核验 75 个。尚无稳定的独有安全增益。
