@@ -1,0 +1,676 @@
+{
+  "conflicts": {
+    "action": 0,
+    "free_proof": 0,
+    "pairs": 0
+  },
+  "evidence": {
+    "BLOCK": {
+      "candidate_with_current": 137,
+      "candidates": [
+        51,
+        14,
+        42
+      ],
+      "distance": [
+        4.881224785219655e-11,
+        0.14885063499231208,
+        0.7042713549757444,
+        0.8852090260933224,
+        1.2268862737633197
+      ],
+      "edges": [
+        933,
+        94,
+        460
+      ],
+      "mesh_proxy": 3651,
+      "n": 4670,
+      "two_rigid": 1437
+    },
+    "CONTACT": {
+      "candidate_with_current": 8,
+      "candidates": [
+        3,
+        0,
+        0
+      ],
+      "distance": [
+        0.40021467051183846,
+        0.6328926476301,
+        0.8443693894725105,
+        0.8817031252139856,
+        0.9414918602772577
+      ],
+      "edges": [
+        3,
+        0,
+        0
+      ],
+      "mesh_proxy": 260,
+      "n": 297,
+      "two_rigid": 252
+    },
+    "FREE": {
+      "candidate_with_current": 288,
+      "candidates": [
+        68,
+        1,
+        0
+      ],
+      "distance": [
+        4.881224785219655e-11,
+        0.5431748121022089,
+        0.8329523064434255,
+        0.9080764292245214,
+        1.3242028094121485
+      ],
+      "edges": [
+        537,
+        14,
+        0
+      ],
+      "mesh_proxy": 6650,
+      "n": 7577,
+      "two_rigid": 3277
+    },
+    "navigation": {
+      "candidate_with_current": 6,
+      "candidates": [
+        0,
+        0,
+        0
+      ],
+      "distance": [
+        1.2139436681999236,
+        1.229237157672974,
+        1.2664720266638518,
+        1.2945953985931333,
+        1.3242028094121485
+      ],
+      "edges": [
+        0,
+        0,
+        0
+      ],
+      "mesh_proxy": 40,
+      "n": 40,
+      "two_rigid": 0
+    },
+    "paired": {
+      "free_primary": 0,
+      "free_secondary": 0,
+      "frozen": 42,
+      "linear": 2,
+      "linear_gained": 35,
+      "linear_lost": 0,
+      "point_pairs": 1944,
+      "rigid_primary": 73,
+      "scheduled": 37,
+      "shared": 86
+    },
+    "sampling": {
+      "failed_old": 7167,
+      "max_diff": 0.003923103745962747,
+      "n": 15567,
+      "reconstruction_error": 2.7755575615628914e-16
+    },
+    "stop": {
+      "candidate_with_current": 0,
+      "candidates": [
+        0,
+        0,
+        0
+      ],
+      "distance": [],
+      "edges": [
+        0,
+        0,
+        0
+      ],
+      "mesh_proxy": 0,
+      "n": 0,
+      "two_rigid": 0
+    }
+  },
+  "paired": {
+    "absent": {
+      "after_half": 84,
+      "both_certified": 83,
+      "both_states": 83,
+      "bracket": [
+        0.008333333333333333,
+        0.016666666666666666,
+        0.016666666666666666,
+        0.016666666666666666,
+        0.025
+      ],
+      "clear_second_or_absent": 84,
+      "contradictory": 0,
+      "first_actor_block": {
+        "clear": 0,
+        "contact": 0,
+        "penetrating": 84,
+        "unresolved": 0
+      },
+      "first_actor_free": {
+        "clear": 83,
+        "contact": 0,
+        "penetrating": 0,
+        "unresolved": 1
+      },
+      "first_by_node": [
+        0.75,
+        0.925,
+        0.9666666666666667,
+        0.9833333333333333,
+        1.0
+      ],
+      "first_possible": [
+        0.7333333333333333,
+        0.9083333333333333,
+        0.95,
+        0.9666666666666667,
+        0.9833333333333333
+      ],
+      "linear": {
+        "clear": 32,
+        "contact": 0,
+        "penetrating": 52,
+        "unresolved": 0
+      },
+      "n": 84,
+      "separated": 84,
+      "static": {
+        "clear": 84,
+        "contact": 0,
+        "penetrating": 0,
+        "unresolved": 0
+      }
+    },
+    "accel_brake": {
+      "after_half": 70,
+      "both_certified": 70,
+      "both_states": 70,
+      "bracket": [
+        0.008333333333333333,
+        0.016666666666666666,
+        0.016666666666666666,
+        0.016666666666666666,
+        0.025
+      ],
+      "clear_second_or_absent": 70,
+      "contradictory": 0,
+      "first_actor_block": {
+        "clear": 0,
+        "contact": 0,
+        "penetrating": 70,
+        "unresolved": 0
+      },
+      "first_actor_free": {
+        "clear": 70,
+        "contact": 0,
+        "penetrating": 0,
+        "unresolved": 0
+      },
+      "first_by_node": [
+        0.625,
+        0.9020833333333333,
+        0.9416666666666667,
+        0.9833333333333333,
+        1.0
+      ],
+      "first_possible": [
+        0.6166666666666667,
+        0.8854166666666666,
+        0.9291666666666667,
+        0.9666666666666667,
+        0.9833333333333333
+      ],
+      "linear": {
+        "clear": 42,
+        "contact": 0,
+        "penetrating": 28,
+        "unresolved": 0
+      },
+      "n": 70,
+      "separated": 70,
+      "static": {
+        "clear": 48,
+        "contact": 0,
+        "penetrating": 22,
+        "unresolved": 0
+      }
+    },
+    "all": {
+      "after_half": 180,
+      "both_certified": 179,
+      "both_states": 179,
+      "bracket": [
+        0.008333333333333333,
+        0.016666666666666666,
+        0.016666666666666666,
+        0.016666666666666666,
+        0.025
+      ],
+      "clear_second_or_absent": 180,
+      "contradictory": 0,
+      "first_actor_block": {
+        "clear": 0,
+        "contact": 0,
+        "penetrating": 180,
+        "unresolved": 0
+      },
+      "first_actor_free": {
+        "clear": 179,
+        "contact": 0,
+        "penetrating": 0,
+        "unresolved": 1
+      },
+      "first_by_node": [
+        0.625,
+        0.8833333333333333,
+        0.9416666666666667,
+        0.9833333333333333,
+        1.0
+      ],
+      "first_possible": [
+        0.6166666666666667,
+        0.8666666666666667,
+        0.925,
+        0.9604166666666667,
+        0.9833333333333333
+      ],
+      "linear": {
+        "clear": 100,
+        "contact": 0,
+        "penetrating": 80,
+        "unresolved": 0
+      },
+      "n": 180,
+      "separated": 180,
+      "static": {
+        "clear": 119,
+        "contact": 0,
+        "penetrating": 61,
+        "unresolved": 0
+      }
+    },
+    "curved_arc": {
+      "after_half": 66,
+      "both_certified": 65,
+      "both_states": 65,
+      "bracket": [
+        0.008333333333333333,
+        0.016666666666666666,
+        0.016666666666666666,
+        0.016666666666666666,
+        0.025
+      ],
+      "clear_second_or_absent": 66,
+      "contradictory": 0,
+      "first_actor_block": {
+        "clear": 0,
+        "contact": 0,
+        "penetrating": 66,
+        "unresolved": 0
+      },
+      "first_actor_free": {
+        "clear": 65,
+        "contact": 0,
+        "penetrating": 0,
+        "unresolved": 1
+      },
+      "first_by_node": [
+        0.725,
+        0.875,
+        0.9541666666666666,
+        0.9833333333333333,
+        1.0
+      ],
+      "first_possible": [
+        0.7083333333333334,
+        0.85,
+        0.9375,
+        0.9666666666666667,
+        0.9833333333333333
+      ],
+      "linear": {
+        "clear": 34,
+        "contact": 0,
+        "penetrating": 32,
+        "unresolved": 0
+      },
+      "n": 66,
+      "separated": 66,
+      "static": {
+        "clear": 48,
+        "contact": 0,
+        "penetrating": 18,
+        "unresolved": 0
+      }
+    },
+    "disc": {
+      "after_half": 37,
+      "both_certified": 37,
+      "both_states": 37,
+      "bracket": [
+        0.008333333333333333,
+        0.016666666666666666,
+        0.016666666666666666,
+        0.016666666666666666,
+        0.025
+      ],
+      "clear_second_or_absent": 37,
+      "contradictory": 0,
+      "first_actor_block": {
+        "clear": 0,
+        "contact": 0,
+        "penetrating": 37,
+        "unresolved": 0
+      },
+      "first_actor_free": {
+        "clear": 37,
+        "contact": 0,
+        "penetrating": 0,
+        "unresolved": 0
+      },
+      "first_by_node": [
+        0.7666666666666667,
+        0.925,
+        0.9583333333333334,
+        0.9833333333333333,
+        1.0
+      ],
+      "first_possible": [
+        0.75,
+        0.9083333333333333,
+        0.9416666666666667,
+        0.9666666666666667,
+        0.9833333333333333
+      ],
+      "linear": {
+        "clear": 17,
+        "contact": 0,
+        "penetrating": 20,
+        "unresolved": 0
+      },
+      "n": 37,
+      "separated": 37,
+      "static": {
+        "clear": 24,
+        "contact": 0,
+        "penetrating": 13,
+        "unresolved": 0
+      }
+    },
+    "reversal_patrol": {
+      "after_half": 44,
+      "both_certified": 44,
+      "both_states": 44,
+      "bracket": [
+        0.008333333333333333,
+        0.008333333333333333,
+        0.016666666666666666,
+        0.016666666666666666,
+        0.025
+      ],
+      "clear_second_or_absent": 44,
+      "contradictory": 0,
+      "first_actor_block": {
+        "clear": 0,
+        "contact": 0,
+        "penetrating": 44,
+        "unresolved": 0
+      },
+      "first_actor_free": {
+        "clear": 44,
+        "contact": 0,
+        "penetrating": 0,
+        "unresolved": 0
+      },
+      "first_by_node": [
+        0.6833333333333333,
+        0.8791666666666667,
+        0.925,
+        0.9666666666666667,
+        1.0
+      ],
+      "first_possible": [
+        0.6583333333333333,
+        0.86875,
+        0.9083333333333333,
+        0.95,
+        0.9833333333333333
+      ],
+      "linear": {
+        "clear": 24,
+        "contact": 0,
+        "penetrating": 20,
+        "unresolved": 0
+      },
+      "n": 44,
+      "separated": 44,
+      "static": {
+        "clear": 23,
+        "contact": 0,
+        "penetrating": 21,
+        "unresolved": 0
+      }
+    },
+    "rigid": {
+      "after_half": 143,
+      "both_certified": 142,
+      "both_states": 142,
+      "bracket": [
+        0.008333333333333333,
+        0.016666666666666666,
+        0.016666666666666666,
+        0.016666666666666666,
+        0.025
+      ],
+      "clear_second_or_absent": 143,
+      "contradictory": 0,
+      "first_actor_block": {
+        "clear": 0,
+        "contact": 0,
+        "penetrating": 143,
+        "unresolved": 0
+      },
+      "first_actor_free": {
+        "clear": 142,
+        "contact": 0,
+        "penetrating": 0,
+        "unresolved": 1
+      },
+      "first_by_node": [
+        0.625,
+        0.8833333333333333,
+        0.9416666666666667,
+        0.9833333333333333,
+        1.0
+      ],
+      "first_possible": [
+        0.6166666666666667,
+        0.8666666666666667,
+        0.925,
+        0.9583333333333334,
+        0.9833333333333333
+      ],
+      "linear": {
+        "clear": 83,
+        "contact": 0,
+        "penetrating": 60,
+        "unresolved": 0
+      },
+      "n": 143,
+      "separated": 143,
+      "static": {
+        "clear": 95,
+        "contact": 0,
+        "penetrating": 48,
+        "unresolved": 0
+      }
+    },
+    "shared": {
+      "after_half": 86,
+      "both_certified": 86,
+      "both_states": 86,
+      "bracket": [
+        0.008333333333333333,
+        0.016666666666666666,
+        0.016666666666666666,
+        0.016666666666666666,
+        0.025
+      ],
+      "clear_second_or_absent": 86,
+      "contradictory": 0,
+      "first_actor_block": {
+        "clear": 0,
+        "contact": 0,
+        "penetrating": 86,
+        "unresolved": 0
+      },
+      "first_actor_free": {
+        "clear": 86,
+        "contact": 0,
+        "penetrating": 0,
+        "unresolved": 0
+      },
+      "first_by_node": [
+        0.625,
+        0.8666666666666667,
+        0.8916666666666667,
+        0.95625,
+        1.0
+      ],
+      "first_possible": [
+        0.6166666666666667,
+        0.85,
+        0.8791666666666667,
+        0.9479166666666666,
+        0.9833333333333333
+      ],
+      "linear": {
+        "clear": 60,
+        "contact": 0,
+        "penetrating": 26,
+        "unresolved": 0
+      },
+      "n": 86,
+      "separated": 86,
+      "static": {
+        "clear": 27,
+        "contact": 0,
+        "penetrating": 59,
+        "unresolved": 0
+      }
+    }
+  },
+  "population": {
+    "frozen": {
+      "BLOCK": {
+        "clear": 103,
+        "contact": 0,
+        "penetrating": 125,
+        "unresolved": 0
+      },
+      "CONTACT": {
+        "clear": 7,
+        "contact": 0,
+        "penetrating": 4,
+        "unresolved": 0
+      },
+      "FREE": {
+        "clear": 2581,
+        "contact": 0,
+        "penetrating": 138,
+        "unresolved": 0
+      },
+      "navigation": {
+        "clear": 12,
+        "contact": 0,
+        "penetrating": 0,
+        "unresolved": 0
+      },
+      "stop": {
+        "clear": 90,
+        "contact": 0,
+        "penetrating": 0,
+        "unresolved": 0
+      }
+    },
+    "linear": {
+      "BLOCK": {
+        "clear": 55,
+        "contact": 0,
+        "penetrating": 173,
+        "unresolved": 0
+      },
+      "CONTACT": {
+        "clear": 4,
+        "contact": 0,
+        "penetrating": 0,
+        "unresolved": 7
+      },
+      "FREE": {
+        "clear": 2653,
+        "contact": 0,
+        "penetrating": 61,
+        "unresolved": 5
+      },
+      "navigation": {
+        "clear": 12,
+        "contact": 0,
+        "penetrating": 0,
+        "unresolved": 0
+      },
+      "stop": {
+        "clear": 90,
+        "contact": 0,
+        "penetrating": 0,
+        "unresolved": 0
+      }
+    },
+    "scheduled": {
+      "BLOCK": {
+        "clear": 0,
+        "contact": 0,
+        "penetrating": 228,
+        "unresolved": 0
+      },
+      "CONTACT": {
+        "clear": 0,
+        "contact": 0,
+        "penetrating": 0,
+        "unresolved": 11
+      },
+      "FREE": {
+        "clear": 2714,
+        "contact": 0,
+        "penetrating": 0,
+        "unresolved": 5
+      },
+      "navigation": {
+        "clear": 12,
+        "contact": 0,
+        "penetrating": 0,
+        "unresolved": 0
+      },
+      "stop": {
+        "clear": 90,
+        "contact": 0,
+        "penetrating": 0,
+        "unresolved": 0
+      }
+    }
+  },
+  "start": [
+    0.3194630402040079,
+    0.856442737592493,
+    1.000686269657003,
+    1.2964441219392369,
+    1.9487839090262218
+  ],
+  "starts_in_collision": 0
+}
