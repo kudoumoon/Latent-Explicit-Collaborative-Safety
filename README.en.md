@@ -18,6 +18,8 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C10 · Historical evidence and action risk**](docs/goal/E4_67C10/README.md) · [Localization and paired supervision](docs/goal/E4_67C10/findings.md)　Controlled localization saturates. Paired supervision improves relative discrimination with H but raises false alarms.
+
 [**E4.67-C9 · Which action does a change in history affect?**](docs/goal/E4_67C9/README.md) · [Attribution](docs/goal/E4_67C9/content.md) · [Tables](docs/goal/E4_67C9/tables.md) · [Audit](docs/goal/E4_67C9/audit.md)
 
 All 321 HY histories were captured. A fixed template at observed locations scored 42.47% on the primary comparison, versus 28.88% for current local H. A third geometric reference reveals a directional signal with scene-sensitive magnitude. We stop scaling the per-source scalar correction. End-to-end safety gains remain unverified.

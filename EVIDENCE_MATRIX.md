@@ -2,6 +2,8 @@
 
 [进度](GOAL_STATUS.md) · [最终横审](FINAL_REVIEW.md) · [逐次运行与代码](docs/goal/RUNS.md) · [研究边界与相邻工作](docs/goal/RELATED_WORK.md) · [任务书](LECS_Codex_Goal.md)
 
+2026-12-27 · [**E4.67-C10 · 历史物证和风险判断**](docs/goal/E4_67C10/README.md) · [定位、误放与配对监督](docs/goal/E4_67C10/findings.md)　受控定位已饱和，开发集 H 配对提高相对判别并增加自由误报。
+
 2026-12-27 · [**E4.67-C9 · 历史变化影响哪条动作？**](docs/goal/E4_67C9/README.md) · [内容与位置分解](docs/goal/E4_67C9/content.md) · [全部结果](docs/goal/E4_67C9/tables.md) · [复核](docs/goal/E4_67C9/audit.md)
 
 321 段完整 HY 采集完成。固定训练模板沿真实位置读取的主检验为 42.47%，同址当前 H 为 28.88%。换用第三段几何，H 有方向线索，作用差对场景敏感。停止扩大逐来源标量修正，保留等预算物理复核研究。未证明实际安全收益。
