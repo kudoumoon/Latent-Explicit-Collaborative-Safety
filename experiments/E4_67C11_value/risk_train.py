@@ -121,7 +121,9 @@ def train(out, root, prep, feature_root, pin, part, directories):
             scores, stats = audited(x[n:], model.beta, model.intercept)
             numeric[branch] = stats
             j = stats['largest_column']
-            stats['training_range'] = [float(x[:n, :, j].min()), float(x[:n, :, j].max())]
+            observed = x[:n, :, j][y >= 0]
+            stats['training_range'] = [float(observed.min()), float(observed.max())]
+            stats['peak_terms'] = (np.abs(x[n:]).max(axis=(0, 1))*abs(model.beta)).tolist()
             stats['evaluation_range'] = [float(x[n:, :, j].min()), float(x[n:, :, j].max())]
             require(scores.shape == (90, 34) and np.isfinite(scores).all(), 'predictions')
             if branch == 'relative' and name in ('P', 'L'):
