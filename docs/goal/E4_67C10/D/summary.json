@@ -1,0 +1,166 @@
+{
+  "dev": {
+    "between": {
+      "both_empty": 2606,
+      "both_separate": 2,
+      "intersect": 318,
+      "one_empty": 44,
+      "pairs": 2970
+    },
+    "within": {
+      "any_unknown": 791,
+      "best_single": 253,
+      "beyond_four": 12,
+      "beyond_one": 24,
+      "blocks": 110595,
+      "both_empty": 9572,
+      "both_separate": 202,
+      "commands": 2970,
+      "contains_separate": 26,
+      "distinct_blocks": 24313,
+      "four": 330,
+      "histories": 90,
+      "inside": 882,
+      "intersect": 592,
+      "need_switch": 26,
+      "no_review": 338,
+      "old_no_change_proof": 540,
+      "one": 318,
+      "one_empty": 704,
+      "pairs": 11070,
+      "stops": 90,
+      "support": 342
+    }
+  },
+  "disagreement": {
+    "H_only_block": {
+      "any_unknown": 8,
+      "beyond_four": 0,
+      "beyond_one": 1,
+      "four": 9,
+      "inside": 11,
+      "n": 19,
+      "no_review": 0,
+      "old_no_change_proof": 2,
+      "one": 8,
+      "support": 9
+    },
+    "H_only_free": {
+      "any_unknown": 27,
+      "beyond_four": 1,
+      "beyond_one": 2,
+      "four": 21,
+      "inside": 36,
+      "n": 68,
+      "no_review": 9,
+      "old_no_change_proof": 14,
+      "one": 20,
+      "support": 22
+    },
+    "both_block": {
+      "any_unknown": 82,
+      "beyond_four": 4,
+      "beyond_one": 8,
+      "four": 60,
+      "inside": 99,
+      "n": 124,
+      "no_review": 17,
+      "old_no_change_proof": 35,
+      "one": 56,
+      "support": 64
+    },
+    "both_free": {
+      "any_unknown": 37,
+      "beyond_four": 1,
+      "beyond_one": 2,
+      "four": 35,
+      "inside": 49,
+      "n": 70,
+      "no_review": 3,
+      "old_no_change_proof": 13,
+      "one": 34,
+      "support": 36
+    },
+    "neither_block": {
+      "any_unknown": 19,
+      "beyond_four": 2,
+      "beyond_one": 3,
+      "four": 8,
+      "inside": 22,
+      "n": 63,
+      "no_review": 4,
+      "old_no_change_proof": 12,
+      "one": 7,
+      "support": 10
+    },
+    "neither_free": {
+      "any_unknown": 554,
+      "beyond_four": 4,
+      "beyond_one": 4,
+      "four": 160,
+      "inside": 591,
+      "n": 2513,
+      "no_review": 293,
+      "old_no_change_proof": 427,
+      "one": 160,
+      "support": 164
+    },
+    "physical_only_block": {
+      "any_unknown": 14,
+      "beyond_four": 0,
+      "beyond_one": 3,
+      "four": 8,
+      "inside": 16,
+      "n": 22,
+      "no_review": 0,
+      "old_no_change_proof": 8,
+      "one": 5,
+      "support": 8
+    },
+    "physical_only_free": {
+      "any_unknown": 31,
+      "beyond_four": 0,
+      "beyond_one": 1,
+      "four": 25,
+      "inside": 36,
+      "n": 68,
+      "no_review": 4,
+      "old_no_change_proof": 11,
+      "one": 24,
+      "support": 25
+    }
+  },
+  "train": {
+    "between": {
+      "both_empty": 6391,
+      "both_separate": 29,
+      "intersect": 1001,
+      "one_empty": 202,
+      "pairs": 7623
+    },
+    "within": {
+      "any_unknown": 2862,
+      "best_single": 828,
+      "beyond_four": 45,
+      "beyond_one": 141,
+      "blocks": 466973,
+      "both_empty": 23486,
+      "both_separate": 565,
+      "commands": 7623,
+      "contains_separate": 90,
+      "distinct_blocks": 75375,
+      "four": 1086,
+      "histories": 231,
+      "inside": 3022,
+      "intersect": 2194,
+      "need_switch": 90,
+      "no_review": 1339,
+      "old_no_change_proof": 1891,
+      "one": 990,
+      "one_empty": 2168,
+      "pairs": 28413,
+      "stops": 231,
+      "support": 1131
+    }
+  }
+}
