@@ -127,9 +127,7 @@ def main(out, control, card, task, prep, pilot, full, *parts):
     torch.backends.cuda.matmul.allow_tf32 = False
     torch.backends.cudnn.allow_tf32 = False
     require(os.environ['CUBLAS_WORKSPACE_CONFIG'] == ':4096:8', 'determinism')
-    with ThreadPoolExecutor(max_workers=6) as workers:
-        samples, outputs = prepare(feed(prep, pilot, full, parts, ordered_map=workers.map), parts)
-    lease = prepared(control, card, task, 8192, 450)
+    lease = prepared(control, card, task, 8192, 1100)
     # A native CUDA allocator segment for the FP64 intermediates. Reuse the same
     # allocator and stream across the full run. The first, light ray fit alone
     # never exercises the larger RGB/H workspace.
@@ -140,6 +138,9 @@ def main(out, control, card, task, prep, pilot, full, *parts):
     require(lease['workspace_cached'] >= 4*2**30, 'workspace was not cached')
     torch.cuda.reset_peak_memory_stats()
     print('workspace', lease['workspace_cached'], flush=True)
+    with ThreadPoolExecutor(max_workers=6) as workers:
+        samples, outputs = prepare(feed(prep, pilot, full, parts, ordered_map=workers.map), parts)
+    require(torch.cuda.memory_reserved() >= 4*2**30, 'lost workspace')
     weights = {}
     for seed in SEEDS:
         for mode in MODES:
