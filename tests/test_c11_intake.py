@@ -22,3 +22,9 @@ class Intake(unittest.TestCase):
         x['request_cv'][0, 1, 2, 3] = 1.
         self.assertEqual(calibrate(x, 'main')['mode'], 'plan_constrained')
         self.assertNotEqual(old, fingerprint(x))
+
+    def test_dense_ue(self):
+        x = dict(camera_cv=np.tile(np.eye(4), (2, 1, 1)),
+                 request_cv=np.tile(np.eye(4), (1, 2, 1, 1)))
+        self.assertEqual(calibrate(x, 'main', ue=True)['up'], [0., -1., 0.])
+        self.assertIsNone(calibrate(x, 'main')['up'])

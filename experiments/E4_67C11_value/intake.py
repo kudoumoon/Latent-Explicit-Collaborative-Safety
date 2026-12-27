@@ -5,6 +5,7 @@ import hashlib
 import json
 from pathlib import Path
 import sys
+from shutil import copyfileobj
 
 import numpy as np
 
@@ -54,10 +55,10 @@ def plane(xyz):
     return dict(up=unit.tolist() if ok else None, residual=residual, spread=spread)
 
 
-def calibrate(x, protocol):
+def calibrate(x, protocol, *, ue=False):
     centers = x['camera_cv'][:, :3, 3].astype(float)
     path = x['request_cv'][:, :, :3, 3].astype(float)
-    registered = protocol == 'counterfactual' or 'depth_uv' in x
+    registered = protocol == 'counterfactual' or ue
     observed = plane(centers)
     union = plane(np.vstack((centers, path.reshape(-1, 3))))
     diff = None
@@ -81,8 +82,9 @@ def calibrate(x, protocol):
                 longest=float(lengths.max()))
 
 
-def init(root):
-    global DEV
+def init(root, previous):
+    global DEV, PREV
+    PREV = previous
     DEV = Development(root, split='dev')
 
 
@@ -99,13 +101,31 @@ def _read_case(job):
     out, i, row = job
     p = row['protocol']
     file = out/f'{p}-{i:04d}.npz'
+    ue = p == 'main' and DEV._rows[row['trial']]['source'] == 'UE'
+    old = PREV/file.with_suffix('.json').name if PREV else None
+    if old and old.exists():
+        saved = json.loads(old.read_bytes())
+        require(not ue and all(saved[k] == v for k, v in row.items())
+                and saved['filename'] == file.name and not (PREV/file.with_suffix('.error').name).exists(),
+                'resume identity')
+        cached = load(PREV, saved)
+        require(calibrate(cached, p) == saved['calibration'], 'calibration changed')
+        with (PREV/file.name).open('rb') as src, file.open('xb') as dst:
+            copyfileobj(src, dst)
+        require(digest(file) == saved['sha'], 'copy')
+        saved.update(reused=digest(old))
+        dump(file.with_suffix('.json'), saved)
+        return saved
     x = DEV.read(p, row['trial'], depth=True)
     if p == 'main':
-        require(('depth_uv' in x) == (DEV._rows[row['trial']]['source'] == 'UE'), 'UE route')
+        require(('depth_uv' not in x or ue) and ue == (x['rgb'].shape[1:3] == (720, 1280)),
+                'UE source and sensor')
+    if ue:
+        require(np.max(abs(x['camera_cv'][:, :3, 1]-[0., 1., 0.])) < 1e-5, 'UE level camera')
     full = fingerprint(x)
     obs = fingerprint({k: x[k] for k in ('rgb', 'depth_m', 'valid', 'K_rgb', 'camera_cv', 't_s')})
     y = {k: a for k, a in x.items() if k != 'rgb'}
-    c = calibrate(y, p)
+    c = calibrate(y, p, ue=ue)
     with file.open('xb') as f:
         np.savez(f, **y)
     entry = dict(**row, filename=file.name, full=full, observation=obs,
@@ -145,12 +165,16 @@ def summarize(rows):
                 identical_observations=sum(len(g)-len({r['observation'] for r in g}) for g in groups.values()))
 
 
-def intake(out, root):
+def intake(out, root, previous=None):
+    if previous:
+        require((previous/'commit').read_text().strip() == '08eacdedfc5e57069a3a2768387c50dcdb1ba5c5'
+                and (previous/'exit').read_text().strip() == '1'
+                and not (previous/'done.json').exists(), 'resume parent')
     dev = Development(root, split='dev')
     queues = {r['trial']: r['queue'] for r in catalog(dev.root, 'dev')}
     entries = []
     stats = {}
-    with ProcessPoolExecutor(8, initializer=init, initargs=(root,)) as pool:
+    with ProcessPoolExecutor(8, initializer=init, initargs=(root, previous)) as pool:
         for p, (n, a) in SIZES.items():
             tasks = [(out, i, r) for i, r in enumerate(dev.roster(p))]
             cases = []
@@ -182,9 +206,11 @@ def intake(out, root):
             entries.extend(cases)
     require(len({r['trial'] for r in entries}) == len(entries) == 482, 'roster')
     require(sum(r['size'] for r in entries) <= 80*2**30, 'size')
-    dump(out/'done.json', dict(index=dump(out/'private.json', entries),
+    dump(out/'done.json', dict(reused=sum('reused' in r for r in entries),
+                               parent=previous.name if previous else None,
+                               index=dump(out/'private.json', entries),
                                summary=dump(out/'summary.json', stats)))
 
 
 if __name__ == '__main__':
-    intake(Path(sys.argv[1]), sys.argv[2])
+    intake(Path(sys.argv[1]), sys.argv[2], Path(sys.argv[3]) if len(sys.argv) > 3 else None)
