@@ -26,6 +26,15 @@ def pair(q, g):
     return raw, expected
 
 
+def closest(f):
+    # broadcast_arrays returns the four context columns AND closest itself.
+    require(f.shape[-1] == 13, 'link geometry schema')
+    g = f[..., 7:11].max(-1)
+    require((g > 0).all() and (g <= 1).all() and np.array_equal(g, f[..., 4])
+            and np.array_equal(g**2, f[..., 5]), 'proximity')
+    return g
+
+
 def blind(out, bank, prediction, blind_replay):
     reg = check(prediction, C)
     n = transport.TRAIN
@@ -42,9 +51,8 @@ def blind(out, bank, prediction, blind_replay):
     for i, key in enumerate(FIXED):
         q[key] = f1['motion'][i+1, ..., 10]
     f = np.stack([link.features(x, i, 'geo', z) for i, z in enumerate(p['geo'][n:])])
-    g = f[..., 6:10].max(-1)
-    require(x['valid'].all() and (g > 0).all() and (g <= 1).all()
-            and np.array_equal(g**2, f[..., 4]), 'proximity')
+    require(x['valid'].all(), 'valid nominations')
+    g = closest(f)
     scores = {'g': g.mean(2)}
     for k, v in q.items():
         actual, expected = pair(v, g)

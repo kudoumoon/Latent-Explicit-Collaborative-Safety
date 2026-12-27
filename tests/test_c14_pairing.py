@@ -1,10 +1,21 @@
 import unittest
 import numpy as np
 
-from experiments.E4_67C14_relations.pairing import pair, binding
+from experiments.E4_67C14_relations.pairing import pair, binding, closest, link
 
 
 class TestPairing(unittest.TestCase):
+    def test_closest_schema_includes_last_segment(self):
+        x = dict(xyz=np.array([[[1., 0., 0.]]]), valid=np.ones((1, 1), bool),
+                 actions=np.array([[[1., 0., 0.], [0., 0., 0.]]]),
+                 score=np.ones((1, 1)), time=np.zeros((1, 1)))
+        f = link.features(x, 0, 'geo', np.zeros((1, 11)))
+        np.testing.assert_allclose(closest(f).ravel(), [1., 1./26])
+        self.assertLess(f[0, 0, 9], f[0, 0, 10])
+        f[..., 5] = 0.
+        with self.assertRaises(ValueError):
+            closest(f)
+
     def test_mean_is_null(self):
         rnd = np.random.default_rng(14)
         q = rnd.normal(size=(2, 144))
