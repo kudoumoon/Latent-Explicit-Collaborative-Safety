@@ -78,7 +78,7 @@ def facts(r, g, p, labels):
                            any_old=all_old, evidence=evidence, reason=b['reason'],
                            missing=b['missing'], required=b['required'], physical=b['physical'],
                            point_na=m['unsupported'], states=[s for s, n in m['states'].items() if n],
-                           current_grid=bool(m['grid_current']), v3_source=b['source'],
+                           current_grid=None if m['grid_current'] is None else bool(m['grid_current']), v3_source=b['source'],
                            point_first=m['first']))
     return result
 
@@ -114,7 +114,8 @@ def summarize(rows):
         details[k] = dict(reason=Counter(r['reason'] for r in subset),
                           evidence=Counter(r['evidence'] for r in subset),
                           has_state=Counter(s for r in subset for s in r['states']),
-                          current_grid=sum(r['current_grid'] for r in subset),
+                          current_grid=sum(r['current_grid'] is True for r in subset),
+                          grid_n=sum(r['current_grid'] is not None for r in subset),
                           gaps=sum(bool(r['missing']) for r in subset))
     return dict(n=len(rows), scenes=len({r['scene'] for r in rows}),
                 groups=len({r['group'] for r in rows}), v3_breakdown=details,
@@ -140,7 +141,8 @@ def score(root, out, base, geo, points):
     for i, r in enumerate(records):
         labels = refs[r['trial']]
         if r.get('role') == 'uncertainty_only':
-            twins[r['group']].append((r['full'], labels[0]['status'], g[i]['v3'], p[i]['points']))
+            twins[r['group']].append((r['full'], labels[0]['status'], g[i]['v3'], g[i]['last'],
+                                      r['calibration'], p[i]['points']))
         rows.extend(facts(r, g[i], p[i], labels))
     pairs = Counter()
     for group in twins.values():
@@ -156,7 +158,7 @@ def score(root, out, base, geo, points):
     for name, raw in [('v3', g), ('last', g), ('points', p)]:
         costs[name] = dict(time_quantiles_s=np.quantile([r['times'][name] for r in raw],
                                                        [.5, .95, 1.]).tolist(),
-                           peak_worker_kib=max(r['times']['peak_worker_kib'] for r in raw))
+                           shared_peak_worker_kib=max(r['times']['peak_worker_kib'] for r in raw))
     stats['costs'] = costs
     stats['payload'] = max(r['v3_log']['peak'] or 0 for r in g)
     dump(out/'done.json', dict(parents=[digest(q/'done.json') for q in (base, geo, points)],

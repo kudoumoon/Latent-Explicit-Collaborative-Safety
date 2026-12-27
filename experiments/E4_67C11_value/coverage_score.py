@@ -2,6 +2,7 @@
 from collections import Counter
 from pathlib import Path
 import sys
+import json
 
 from .intake import dump, digest
 from .replay import receipt
@@ -40,6 +41,8 @@ def score(out, base, geo, bounds, scored):
     g = verified(base, geo, records, 'geometry')
     b = verified(base, bounds, records, 'bounds')
     cases = receipt(scored)
+    parents = json.loads((scored/'done.json').read_bytes())['parents']
+    require(parents[:2] == [digest(q/'done.json') for q in (base, geo)], 'A1 parent mismatch')
     require(len(cases) == 8402, 'A1 candidates')
     it = iter(cases)
     results = []
