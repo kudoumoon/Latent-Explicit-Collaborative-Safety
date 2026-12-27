@@ -12,10 +12,17 @@ from experiments.E4_67C14_relations import outcomes as d, overlap, transport, ta
 from . import binding as b, memory
 
 
+def motion_layout(r):
+    """NPZ flattens a non-contiguous tensor. Restore link.proximity's reduction order."""
+    require(r.ndim == 4 and r.dtype == np.float64, 'segment format')
+    return r.transpose(0, 2, 3, 1).copy(order='C').transpose(0, 3, 1, 2)
+
+
 def predictions(fit, pin):
     meta = check(fit, pin)
     require(meta['geometry'] == b.tokens.MOVE and meta['bank'] == b.tokens.FIELD, 'C14 motion')
     alignment = _npz(fit/'alignment.npz', meta['align'], ('ids', 'actions', 'r', 'mu', 'sd'))
+    alignment['r'] = motion_layout(alignment['r'])
     z, trace = {}, {}
     for key, v in meta['runs'].items():
         path = fit/(key+'.npz')
