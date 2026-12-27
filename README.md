@@ -18,7 +18,7 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
-[**E4.67-C14 · 历史来源与运动**](docs/goal/E4_67C14/README.md)　[读取交集](docs/goal/E4_67C14/access.md) · [运动关联](docs/goal/E4_67C14/affinity.md)　旧风险头仅在 83 个有近面证明的危险候选中直接读到 4 个的证据格。
+[**E4.67-C14 · 历史来源与运动**](docs/goal/E4_67C14/README.md)　[来源绑定反例](docs/goal/E4_67C14/reliance.md) · [物证与作用部位](docs/goal/E4_67C14/support.md)　同槽轮换让 60 个危险候选的首位命中发生变化，全部 3,060 个候选的风险分数始终不变。
 
 [**E4.67-C13 · 动作到达时的物证**](docs/goal/E4_67C13/README.md)　[运动核验](docs/goal/E4_67C13/arrival.md) · [风险修正](docs/goal/E4_67C13/risk.md) · [历史定位](docs/goal/E4_67C13/localization.md) · [审查](docs/goal/E4_67C13/audit.md)　180 对同末帧动作的危险侧均在后半秒穿透。去重后 111 个危险候选，混合清单可核验 80、73 个，双 H 可核验 75 个。尚无稳定的独有安全增益。
 
