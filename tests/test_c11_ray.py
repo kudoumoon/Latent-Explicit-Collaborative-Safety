@@ -1,10 +1,11 @@
 """Synthetic calibration and single-history controls, no archive access."""
 import unittest
+import math
 
 import numpy as np
 
 from experiments.E4_67C11_value.ray import (
-    HEIGHT, WIDTH, TICKS, VELOCITIES, addresses, features)
+    HEIGHT, WIDTH, TICKS, VELOCITIES, addresses, angular_depth, features)
 
 
 STATIC = VELOCITIES.index((0., 0., 0.))
@@ -19,6 +20,16 @@ class RayTests(unittest.TestCase):
 
     def rays(self, a=None):
         return addresses(self.k, self.pose, self.clock, self.a if a is None else a)
+
+    def test_depth_angle_ignores_strided_offset(self):
+        z = self.rays().z
+        expected = np.array([math.atan(x) for x in z.flat]).reshape(z.shape)
+        buf = np.empty(z.size*3+16)
+        for i in range(16):
+            view = buf[i:i+z.size*3:3].reshape(z.shape)
+            view[:] = z
+            np.testing.assert_array_equal(angular_depth(view), expected)
+            np.testing.assert_array_equal(angular_depth(view[::-1]), expected[::-1])
 
     def test_inverse_motion_and_camera(self):
         self.pose[0, :3, 3] = [.20, -.10, .20]

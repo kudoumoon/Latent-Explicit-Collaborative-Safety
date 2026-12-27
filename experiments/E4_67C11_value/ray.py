@@ -11,6 +11,7 @@ grid. In particular these centre-plane samples do not verify a swept capsule.
 H is the archived bidirectional B33 context, even at its last slot.
 """
 from dataclasses import dataclass
+import math
 
 import numpy as np
 
@@ -172,6 +173,12 @@ def _visual(rays, data, key):
     return {mode: _pool(x) for mode, x in result.items()}
 
 
+def angular_depth(z):
+    """Use the same FP64 libm path for all strides, alignments and batch sizes."""
+    return np.fromiter((math.atan(t) for t in z.flat), dtype=np.float64,
+                       count=z.size).reshape(z.shape)
+
+
 def features(rays, *, depth_m=None, rgb=None, H=None, Z=None):
     """Return independent FP64 blocks. Omitted modalities have no output keys.
 
@@ -185,7 +192,7 @@ def features(rays, *, depth_m=None, rgb=None, H=None, Z=None):
     """
     out = {}
     position = np.stack((rays.visible, (rays.col+.5)/WIDTH, (rays.row+.5)/HEIGHT,
-                         np.arctan(rays.z)), -1)
+                         angular_depth(rays.z)), -1)
     _split(out, 'position', np.where(rays.visible[..., None], position, 0.))
     if depth_m is not None:
         _split(out, 'depth', _depth(rays, depth_m))
