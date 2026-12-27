@@ -18,6 +18,15 @@ SLOTS = 12
 VIS = tokens.NAMES[:-1]
 
 
+def closeness(x, i, pred):
+    path = pred[:, :10].reshape(-1, 5, 2)
+    d = link.proximity(x['xyz'][i], path, x['actions'][i][:, [0, 2]])
+    r = 1./(1.+(d/.2)**2)
+    require(np.array_equal(link.features(x, i, 'geo', pred)[..., 7:11], r),
+            'C14 four segment replay')
+    return r
+
+
 def group(x):
     return x.reshape(*x.shape[:-2], SLOTS, 12, x.shape[-1])
 
@@ -124,7 +133,7 @@ def main(folder, features, pin, bank, prediction, old, prep, rays, margin, bridg
     base = np.concatenate([ll.transform(raw[k], y)[0]
                            for k in dict(ll.variants())['motion']], axis=-1)
     del raw
-    r = np.stack([link.features(x, i, 'geo', pred)[..., 6:10] for i, pred in enumerate(path)])
+    r = np.stack([closeness(x, i, pred) for i, pred in enumerate(path)])
     require(r.shape == (321, 34, 144, 4) and (r > 0).all() and (r <= 1.).all(), 'closeness')
     data = read(features, pin, x['id'])
     record = np.concatenate([transport.blocks(x)['common'], x['geo'].reshape(321, 144, -1),

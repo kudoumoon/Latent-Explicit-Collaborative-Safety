@@ -11,6 +11,13 @@ class BindingTest(unittest.TestCase):
         self.f = gen.normal(size=(3, 144, 9))
         self.w = gen.normal(size=(4, 9))
 
+    def test_segments_ignore_capped_distance(self):
+        x = dict(xyz=np.array([[[2., 0., 0.]]]), valid=np.ones((1, 1), bool),
+                 time=np.ones((1, 1)), score=np.zeros((1, 1)),
+                 actions=np.array([[[.8, 0., 0.]]]))
+        near = b.closeness(x, 0, np.zeros((1, 11)))
+        np.testing.assert_allclose(near[0, 0], 1./(1.+np.array([9., 8., 7., 6.])**2))
+
     def test_decomposition(self):
         u, c = b.separate(self.r, self.f)
         self.assertTrue(np.allclose(u+c, b.outer(self.r, self.f)))
