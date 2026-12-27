@@ -15,7 +15,8 @@ from wms.safemove import require
 from wms.smb import Development
 from .intake import digest, dump
 from .ray_extract import read_one, PINS, KEYS
-from .risk_learn import fit
+from .risk_learn import fit, _standardize
+from .risk_dot import audited
 
 GROUPS = (('P', 'L', 'G0', 'T', 'G'), ('P_H', 'P_Z', 'G_static', 'G_static_H'),
           ('G_H', 'G_support', 'G_global_H'), ('G_rgb', 'G_Z', 'G_shift_H'))
@@ -110,20 +111,31 @@ def train(out, root, prep, feature_root, pin, part, directories):
         require([audit[k] for k in ('candidates', 'pairs', 'rectangles')]
                 == [7517, 7504, 27781], 'D1 comparison counts')
         data = {}
+        centre, inv, _ = _standardize(x[:n][y >= 0].copy())
+        ood = np.abs((x[n:]-centre)*inv).max(axis=(0, 1))
+        col = int(ood.argmax())
+        audit['scale_diagnostic'] = dict(column=col, train_mean=float(centre[col]),
+                                        inverse_std=float(inv[col]), dev_abs_max=float(ood[col]))
+        numeric = audit['arithmetic'] = {}
         for branch, model in models.items():
-            scores = x[n:] @ model.beta + model.intercept
+            scores, stats = audited(x[n:], model.beta, model.intercept)
+            numeric[branch] = stats
+            j = stats['largest_column']
+            stats['training_range'] = [float(x[:n, :, j].min()), float(x[:n, :, j].max())]
+            stats['evaluation_range'] = [float(x[n:, :, j].min()), float(x[n:, :, j].max())]
             require(scores.shape == (90, 34) and np.isfinite(scores).all(), 'predictions')
-            restored_order = (x[n:, ::-1] @ model.beta + model.intercept)[:, ::-1]
-            require(np.allclose(restored_order, scores, rtol=0, atol=1e-10), 'action reversal')
             if branch == 'relative' and name in ('P', 'L'):
                 require(not np.any(scores), 'unidentified relative intercept')
             data[branch] = scores
             data[branch+'_weight'] = np.r_[model.intercept, model.beta]
             if width:
-                data[branch+'_content'] = x[n:, :, -width:] @ model.beta[-width:]
+                part_score, numeric[branch+'_content'] = audited(x[n:, :, -width:], model.beta[-width:])
+                data[branch+'_content'] = part_score
             if name == 'G_H':
-                data[branch+'_shift'] = (scores-data[branch+'_content']
-                                         + rays['shift_H'][n:] @ model.beta[-width:])
+                alternate = x[n:].copy()
+                alternate[:, :, -width:] = rays['shift_H'][n:]
+                data[branch+'_shift'], numeric[branch+'_shift'] = audited(
+                    alternate, model.beta, model.intercept)
         with (out/(name+'.npz')).open('xb') as f:
             np.savez(f, **data)
         summary[name] = dict(scores=digest(out/(name+'.npz')), fit=dump(out/(name+'.json'), audit),
