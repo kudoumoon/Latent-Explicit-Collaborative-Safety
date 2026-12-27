@@ -18,6 +18,11 @@ class TransferTest(unittest.TestCase):
         self.assertIsNone(forced('mask', s, p))
         self.assertEqual(forced('warp', s, p), 1)
 
+    def test_binary_bound_excludes_contact(self):
+        y = np.array([1, 2, 0, -1])
+        np.testing.assert_array_equal(score.binary_only(y), [1, -1, 0, -1])
+        self.assertEqual(y[1], 2)
+
     def test_visibility_is_required(self):
         a = np.array([[1, 0, 0], [1, 0, 1], [0, 1, 0], [1, 0, 0]], dtype=bool)
         visible = np.ones_like(a)

@@ -25,6 +25,10 @@ def direction(locked, available, accepted):
     return d
 
 
+def binary_only(y):
+    return np.where(y == 2, -1, y)
+
+
 def contrast(x, j):
     # Slice speed first. A separated integer and list would move method to axis zero.
     return x[..., 0][:, [j]] - x[..., 0]
@@ -82,7 +86,8 @@ def main(out, run, pin, d3, evaluation, b5):
             effects = {}
             for k in ('pair', 'pair_positive', 'pair_only_positive'):
                 event = arm[k]
-                detail = support(event[..., None], y, g, groups, scenes, np.linalg.norm(a, axis=-1))
+                detail = support(event[..., None], binary_only(y), g, groups, scenes,
+                                 np.linalg.norm(a, axis=-1))
                 detail['contact'] = int(event[y == 2].sum())
                 raw = event.ravel()[r['ix']]
                 detail['nav'] = int(raw[~r['gate']].sum())
