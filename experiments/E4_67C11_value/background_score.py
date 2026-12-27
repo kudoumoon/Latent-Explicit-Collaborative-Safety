@@ -14,6 +14,12 @@ B4LOC = '39650d89d9be7695ad1372918d0a70da5db2ee1cf6f4d4d8a0e6e7497c7fcf2c'
 B5 = 'cbe74ae13b050bd01c1a2988418dbcb46cef58ef54fc933b23e95cb6335247c3'
 
 
+def forced(kind, scores, plan):
+    if kind not in ('warp', 'mean', 'patch'):
+        return None
+    return int((np.take_along_axis(scores, plan, axis=1) == -1.).sum())
+
+
 def summary(m, selected, variables, flags, groups, scenes):
     keys = list(selected)
     methods = {}
@@ -23,7 +29,7 @@ def summary(m, selected, variables, flags, groups, scenes):
         row = summarize(x, m['mask'], m['ok'], groups, scenes, probabilities=False)
         if k == 'mask':
             require(row['top1'] <= 30, 'shared-background bound')
-        row['forced'] = int((np.take_along_axis(x, plan, axis=1) < 0).sum())
+        row['forced'] = forced(k, x, plan)
         row['slots_recovered'] = int(np.take_along_axis(m['mask'], plan, axis=1)
                                      .reshape(90, 12, 12).any(2).sum())
         methods[k] = row

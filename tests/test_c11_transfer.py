@@ -1,10 +1,23 @@
 import unittest
 import numpy as np
 from experiments.E4_67C11_value import interpolation_run as runner, interpolation_score as score
-from experiments.E4_67C11_value.background_score import summary
+from experiments.E4_67C11_value.background_score import forced
 
 
 class TransferTest(unittest.TestCase):
+    def test_compared_method_stays_in_second_axis(self):
+        x = np.arange(90*26*8*2).reshape(90, 26, 8, 2)
+        d = score.contrast(x, 3)
+        self.assertEqual(d.shape, (90, 26, 8))
+        np.testing.assert_array_equal(d[:, 4], x[:, 3, :, 0]-x[:, 4, :, 0])
+
+    def test_negative_logits_are_not_missing_observations(self):
+        s = np.array([[-1., -.3, 0., 0.]])
+        p = np.array([[0, 2]])
+        self.assertIsNone(forced('H_2027', s, p))
+        self.assertIsNone(forced('mask', s, p))
+        self.assertEqual(forced('warp', s, p), 1)
+
     def test_visibility_is_required(self):
         a = np.array([[1, 0, 0], [1, 0, 1], [0, 1, 0], [1, 0, 0]], dtype=bool)
         visible = np.ones_like(a)

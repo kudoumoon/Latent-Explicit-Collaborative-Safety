@@ -25,6 +25,11 @@ def direction(locked, available, accepted):
     return d
 
 
+def contrast(x, j):
+    # Slice speed first. A separated integer and list would move method to axis zero.
+    return x[..., 0][:, [j]] - x[..., 0]
+
+
 def collect(run, info, actions):
     rows = []
     for j in range(90):
@@ -90,7 +95,7 @@ def main(out, run, pin, d3, evaluation, b5):
     report = dict(methods=measures, continuous=compare(x[..., 0], methods, scenes),
                   grid=compare(x[..., 1], methods, scenes),
                   difference=compare(x[..., 0]-x[..., 1], methods, scenes),
-                  owner={k: compare(x[:, [methods.index(k)], :, 0]-x[..., 0], methods, scenes)
+                  owner={k: compare(contrast(x, methods.index(k)), methods, scenes)
                          for k in HEADS})
     dump(out/'done.json', dict(parent=pin, d3=BRIDGE, eval=EVAL, b5=B5,
                                summary=dump(out/'summary.json', report), blind=digest(out/'blind.npz')))
