@@ -18,6 +18,8 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.67-C13 · 动作到达时的物证**](docs/goal/E4_67C13/README.md)　[来源边界](docs/goal/E4_67C13/provenance.md) · [运动对照](docs/goal/E4_67C13/motion.md)　86 对共用末帧见证的动作中，65 对在后半秒才与共同见证相交。静态估算不能确定真实碰撞时刻。
+
 [**E4.67-C12 · 安全证据在何时适用**](docs/goal/E4_67C12/README.md)　[动作辨别](docs/goal/E4_67C12/action.md) · [空间认证](docs/goal/E4_67C12/coverage.md) · [来源复核](docs/goal/E4_67C12/ranks.md)　开发集 94 对双拒中，86 对共享仅在后续扫掠相交的末帧点。保持 V3 冻结。
 
 [**E4.67-C11 · 历史物证与动作风险**](docs/goal/E4_67C11/README.md)　[本轮研究决议](docs/goal/E4_67C11/decision.md)　保留历史位置提名与短窗物理复核。动作风险及显式记忆更新未见可靠净收益，V3 保持冻结。
