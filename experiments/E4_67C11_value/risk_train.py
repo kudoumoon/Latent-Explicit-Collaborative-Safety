@@ -94,7 +94,7 @@ def design(name, geo, rays):
     return np.concatenate(path, -1), width
 
 
-def train(out, root, prep, feature_root, pin, part, directories):
+def train(out, root, prep, feature_root, pin, part, directories, *, native=False):
     start = perf_counter()
     geo = geometry(prep, directories)
     rays = read_rays(feature_root, pin)
@@ -107,11 +107,27 @@ def train(out, root, prep, feature_root, pin, part, directories):
     for name in GROUPS[part]:
         x, width = design(name, geo, rays)
         require(np.isfinite(x).all() and x.dtype == np.float64, 'predictor dtype')
-        models, audit = fit(x, y, triads, lengths, fold)
+        prefix = (211 if name.startswith('G') else 7) if native else None
+        if native:
+            reference = design('G0', geo, rays)[0] if name.startswith('G') else actions(a)[0]
+            require(np.array_equal(reference, x[..., :prefix]), 'inconsistent feature prefix')
+        models, audit = fit(x, y, triads, lengths, fold, native_start=prefix)
         require([audit[k] for k in ('candidates', 'pairs', 'rectangles')]
                 == [7517, 7504, 27781], 'D1 comparison counts')
         data = {}
-        centre, inv, _ = _standardize(x[:n][y >= 0].copy())
+        centre, inv, _ = _standardize(x[:n][y >= 0].copy(), native_start=prefix)
+        if native:
+            audit['native_start'] = prefix
+            tail = x[n:, :, prefix:]
+            if tail.size:
+                active = inv[prefix:] > 0
+                require((inv[prefix:][active] == 1.).all(), 'unexpected rescaling')
+                maximum = abs((tail-centre[prefix:])*inv[prefix:]).max(axis=(0, 1))
+                require(maximum.max() <= 2.00000001, 'bounded development inputs')
+                audit['native_peak'] = float(maximum.max())
+                drift = (tail.max((0, 1)) > x[:n, :, prefix:].max((0, 1))) | (
+                    tail.min((0, 1)) < x[:n, :, prefix:].min((0, 1)))
+                audit['frozen_extrapolated'] = int((~active & drift).sum())
         ood = np.abs((x[n:]-centre)*inv).max(axis=(0, 1))
         col = int(ood.argmax())
         audit['scale_diagnostic'] = dict(column=col, train_mean=float(centre[col]),
@@ -144,7 +160,7 @@ def train(out, root, prep, feature_root, pin, part, directories):
                              dimension=x.shape[-1], selected=audit['selected'])
         print(name, 'seconds since start', round(perf_counter()-start, 2), flush=True)
         del x
-    dump(out/'done.json', dict(part=part, methods=summary, origin=pin,
+    dump(out/'done.json', dict(part=part, methods=summary, origin=pin, native=native,
                                peak_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss))
 
 

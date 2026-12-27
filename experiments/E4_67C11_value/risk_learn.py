@@ -80,7 +80,7 @@ def _contrasts(x, y, triads, lengths, fold):
     return Contrasts(dx[:end], dy[:end], owner[:end], pairs, rectangles)
 
 
-def _standardize(train):
+def _standardize(train, *, native_start=None):
     """Standardize an owned copy of the eligible fitting rows in place."""
     m = len(train)
     # Conservative sequential FP64 mean summation error bound. These probe
@@ -95,6 +95,9 @@ def _standardize(train):
     require(np.isfinite(std).all(), 'C11 training scale')
     active = std > floor
     inv = np.divide(1., std, where=active, out=np.zeros_like(std))
+    if native_start is not None:
+        require(0 <= native_start <= len(inv), 'native column start')
+        inv[native_start:] = active[native_start:]
     train *= inv
     audit = dict(gamma=float(gamma), frozen=int((~active).sum()),
                  constant=int((low == high).sum()),
@@ -156,7 +159,7 @@ def _export_error(raw, standard):
     return float(np.max(np.abs(raw-standard)))
 
 
-def fit(x, y, triads, lengths, fold):
+def fit(x, y, triads, lengths, fold, *, native_start=None):
     """Return ({'absolute': Model, 'relative': Model}, JSON-compatible audit).
 
     Labels are 0/1 and -1 for ineligible cells. The five folds are assigned at
@@ -190,15 +193,26 @@ def fit(x, y, triads, lengths, fold):
         target = y[rows[use], acts[use]]
         require(len(raw) > 0, 'C11 no training candidates')
         design = raw.copy()
-        centre, inv, scaling = _standardize(design)
+        centre, inv, scaling = _standardize(design, native_start=native_start)
         stats = dict(candidates=len(raw), rectangles=count, scale=scaling,
                      absolute=[], relative=[])
         models = {}
         vx = x[rows[~use], acts[~use]]
         vy = y[rows[~use], acts[~use]]
+        if native_start is not None and native_start < x.shape[2]:
+            scaling['native_start'] = native_start
+            scaled = (vx[:, native_start:]-centre[native_start:])*inv[native_start:]
+            scaling['validation_peak'] = float(abs(scaled).max()) if len(scaled) else None
+            require(not len(scaled) or abs(scaled).max() <= 2.00000001, 'bounded D0 range')
         for k, penalty in enumerate(grid['absolute']):
             w, b, info = _logistic(design, target, penalty)
             beta = w*inv
+            if native_start is not None and native_start < x.shape[2]:
+                block = design[:, native_start:]
+                std = np.sqrt(np.einsum('ij,ij->j', block, block)/len(block))
+                slack = penalty*abs(w[native_start:])-std-info['grad_inf']
+                require(float(slack.max()) <= 1e-12, 'D2 logistic coefficient inequality')
+                info['max_slack'] = float(slack.max())
             intercept = float(b-centre @ beta)
             info['max_export_error'] = _export_error(raw @ beta+intercept, design @ w+b)
             if held is not None:
