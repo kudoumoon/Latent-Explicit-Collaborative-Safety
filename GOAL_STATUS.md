@@ -2,6 +2,8 @@
 
 ## 当前阶段 · 机制二
 
+2026-12-27 · [**E4.67-C10 · 先写历史清单，再按动作复核**](docs/goal/E4_67C10/results.md) · [逐轮审核](docs/goal/E4_67C10/audit.md)　段末 H 一点清单覆盖 294、300 个有证动作（共 342 个）。报警分歧的 41 个危险动作只覆盖 11 个。保留 V3，决策收益未证实。
+
 2026-12-27 · [**E4.67-C10 · 历史物证和风险判断**](docs/goal/E4_67C10/README.md) · [定位、误放与配对监督](docs/goal/E4_67C10/findings.md)　受控定位已饱和，开发集 H 配对提高相对判别并增加自由误报。
 
 2026-12-27 · [**E4.67-C9 · 历史变化影响哪条动作？**](docs/goal/E4_67C9/README.md) · [内容与位置分解](docs/goal/E4_67C9/content.md) · [全部结果](docs/goal/E4_67C9/tables.md) · [复核](docs/goal/E4_67C9/audit.md)

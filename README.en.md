@@ -18,6 +18,8 @@ A wall and an opening can produce the same current view but require opposite dec
 
 [**E4 v2 · Action-conditioned history and model behavior**](docs/E4_V2.md)
 
+[**E4.67-C10 · History writes before action-specific checks**](docs/goal/E4_67C10/results.md) · [Audit](docs/goal/E4_67C10/audit.md)　With one sample per selected block, two H writers covered 294 and 300 of 342 actions with inspectable evidence. Both covered only 11 of 41 blocked actions with disagreeing alerts. V3 remains frozen.
+
 [**E4.67-C10 · Historical evidence and action risk**](docs/goal/E4_67C10/README.md) · [Localization and paired supervision](docs/goal/E4_67C10/findings.md)　Controlled localization saturates. Paired supervision improves relative discrimination with H but raises false alarms.
 
 [**E4.67-C9 · Which action does a change in history affect?**](docs/goal/E4_67C9/README.md) · [Attribution](docs/goal/E4_67C9/content.md) · [Tables](docs/goal/E4_67C9/tables.md) · [Audit](docs/goal/E4_67C9/audit.md)
