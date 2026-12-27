@@ -2,6 +2,8 @@
 
 2026-12-27，SafeMoveBench 开发研究。保留冻结 V3 和 HY。研究风险预测及历史物证价值，两者由统一决策器接收。没有执行候选动作，没有打开独立留出。
 
+**B3、B4、E0、E1 与 D1、D2 已评审**　[历史独有表面与来源冲突](findings.md) · [风险恢复、分解及尺度对照](risk_results.md) · [单段验证预案](pair_plan.md)
+
 **A4、B2 已评审**　[危险识别、自由误报与位置对照](ab_results.md) · [独有近表面训练审计](screen_plan.md)
 
 **A3 与 D0 失败审查**　[标定结果及首批对齐故障](calibration_results.md) · [A4 附加诊断](auxiliary_plan.md) · [B2 开发评价](writer_eval_plan.md)
