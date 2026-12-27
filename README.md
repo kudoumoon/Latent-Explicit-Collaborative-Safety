@@ -18,7 +18,7 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
-[**E4.67-C11 · 历史物证与动作风险**](docs/goal/E4_67C11/README.md)　[B5 与 D3](docs/goal/E4_67C11/transfer.md)　单段静止冲突 389、380 次（各 720）。接入风险头后两组概率误差和自由误报都上升。
+[**E4.67-C11 · 历史物证与动作风险**](docs/goal/E4_67C11/README.md)　[本轮研究决议](docs/goal/E4_67C11/decision.md)　保留历史位置提名与短窗物理复核。动作风险及显式记忆更新未见可靠净收益，V3 保持冻结。
 
 [**E4.67-C10 · 先写历史清单，再按动作复核**](docs/goal/E4_67C10/results.md) · [逐轮审核](docs/goal/E4_67C10/audit.md)　段末 H 一点清单覆盖 294、300 个有证动作（共 342 个）。报警分歧的 41 个危险动作只覆盖 11 个。保留 V3，决策收益未证实。
 

@@ -2,6 +2,10 @@
 
 2026-12-27，SafeMoveBench 开发研究。保留冻结 V3 和 HY。研究风险预测及历史物证价值，两者由统一决策器接收。没有执行候选动作，没有打开独立留出。
 
+**本轮已形成限定结论**　[方向决议、失败与复现](decision.md) · [背景差分、连续运动和 V3 来源复核](spatial.md) · [位置延续与漏警重叠](continuation.md)
+
+H 找到了更多可复核的历史变化位置。两种子共同覆盖的 3 个几何漏警都能用简单的整格背景差找到。没有可靠的动作净增益，维持冻结 V3。B7 请使用[最终修订表](B7Final/summary.json)。
+
 **B5 与 D3 已评审**　[静止冲突与动作风险](transfer.md) · [条件读出](bridge_plan.md) · [背景对照](background_plan.md)
 
 **B3、B4、E0、E1 与 D1、D2 已评审**　[历史独有表面与来源冲突](findings.md) · [风险恢复、分解及尺度对照](risk_results.md) · [单段验证预案](pair_plan.md)
