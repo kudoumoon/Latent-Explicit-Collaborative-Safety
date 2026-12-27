@@ -2,6 +2,8 @@
 
 2026-12-27，SafeMoveBench 开发研究。保留冻结 V3 和 HY。研究风险预测及历史物证价值，两者由统一决策器接收。没有执行候选动作，没有打开独立留出。
 
+**B1 训练侧完成**　[边际价值与撤销效应](marginal_results.md) · [写入学习预案](writer_plan.md)
+
 **B0 已完成**　[运动假设与对照](motion_results.md) · [边际价值监督](marginal_plan.md) · [位置编码故障与恢复](precision.md)
 
 **A1 / A2 已完成**　[逐协议结果和独立审查](geometry_results.md) · [附加标定预案](calibration_plan.md) · [D1 风险读出预案](risk_plan.md)
