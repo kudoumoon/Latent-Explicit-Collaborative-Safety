@@ -6,4 +6,4 @@
 
 CPU 四工作进程，321 段先封存所有清单。仅对 90 段开发按 B4 的 W 首选、预算覆盖、选中数量和 B5 静止冲突复核，比较 22 场景留一。与 D3 同 231 段训练、G 同一份基础分、同一修正损失和评价。另用 H 的联合修正系数只换采样方案，与再拟合分开。B5 和 D3 是分别计算的不同预算，不能相加称同一次。报告全部控制，若强简单对照追平任一端点，不在该端点声称 HY 独特价值。若有差异，仍受输入、监督、参数与计算不等限制。
 
-顺序为 background_run OUT PREP1，background_replay OUT B6 SHA PREP1 VOTE1 MARGIN1 BRIDGE1 NATIVE0 RAY2 GEO0A GEO1A GEO2A，background_score OUT REPLAY SHA B6 B4SCORE B5SCORE D3TRAIN EVAL。
+顺序为 background_run OUT PREP1，background_replay OUT B6 SHA PREP1 VOTE1 MARGIN1 BRIDGE1 NATIVE0 RAY2 GEO0A GEO1A GEO2A，background_score OUT REPLAY SHA B6 B4SCORE B5SCORE D3TRAIN EVAL B4WRITER。
