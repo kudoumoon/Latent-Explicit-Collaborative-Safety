@@ -2,6 +2,8 @@
 
 ## 当前阶段 · 机制二
 
+2026-12-27 · [**E4.67-C14 · 历史来源与运动**](docs/goal/E4_67C14/README.md)　[读取交集](docs/goal/E4_67C14/access.md) · [运动关联](docs/goal/E4_67C14/affinity.md)　旧风险头仅在 83 个有近面证明的危险候选中直接读到 4 个的证据格。
+
 2026-12-27 · [**E4.67-C13 · 动作到达时的物证**](docs/goal/E4_67C13/README.md)　[运动核验](docs/goal/E4_67C13/arrival.md) · [风险修正](docs/goal/E4_67C13/risk.md) · [历史定位](docs/goal/E4_67C13/localization.md) · [审查](docs/goal/E4_67C13/audit.md)　180 对同末帧动作的危险侧均在后半秒穿透。去重后 111 个危险候选，混合清单可核验 80、73 个，双 H 可核验 75 个。尚无稳定的独有安全增益。
 
 [**E4.67-C12 · 安全证据在何时适用**](docs/goal/E4_67C12/README.md)　[动作辨别](docs/goal/E4_67C12/action.md) · [空间认证](docs/goal/E4_67C12/coverage.md) · [来源复核](docs/goal/E4_67C12/ranks.md)　开发集 94 对双拒中，86 对共享仅在后续扫掠相交的末帧点。保持 V3 冻结。
