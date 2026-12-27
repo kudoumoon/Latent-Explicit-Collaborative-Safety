@@ -1,10 +1,20 @@
 import unittest
 import numpy as np
 
-from experiments.E4_67C13_applicability.oracle import T, pose, rotate, one_actor
+from experiments.E4_67C13_applicability.oracle import T, pose, rotate, one_actor, continuous
 
 
 class ActorTest(unittest.TestCase):
+    def test_between_samples(self):
+        a = np.array([[1., 0.], [0., 0.]])
+        xyz = np.array([[.5+1./240., 0., 1.], [0., .2, .6]])
+        exact = continuous(xyz, a)
+        self.assertAlmostEqual(exact[0], -.2)
+        self.assertAlmostEqual(exact[1], np.hypot(.2, .1)-.2)
+        diff = abs(xyz[0, 0]-T).min()-.2-exact[0]
+        self.assertGreater(diff, 1.e-5)
+        self.assertAlmostEqual(diff, 1./240.)
+
     def test_turn_and_velocity(self):
         conf = dict(mech='curved_arc', param=2., v0=1., theta0=np.pi/2, p0=[1., 0.])
         pos, hd, bound = pose(conf, 'scheduled', .25)

@@ -102,6 +102,14 @@ def one_actor(folder, spec, cfg, a, action_ids, xyz):
     return np.array(results), np.array(bands), proxy, info
 
 
+def continuous(xyz, movement):
+    movement = movement.astype(np.float64)
+    a2 = (movement**2).sum(1)
+    t = np.divide((movement*xyz[:, :2]).sum(1), a2, out=np.zeros_like(a2), where=a2 > 0.)
+    v = xyz[:, :2]-movement*np.clip(t, 0., 1.)[:, None]
+    return np.sqrt((v*v).sum(1)+np.maximum(abs(xyz[:, 2]-1.)-.3, 0.)**2)-.2
+
+
 def align(geo, e):
     k, z = geo['K_rgb'], geo['depth_m'][-1]
     r, c = np.divmod(e[:, 3].astype(int), 80)
@@ -145,6 +153,8 @@ def main(out, root, prep, clock):
         mask = e[:, 0] == h
         xyz = align(data, e[mask])
         ids = e[mask, 1].astype(int)
+        exact = continuous(xyz, a[ids])
+        require(np.allclose(exact, e[mask, 9], rtol=0, atol=1.e-10), 'continuous static check')
         conf = dict(mech=x['base_law'], param=x['arms_param'][row['arm']],
                     **{k: x[k] for k in ['theta0', 'v0', 'p0']})
         configs = [(x['actor1'], conf)]
@@ -156,7 +166,9 @@ def main(out, root, prep, clock):
             gap, err, pp, info = one_actor(base, spec, cfg, a, ids, xyz)
             require(np.isfinite(gap).all() and np.isfinite(err).all(), 'dynamic gap')
             if info['kind'] == 'rigid':
-                require(np.allclose(pp[:, 1], e[mask, 9], rtol=0, atol=1.e-5), 'static check')
+                delta = pp[:, 1]-exact
+                require((delta >= -1.e-10).all() and (delta <= err[0, ids]+1.e-10).all(),
+                        'static sampling bound')
             kinds[h, j] = 1 if info['kind'] == 'rigid' else 2
             field[h, j], radius[h, j], proxy[mask, j] = gap, err, pp
             entries.append(info)
