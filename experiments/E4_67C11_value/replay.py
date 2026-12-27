@@ -26,9 +26,14 @@ def run_one(out, base, mode, i, record):
     up, p = record['calibration']['up'], record['protocol']
     y = {}
     times = {}
-    for k in (('v3', 'last') if mode == 'geometry' else ('points',)):
+    for k in (('v3', 'last') if mode == 'geometry' else (mode,)):
         before = perf_counter()
-        if k == 'points':
+        if k == 'bounds':
+            from .visibility import limits
+            d = limits(x, up, p)
+            y[k] = d.pop('rows')
+            y[k+'_log'] = d
+        elif k == 'points':
             from .points import audit
             y[k] = audit(x, up, p)
         else:
@@ -42,7 +47,7 @@ def run_one(out, base, mode, i, record):
 
 
 def run(base, out, mode):
-    require(mode in ('geometry', 'points'), 'mode')
+    require(mode in ('geometry', 'points', 'bounds'), 'mode')
     rows = receipt(base)
     require(len(rows) == 482 and len({r['trial'] for r in rows}) == 482, 'census')
     index = [None]*len(rows)
