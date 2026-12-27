@@ -3,11 +3,23 @@ import unittest
 
 import numpy as np
 from experiments.E4_67C11_value.motion_votes import STATIC, DEEPER, SUPPORT
-from experiments.E4_67C11_value.vote_audit import supported, types
+from experiments.E4_67C11_value.vote_audit import outcomes, supported, types
 from experiments.E4_67C11_value.vote_export import encode, decode
 
 
 class VoteTests(unittest.TestCase):
+    def test_c9_interaction_sign_and_count(self):
+        y = np.zeros((26, 3, 34), dtype=int)
+        y[:, 0, 2] = 1
+        y[-1, 2, 3] = 2  # 25 times 16 stable controls, then 8+7.
+        for bit, right in [(1, 415), (0, 0)]:
+            x = (y == bit).astype(int)
+            x[..., 1] = 0
+            s = outcomes(x, y, np.ones_like(y, bool), np.arange(26))
+            self.assertEqual(s['interaction'], dict(n=415, right=right, wrong=415-right, tied=0))
+            self.assertEqual(s['by_history']['n'], 52)
+            self.assertEqual(s['groups']['BLOCK']['scene_counts'][0], [1, bit, bit])
+
     def test_round_trip(self):
         a = np.zeros((34, 3))
         a[[0, 8, 33], 2] = .8

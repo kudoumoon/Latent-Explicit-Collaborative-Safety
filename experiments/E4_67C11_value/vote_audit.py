@@ -62,6 +62,9 @@ def outcomes(x, y, gate, scenes):
                  for s in np.unique(scenes) if mask[scenes == s].any()]
         groups[name] = dict(n=int(mask.sum()), hits=int(yes[mask].sum()), points=int(x[mask].sum()),
                             scenes=len(means), scene_hit_rate=float(np.mean(means)) if means else None)
+        groups[name]['scene_counts'] = [[int(m.sum()), int(yes[m].sum()), int(x[m].sum())]
+                                        for s in np.unique(scenes)
+                                        for m in [mask & (scenes == s)[:, None, None]]]
     equal = LENGTH[:, None] == LENGTH
     g, i, a, c = np.nonzero(b[..., :, None] & f[..., None, :] & equal)
     within = supported(yes[g, i, a], yes[g, i, c])
@@ -70,7 +73,7 @@ def outcomes(x, y, gate, scenes):
     block = np.where(b[:, u], yes[:, u], yes[:, v])
     free = np.where(b[:, u], yes[:, v], yes[:, u])
     paired = supported(block[cross], free[cross])
-    rect = dict(_rectangles(y, gate))['main']
+    rect = next(r for name, r, _ in _rectangles(y, gate) if name == 'main')
     g, _, i, j, a, c = rect
     require(len(g) == 415, 'C9 main')
     delta = (yes[g, i, a].astype(int)-yes[g, j, a])-(yes[g, i, c].astype(int)-yes[g, j, c])
