@@ -69,6 +69,14 @@ def stage(prep, full, field, parts):
     return samples, control, weights
 
 
+def windows(samples, size):
+    """Preserve the original index for every history in contiguous cache windows."""
+    if size < 1:
+        raise ValueError("window size")
+    for first in range(0, len(samples), size):
+        yield first, samples[first:first+size]
+
+
 @torch.no_grad()
 def main(out, prep, full, field, control, card, task, *parts):
     torch.set_num_threads(1)
@@ -80,29 +88,36 @@ def main(out, prep, full, field, control, card, task, *parts):
     host, expected, weights = stage(prep, full, field, parts)
     payload = sum(x.numel()*x.element_size() for v, g in host for x in [*v.values(), *g])
     print('ready bytes', payload, flush=True)
-    lease = prepared(control, card, task, 19456, 240)
-    require(lease['free_bytes'] >= payload+8*2**30, 'GPU room for inputs and workspace')
+    parts_host = list(windows(host, 10))
+    largest = max(sum(x.numel()*x.element_size() for v, g in batch
+                      for x in [*v.values(), *g]) for _, batch in parts_host)
+    lease = prepared(control, card, task, 10240, 240)
+    require(lease['free_bytes'] >= largest+8*2**30, 'GPU room for window and workspace')
     t = time.monotonic()
-    gpu = [({k: x.cuda() for k, x in v.items()}, tuple(x.cuda() for x in g)) for v, g in host]
-    del host
-    lease.update(payload_bytes=payload, transferred=time.monotonic()-t)
-    print('ready on GPU', lease['transferred'], torch.cuda.memory_allocated(), flush=True)
-    save(out/'lease.json', lease)
+    lease.update(payload_bytes=payload, largest_window_bytes=largest, transfer_s=[])
     results = {}
-    for name in expected:
-        mode, seed = name.rsplit('_', 1)
-        net = weights['H_'+seed if mode == 'replace' else name].cuda()
-        use = 'shift_H' if mode == 'replace' else mode
-        for j, (v, geom) in enumerate(gpu):
-            logits = net(content(v, use), *geom, use)
-            check = nominations(logits, geom[-1]).cpu().numpy()
-            require(np.array_equal(check[:, 0], expected[name][j, :, 0])
-                    and np.allclose(check[:, 1:], expected[name][j, :, 1:],
-                                    atol=1e-8, rtol=1e-10), 'E readout changed')
-            for key, value in choices(torch.sigmoid(logits), geom[-1]).items():
-                results.setdefault(name+'_'+key, []).append(value)
-        print('replayed', name, round(time.monotonic()-t, 3),
-              torch.cuda.max_memory_allocated(), torch.cuda.max_memory_reserved(), flush=True)
+    for first, batch in parts_host:
+        t0 = time.monotonic()
+        gpu = [({k: x.cuda() for k, x in v.items()}, tuple(x.cuda() for x in g)) for v, g in batch]
+        lease['transfer_s'].append(time.monotonic()-t0)
+        for name in expected:
+            mode, seed = name.rsplit('_', 1)
+            net = weights['H_'+seed if mode == 'replace' else name].cuda()
+            use = 'shift_H' if mode == 'replace' else mode
+            for j, (v, geom) in enumerate(gpu, start=first):
+                logits = net(content(v, use), *geom, use)
+                check = nominations(logits, geom[-1]).cpu().numpy()
+                require(np.array_equal(check[:, 0], expected[name][j, :, 0])
+                        and np.allclose(check[:, 1:], expected[name][j, :, 1:],
+                                        atol=1e-8, rtol=1e-10), 'E readout changed')
+                for key, value in choices(torch.sigmoid(logits), geom[-1]).items():
+                    results.setdefault(name+'_'+key, []).append(value)
+            print('replayed', first, name, round(time.monotonic()-t, 3),
+                  torch.cuda.max_memory_allocated(), torch.cuda.max_memory_reserved(), flush=True)
+        del gpu, v, geom, logits
+    require(len(results) == 3*len(expected) and all(len(x) == 90 for x in results.values()),
+            'every method must cover the full development split')
+    save(out/'lease.json', lease)
     with (out/'addresses.npz').open('xb') as f:
         np.savez(f, **{k: np.stack(x) for k, x in results.items()})
     save(out/'done.json', dict(addresses=sha(out/'addresses.npz'), lease=sha(out/'lease.json'),

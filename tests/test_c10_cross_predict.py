@@ -11,6 +11,16 @@ from experiments.E4_67C10_evidence.cross_predict import choices
 
 
 class TestPrepared(unittest.TestCase):
+    def test_cache_indices(self):
+        from experiments.E4_67C10_evidence.cross_predict import windows
+        for n in (90, 91, 4):
+            src = list(range(n))
+            actual = [(j, x) for start, batch in windows(src, 10)
+                      for j, x in enumerate(batch, start)]
+            self.assertEqual(actual, list(enumerate(src)))
+        with self.assertRaises(ValueError):
+            list(windows([0], 0))
+
     def test_reads(self):
         p = torch.zeros((34, 18720), dtype=torch.float64)
         a = torch.ones((34, 3), dtype=torch.float64)
