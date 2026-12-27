@@ -24,7 +24,7 @@ PILOT = '904597ceea6fcac455df9991dd4e19ab83c8f9f8aa877d65ab31fb695177f104'
 FULL = '654f748f2a635a0f50c06981a030e89394786f88635c5c4542c2f07d1395b0f7'
 
 
-def feed(prep, pilot, full, parts):
+def feed(prep, pilot, full, parts, ordered_map=map):
     info = verify_input(prep)
     require(sha(pilot/'done.json') == PILOT and sha(full/'done.json') == FULL, 'capture pins')
     source = json.loads((prep/'vision/index.json').read_bytes())
@@ -36,8 +36,7 @@ def feed(prep, pilot, full, parts):
     for i, part in enumerate(parts):
         require(sha(part/'done.json') == expected[f'cx27part{i}'], 'C10-D pin')
     rows = records(parts)
-    samples = []
-    for key in sorted(rows):
+    def load_one(key):
         f = prep/'vision'/(key+'.npz')
         require(sha(f) == source[key], 'RGB source')
         with np.load(f) as raw:
@@ -54,9 +53,13 @@ def feed(prep, pilot, full, parts):
         if int(key) < 231:
             truth = read(rows[key], key, 'targets')['count'].reshape(34, -1) > 0
             target = torch.from_numpy(truth)
-        samples.append((geom, dict(visual, rgb=rgb), target))
-        if int(key) % 20 == 0:
-            print('input', key, flush=True)
+        return geom, dict(visual, rgb=rgb), target
+
+    samples = []
+    for i, item in enumerate(ordered_map(load_one, sorted(rows))):
+        samples.append(item)
+        if i % 20 == 0:
+            print('input', i, flush=True)
     return samples
 
 
