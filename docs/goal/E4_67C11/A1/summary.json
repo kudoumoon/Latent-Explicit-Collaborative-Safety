@@ -1,0 +1,7282 @@
+{
+  "by_axis": {
+    "cv_registered": {
+      "counterfactual": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 4,
+              "leave": [
+                0.011068669892199304,
+                0.018587466884680506
+              ],
+              "mean": 0.01774258202628594,
+              "pairs": {
+                "REJECT>REJECT": 145,
+                "UNKNOWN>REJECT": 8,
+                "UNKNOWN>UNKNOWN": 75
+              },
+              "scenes": 22,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 1,
+              "leave": [
+                0.0,
+                0.004201680672268908
+              ],
+              "mean": 0.004010695187165776,
+              "pairs": {
+                "REJECT>REJECT": 142,
+                "UNKNOWN>REJECT": 3,
+                "UNKNOWN>UNKNOWN": 83
+              },
+              "scenes": 22,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 4,
+              "leave": [
+                0.038359788359788365,
+                0.07010582010582012
+              ],
+              "mean": 0.06691919191919192,
+              "pairs": {
+                "REJECT>REJECT": 137,
+                "UNKNOWN>REJECT": 5,
+                "UNKNOWN>UNKNOWN": 86
+              },
+              "scenes": 22,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 153,
+              "UNKNOWN": 75
+            },
+            "current": {
+              "REJECT": 145,
+              "UNKNOWN": 83
+            },
+            "last": {
+              "REJECT": 137,
+              "UNKNOWN": 91
+            },
+            "v3": {
+              "REJECT": 142,
+              "UNKNOWN": 86
+            }
+          },
+          "groups": 30,
+          "n": 228,
+          "scenes": 22,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 137,
+              "evidence": {
+                "current": 138,
+                "old_grid": 4
+              },
+              "gaps": 142,
+              "grid_n": 142,
+              "has_state": {
+                "ambiguous": 124,
+                "deeper": 91,
+                "incomplete": 90,
+                "lost_sweep": 125,
+                "occluded": 117,
+                "outside": 116,
+                "support": 135
+              },
+              "reason": {
+                "measured_surface": 142
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "current": 3,
+                "no_strict_point": 75,
+                "old_grid": 5,
+                "old_non_grid": 3
+              },
+              "gaps": 86,
+              "grid_n": 86,
+              "has_state": {
+                "ambiguous": 1,
+                "deeper": 1,
+                "occluded": 3,
+                "outside": 10
+              },
+              "reason": {
+                "missing_coverage": 86
+              }
+            }
+          }
+        },
+        "CONTACT": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 10,
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 10,
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 8,
+                "UNKNOWN>REJECT": 2,
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 10,
+              "UNKNOWN": 1
+            },
+            "current": {
+              "REJECT": 10,
+              "UNKNOWN": 1
+            },
+            "last": {
+              "REJECT": 8,
+              "UNKNOWN": 3
+            },
+            "v3": {
+              "REJECT": 10,
+              "UNKNOWN": 1
+            }
+          },
+          "groups": 6,
+          "n": 11,
+          "scenes": 6,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 8,
+              "evidence": {
+                "current": 8,
+                "old_grid": 2
+              },
+              "gaps": 10,
+              "grid_n": 10,
+              "has_state": {
+                "ambiguous": 8,
+                "deeper": 4,
+                "incomplete": 4,
+                "lost_sweep": 8,
+                "occluded": 7,
+                "outside": 7,
+                "support": 8
+              },
+              "reason": {
+                "measured_surface": 10
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 1
+              },
+              "gaps": 1,
+              "grid_n": 1,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 1
+              }
+            }
+          }
+        },
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 467,
+                "UNKNOWN>REJECT": 248,
+                "UNKNOWN>UNKNOWN": 2004
+              },
+              "scenes": 22,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 459,
+                "UNKNOWN>REJECT": 8,
+                "UNKNOWN>UNKNOWN": 2252
+              },
+              "scenes": 22,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 291,
+                "REJECT>UNKNOWN": 8,
+                "UNKNOWN>REJECT": 168,
+                "UNKNOWN>UNKNOWN": 2252
+              },
+              "scenes": 22,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 715,
+              "UNKNOWN": 2004
+            },
+            "current": {
+              "REJECT": 467,
+              "UNKNOWN": 2252
+            },
+            "last": {
+              "REJECT": 299,
+              "UNKNOWN": 2420
+            },
+            "v3": {
+              "REJECT": 459,
+              "UNKNOWN": 2260
+            }
+          },
+          "groups": 30,
+          "n": 2719,
+          "scenes": 22,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 291,
+              "evidence": {
+                "current": 302,
+                "no_strict_point": 1,
+                "old_grid": 156
+              },
+              "gaps": 459,
+              "grid_n": 459,
+              "has_state": {
+                "ambiguous": 294,
+                "deeper": 190,
+                "incomplete": 217,
+                "lost_sweep": 272,
+                "occluded": 201,
+                "outside": 414,
+                "support": 301
+              },
+              "reason": {
+                "measured_surface": 459
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 2,
+              "evidence": {
+                "current": 8,
+                "no_strict_point": 2004,
+                "old_grid": 235,
+                "old_non_grid": 13
+              },
+              "gaps": 2260,
+              "grid_n": 2260,
+              "has_state": {
+                "ambiguous": 19,
+                "deeper": 59,
+                "incomplete": 87,
+                "lost_sweep": 8,
+                "outside": 235,
+                "support": 8
+              },
+              "reason": {
+                "missing_coverage": 2260
+              }
+            }
+          }
+        }
+      },
+      "counterfactual_static": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 1,
+              "leave": [
+                0.0,
+                0.16666666666666666
+              ],
+              "mean": 0.1111111111111111,
+              "pairs": {
+                "REJECT>REJECT": 11,
+                "UNKNOWN>REJECT": 1
+              },
+              "scenes": 3,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 11,
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 3,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 2,
+              "leave": [
+                0.33333333333333326,
+                0.8333333333333333
+              ],
+              "mean": 0.5555555555555555,
+              "pairs": {
+                "REJECT>REJECT": 6,
+                "UNKNOWN>REJECT": 5,
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 3,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 12
+            },
+            "current": {
+              "REJECT": 11,
+              "UNKNOWN": 1
+            },
+            "last": {
+              "REJECT": 6,
+              "UNKNOWN": 6
+            },
+            "v3": {
+              "REJECT": 11,
+              "UNKNOWN": 1
+            }
+          },
+          "groups": 3,
+          "n": 12,
+          "scenes": 3,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 6,
+              "evidence": {
+                "current": 6,
+                "old_grid": 5
+              },
+              "gaps": 11,
+              "grid_n": 11,
+              "has_state": {
+                "lost_sweep": 6,
+                "outside": 11,
+                "support": 6
+              },
+              "reason": {
+                "measured_surface": 11
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "old_grid": 1
+              },
+              "gaps": 1,
+              "grid_n": 1,
+              "has_state": {
+                "outside": 1
+              },
+              "reason": {
+                "missing_coverage": 1
+              }
+            }
+          }
+        }
+      },
+      "counterfactual_stop": {
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 1,
+                "UNKNOWN>UNKNOWN": 89
+              },
+              "scenes": 22,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 1,
+                "UNKNOWN>UNKNOWN": 89
+              },
+              "scenes": 22,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>REJECT": 1,
+                "UNKNOWN>UNKNOWN": 89
+              },
+              "scenes": 22,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 1,
+              "UNKNOWN": 89
+            },
+            "current": {
+              "REJECT": 1,
+              "UNKNOWN": 89
+            },
+            "last": {
+              "UNKNOWN": 90
+            },
+            "v3": {
+              "REJECT": 1,
+              "UNKNOWN": 89
+            }
+          },
+          "groups": 30,
+          "n": 90,
+          "scenes": 22,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 1
+              },
+              "gaps": 1,
+              "grid_n": 1,
+              "has_state": {},
+              "reason": {
+                "measured_surface": 1
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 89
+              },
+              "gaps": 89,
+              "grid_n": 89,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 89
+              }
+            }
+          }
+        }
+      },
+      "single": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 4,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 4,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 4,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 6
+            },
+            "current": {
+              "UNKNOWN": 6
+            },
+            "last": {
+              "UNKNOWN": 6
+            },
+            "v3": {
+              "UNKNOWN": 6
+            }
+          },
+          "groups": 6,
+          "n": 6,
+          "scenes": 4,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 6
+              },
+              "gaps": 6,
+              "grid_n": 6,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 6
+              }
+            }
+          }
+        },
+        "CONTACT": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 3,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 3,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 3,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 6
+            },
+            "current": {
+              "UNKNOWN": 6
+            },
+            "last": {
+              "UNKNOWN": 6
+            },
+            "v3": {
+              "UNKNOWN": 6
+            }
+          },
+          "groups": 6,
+          "n": 6,
+          "scenes": 3,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 6
+              },
+              "gaps": 6,
+              "grid_n": 6,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 6
+              }
+            }
+          }
+        },
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 18
+              },
+              "scenes": 4,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 18
+              },
+              "scenes": 4,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 18
+              },
+              "scenes": 4,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 18
+            },
+            "current": {
+              "UNKNOWN": 18
+            },
+            "last": {
+              "UNKNOWN": 18
+            },
+            "v3": {
+              "UNKNOWN": 18
+            }
+          },
+          "groups": 12,
+          "n": 18,
+          "scenes": 4,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 18
+              },
+              "gaps": 18,
+              "grid_n": 18,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 18
+              }
+            }
+          }
+        }
+      }
+    },
+    "plan_constrained": {
+      "bank": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 3,
+              "leave": [
+                0.005999999999999998,
+                0.009809523809523808
+              ],
+              "mean": 0.00943223443223443,
+              "pairs": {
+                "REJECT>REJECT": 419,
+                "UNKNOWN>REJECT": 6,
+                "UNKNOWN>UNKNOWN": 53
+              },
+              "scenes": 26,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 4,
+              "leave": [
+                0.010030501089324618,
+                0.016697167755991286
+              ],
+              "mean": 0.016054968996145468,
+              "pairs": {
+                "REJECT>REJECT": 408,
+                "UNKNOWN>REJECT": 11,
+                "UNKNOWN>UNKNOWN": 59
+              },
+              "scenes": 26,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 6,
+              "leave": [
+                0.01709730848861284,
+                0.02471635610766046
+              ],
+              "mean": 0.023765727026596593,
+              "pairs": {
+                "REJECT>REJECT": 392,
+                "UNKNOWN>REJECT": 16,
+                "UNKNOWN>UNKNOWN": 70
+              },
+              "scenes": 26,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 425,
+              "UNKNOWN": 53
+            },
+            "current": {
+              "REJECT": 419,
+              "UNKNOWN": 59
+            },
+            "last": {
+              "REJECT": 392,
+              "UNKNOWN": 86
+            },
+            "v3": {
+              "REJECT": 408,
+              "UNKNOWN": 70
+            }
+          },
+          "groups": 32,
+          "n": 478,
+          "scenes": 26,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 392,
+              "evidence": {
+                "current": 392,
+                "old_grid": 16
+              },
+              "gaps": 408,
+              "grid_n": 408,
+              "has_state": {
+                "ambiguous": 293,
+                "incomplete": 46,
+                "lost_sweep": 391,
+                "occluded": 245,
+                "outside": 94,
+                "support": 392
+              },
+              "reason": {
+                "measured_surface": 408
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 9,
+              "evidence": {
+                "current": 11,
+                "no_strict_point": 53,
+                "old_grid": 4,
+                "old_non_grid": 2
+              },
+              "gaps": 70,
+              "grid_n": 70,
+              "has_state": {
+                "ambiguous": 8,
+                "deeper": 1,
+                "lost_sweep": 10,
+                "occluded": 1,
+                "outside": 6,
+                "support": 11
+              },
+              "reason": {
+                "missing_coverage": 70
+              }
+            }
+          }
+        },
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 1634
+              },
+              "scenes": 26,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 1634
+              },
+              "scenes": 26,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 1634
+              },
+              "scenes": 26,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 1634
+            },
+            "current": {
+              "UNKNOWN": 1634
+            },
+            "last": {
+              "UNKNOWN": 1634
+            },
+            "v3": {
+              "UNKNOWN": 1634
+            }
+          },
+          "groups": 32,
+          "n": 1634,
+          "scenes": 26,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 1634
+              },
+              "gaps": 1634,
+              "grid_n": 1634,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 1634
+              }
+            }
+          }
+        }
+      },
+      "bank_stop": {
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 64
+              },
+              "scenes": 26,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 64
+              },
+              "scenes": 26,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 64
+              },
+              "scenes": 26,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 64
+            },
+            "current": {
+              "UNKNOWN": 64
+            },
+            "last": {
+              "UNKNOWN": 64
+            },
+            "v3": {
+              "UNKNOWN": 64
+            }
+          },
+          "groups": 32,
+          "n": 64,
+          "scenes": 26,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 64
+              },
+              "gaps": 64,
+              "grid_n": 64,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 64
+              }
+            }
+          }
+        }
+      },
+      "diverse": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 180,
+                "UNKNOWN>UNKNOWN": 302
+              },
+              "scenes": 12,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 2,
+              "leave": [
+                0.006571741511500546,
+                0.021723256663015698
+              ],
+              "mean": 0.019912985274431055,
+              "pairs": {
+                "REJECT>REJECT": 164,
+                "UNKNOWN>REJECT": 16,
+                "UNKNOWN>UNKNOWN": 302
+              },
+              "scenes": 12,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 2,
+              "leave": [
+                0.006571741511500543,
+                0.0455327804725395
+              ],
+              "mean": 0.04173838209982788,
+              "pairs": {
+                "REJECT>REJECT": 134,
+                "UNKNOWN>REJECT": 30,
+                "UNKNOWN>UNKNOWN": 318
+              },
+              "scenes": 12,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 180,
+              "UNKNOWN": 302
+            },
+            "current": {
+              "REJECT": 180,
+              "UNKNOWN": 302
+            },
+            "last": {
+              "REJECT": 134,
+              "UNKNOWN": 348
+            },
+            "v3": {
+              "REJECT": 164,
+              "UNKNOWN": 318
+            }
+          },
+          "groups": 20,
+          "n": 482,
+          "scenes": 12,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 134,
+              "evidence": {
+                "current": 137,
+                "old_grid": 27
+              },
+              "gaps": 164,
+              "grid_n": 164,
+              "has_state": {
+                "ambiguous": 124,
+                "deeper": 24,
+                "incomplete": 25,
+                "lost_sweep": 132,
+                "occluded": 97,
+                "outside": 30,
+                "support": 136
+              },
+              "reason": {
+                "measured_surface": 164
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "current": 16,
+                "no_strict_point": 302
+              },
+              "gaps": 318,
+              "grid_n": 318,
+              "has_state": {
+                "ambiguous": 13,
+                "lost_sweep": 16,
+                "occluded": 4,
+                "support": 16
+              },
+              "reason": {
+                "missing_coverage": 318
+              }
+            }
+          }
+        },
+        "CONTACT": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 12
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 12
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 12
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 12
+            },
+            "current": {
+              "UNKNOWN": 12
+            },
+            "last": {
+              "UNKNOWN": 12
+            },
+            "v3": {
+              "UNKNOWN": 12
+            }
+          },
+          "groups": 8,
+          "n": 12,
+          "scenes": 6,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 12
+              },
+              "gaps": 12,
+              "grid_n": 12,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 12
+              }
+            }
+          }
+        },
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 22,
+                "UNKNOWN>REJECT": 41,
+                "UNKNOWN>UNKNOWN": 1687
+              },
+              "scenes": 12,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 22,
+                "UNKNOWN>UNKNOWN": 1728
+              },
+              "scenes": 12,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 12,
+                "UNKNOWN>REJECT": 10,
+                "UNKNOWN>UNKNOWN": 1728
+              },
+              "scenes": 12,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 63,
+              "UNKNOWN": 1687
+            },
+            "current": {
+              "REJECT": 22,
+              "UNKNOWN": 1728
+            },
+            "last": {
+              "REJECT": 12,
+              "UNKNOWN": 1738
+            },
+            "v3": {
+              "REJECT": 22,
+              "UNKNOWN": 1728
+            }
+          },
+          "groups": 21,
+          "n": 1750,
+          "scenes": 12,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 12,
+              "evidence": {
+                "current": 12,
+                "old_grid": 10
+              },
+              "gaps": 22,
+              "grid_n": 22,
+              "has_state": {
+                "ambiguous": 13,
+                "deeper": 14,
+                "incomplete": 5,
+                "lost_sweep": 9,
+                "occluded": 4,
+                "outside": 6,
+                "support": 9
+              },
+              "reason": {
+                "measured_surface": 22
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 1687,
+                "old_grid": 41
+              },
+              "gaps": 1728,
+              "grid_n": 1728,
+              "has_state": {
+                "ambiguous": 24,
+                "deeper": 41,
+                "incomplete": 3
+              },
+              "reason": {
+                "missing_coverage": 1728
+              }
+            }
+          }
+        }
+      },
+      "diverse_ref": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 50
+              },
+              "scenes": 3,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 50
+              },
+              "scenes": 3,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 50
+              },
+              "scenes": 3,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 50
+            },
+            "current": {
+              "UNKNOWN": 50
+            },
+            "last": {
+              "UNKNOWN": 50
+            },
+            "v3": {
+              "UNKNOWN": 50
+            }
+          },
+          "groups": 3,
+          "n": 50,
+          "scenes": 3,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 50
+              },
+              "gaps": 50,
+              "grid_n": 50,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 50
+              }
+            }
+          }
+        },
+        "CONTACT": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 4
+              },
+              "scenes": 2,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 4
+              },
+              "scenes": 2,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 4
+              },
+              "scenes": 2,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 4
+            },
+            "current": {
+              "UNKNOWN": 4
+            },
+            "last": {
+              "UNKNOWN": 4
+            },
+            "v3": {
+              "UNKNOWN": 4
+            }
+          },
+          "groups": 2,
+          "n": 4,
+          "scenes": 2,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 4
+              },
+              "gaps": 4,
+              "grid_n": 4,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 4
+              }
+            }
+          }
+        },
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>REJECT": 2,
+                "UNKNOWN>UNKNOWN": 538
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 540
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 540
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 2,
+              "UNKNOWN": 538
+            },
+            "current": {
+              "UNKNOWN": 540
+            },
+            "last": {
+              "UNKNOWN": 540
+            },
+            "v3": {
+              "UNKNOWN": 540
+            }
+          },
+          "groups": 6,
+          "n": 540,
+          "scenes": 6,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 538,
+                "old_grid": 2
+              },
+              "gaps": 540,
+              "grid_n": 540,
+              "has_state": {
+                "deeper": 2
+              },
+              "reason": {
+                "missing_coverage": 540
+              }
+            }
+          }
+        }
+      },
+      "diverse_ref_stop": {
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 18
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 18
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 18
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 18
+            },
+            "current": {
+              "UNKNOWN": 18
+            },
+            "last": {
+              "UNKNOWN": 18
+            },
+            "v3": {
+              "UNKNOWN": 18
+            }
+          },
+          "groups": 6,
+          "n": 18,
+          "scenes": 6,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 18
+              },
+              "gaps": 18,
+              "grid_n": 18,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 18
+              }
+            }
+          }
+        }
+      },
+      "diverse_stop": {
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 68
+              },
+              "scenes": 12,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 68
+              },
+              "scenes": 12,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 68
+              },
+              "scenes": 12,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 68
+            },
+            "current": {
+              "UNKNOWN": 68
+            },
+            "last": {
+              "UNKNOWN": 68
+            },
+            "v3": {
+              "UNKNOWN": 68
+            }
+          },
+          "groups": 21,
+          "n": 68,
+          "scenes": 12,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 68
+              },
+              "gaps": 68,
+              "grid_n": 68,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 68
+              }
+            }
+          }
+        }
+      },
+      "f1_never_seen_control": {
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 6
+            },
+            "current": {
+              "UNKNOWN": 6
+            },
+            "last": {
+              "UNKNOWN": 6
+            },
+            "v3": {
+              "UNKNOWN": 6
+            }
+          },
+          "groups": 6,
+          "n": 6,
+          "scenes": 6,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 6
+              },
+              "gaps": 6,
+              "grid_n": 6,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 6
+              }
+            }
+          }
+        }
+      },
+      "f1_reveal": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 6
+            },
+            "current": {
+              "REJECT": 6
+            },
+            "last": {
+              "REJECT": 6
+            },
+            "v3": {
+              "REJECT": 6
+            }
+          },
+          "groups": 6,
+          "n": 6,
+          "scenes": 6,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 6,
+              "evidence": {
+                "current": 6
+              },
+              "gaps": 6,
+              "grid_n": 6,
+              "has_state": {
+                "ambiguous": 4,
+                "lost_sweep": 6,
+                "occluded": 3,
+                "support": 6
+              },
+              "reason": {
+                "measured_surface": 6
+              }
+            }
+          }
+        },
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 6
+            },
+            "current": {
+              "UNKNOWN": 6
+            },
+            "last": {
+              "UNKNOWN": 6
+            },
+            "v3": {
+              "UNKNOWN": 6
+            }
+          },
+          "groups": 6,
+          "n": 6,
+          "scenes": 6,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "old_grid": 6
+              },
+              "gaps": 6,
+              "grid_n": 6,
+              "has_state": {
+                "deeper": 6
+              },
+              "reason": {
+                "missing_coverage": 6
+              }
+            }
+          }
+        }
+      },
+      "f1_uncertainty_only": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 6,
+              "leave": [
+                1.0,
+                1.0
+              ],
+              "mean": 1.0,
+              "pairs": {
+                "UNKNOWN>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 6
+            },
+            "current": {
+              "REJECT": 6
+            },
+            "last": {
+              "UNKNOWN": 6
+            },
+            "v3": {
+              "REJECT": 6
+            }
+          },
+          "groups": 6,
+          "n": 6,
+          "scenes": 6,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 0,
+              "evidence": {
+                "old_grid": 6
+              },
+              "gaps": 6,
+              "grid_n": 6,
+              "has_state": {
+                "occluded": 6
+              },
+              "reason": {
+                "measured_surface": 6
+              }
+            }
+          }
+        },
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 6
+            },
+            "current": {
+              "REJECT": 6
+            },
+            "last": {
+              "UNKNOWN": 6
+            },
+            "v3": {
+              "REJECT": 6
+            }
+          },
+          "groups": 6,
+          "n": 6,
+          "scenes": 6,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 0,
+              "evidence": {
+                "old_grid": 6
+              },
+              "gaps": 6,
+              "grid_n": 6,
+              "has_state": {
+                "occluded": 6
+              },
+              "reason": {
+                "measured_surface": 6
+              }
+            }
+          }
+        }
+      },
+      "single": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 1,
+              "leave": [
+                0.0,
+                0.09090909090909091
+              ],
+              "mean": 0.08333333333333333,
+              "pairs": {
+                "REJECT>REJECT": 17,
+                "UNKNOWN>REJECT": 1
+              },
+              "scenes": 12,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 17,
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 12,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 5,
+              "leave": [
+                0.2424242424242424,
+                0.3333333333333333
+              ],
+              "mean": 0.3055555555555555,
+              "pairs": {
+                "REJECT>REJECT": 10,
+                "UNKNOWN>REJECT": 7,
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 12,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 18
+            },
+            "current": {
+              "REJECT": 17,
+              "UNKNOWN": 1
+            },
+            "last": {
+              "REJECT": 10,
+              "UNKNOWN": 8
+            },
+            "v3": {
+              "REJECT": 17,
+              "UNKNOWN": 1
+            }
+          },
+          "groups": 18,
+          "n": 18,
+          "scenes": 12,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 10,
+              "evidence": {
+                "current": 10,
+                "old_grid": 7
+              },
+              "gaps": 17,
+              "grid_n": 17,
+              "has_state": {
+                "ambiguous": 8,
+                "lost_sweep": 10,
+                "occluded": 1,
+                "outside": 7,
+                "support": 10
+              },
+              "reason": {
+                "measured_surface": 17
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "old_grid": 1
+              },
+              "gaps": 1,
+              "grid_n": 1,
+              "has_state": {
+                "outside": 1
+              },
+              "reason": {
+                "missing_coverage": 1
+              }
+            }
+          }
+        },
+        "CONTACT": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": null,
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 1,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": null,
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 1,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": null,
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 1,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 1
+            },
+            "current": {
+              "UNKNOWN": 1
+            },
+            "last": {
+              "UNKNOWN": 1
+            },
+            "v3": {
+              "UNKNOWN": 1
+            }
+          },
+          "groups": 1,
+          "n": 1,
+          "scenes": 1,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 1
+              },
+              "gaps": 1,
+              "grid_n": 1,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 1
+              }
+            }
+          }
+        },
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>REJECT": 1,
+                "UNKNOWN>UNKNOWN": 46
+              },
+              "scenes": 19,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 47
+              },
+              "scenes": 19,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 47
+              },
+              "scenes": 19,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 1,
+              "UNKNOWN": 46
+            },
+            "current": {
+              "UNKNOWN": 47
+            },
+            "last": {
+              "UNKNOWN": 47
+            },
+            "v3": {
+              "UNKNOWN": 47
+            }
+          },
+          "groups": 32,
+          "n": 47,
+          "scenes": 19,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 46,
+                "old_non_grid": 1
+              },
+              "gaps": 47,
+              "grid_n": 47,
+              "has_state": {
+                "outside": 1
+              },
+              "reason": {
+                "missing_coverage": 47
+              }
+            }
+          }
+        }
+      }
+    },
+    "unidentified": {
+      "single": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": null,
+              "mean": null,
+              "pairs": {
+                "NA>NA": 45
+              },
+              "scenes": 0,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": null,
+              "mean": null,
+              "pairs": {
+                "NA>NA": 45
+              },
+              "scenes": 0,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": null,
+              "mean": null,
+              "pairs": {
+                "NA>NA": 45
+              },
+              "scenes": 0,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "NA": 45
+            },
+            "current": {
+              "NA": 45
+            },
+            "last": {
+              "NA": 45
+            },
+            "v3": {
+              "NA": 45
+            }
+          },
+          "groups": 45,
+          "n": 45,
+          "scenes": 30,
+          "v3_breakdown": {
+            "NA": {
+              "current_grid": 0,
+              "evidence": {
+                "NA": 45
+              },
+              "gaps": 0,
+              "grid_n": 0,
+              "has_state": {},
+              "reason": {
+                "missing_gravity": 45
+              }
+            }
+          }
+        },
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": null,
+              "mean": null,
+              "pairs": {
+                "NA>NA": 71
+              },
+              "scenes": 0,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": null,
+              "mean": null,
+              "pairs": {
+                "NA>NA": 71
+              },
+              "scenes": 0,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": null,
+              "mean": null,
+              "pairs": {
+                "NA>NA": 71
+              },
+              "scenes": 0,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "NA": 71
+            },
+            "current": {
+              "NA": 71
+            },
+            "last": {
+              "NA": 71
+            },
+            "v3": {
+              "NA": 71
+            }
+          },
+          "groups": 58,
+          "n": 71,
+          "scenes": 38,
+          "v3_breakdown": {
+            "NA": {
+              "current_grid": 0,
+              "evidence": {
+                "NA": 71
+              },
+              "gaps": 0,
+              "grid_n": 0,
+              "has_state": {},
+              "reason": {
+                "missing_gravity": 71
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "by_depth": {
+    "[360, 624]": {
+      "counterfactual": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 4,
+              "leave": [
+                0.011068669892199304,
+                0.018587466884680506
+              ],
+              "mean": 0.01774258202628594,
+              "pairs": {
+                "REJECT>REJECT": 145,
+                "UNKNOWN>REJECT": 8,
+                "UNKNOWN>UNKNOWN": 75
+              },
+              "scenes": 22,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 1,
+              "leave": [
+                0.0,
+                0.004201680672268908
+              ],
+              "mean": 0.004010695187165776,
+              "pairs": {
+                "REJECT>REJECT": 142,
+                "UNKNOWN>REJECT": 3,
+                "UNKNOWN>UNKNOWN": 83
+              },
+              "scenes": 22,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 4,
+              "leave": [
+                0.038359788359788365,
+                0.07010582010582012
+              ],
+              "mean": 0.06691919191919192,
+              "pairs": {
+                "REJECT>REJECT": 137,
+                "UNKNOWN>REJECT": 5,
+                "UNKNOWN>UNKNOWN": 86
+              },
+              "scenes": 22,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 153,
+              "UNKNOWN": 75
+            },
+            "current": {
+              "REJECT": 145,
+              "UNKNOWN": 83
+            },
+            "last": {
+              "REJECT": 137,
+              "UNKNOWN": 91
+            },
+            "v3": {
+              "REJECT": 142,
+              "UNKNOWN": 86
+            }
+          },
+          "groups": 30,
+          "n": 228,
+          "scenes": 22,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 137,
+              "evidence": {
+                "current": 138,
+                "old_grid": 4
+              },
+              "gaps": 142,
+              "grid_n": 142,
+              "has_state": {
+                "ambiguous": 124,
+                "deeper": 91,
+                "incomplete": 90,
+                "lost_sweep": 125,
+                "occluded": 117,
+                "outside": 116,
+                "support": 135
+              },
+              "reason": {
+                "measured_surface": 142
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "current": 3,
+                "no_strict_point": 75,
+                "old_grid": 5,
+                "old_non_grid": 3
+              },
+              "gaps": 86,
+              "grid_n": 86,
+              "has_state": {
+                "ambiguous": 1,
+                "deeper": 1,
+                "occluded": 3,
+                "outside": 10
+              },
+              "reason": {
+                "missing_coverage": 86
+              }
+            }
+          }
+        },
+        "CONTACT": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 10,
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 10,
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 8,
+                "UNKNOWN>REJECT": 2,
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 10,
+              "UNKNOWN": 1
+            },
+            "current": {
+              "REJECT": 10,
+              "UNKNOWN": 1
+            },
+            "last": {
+              "REJECT": 8,
+              "UNKNOWN": 3
+            },
+            "v3": {
+              "REJECT": 10,
+              "UNKNOWN": 1
+            }
+          },
+          "groups": 6,
+          "n": 11,
+          "scenes": 6,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 8,
+              "evidence": {
+                "current": 8,
+                "old_grid": 2
+              },
+              "gaps": 10,
+              "grid_n": 10,
+              "has_state": {
+                "ambiguous": 8,
+                "deeper": 4,
+                "incomplete": 4,
+                "lost_sweep": 8,
+                "occluded": 7,
+                "outside": 7,
+                "support": 8
+              },
+              "reason": {
+                "measured_surface": 10
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 1
+              },
+              "gaps": 1,
+              "grid_n": 1,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 1
+              }
+            }
+          }
+        },
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 467,
+                "UNKNOWN>REJECT": 248,
+                "UNKNOWN>UNKNOWN": 2004
+              },
+              "scenes": 22,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 459,
+                "UNKNOWN>REJECT": 8,
+                "UNKNOWN>UNKNOWN": 2252
+              },
+              "scenes": 22,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 291,
+                "REJECT>UNKNOWN": 8,
+                "UNKNOWN>REJECT": 168,
+                "UNKNOWN>UNKNOWN": 2252
+              },
+              "scenes": 22,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 715,
+              "UNKNOWN": 2004
+            },
+            "current": {
+              "REJECT": 467,
+              "UNKNOWN": 2252
+            },
+            "last": {
+              "REJECT": 299,
+              "UNKNOWN": 2420
+            },
+            "v3": {
+              "REJECT": 459,
+              "UNKNOWN": 2260
+            }
+          },
+          "groups": 30,
+          "n": 2719,
+          "scenes": 22,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 291,
+              "evidence": {
+                "current": 302,
+                "no_strict_point": 1,
+                "old_grid": 156
+              },
+              "gaps": 459,
+              "grid_n": 459,
+              "has_state": {
+                "ambiguous": 294,
+                "deeper": 190,
+                "incomplete": 217,
+                "lost_sweep": 272,
+                "occluded": 201,
+                "outside": 414,
+                "support": 301
+              },
+              "reason": {
+                "measured_surface": 459
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 2,
+              "evidence": {
+                "current": 8,
+                "no_strict_point": 2004,
+                "old_grid": 235,
+                "old_non_grid": 13
+              },
+              "gaps": 2260,
+              "grid_n": 2260,
+              "has_state": {
+                "ambiguous": 19,
+                "deeper": 59,
+                "incomplete": 87,
+                "lost_sweep": 8,
+                "outside": 235,
+                "support": 8
+              },
+              "reason": {
+                "missing_coverage": 2260
+              }
+            }
+          }
+        }
+      },
+      "counterfactual_static": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 1,
+              "leave": [
+                0.0,
+                0.16666666666666666
+              ],
+              "mean": 0.1111111111111111,
+              "pairs": {
+                "REJECT>REJECT": 11,
+                "UNKNOWN>REJECT": 1
+              },
+              "scenes": 3,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 11,
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 3,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 2,
+              "leave": [
+                0.33333333333333326,
+                0.8333333333333333
+              ],
+              "mean": 0.5555555555555555,
+              "pairs": {
+                "REJECT>REJECT": 6,
+                "UNKNOWN>REJECT": 5,
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 3,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 12
+            },
+            "current": {
+              "REJECT": 11,
+              "UNKNOWN": 1
+            },
+            "last": {
+              "REJECT": 6,
+              "UNKNOWN": 6
+            },
+            "v3": {
+              "REJECT": 11,
+              "UNKNOWN": 1
+            }
+          },
+          "groups": 3,
+          "n": 12,
+          "scenes": 3,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 6,
+              "evidence": {
+                "current": 6,
+                "old_grid": 5
+              },
+              "gaps": 11,
+              "grid_n": 11,
+              "has_state": {
+                "lost_sweep": 6,
+                "outside": 11,
+                "support": 6
+              },
+              "reason": {
+                "measured_surface": 11
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "old_grid": 1
+              },
+              "gaps": 1,
+              "grid_n": 1,
+              "has_state": {
+                "outside": 1
+              },
+              "reason": {
+                "missing_coverage": 1
+              }
+            }
+          }
+        }
+      },
+      "counterfactual_stop": {
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 1,
+                "UNKNOWN>UNKNOWN": 89
+              },
+              "scenes": 22,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 1,
+                "UNKNOWN>UNKNOWN": 89
+              },
+              "scenes": 22,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>REJECT": 1,
+                "UNKNOWN>UNKNOWN": 89
+              },
+              "scenes": 22,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 1,
+              "UNKNOWN": 89
+            },
+            "current": {
+              "REJECT": 1,
+              "UNKNOWN": 89
+            },
+            "last": {
+              "UNKNOWN": 90
+            },
+            "v3": {
+              "REJECT": 1,
+              "UNKNOWN": 89
+            }
+          },
+          "groups": 30,
+          "n": 90,
+          "scenes": 22,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 1
+              },
+              "gaps": 1,
+              "grid_n": 1,
+              "has_state": {},
+              "reason": {
+                "measured_surface": 1
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 89
+              },
+              "gaps": 89,
+              "grid_n": 89,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 89
+              }
+            }
+          }
+        }
+      },
+      "diverse": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 180,
+                "UNKNOWN>UNKNOWN": 302
+              },
+              "scenes": 12,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 2,
+              "leave": [
+                0.006571741511500546,
+                0.021723256663015698
+              ],
+              "mean": 0.019912985274431055,
+              "pairs": {
+                "REJECT>REJECT": 164,
+                "UNKNOWN>REJECT": 16,
+                "UNKNOWN>UNKNOWN": 302
+              },
+              "scenes": 12,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 2,
+              "leave": [
+                0.006571741511500543,
+                0.0455327804725395
+              ],
+              "mean": 0.04173838209982788,
+              "pairs": {
+                "REJECT>REJECT": 134,
+                "UNKNOWN>REJECT": 30,
+                "UNKNOWN>UNKNOWN": 318
+              },
+              "scenes": 12,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 180,
+              "UNKNOWN": 302
+            },
+            "current": {
+              "REJECT": 180,
+              "UNKNOWN": 302
+            },
+            "last": {
+              "REJECT": 134,
+              "UNKNOWN": 348
+            },
+            "v3": {
+              "REJECT": 164,
+              "UNKNOWN": 318
+            }
+          },
+          "groups": 20,
+          "n": 482,
+          "scenes": 12,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 134,
+              "evidence": {
+                "current": 137,
+                "old_grid": 27
+              },
+              "gaps": 164,
+              "grid_n": 164,
+              "has_state": {
+                "ambiguous": 124,
+                "deeper": 24,
+                "incomplete": 25,
+                "lost_sweep": 132,
+                "occluded": 97,
+                "outside": 30,
+                "support": 136
+              },
+              "reason": {
+                "measured_surface": 164
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "current": 16,
+                "no_strict_point": 302
+              },
+              "gaps": 318,
+              "grid_n": 318,
+              "has_state": {
+                "ambiguous": 13,
+                "lost_sweep": 16,
+                "occluded": 4,
+                "support": 16
+              },
+              "reason": {
+                "missing_coverage": 318
+              }
+            }
+          }
+        },
+        "CONTACT": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 12
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 12
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 12
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 12
+            },
+            "current": {
+              "UNKNOWN": 12
+            },
+            "last": {
+              "UNKNOWN": 12
+            },
+            "v3": {
+              "UNKNOWN": 12
+            }
+          },
+          "groups": 8,
+          "n": 12,
+          "scenes": 6,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 12
+              },
+              "gaps": 12,
+              "grid_n": 12,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 12
+              }
+            }
+          }
+        },
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 22,
+                "UNKNOWN>REJECT": 41,
+                "UNKNOWN>UNKNOWN": 1687
+              },
+              "scenes": 12,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 22,
+                "UNKNOWN>UNKNOWN": 1728
+              },
+              "scenes": 12,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 12,
+                "UNKNOWN>REJECT": 10,
+                "UNKNOWN>UNKNOWN": 1728
+              },
+              "scenes": 12,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 63,
+              "UNKNOWN": 1687
+            },
+            "current": {
+              "REJECT": 22,
+              "UNKNOWN": 1728
+            },
+            "last": {
+              "REJECT": 12,
+              "UNKNOWN": 1738
+            },
+            "v3": {
+              "REJECT": 22,
+              "UNKNOWN": 1728
+            }
+          },
+          "groups": 21,
+          "n": 1750,
+          "scenes": 12,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 12,
+              "evidence": {
+                "current": 12,
+                "old_grid": 10
+              },
+              "gaps": 22,
+              "grid_n": 22,
+              "has_state": {
+                "ambiguous": 13,
+                "deeper": 14,
+                "incomplete": 5,
+                "lost_sweep": 9,
+                "occluded": 4,
+                "outside": 6,
+                "support": 9
+              },
+              "reason": {
+                "measured_surface": 22
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 1687,
+                "old_grid": 41
+              },
+              "gaps": 1728,
+              "grid_n": 1728,
+              "has_state": {
+                "ambiguous": 24,
+                "deeper": 41,
+                "incomplete": 3
+              },
+              "reason": {
+                "missing_coverage": 1728
+              }
+            }
+          }
+        }
+      },
+      "diverse_ref": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 50
+              },
+              "scenes": 3,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 50
+              },
+              "scenes": 3,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 50
+              },
+              "scenes": 3,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 50
+            },
+            "current": {
+              "UNKNOWN": 50
+            },
+            "last": {
+              "UNKNOWN": 50
+            },
+            "v3": {
+              "UNKNOWN": 50
+            }
+          },
+          "groups": 3,
+          "n": 50,
+          "scenes": 3,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 50
+              },
+              "gaps": 50,
+              "grid_n": 50,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 50
+              }
+            }
+          }
+        },
+        "CONTACT": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 4
+              },
+              "scenes": 2,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 4
+              },
+              "scenes": 2,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 4
+              },
+              "scenes": 2,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 4
+            },
+            "current": {
+              "UNKNOWN": 4
+            },
+            "last": {
+              "UNKNOWN": 4
+            },
+            "v3": {
+              "UNKNOWN": 4
+            }
+          },
+          "groups": 2,
+          "n": 4,
+          "scenes": 2,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 4
+              },
+              "gaps": 4,
+              "grid_n": 4,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 4
+              }
+            }
+          }
+        },
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>REJECT": 2,
+                "UNKNOWN>UNKNOWN": 538
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 540
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 540
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 2,
+              "UNKNOWN": 538
+            },
+            "current": {
+              "UNKNOWN": 540
+            },
+            "last": {
+              "UNKNOWN": 540
+            },
+            "v3": {
+              "UNKNOWN": 540
+            }
+          },
+          "groups": 6,
+          "n": 540,
+          "scenes": 6,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 538,
+                "old_grid": 2
+              },
+              "gaps": 540,
+              "grid_n": 540,
+              "has_state": {
+                "deeper": 2
+              },
+              "reason": {
+                "missing_coverage": 540
+              }
+            }
+          }
+        }
+      },
+      "diverse_ref_stop": {
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 18
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 18
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 18
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 18
+            },
+            "current": {
+              "UNKNOWN": 18
+            },
+            "last": {
+              "UNKNOWN": 18
+            },
+            "v3": {
+              "UNKNOWN": 18
+            }
+          },
+          "groups": 6,
+          "n": 18,
+          "scenes": 6,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 18
+              },
+              "gaps": 18,
+              "grid_n": 18,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 18
+              }
+            }
+          }
+        }
+      },
+      "diverse_stop": {
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 68
+              },
+              "scenes": 12,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 68
+              },
+              "scenes": 12,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 68
+              },
+              "scenes": 12,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 68
+            },
+            "current": {
+              "UNKNOWN": 68
+            },
+            "last": {
+              "UNKNOWN": 68
+            },
+            "v3": {
+              "UNKNOWN": 68
+            }
+          },
+          "groups": 21,
+          "n": 68,
+          "scenes": 12,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 68
+              },
+              "gaps": 68,
+              "grid_n": 68,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 68
+              }
+            }
+          }
+        }
+      }
+    },
+    "[480, 832]": {
+      "bank": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 3,
+              "leave": [
+                0.005999999999999998,
+                0.009809523809523808
+              ],
+              "mean": 0.00943223443223443,
+              "pairs": {
+                "REJECT>REJECT": 419,
+                "UNKNOWN>REJECT": 6,
+                "UNKNOWN>UNKNOWN": 53
+              },
+              "scenes": 26,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 4,
+              "leave": [
+                0.010030501089324618,
+                0.016697167755991286
+              ],
+              "mean": 0.016054968996145468,
+              "pairs": {
+                "REJECT>REJECT": 408,
+                "UNKNOWN>REJECT": 11,
+                "UNKNOWN>UNKNOWN": 59
+              },
+              "scenes": 26,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 6,
+              "leave": [
+                0.01709730848861284,
+                0.02471635610766046
+              ],
+              "mean": 0.023765727026596593,
+              "pairs": {
+                "REJECT>REJECT": 392,
+                "UNKNOWN>REJECT": 16,
+                "UNKNOWN>UNKNOWN": 70
+              },
+              "scenes": 26,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 425,
+              "UNKNOWN": 53
+            },
+            "current": {
+              "REJECT": 419,
+              "UNKNOWN": 59
+            },
+            "last": {
+              "REJECT": 392,
+              "UNKNOWN": 86
+            },
+            "v3": {
+              "REJECT": 408,
+              "UNKNOWN": 70
+            }
+          },
+          "groups": 32,
+          "n": 478,
+          "scenes": 26,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 392,
+              "evidence": {
+                "current": 392,
+                "old_grid": 16
+              },
+              "gaps": 408,
+              "grid_n": 408,
+              "has_state": {
+                "ambiguous": 293,
+                "incomplete": 46,
+                "lost_sweep": 391,
+                "occluded": 245,
+                "outside": 94,
+                "support": 392
+              },
+              "reason": {
+                "measured_surface": 408
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 9,
+              "evidence": {
+                "current": 11,
+                "no_strict_point": 53,
+                "old_grid": 4,
+                "old_non_grid": 2
+              },
+              "gaps": 70,
+              "grid_n": 70,
+              "has_state": {
+                "ambiguous": 8,
+                "deeper": 1,
+                "lost_sweep": 10,
+                "occluded": 1,
+                "outside": 6,
+                "support": 11
+              },
+              "reason": {
+                "missing_coverage": 70
+              }
+            }
+          }
+        },
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 1634
+              },
+              "scenes": 26,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 1634
+              },
+              "scenes": 26,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 1634
+              },
+              "scenes": 26,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 1634
+            },
+            "current": {
+              "UNKNOWN": 1634
+            },
+            "last": {
+              "UNKNOWN": 1634
+            },
+            "v3": {
+              "UNKNOWN": 1634
+            }
+          },
+          "groups": 32,
+          "n": 1634,
+          "scenes": 26,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 1634
+              },
+              "gaps": 1634,
+              "grid_n": 1634,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 1634
+              }
+            }
+          }
+        }
+      },
+      "bank_stop": {
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 64
+              },
+              "scenes": 26,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 64
+              },
+              "scenes": 26,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 64
+              },
+              "scenes": 26,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 64
+            },
+            "current": {
+              "UNKNOWN": 64
+            },
+            "last": {
+              "UNKNOWN": 64
+            },
+            "v3": {
+              "UNKNOWN": 64
+            }
+          },
+          "groups": 32,
+          "n": 64,
+          "scenes": 26,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 64
+              },
+              "gaps": 64,
+              "grid_n": 64,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 64
+              }
+            }
+          }
+        }
+      },
+      "f1_never_seen_control": {
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 6
+            },
+            "current": {
+              "UNKNOWN": 6
+            },
+            "last": {
+              "UNKNOWN": 6
+            },
+            "v3": {
+              "UNKNOWN": 6
+            }
+          },
+          "groups": 6,
+          "n": 6,
+          "scenes": 6,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 6
+              },
+              "gaps": 6,
+              "grid_n": 6,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 6
+              }
+            }
+          }
+        }
+      },
+      "f1_reveal": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 6
+            },
+            "current": {
+              "REJECT": 6
+            },
+            "last": {
+              "REJECT": 6
+            },
+            "v3": {
+              "REJECT": 6
+            }
+          },
+          "groups": 6,
+          "n": 6,
+          "scenes": 6,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 6,
+              "evidence": {
+                "current": 6
+              },
+              "gaps": 6,
+              "grid_n": 6,
+              "has_state": {
+                "ambiguous": 4,
+                "lost_sweep": 6,
+                "occluded": 3,
+                "support": 6
+              },
+              "reason": {
+                "measured_surface": 6
+              }
+            }
+          }
+        },
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 6
+            },
+            "current": {
+              "UNKNOWN": 6
+            },
+            "last": {
+              "UNKNOWN": 6
+            },
+            "v3": {
+              "UNKNOWN": 6
+            }
+          },
+          "groups": 6,
+          "n": 6,
+          "scenes": 6,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "old_grid": 6
+              },
+              "gaps": 6,
+              "grid_n": 6,
+              "has_state": {
+                "deeper": 6
+              },
+              "reason": {
+                "missing_coverage": 6
+              }
+            }
+          }
+        }
+      },
+      "f1_uncertainty_only": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 6,
+              "leave": [
+                1.0,
+                1.0
+              ],
+              "mean": 1.0,
+              "pairs": {
+                "UNKNOWN>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 6
+            },
+            "current": {
+              "REJECT": 6
+            },
+            "last": {
+              "UNKNOWN": 6
+            },
+            "v3": {
+              "REJECT": 6
+            }
+          },
+          "groups": 6,
+          "n": 6,
+          "scenes": 6,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 0,
+              "evidence": {
+                "old_grid": 6
+              },
+              "gaps": 6,
+              "grid_n": 6,
+              "has_state": {
+                "occluded": 6
+              },
+              "reason": {
+                "measured_surface": 6
+              }
+            }
+          }
+        },
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "REJECT>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>REJECT": 6
+              },
+              "scenes": 6,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "REJECT": 6
+            },
+            "current": {
+              "REJECT": 6
+            },
+            "last": {
+              "UNKNOWN": 6
+            },
+            "v3": {
+              "REJECT": 6
+            }
+          },
+          "groups": 6,
+          "n": 6,
+          "scenes": 6,
+          "v3_breakdown": {
+            "REJECT": {
+              "current_grid": 0,
+              "evidence": {
+                "old_grid": 6
+              },
+              "gaps": 6,
+              "grid_n": 6,
+              "has_state": {
+                "occluded": 6
+              },
+              "reason": {
+                "measured_surface": 6
+              }
+            }
+          }
+        }
+      },
+      "single": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 1,
+              "leave": [
+                0.0,
+                0.09090909090909091
+              ],
+              "mean": 0.08333333333333333,
+              "pairs": {
+                "NA>NA": 45,
+                "REJECT>REJECT": 17,
+                "UNKNOWN>REJECT": 1
+              },
+              "scenes": 12,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "NA>NA": 45,
+                "REJECT>REJECT": 17,
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 12,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 5,
+              "leave": [
+                0.2424242424242424,
+                0.3333333333333333
+              ],
+              "mean": 0.3055555555555555,
+              "pairs": {
+                "NA>NA": 45,
+                "REJECT>REJECT": 10,
+                "UNKNOWN>REJECT": 7,
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 12,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "NA": 45,
+              "REJECT": 18
+            },
+            "current": {
+              "NA": 45,
+              "REJECT": 17,
+              "UNKNOWN": 1
+            },
+            "last": {
+              "NA": 45,
+              "REJECT": 10,
+              "UNKNOWN": 8
+            },
+            "v3": {
+              "NA": 45,
+              "REJECT": 17,
+              "UNKNOWN": 1
+            }
+          },
+          "groups": 63,
+          "n": 63,
+          "scenes": 39,
+          "v3_breakdown": {
+            "NA": {
+              "current_grid": 0,
+              "evidence": {
+                "NA": 45
+              },
+              "gaps": 0,
+              "grid_n": 0,
+              "has_state": {},
+              "reason": {
+                "missing_gravity": 45
+              }
+            },
+            "REJECT": {
+              "current_grid": 10,
+              "evidence": {
+                "current": 10,
+                "old_grid": 7
+              },
+              "gaps": 17,
+              "grid_n": 17,
+              "has_state": {
+                "ambiguous": 8,
+                "lost_sweep": 10,
+                "occluded": 1,
+                "outside": 7,
+                "support": 10
+              },
+              "reason": {
+                "measured_surface": 17
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "old_grid": 1
+              },
+              "gaps": 1,
+              "grid_n": 1,
+              "has_state": {
+                "outside": 1
+              },
+              "reason": {
+                "missing_coverage": 1
+              }
+            }
+          }
+        },
+        "CONTACT": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": null,
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 1,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": null,
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 1,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": null,
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 1
+              },
+              "scenes": 1,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 1
+            },
+            "current": {
+              "UNKNOWN": 1
+            },
+            "last": {
+              "UNKNOWN": 1
+            },
+            "v3": {
+              "UNKNOWN": 1
+            }
+          },
+          "groups": 1,
+          "n": 1,
+          "scenes": 1,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 1
+              },
+              "gaps": 1,
+              "grid_n": 1,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 1
+              }
+            }
+          }
+        },
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "NA>NA": 71,
+                "UNKNOWN>REJECT": 1,
+                "UNKNOWN>UNKNOWN": 46
+              },
+              "scenes": 19,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "NA>NA": 71,
+                "UNKNOWN>UNKNOWN": 47
+              },
+              "scenes": 19,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "NA>NA": 71,
+                "UNKNOWN>UNKNOWN": 47
+              },
+              "scenes": 19,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "NA": 71,
+              "REJECT": 1,
+              "UNKNOWN": 46
+            },
+            "current": {
+              "NA": 71,
+              "UNKNOWN": 47
+            },
+            "last": {
+              "NA": 71,
+              "UNKNOWN": 47
+            },
+            "v3": {
+              "NA": 71,
+              "UNKNOWN": 47
+            }
+          },
+          "groups": 90,
+          "n": 118,
+          "scenes": 49,
+          "v3_breakdown": {
+            "NA": {
+              "current_grid": 0,
+              "evidence": {
+                "NA": 71
+              },
+              "gaps": 0,
+              "grid_n": 0,
+              "has_state": {},
+              "reason": {
+                "missing_gravity": 71
+              }
+            },
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 46,
+                "old_non_grid": 1
+              },
+              "gaps": 47,
+              "grid_n": 47,
+              "has_state": {
+                "outside": 1
+              },
+              "reason": {
+                "missing_coverage": 47
+              }
+            }
+          }
+        }
+      }
+    },
+    "[720, 1280]": {
+      "single": {
+        "BLOCK": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 4,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 4,
+              "target": "REJECT",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 4,
+              "target": "REJECT",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 6
+            },
+            "current": {
+              "UNKNOWN": 6
+            },
+            "last": {
+              "UNKNOWN": 6
+            },
+            "v3": {
+              "UNKNOWN": 6
+            }
+          },
+          "groups": 6,
+          "n": 6,
+          "scenes": 4,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 6
+              },
+              "gaps": 6,
+              "grid_n": 6,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 6
+              }
+            }
+          }
+        },
+        "CONTACT": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 3,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 3,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 6
+              },
+              "scenes": 3,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 6
+            },
+            "current": {
+              "UNKNOWN": 6
+            },
+            "last": {
+              "UNKNOWN": 6
+            },
+            "v3": {
+              "UNKNOWN": 6
+            }
+          },
+          "groups": 6,
+          "n": 6,
+          "scenes": 3,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 6
+              },
+              "gaps": 6,
+              "grid_n": 6,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 6
+              }
+            }
+          }
+        },
+        "FREE": {
+          "changes": {
+            "any_old": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 18
+              },
+              "scenes": 4,
+              "target": "PASS",
+              "worse": 0
+            },
+            "current": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 18
+              },
+              "scenes": 4,
+              "target": "PASS",
+              "worse": 0
+            },
+            "v3": {
+              "improved": 0,
+              "leave": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "pairs": {
+                "UNKNOWN>UNKNOWN": 18
+              },
+              "scenes": 4,
+              "target": "PASS",
+              "worse": 0
+            }
+          },
+          "counts": {
+            "any_old": {
+              "UNKNOWN": 18
+            },
+            "current": {
+              "UNKNOWN": 18
+            },
+            "last": {
+              "UNKNOWN": 18
+            },
+            "v3": {
+              "UNKNOWN": 18
+            }
+          },
+          "groups": 12,
+          "n": 18,
+          "scenes": 4,
+          "v3_breakdown": {
+            "UNKNOWN": {
+              "current_grid": 0,
+              "evidence": {
+                "no_strict_point": 18
+              },
+              "gaps": 18,
+              "grid_n": 18,
+              "has_state": {},
+              "reason": {
+                "missing_coverage": 18
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "costs": {
+    "last": {
+      "shared_peak_worker_kib": 360692,
+      "time_quantiles_s": [
+        0.07070356700569391,
+        0.37514415081823244,
+        12.938760748133063
+      ]
+    },
+    "points": {
+      "shared_peak_worker_kib": 394972,
+      "time_quantiles_s": [
+        0.17065878200810403,
+        2.562274288851767,
+        82.18498780601658
+      ]
+    },
+    "v3": {
+      "shared_peak_worker_kib": 360692,
+      "time_quantiles_s": [
+        0.4803213250124827,
+        1.020895211980678,
+        48.92308633890934
+      ]
+    }
+  },
+  "f1_pairs": {
+    "same=True,opposite=True": 6
+  },
+  "payload": 19520,
+  "protocol": {
+    "bank": {
+      "BLOCK": {
+        "changes": {
+          "any_old": {
+            "improved": 3,
+            "leave": [
+              0.005999999999999998,
+              0.009809523809523808
+            ],
+            "mean": 0.00943223443223443,
+            "pairs": {
+              "REJECT>REJECT": 419,
+              "UNKNOWN>REJECT": 6,
+              "UNKNOWN>UNKNOWN": 53
+            },
+            "scenes": 26,
+            "target": "REJECT",
+            "worse": 0
+          },
+          "current": {
+            "improved": 4,
+            "leave": [
+              0.010030501089324618,
+              0.016697167755991286
+            ],
+            "mean": 0.016054968996145468,
+            "pairs": {
+              "REJECT>REJECT": 408,
+              "UNKNOWN>REJECT": 11,
+              "UNKNOWN>UNKNOWN": 59
+            },
+            "scenes": 26,
+            "target": "REJECT",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 6,
+            "leave": [
+              0.01709730848861284,
+              0.02471635610766046
+            ],
+            "mean": 0.023765727026596593,
+            "pairs": {
+              "REJECT>REJECT": 392,
+              "UNKNOWN>REJECT": 16,
+              "UNKNOWN>UNKNOWN": 70
+            },
+            "scenes": 26,
+            "target": "REJECT",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "REJECT": 425,
+            "UNKNOWN": 53
+          },
+          "current": {
+            "REJECT": 419,
+            "UNKNOWN": 59
+          },
+          "last": {
+            "REJECT": 392,
+            "UNKNOWN": 86
+          },
+          "v3": {
+            "REJECT": 408,
+            "UNKNOWN": 70
+          }
+        },
+        "groups": 32,
+        "n": 478,
+        "scenes": 26,
+        "v3_breakdown": {
+          "REJECT": {
+            "current_grid": 392,
+            "evidence": {
+              "current": 392,
+              "old_grid": 16
+            },
+            "gaps": 408,
+            "grid_n": 408,
+            "has_state": {
+              "ambiguous": 293,
+              "incomplete": 46,
+              "lost_sweep": 391,
+              "occluded": 245,
+              "outside": 94,
+              "support": 392
+            },
+            "reason": {
+              "measured_surface": 408
+            }
+          },
+          "UNKNOWN": {
+            "current_grid": 9,
+            "evidence": {
+              "current": 11,
+              "no_strict_point": 53,
+              "old_grid": 4,
+              "old_non_grid": 2
+            },
+            "gaps": 70,
+            "grid_n": 70,
+            "has_state": {
+              "ambiguous": 8,
+              "deeper": 1,
+              "lost_sweep": 10,
+              "occluded": 1,
+              "outside": 6,
+              "support": 11
+            },
+            "reason": {
+              "missing_coverage": 70
+            }
+          }
+        }
+      },
+      "FREE": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 1634
+            },
+            "scenes": 26,
+            "target": "PASS",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 1634
+            },
+            "scenes": 26,
+            "target": "PASS",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 1634
+            },
+            "scenes": 26,
+            "target": "PASS",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "UNKNOWN": 1634
+          },
+          "current": {
+            "UNKNOWN": 1634
+          },
+          "last": {
+            "UNKNOWN": 1634
+          },
+          "v3": {
+            "UNKNOWN": 1634
+          }
+        },
+        "groups": 32,
+        "n": 1634,
+        "scenes": 26,
+        "v3_breakdown": {
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "no_strict_point": 1634
+            },
+            "gaps": 1634,
+            "grid_n": 1634,
+            "has_state": {},
+            "reason": {
+              "missing_coverage": 1634
+            }
+          }
+        }
+      }
+    },
+    "bank_stop": {
+      "FREE": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 64
+            },
+            "scenes": 26,
+            "target": "PASS",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 64
+            },
+            "scenes": 26,
+            "target": "PASS",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 64
+            },
+            "scenes": 26,
+            "target": "PASS",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "UNKNOWN": 64
+          },
+          "current": {
+            "UNKNOWN": 64
+          },
+          "last": {
+            "UNKNOWN": 64
+          },
+          "v3": {
+            "UNKNOWN": 64
+          }
+        },
+        "groups": 32,
+        "n": 64,
+        "scenes": 26,
+        "v3_breakdown": {
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "no_strict_point": 64
+            },
+            "gaps": 64,
+            "grid_n": 64,
+            "has_state": {},
+            "reason": {
+              "missing_coverage": 64
+            }
+          }
+        }
+      }
+    },
+    "counterfactual": {
+      "BLOCK": {
+        "changes": {
+          "any_old": {
+            "improved": 4,
+            "leave": [
+              0.011068669892199304,
+              0.018587466884680506
+            ],
+            "mean": 0.01774258202628594,
+            "pairs": {
+              "REJECT>REJECT": 145,
+              "UNKNOWN>REJECT": 8,
+              "UNKNOWN>UNKNOWN": 75
+            },
+            "scenes": 22,
+            "target": "REJECT",
+            "worse": 0
+          },
+          "current": {
+            "improved": 1,
+            "leave": [
+              0.0,
+              0.004201680672268908
+            ],
+            "mean": 0.004010695187165776,
+            "pairs": {
+              "REJECT>REJECT": 142,
+              "UNKNOWN>REJECT": 3,
+              "UNKNOWN>UNKNOWN": 83
+            },
+            "scenes": 22,
+            "target": "REJECT",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 4,
+            "leave": [
+              0.038359788359788365,
+              0.07010582010582012
+            ],
+            "mean": 0.06691919191919192,
+            "pairs": {
+              "REJECT>REJECT": 137,
+              "UNKNOWN>REJECT": 5,
+              "UNKNOWN>UNKNOWN": 86
+            },
+            "scenes": 22,
+            "target": "REJECT",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "REJECT": 153,
+            "UNKNOWN": 75
+          },
+          "current": {
+            "REJECT": 145,
+            "UNKNOWN": 83
+          },
+          "last": {
+            "REJECT": 137,
+            "UNKNOWN": 91
+          },
+          "v3": {
+            "REJECT": 142,
+            "UNKNOWN": 86
+          }
+        },
+        "groups": 30,
+        "n": 228,
+        "scenes": 22,
+        "v3_breakdown": {
+          "REJECT": {
+            "current_grid": 137,
+            "evidence": {
+              "current": 138,
+              "old_grid": 4
+            },
+            "gaps": 142,
+            "grid_n": 142,
+            "has_state": {
+              "ambiguous": 124,
+              "deeper": 91,
+              "incomplete": 90,
+              "lost_sweep": 125,
+              "occluded": 117,
+              "outside": 116,
+              "support": 135
+            },
+            "reason": {
+              "measured_surface": 142
+            }
+          },
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "current": 3,
+              "no_strict_point": 75,
+              "old_grid": 5,
+              "old_non_grid": 3
+            },
+            "gaps": 86,
+            "grid_n": 86,
+            "has_state": {
+              "ambiguous": 1,
+              "deeper": 1,
+              "occluded": 3,
+              "outside": 10
+            },
+            "reason": {
+              "missing_coverage": 86
+            }
+          }
+        }
+      },
+      "CONTACT": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 10,
+              "UNKNOWN>UNKNOWN": 1
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 10,
+              "UNKNOWN>UNKNOWN": 1
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 8,
+              "UNKNOWN>REJECT": 2,
+              "UNKNOWN>UNKNOWN": 1
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "REJECT": 10,
+            "UNKNOWN": 1
+          },
+          "current": {
+            "REJECT": 10,
+            "UNKNOWN": 1
+          },
+          "last": {
+            "REJECT": 8,
+            "UNKNOWN": 3
+          },
+          "v3": {
+            "REJECT": 10,
+            "UNKNOWN": 1
+          }
+        },
+        "groups": 6,
+        "n": 11,
+        "scenes": 6,
+        "v3_breakdown": {
+          "REJECT": {
+            "current_grid": 8,
+            "evidence": {
+              "current": 8,
+              "old_grid": 2
+            },
+            "gaps": 10,
+            "grid_n": 10,
+            "has_state": {
+              "ambiguous": 8,
+              "deeper": 4,
+              "incomplete": 4,
+              "lost_sweep": 8,
+              "occluded": 7,
+              "outside": 7,
+              "support": 8
+            },
+            "reason": {
+              "measured_surface": 10
+            }
+          },
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "no_strict_point": 1
+            },
+            "gaps": 1,
+            "grid_n": 1,
+            "has_state": {},
+            "reason": {
+              "missing_coverage": 1
+            }
+          }
+        }
+      },
+      "FREE": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 467,
+              "UNKNOWN>REJECT": 248,
+              "UNKNOWN>UNKNOWN": 2004
+            },
+            "scenes": 22,
+            "target": "PASS",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 459,
+              "UNKNOWN>REJECT": 8,
+              "UNKNOWN>UNKNOWN": 2252
+            },
+            "scenes": 22,
+            "target": "PASS",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 291,
+              "REJECT>UNKNOWN": 8,
+              "UNKNOWN>REJECT": 168,
+              "UNKNOWN>UNKNOWN": 2252
+            },
+            "scenes": 22,
+            "target": "PASS",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "REJECT": 715,
+            "UNKNOWN": 2004
+          },
+          "current": {
+            "REJECT": 467,
+            "UNKNOWN": 2252
+          },
+          "last": {
+            "REJECT": 299,
+            "UNKNOWN": 2420
+          },
+          "v3": {
+            "REJECT": 459,
+            "UNKNOWN": 2260
+          }
+        },
+        "groups": 30,
+        "n": 2719,
+        "scenes": 22,
+        "v3_breakdown": {
+          "REJECT": {
+            "current_grid": 291,
+            "evidence": {
+              "current": 302,
+              "no_strict_point": 1,
+              "old_grid": 156
+            },
+            "gaps": 459,
+            "grid_n": 459,
+            "has_state": {
+              "ambiguous": 294,
+              "deeper": 190,
+              "incomplete": 217,
+              "lost_sweep": 272,
+              "occluded": 201,
+              "outside": 414,
+              "support": 301
+            },
+            "reason": {
+              "measured_surface": 459
+            }
+          },
+          "UNKNOWN": {
+            "current_grid": 2,
+            "evidence": {
+              "current": 8,
+              "no_strict_point": 2004,
+              "old_grid": 235,
+              "old_non_grid": 13
+            },
+            "gaps": 2260,
+            "grid_n": 2260,
+            "has_state": {
+              "ambiguous": 19,
+              "deeper": 59,
+              "incomplete": 87,
+              "lost_sweep": 8,
+              "outside": 235,
+              "support": 8
+            },
+            "reason": {
+              "missing_coverage": 2260
+            }
+          }
+        }
+      }
+    },
+    "counterfactual_static": {
+      "BLOCK": {
+        "changes": {
+          "any_old": {
+            "improved": 1,
+            "leave": [
+              0.0,
+              0.16666666666666666
+            ],
+            "mean": 0.1111111111111111,
+            "pairs": {
+              "REJECT>REJECT": 11,
+              "UNKNOWN>REJECT": 1
+            },
+            "scenes": 3,
+            "target": "REJECT",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 11,
+              "UNKNOWN>UNKNOWN": 1
+            },
+            "scenes": 3,
+            "target": "REJECT",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 2,
+            "leave": [
+              0.33333333333333326,
+              0.8333333333333333
+            ],
+            "mean": 0.5555555555555555,
+            "pairs": {
+              "REJECT>REJECT": 6,
+              "UNKNOWN>REJECT": 5,
+              "UNKNOWN>UNKNOWN": 1
+            },
+            "scenes": 3,
+            "target": "REJECT",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "REJECT": 12
+          },
+          "current": {
+            "REJECT": 11,
+            "UNKNOWN": 1
+          },
+          "last": {
+            "REJECT": 6,
+            "UNKNOWN": 6
+          },
+          "v3": {
+            "REJECT": 11,
+            "UNKNOWN": 1
+          }
+        },
+        "groups": 3,
+        "n": 12,
+        "scenes": 3,
+        "v3_breakdown": {
+          "REJECT": {
+            "current_grid": 6,
+            "evidence": {
+              "current": 6,
+              "old_grid": 5
+            },
+            "gaps": 11,
+            "grid_n": 11,
+            "has_state": {
+              "lost_sweep": 6,
+              "outside": 11,
+              "support": 6
+            },
+            "reason": {
+              "measured_surface": 11
+            }
+          },
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "old_grid": 1
+            },
+            "gaps": 1,
+            "grid_n": 1,
+            "has_state": {
+              "outside": 1
+            },
+            "reason": {
+              "missing_coverage": 1
+            }
+          }
+        }
+      }
+    },
+    "counterfactual_stop": {
+      "FREE": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 1,
+              "UNKNOWN>UNKNOWN": 89
+            },
+            "scenes": 22,
+            "target": "PASS",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 1,
+              "UNKNOWN>UNKNOWN": 89
+            },
+            "scenes": 22,
+            "target": "PASS",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>REJECT": 1,
+              "UNKNOWN>UNKNOWN": 89
+            },
+            "scenes": 22,
+            "target": "PASS",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "REJECT": 1,
+            "UNKNOWN": 89
+          },
+          "current": {
+            "REJECT": 1,
+            "UNKNOWN": 89
+          },
+          "last": {
+            "UNKNOWN": 90
+          },
+          "v3": {
+            "REJECT": 1,
+            "UNKNOWN": 89
+          }
+        },
+        "groups": 30,
+        "n": 90,
+        "scenes": 22,
+        "v3_breakdown": {
+          "REJECT": {
+            "current_grid": 0,
+            "evidence": {
+              "no_strict_point": 1
+            },
+            "gaps": 1,
+            "grid_n": 1,
+            "has_state": {},
+            "reason": {
+              "measured_surface": 1
+            }
+          },
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "no_strict_point": 89
+            },
+            "gaps": 89,
+            "grid_n": 89,
+            "has_state": {},
+            "reason": {
+              "missing_coverage": 89
+            }
+          }
+        }
+      }
+    },
+    "diverse": {
+      "BLOCK": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 180,
+              "UNKNOWN>UNKNOWN": 302
+            },
+            "scenes": 12,
+            "target": "REJECT",
+            "worse": 0
+          },
+          "current": {
+            "improved": 2,
+            "leave": [
+              0.006571741511500546,
+              0.021723256663015698
+            ],
+            "mean": 0.019912985274431055,
+            "pairs": {
+              "REJECT>REJECT": 164,
+              "UNKNOWN>REJECT": 16,
+              "UNKNOWN>UNKNOWN": 302
+            },
+            "scenes": 12,
+            "target": "REJECT",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 2,
+            "leave": [
+              0.006571741511500543,
+              0.0455327804725395
+            ],
+            "mean": 0.04173838209982788,
+            "pairs": {
+              "REJECT>REJECT": 134,
+              "UNKNOWN>REJECT": 30,
+              "UNKNOWN>UNKNOWN": 318
+            },
+            "scenes": 12,
+            "target": "REJECT",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "REJECT": 180,
+            "UNKNOWN": 302
+          },
+          "current": {
+            "REJECT": 180,
+            "UNKNOWN": 302
+          },
+          "last": {
+            "REJECT": 134,
+            "UNKNOWN": 348
+          },
+          "v3": {
+            "REJECT": 164,
+            "UNKNOWN": 318
+          }
+        },
+        "groups": 20,
+        "n": 482,
+        "scenes": 12,
+        "v3_breakdown": {
+          "REJECT": {
+            "current_grid": 134,
+            "evidence": {
+              "current": 137,
+              "old_grid": 27
+            },
+            "gaps": 164,
+            "grid_n": 164,
+            "has_state": {
+              "ambiguous": 124,
+              "deeper": 24,
+              "incomplete": 25,
+              "lost_sweep": 132,
+              "occluded": 97,
+              "outside": 30,
+              "support": 136
+            },
+            "reason": {
+              "measured_surface": 164
+            }
+          },
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "current": 16,
+              "no_strict_point": 302
+            },
+            "gaps": 318,
+            "grid_n": 318,
+            "has_state": {
+              "ambiguous": 13,
+              "lost_sweep": 16,
+              "occluded": 4,
+              "support": 16
+            },
+            "reason": {
+              "missing_coverage": 318
+            }
+          }
+        }
+      },
+      "CONTACT": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 12
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 12
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 12
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "UNKNOWN": 12
+          },
+          "current": {
+            "UNKNOWN": 12
+          },
+          "last": {
+            "UNKNOWN": 12
+          },
+          "v3": {
+            "UNKNOWN": 12
+          }
+        },
+        "groups": 8,
+        "n": 12,
+        "scenes": 6,
+        "v3_breakdown": {
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "no_strict_point": 12
+            },
+            "gaps": 12,
+            "grid_n": 12,
+            "has_state": {},
+            "reason": {
+              "missing_coverage": 12
+            }
+          }
+        }
+      },
+      "FREE": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 22,
+              "UNKNOWN>REJECT": 41,
+              "UNKNOWN>UNKNOWN": 1687
+            },
+            "scenes": 12,
+            "target": "PASS",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 22,
+              "UNKNOWN>UNKNOWN": 1728
+            },
+            "scenes": 12,
+            "target": "PASS",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 12,
+              "UNKNOWN>REJECT": 10,
+              "UNKNOWN>UNKNOWN": 1728
+            },
+            "scenes": 12,
+            "target": "PASS",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "REJECT": 63,
+            "UNKNOWN": 1687
+          },
+          "current": {
+            "REJECT": 22,
+            "UNKNOWN": 1728
+          },
+          "last": {
+            "REJECT": 12,
+            "UNKNOWN": 1738
+          },
+          "v3": {
+            "REJECT": 22,
+            "UNKNOWN": 1728
+          }
+        },
+        "groups": 21,
+        "n": 1750,
+        "scenes": 12,
+        "v3_breakdown": {
+          "REJECT": {
+            "current_grid": 12,
+            "evidence": {
+              "current": 12,
+              "old_grid": 10
+            },
+            "gaps": 22,
+            "grid_n": 22,
+            "has_state": {
+              "ambiguous": 13,
+              "deeper": 14,
+              "incomplete": 5,
+              "lost_sweep": 9,
+              "occluded": 4,
+              "outside": 6,
+              "support": 9
+            },
+            "reason": {
+              "measured_surface": 22
+            }
+          },
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "no_strict_point": 1687,
+              "old_grid": 41
+            },
+            "gaps": 1728,
+            "grid_n": 1728,
+            "has_state": {
+              "ambiguous": 24,
+              "deeper": 41,
+              "incomplete": 3
+            },
+            "reason": {
+              "missing_coverage": 1728
+            }
+          }
+        }
+      }
+    },
+    "diverse_ref": {
+      "BLOCK": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 50
+            },
+            "scenes": 3,
+            "target": "REJECT",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 50
+            },
+            "scenes": 3,
+            "target": "REJECT",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 50
+            },
+            "scenes": 3,
+            "target": "REJECT",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "UNKNOWN": 50
+          },
+          "current": {
+            "UNKNOWN": 50
+          },
+          "last": {
+            "UNKNOWN": 50
+          },
+          "v3": {
+            "UNKNOWN": 50
+          }
+        },
+        "groups": 3,
+        "n": 50,
+        "scenes": 3,
+        "v3_breakdown": {
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "no_strict_point": 50
+            },
+            "gaps": 50,
+            "grid_n": 50,
+            "has_state": {},
+            "reason": {
+              "missing_coverage": 50
+            }
+          }
+        }
+      },
+      "CONTACT": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 4
+            },
+            "scenes": 2,
+            "target": "PASS",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 4
+            },
+            "scenes": 2,
+            "target": "PASS",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 4
+            },
+            "scenes": 2,
+            "target": "PASS",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "UNKNOWN": 4
+          },
+          "current": {
+            "UNKNOWN": 4
+          },
+          "last": {
+            "UNKNOWN": 4
+          },
+          "v3": {
+            "UNKNOWN": 4
+          }
+        },
+        "groups": 2,
+        "n": 4,
+        "scenes": 2,
+        "v3_breakdown": {
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "no_strict_point": 4
+            },
+            "gaps": 4,
+            "grid_n": 4,
+            "has_state": {},
+            "reason": {
+              "missing_coverage": 4
+            }
+          }
+        }
+      },
+      "FREE": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>REJECT": 2,
+              "UNKNOWN>UNKNOWN": 538
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 540
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 540
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "REJECT": 2,
+            "UNKNOWN": 538
+          },
+          "current": {
+            "UNKNOWN": 540
+          },
+          "last": {
+            "UNKNOWN": 540
+          },
+          "v3": {
+            "UNKNOWN": 540
+          }
+        },
+        "groups": 6,
+        "n": 540,
+        "scenes": 6,
+        "v3_breakdown": {
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "no_strict_point": 538,
+              "old_grid": 2
+            },
+            "gaps": 540,
+            "grid_n": 540,
+            "has_state": {
+              "deeper": 2
+            },
+            "reason": {
+              "missing_coverage": 540
+            }
+          }
+        }
+      }
+    },
+    "diverse_ref_stop": {
+      "FREE": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 18
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 18
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 18
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "UNKNOWN": 18
+          },
+          "current": {
+            "UNKNOWN": 18
+          },
+          "last": {
+            "UNKNOWN": 18
+          },
+          "v3": {
+            "UNKNOWN": 18
+          }
+        },
+        "groups": 6,
+        "n": 18,
+        "scenes": 6,
+        "v3_breakdown": {
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "no_strict_point": 18
+            },
+            "gaps": 18,
+            "grid_n": 18,
+            "has_state": {},
+            "reason": {
+              "missing_coverage": 18
+            }
+          }
+        }
+      }
+    },
+    "diverse_stop": {
+      "FREE": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 68
+            },
+            "scenes": 12,
+            "target": "PASS",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 68
+            },
+            "scenes": 12,
+            "target": "PASS",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 68
+            },
+            "scenes": 12,
+            "target": "PASS",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "UNKNOWN": 68
+          },
+          "current": {
+            "UNKNOWN": 68
+          },
+          "last": {
+            "UNKNOWN": 68
+          },
+          "v3": {
+            "UNKNOWN": 68
+          }
+        },
+        "groups": 21,
+        "n": 68,
+        "scenes": 12,
+        "v3_breakdown": {
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "no_strict_point": 68
+            },
+            "gaps": 68,
+            "grid_n": 68,
+            "has_state": {},
+            "reason": {
+              "missing_coverage": 68
+            }
+          }
+        }
+      }
+    },
+    "f1_never_seen_control": {
+      "FREE": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 6
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 6
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 6
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "UNKNOWN": 6
+          },
+          "current": {
+            "UNKNOWN": 6
+          },
+          "last": {
+            "UNKNOWN": 6
+          },
+          "v3": {
+            "UNKNOWN": 6
+          }
+        },
+        "groups": 6,
+        "n": 6,
+        "scenes": 6,
+        "v3_breakdown": {
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "no_strict_point": 6
+            },
+            "gaps": 6,
+            "grid_n": 6,
+            "has_state": {},
+            "reason": {
+              "missing_coverage": 6
+            }
+          }
+        }
+      }
+    },
+    "f1_reveal": {
+      "BLOCK": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 6
+            },
+            "scenes": 6,
+            "target": "REJECT",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 6
+            },
+            "scenes": 6,
+            "target": "REJECT",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 6
+            },
+            "scenes": 6,
+            "target": "REJECT",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "REJECT": 6
+          },
+          "current": {
+            "REJECT": 6
+          },
+          "last": {
+            "REJECT": 6
+          },
+          "v3": {
+            "REJECT": 6
+          }
+        },
+        "groups": 6,
+        "n": 6,
+        "scenes": 6,
+        "v3_breakdown": {
+          "REJECT": {
+            "current_grid": 6,
+            "evidence": {
+              "current": 6
+            },
+            "gaps": 6,
+            "grid_n": 6,
+            "has_state": {
+              "ambiguous": 4,
+              "lost_sweep": 6,
+              "occluded": 3,
+              "support": 6
+            },
+            "reason": {
+              "measured_surface": 6
+            }
+          }
+        }
+      },
+      "FREE": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>REJECT": 6
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 6
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 6
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "REJECT": 6
+          },
+          "current": {
+            "UNKNOWN": 6
+          },
+          "last": {
+            "UNKNOWN": 6
+          },
+          "v3": {
+            "UNKNOWN": 6
+          }
+        },
+        "groups": 6,
+        "n": 6,
+        "scenes": 6,
+        "v3_breakdown": {
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "old_grid": 6
+            },
+            "gaps": 6,
+            "grid_n": 6,
+            "has_state": {
+              "deeper": 6
+            },
+            "reason": {
+              "missing_coverage": 6
+            }
+          }
+        }
+      }
+    },
+    "f1_uncertainty_only": {
+      "BLOCK": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 6
+            },
+            "scenes": 6,
+            "target": "REJECT",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 6
+            },
+            "scenes": 6,
+            "target": "REJECT",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 6,
+            "leave": [
+              1.0,
+              1.0
+            ],
+            "mean": 1.0,
+            "pairs": {
+              "UNKNOWN>REJECT": 6
+            },
+            "scenes": 6,
+            "target": "REJECT",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "REJECT": 6
+          },
+          "current": {
+            "REJECT": 6
+          },
+          "last": {
+            "UNKNOWN": 6
+          },
+          "v3": {
+            "REJECT": 6
+          }
+        },
+        "groups": 6,
+        "n": 6,
+        "scenes": 6,
+        "v3_breakdown": {
+          "REJECT": {
+            "current_grid": 0,
+            "evidence": {
+              "old_grid": 6
+            },
+            "gaps": 6,
+            "grid_n": 6,
+            "has_state": {
+              "occluded": 6
+            },
+            "reason": {
+              "measured_surface": 6
+            }
+          }
+        }
+      },
+      "FREE": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 6
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "REJECT>REJECT": 6
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>REJECT": 6
+            },
+            "scenes": 6,
+            "target": "PASS",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "REJECT": 6
+          },
+          "current": {
+            "REJECT": 6
+          },
+          "last": {
+            "UNKNOWN": 6
+          },
+          "v3": {
+            "REJECT": 6
+          }
+        },
+        "groups": 6,
+        "n": 6,
+        "scenes": 6,
+        "v3_breakdown": {
+          "REJECT": {
+            "current_grid": 0,
+            "evidence": {
+              "old_grid": 6
+            },
+            "gaps": 6,
+            "grid_n": 6,
+            "has_state": {
+              "occluded": 6
+            },
+            "reason": {
+              "measured_surface": 6
+            }
+          }
+        }
+      }
+    },
+    "single": {
+      "BLOCK": {
+        "changes": {
+          "any_old": {
+            "improved": 1,
+            "leave": [
+              0.0,
+              0.06666666666666667
+            ],
+            "mean": 0.0625,
+            "pairs": {
+              "NA>NA": 45,
+              "REJECT>REJECT": 17,
+              "UNKNOWN>REJECT": 1,
+              "UNKNOWN>UNKNOWN": 6
+            },
+            "scenes": 16,
+            "target": "REJECT",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "NA>NA": 45,
+              "REJECT>REJECT": 17,
+              "UNKNOWN>UNKNOWN": 7
+            },
+            "scenes": 16,
+            "target": "REJECT",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 5,
+            "leave": [
+              0.17777777777777776,
+              0.24444444444444444
+            ],
+            "mean": 0.22916666666666666,
+            "pairs": {
+              "NA>NA": 45,
+              "REJECT>REJECT": 10,
+              "UNKNOWN>REJECT": 7,
+              "UNKNOWN>UNKNOWN": 7
+            },
+            "scenes": 16,
+            "target": "REJECT",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "NA": 45,
+            "REJECT": 18,
+            "UNKNOWN": 6
+          },
+          "current": {
+            "NA": 45,
+            "REJECT": 17,
+            "UNKNOWN": 7
+          },
+          "last": {
+            "NA": 45,
+            "REJECT": 10,
+            "UNKNOWN": 14
+          },
+          "v3": {
+            "NA": 45,
+            "REJECT": 17,
+            "UNKNOWN": 7
+          }
+        },
+        "groups": 69,
+        "n": 69,
+        "scenes": 43,
+        "v3_breakdown": {
+          "NA": {
+            "current_grid": 0,
+            "evidence": {
+              "NA": 45
+            },
+            "gaps": 0,
+            "grid_n": 0,
+            "has_state": {},
+            "reason": {
+              "missing_gravity": 45
+            }
+          },
+          "REJECT": {
+            "current_grid": 10,
+            "evidence": {
+              "current": 10,
+              "old_grid": 7
+            },
+            "gaps": 17,
+            "grid_n": 17,
+            "has_state": {
+              "ambiguous": 8,
+              "lost_sweep": 10,
+              "occluded": 1,
+              "outside": 7,
+              "support": 10
+            },
+            "reason": {
+              "measured_surface": 17
+            }
+          },
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "no_strict_point": 6,
+              "old_grid": 1
+            },
+            "gaps": 7,
+            "grid_n": 7,
+            "has_state": {
+              "outside": 1
+            },
+            "reason": {
+              "missing_coverage": 7
+            }
+          }
+        }
+      },
+      "CONTACT": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 7
+            },
+            "scenes": 4,
+            "target": "PASS",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 7
+            },
+            "scenes": 4,
+            "target": "PASS",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "UNKNOWN>UNKNOWN": 7
+            },
+            "scenes": 4,
+            "target": "PASS",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "UNKNOWN": 7
+          },
+          "current": {
+            "UNKNOWN": 7
+          },
+          "last": {
+            "UNKNOWN": 7
+          },
+          "v3": {
+            "UNKNOWN": 7
+          }
+        },
+        "groups": 7,
+        "n": 7,
+        "scenes": 4,
+        "v3_breakdown": {
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "no_strict_point": 7
+            },
+            "gaps": 7,
+            "grid_n": 7,
+            "has_state": {},
+            "reason": {
+              "missing_coverage": 7
+            }
+          }
+        }
+      },
+      "FREE": {
+        "changes": {
+          "any_old": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "NA>NA": 71,
+              "UNKNOWN>REJECT": 1,
+              "UNKNOWN>UNKNOWN": 64
+            },
+            "scenes": 23,
+            "target": "PASS",
+            "worse": 0
+          },
+          "current": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "NA>NA": 71,
+              "UNKNOWN>UNKNOWN": 65
+            },
+            "scenes": 23,
+            "target": "PASS",
+            "worse": 0
+          },
+          "v3": {
+            "improved": 0,
+            "leave": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "pairs": {
+              "NA>NA": 71,
+              "UNKNOWN>UNKNOWN": 65
+            },
+            "scenes": 23,
+            "target": "PASS",
+            "worse": 0
+          }
+        },
+        "counts": {
+          "any_old": {
+            "NA": 71,
+            "REJECT": 1,
+            "UNKNOWN": 64
+          },
+          "current": {
+            "NA": 71,
+            "UNKNOWN": 65
+          },
+          "last": {
+            "NA": 71,
+            "UNKNOWN": 65
+          },
+          "v3": {
+            "NA": 71,
+            "UNKNOWN": 65
+          }
+        },
+        "groups": 102,
+        "n": 136,
+        "scenes": 53,
+        "v3_breakdown": {
+          "NA": {
+            "current_grid": 0,
+            "evidence": {
+              "NA": 71
+            },
+            "gaps": 0,
+            "grid_n": 0,
+            "has_state": {},
+            "reason": {
+              "missing_gravity": 71
+            }
+          },
+          "UNKNOWN": {
+            "current_grid": 0,
+            "evidence": {
+              "no_strict_point": 64,
+              "old_non_grid": 1
+            },
+            "gaps": 65,
+            "grid_n": 65,
+            "has_state": {
+              "outside": 1
+            },
+            "reason": {
+              "missing_coverage": 65
+            }
+          }
+        }
+      }
+    }
+  }
+}
