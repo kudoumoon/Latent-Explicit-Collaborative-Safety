@@ -2,6 +2,8 @@
 
 ## 当前阶段 · 机制二
 
+[**E4.67-C17 · 动作风险与历史物证**](docs/goal/E4_67C17/README.md)　单个动作按预警或旧物证冲突请求实测复核，受控开发回放纠正 26/28 次误放。保留 V3 对照，研究与审查持续进行。
+
 [**E4.67-C16 · 显隐协同安全价值**](docs/goal/E4_67C16/README.md)　[动态面板](docs/goal/E4_67C16/review_results.md) · [受控纠错](docs/goal/E4_67C16/controlled_results.md) · [审查与复现](docs/goal/E4_67C16/audit.md)　受控回放中，几何引导的 H、Z 或原图差分复查均纠正 28/28 次误放。动态面板未建立 DiT 独有的安全收益。保留局部复核，冻结 V3。
 
 2026-12-28 · [**E4.67-C15 · 历史物理关系与动作安全**](docs/goal/E4_67C15/README.md)　[配对与干预](docs/goal/E4_67C15/results_risk.md) · [复核与到达时物证](docs/goal/E4_67C15/results_review.md) · [审查与失败](docs/goal/E4_67C15/audit.md)　配对改变风险读出，未带来稳定的物证特异增量。固定四址方案可证 63 个危险候选，仅报警时查询会漏掉其中 37 个。保留独立复核入口，V3 冻结。

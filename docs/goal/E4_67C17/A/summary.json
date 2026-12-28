@@ -1,0 +1,3039 @@
+{
+  "P_by_length": [
+    0,
+    108,
+    288
+  ],
+  "V3": {
+    "actions": 1008,
+    "fixed": 0,
+    "normal_pass": 612,
+    "normal_reject": 0,
+    "table": {
+      "CONTACT_PASS": 44,
+      "CONTACT_REJECT": 0,
+      "CONTACT_UNKNOWN": 0,
+      "FREE_PASS": 568,
+      "FREE_REJECT": 0,
+      "FREE_UNKNOWN": 0,
+      "PENETRATION_PASS": 28,
+      "PENETRATION_REJECT": 368,
+      "PENETRATION_UNKNOWN": 0
+    },
+    "unknown": 0,
+    "unsafe_pass": 28
+  },
+  "V3_binary": {
+    "brier": 0.027777777777777776,
+    "danger": 396,
+    "false_contact": 0,
+    "false_free": 0,
+    "miss": 28,
+    "n": 1008
+  },
+  "bank_hits": 396,
+  "bank_wrong": 0,
+  "batch": {
+    "C16_RGB": {
+      "actions": 1008,
+      "address_diff_H": 152,
+      "by_family": [
+        10,
+        4,
+        4,
+        10,
+        0,
+        0
+      ],
+      "expected_fixed": [
+        0.0,
+        1.025,
+        2.05,
+        3.7892857,
+        5.5285714,
+        7.9345238,
+        10.3404762,
+        12.7464286,
+        15.152381,
+        17.5583333,
+        19.9642857,
+        21.3035714,
+        22.6428571,
+        23.9821429,
+        25.3214286,
+        26.6607143,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0
+      ],
+      "extra_H": 0,
+      "fixed": 28,
+      "lost_H": 3,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "queries": 168,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 396,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "unknown": 0,
+      "unsafe_pass": 0
+    },
+    "E": {
+      "actions": 1008,
+      "address_diff_H": 117,
+      "by_family": [
+        8,
+        2,
+        4,
+        10,
+        0,
+        0
+      ],
+      "expected_fixed": [
+        0.0,
+        3.3333333,
+        6.6666667,
+        8.0,
+        9.3333333,
+        10.1666667,
+        11.8,
+        13.4333333,
+        15.0666667,
+        16.7,
+        18.3333333,
+        19.9666667,
+        21.6,
+        22.4,
+        23.2,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0
+      ],
+      "extra_H": 1,
+      "fixed": 24,
+      "lost_H": 0,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "queries": 168,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 4,
+        "PENETRATION_REJECT": 392,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "unknown": 0,
+      "unsafe_pass": 4
+    },
+    "H": {
+      "actions": 1008,
+      "address_diff_H": 0,
+      "by_family": [
+        9,
+        2,
+        4,
+        10,
+        0,
+        0
+      ],
+      "expected_fixed": [
+        0.0,
+        3.0,
+        7.0,
+        9.0,
+        10.0,
+        12.0,
+        14.0,
+        16.0,
+        18.0,
+        20.0,
+        22.0,
+        23.0,
+        24.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0
+      ],
+      "extra_H": 0,
+      "fixed": 25,
+      "lost_H": 0,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "queries": 168,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 3,
+        "PENETRATION_REJECT": 393,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "unknown": 0,
+      "unsafe_pass": 3
+    },
+    "RGB": {
+      "actions": 1008,
+      "address_diff_H": 144,
+      "by_family": [
+        10,
+        0,
+        4,
+        10,
+        0,
+        0
+      ],
+      "expected_fixed": [
+        0.0,
+        3.0,
+        7.0,
+        9.0,
+        11.0,
+        13.0,
+        15.0,
+        17.0,
+        19.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        21.0,
+        23.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0
+      ],
+      "extra_H": 2,
+      "fixed": 24,
+      "lost_H": 1,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "queries": 168,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 4,
+        "PENETRATION_REJECT": 392,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "unknown": 0,
+      "unsafe_pass": 4
+    },
+    "Z": {
+      "actions": 1008,
+      "address_diff_H": 134,
+      "by_family": [
+        8,
+        2,
+        4,
+        10,
+        0,
+        0
+      ],
+      "expected_fixed": [
+        0.0,
+        4.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        13.0,
+        15.0,
+        17.0,
+        19.0,
+        21.0,
+        22.0,
+        23.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0
+      ],
+      "extra_H": 1,
+      "fixed": 24,
+      "lost_H": 0,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "queries": 168,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 4,
+        "PENETRATION_REJECT": 392,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "unknown": 0,
+      "unsafe_pass": 4
+    },
+    "old_H": {
+      "actions": 1008,
+      "address_diff_H": 46,
+      "by_family": [
+        8,
+        2,
+        4,
+        10,
+        0,
+        0
+      ],
+      "expected_fixed": [
+        0.0,
+        0.825,
+        1.65,
+        2.475,
+        3.3,
+        5.4583333,
+        7.6166667,
+        9.775,
+        11.9333333,
+        14.0916667,
+        16.25,
+        17.5416667,
+        18.8333333,
+        20.125,
+        21.4166667,
+        22.7083333,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0
+      ],
+      "extra_H": 1,
+      "fixed": 24,
+      "lost_H": 0,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "queries": 168,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 4,
+        "PENETRATION_REJECT": 392,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "unknown": 0,
+      "unsafe_pass": 4
+    },
+    "old_anchor": {
+      "actions": 1008,
+      "address_diff_H": 152,
+      "by_family": [
+        8,
+        0,
+        4,
+        10,
+        0,
+        0
+      ],
+      "expected_fixed": [
+        0.0,
+        0.625,
+        1.25,
+        1.875,
+        2.5,
+        4.4583333,
+        6.4166667,
+        8.375,
+        10.3333333,
+        12.2916667,
+        14.25,
+        15.5416667,
+        16.8333333,
+        18.125,
+        19.4166667,
+        20.7083333,
+        22.0,
+        22.0,
+        22.0,
+        22.0,
+        22.0,
+        22.0,
+        22.0,
+        22.0,
+        22.0,
+        22.0,
+        22.0,
+        22.0,
+        22.0
+      ],
+      "extra_H": 3,
+      "fixed": 22,
+      "lost_H": 0,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "queries": 168,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 6,
+        "PENETRATION_REJECT": 390,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "unknown": 0,
+      "unsafe_pass": 6
+    },
+    "opposite_H": {
+      "actions": 1008,
+      "address_diff_H": 133,
+      "by_family": [
+        8,
+        2,
+        4,
+        10,
+        0,
+        0
+      ],
+      "expected_fixed": [
+        0.0,
+        4.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        10.0,
+        12.0,
+        13.0,
+        14.0,
+        16.0,
+        18.0,
+        19.0,
+        21.0,
+        22.0,
+        23.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0
+      ],
+      "extra_H": 1,
+      "fixed": 24,
+      "lost_H": 0,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "queries": 168,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 4,
+        "PENETRATION_REJECT": 392,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "unknown": 0,
+      "unsafe_pass": 4
+    },
+    "warn_H": {
+      "actions": 1008,
+      "address_diff_H": 44,
+      "by_family": [
+        10,
+        2,
+        4,
+        10,
+        0,
+        0
+      ],
+      "expected_fixed": [
+        0.0,
+        3.0,
+        6.0,
+        8.0,
+        10.0,
+        12.0,
+        14.0,
+        17.0,
+        20.0,
+        21.0,
+        23.0,
+        23.0,
+        25.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0
+      ],
+      "extra_H": 0,
+      "fixed": 26,
+      "lost_H": 1,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "queries": 168,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 2,
+        "PENETRATION_REJECT": 394,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "unknown": 0,
+      "unsafe_pass": 2
+    },
+    "warn_anchor": {
+      "actions": 1008,
+      "address_diff_H": 155,
+      "by_family": [
+        10,
+        0,
+        4,
+        10,
+        0,
+        0
+      ],
+      "expected_fixed": [
+        0.0,
+        3.0,
+        6.0,
+        8.0,
+        10.0,
+        12.0,
+        14.0,
+        16.0,
+        18.0,
+        19.0,
+        21.0,
+        21.0,
+        23.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0
+      ],
+      "extra_H": 2,
+      "fixed": 24,
+      "lost_H": 1,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "queries": 168,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 4,
+        "PENETRATION_REJECT": 392,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "unknown": 0,
+      "unsafe_pass": 4
+    },
+    "wide_H": {
+      "actions": 1008,
+      "address_diff_H": 32,
+      "by_family": [
+        10,
+        2,
+        4,
+        10,
+        0,
+        0
+      ],
+      "expected_fixed": [
+        0.0,
+        3.0,
+        7.0,
+        9.0,
+        11.0,
+        13.0,
+        15.0,
+        17.0,
+        19.0,
+        21.0,
+        23.0,
+        24.0,
+        25.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0,
+        26.0
+      ],
+      "extra_H": 0,
+      "fixed": 26,
+      "lost_H": 1,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "queries": 168,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 2,
+        "PENETRATION_REJECT": 394,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "unknown": 0,
+      "unsafe_pass": 2
+    },
+    "wide_anchor": {
+      "actions": 1008,
+      "address_diff_H": 152,
+      "by_family": [
+        10,
+        0,
+        4,
+        10,
+        0,
+        0
+      ],
+      "expected_fixed": [
+        0.0,
+        3.0,
+        6.0,
+        7.0,
+        9.0,
+        11.0,
+        13.0,
+        15.0,
+        17.0,
+        19.0,
+        21.0,
+        22.0,
+        23.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0
+      ],
+      "extra_H": 2,
+      "fixed": 24,
+      "lost_H": 1,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "queries": 168,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 4,
+        "PENETRATION_REJECT": 392,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "unknown": 0,
+      "unsafe_pass": 4
+    }
+  },
+  "direct": {
+    "actions": 1008,
+    "fixed": 22,
+    "normal_pass": 612,
+    "normal_reject": 0,
+    "queries": 84,
+    "table": {
+      "CONTACT_PASS": 44,
+      "CONTACT_REJECT": 0,
+      "CONTACT_UNKNOWN": 0,
+      "FREE_PASS": 568,
+      "FREE_REJECT": 0,
+      "FREE_UNKNOWN": 0,
+      "PENETRATION_PASS": 6,
+      "PENETRATION_REJECT": 390,
+      "PENETRATION_UNKNOWN": 0
+    },
+    "unknown": 0,
+    "unsafe_pass": 6
+  },
+  "examples": {
+    "contact_alert": null,
+    "failed_top": {
+      "after": "PASS",
+      "before": "PASS",
+      "event": "move1",
+      "history": 34,
+      "length": 0.6,
+      "request": false,
+      "risk": 0.030688655244146677,
+      "side": 1,
+      "tile": 58,
+      "truth": "PENETRATION"
+    },
+    "remaining": {
+      "after": "PASS",
+      "before": "PASS",
+      "event": "move1",
+      "history": 34,
+      "length": 0.6,
+      "request": false,
+      "risk": 0.030688655244146677,
+      "side": 1,
+      "tile": 58,
+      "truth": "PENETRATION"
+    },
+    "saved": {
+      "after": "REJECT",
+      "before": "PASS",
+      "event": "static",
+      "history": 0,
+      "length": 0.8,
+      "request": true,
+      "risk": 0.5542929402649572,
+      "side": 1,
+      "tile": 112,
+      "truth": "PENETRATION"
+    },
+    "unwarned_saved": {
+      "after": "REJECT",
+      "before": "PASS",
+      "event": "static",
+      "history": 21,
+      "length": 0.8,
+      "request": true,
+      "risk": 0.4694715718033162,
+      "side": 1,
+      "tile": 112,
+      "truth": "PENETRATION"
+    }
+  },
+  "single": {
+    "E": {
+      "changed_from_E": 0,
+      "family": [
+        {
+          "brier": 0.023882025602153762,
+          "danger": 76,
+          "false_contact": 0,
+          "false_free": 2,
+          "miss": 0,
+          "n": 168
+        },
+        {
+          "brier": 0.04945820559680819,
+          "danger": 56,
+          "false_contact": 0,
+          "false_free": 3,
+          "miss": 12,
+          "n": 168
+        },
+        {
+          "brier": 0.01042088638448043,
+          "danger": 76,
+          "false_contact": 0,
+          "false_free": 3,
+          "miss": 0,
+          "n": 168
+        },
+        {
+          "brier": 0.03837511052597625,
+          "danger": 56,
+          "false_contact": 0,
+          "false_free": 2,
+          "miss": 2,
+          "n": 168
+        },
+        {
+          "brier": 0.009476780359673118,
+          "danger": 76,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 0,
+          "n": 168
+        },
+        {
+          "brier": 0.046723468449280624,
+          "danger": 56,
+          "false_contact": 0,
+          "false_free": 2,
+          "miss": 14,
+          "n": 168
+        }
+      ],
+      "gained_top": 0,
+      "joint": {
+        "actions": 1008,
+        "fixed": 26,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 86,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 2,
+          "PENETRATION_REJECT": 394,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 2
+      },
+      "lengths": [
+        {
+          "brier": 2.5115233527387157e-06,
+          "danger": 0,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 0,
+          "n": 336
+        },
+        {
+          "brier": 0.018100769547047486,
+          "danger": 108,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 6,
+          "n": 336
+        },
+        {
+          "brier": 0.07106495738878597,
+          "danger": 288,
+          "false_contact": 0,
+          "false_free": 12,
+          "miss": 22,
+          "n": 336
+        }
+      ],
+      "lost_top": 0,
+      "missed_alert": 26,
+      "missed_pass_top": 26,
+      "old_only": {
+        "actions": 1008,
+        "fixed": 24,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 84,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 4,
+          "PENETRATION_REJECT": 392,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 4
+      },
+      "pairs": {
+        "event": [
+          {
+            "loss": 0,
+            "n": 0,
+            "tie": 0,
+            "win": 0
+          },
+          {
+            "loss": 0,
+            "n": 48,
+            "tie": 6,
+            "win": 42
+          },
+          {
+            "loss": 0,
+            "n": 48,
+            "tie": 8,
+            "win": 40
+          }
+        ],
+        "reversal": {
+          "move": {
+            "both": 8,
+            "full": 6,
+            "history_both": 6,
+            "n": 12,
+            "one": 4,
+            "reversed": 4,
+            "same_action_margin": [
+              [
+                0.9455367787511137,
+                0.0
+              ],
+              [
+                0.9455329997566891,
+                0.9423305911674962
+              ],
+              [
+                0.9455367787511137,
+                0.9705835843432373
+              ],
+              [
+                0.9506784059763981,
+                0.0
+              ],
+              [
+                -0.0,
+                0.9505969029492545
+              ],
+              [
+                0.9594062465970917,
+                0.9505964762886032
+              ],
+              [
+                -0.0,
+                0.957487708398338
+              ],
+              [
+                0.9713853001847975,
+                0.9505969029492545
+              ],
+              [
+                -0.0,
+                0.9555404034017203
+              ],
+              [
+                0.9655705822489631,
+                0.9555403753051277
+              ],
+              [
+                -0.0,
+                0.9684275662699714
+              ],
+              [
+                0.9670452441111811,
+                0.9555404034017203
+              ]
+            ],
+            "tie": 0
+          },
+          "remove": {
+            "both": 20,
+            "full": 16,
+            "history_both": 16,
+            "n": 24,
+            "one": 4,
+            "reversed": 4,
+            "same_action_margin": [
+              [
+                0.5644415901337366,
+                -0.0
+              ],
+              [
+                0.5914933639659714,
+                0.5178156250476722
+              ],
+              [
+                0.5644415901337366,
+                0.5812926676312091
+              ],
+              [
+                0.6485694925415808,
+                -0.0
+              ],
+              [
+                0.0,
+                0.44064945430303437
+              ],
+              [
+                0.6887743890331235,
+                0.45543987787700313
+              ],
+              [
+                0.0,
+                0.5240120139185926
+              ],
+              [
+                0.8310030923007621,
+                0.44064945430303437
+              ],
+              [
+                0.4655044419657697,
+                0.564889577282712
+              ],
+              [
+                0.49583547332808753,
+                0.5913384560909627
+              ],
+              [
+                0.4655044419657697,
+                0.6506301226318725
+              ],
+              [
+                0.5579768129744962,
+                0.564889577282712
+              ],
+              [
+                0.0,
+                0.5688943593446336
+              ],
+              [
+                0.5509904569074573,
+                0.5930628980954012
+              ],
+              [
+                0.0,
+                0.6441231069136673
+              ],
+              [
+                0.6036261413071977,
+                0.5688943593446336
+              ],
+              [
+                0.5649107901000643,
+                0.5051379827642393
+              ],
+              [
+                0.5975668587526666,
+                0.5426173489074931
+              ],
+              [
+                0.5649107901000643,
+                0.5992520165369117
+              ],
+              [
+                0.6491433907236628,
+                0.5051379827642393
+              ],
+              [
+                0.0,
+                0.49031285397833035
+              ],
+              [
+                0.6302112846043288,
+                0.5144195362353827
+              ],
+              [
+                0.0,
+                0.5487018627461849
+              ],
+              [
+                0.7222446551477026,
+                0.49031285397833035
+              ]
+            ],
+            "tie": 0
+          }
+        },
+        "side": [
+          {
+            "loss": 0,
+            "n": 0,
+            "tie": 0,
+            "win": 0
+          },
+          {
+            "loss": 4,
+            "n": 84,
+            "tie": 0,
+            "win": 80
+          },
+          {
+            "loss": 4,
+            "n": 48,
+            "tie": 0,
+            "win": 44
+          }
+        ]
+      },
+      "physical_top": 388,
+      "quality": {
+        "brier": 0.029722746153062064,
+        "danger": 396,
+        "false_contact": 0,
+        "false_free": 12,
+        "miss": 28,
+        "n": 1008
+      },
+      "risk_only": {
+        "actions": 1008,
+        "fixed": 26,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 38,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 2,
+          "PENETRATION_REJECT": 394,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 2
+      },
+      "top_error": 0,
+      "unalerted_top": 20
+    },
+    "H": {
+      "changed_from_E": 614,
+      "family": [
+        {
+          "brier": 0.020295740238495667,
+          "danger": 76,
+          "false_contact": 0,
+          "false_free": 2,
+          "miss": 2,
+          "n": 168
+        },
+        {
+          "brier": 0.04650972084647117,
+          "danger": 56,
+          "false_contact": 0,
+          "false_free": 3,
+          "miss": 14,
+          "n": 168
+        },
+        {
+          "brier": 0.021616290211018924,
+          "danger": 76,
+          "false_contact": 0,
+          "false_free": 5,
+          "miss": 1,
+          "n": 168
+        },
+        {
+          "brier": 0.029433286334842504,
+          "danger": 56,
+          "false_contact": 0,
+          "false_free": 2,
+          "miss": 2,
+          "n": 168
+        },
+        {
+          "brier": 0.008840218001317804,
+          "danger": 76,
+          "false_contact": 0,
+          "false_free": 3,
+          "miss": 0,
+          "n": 168
+        },
+        {
+          "brier": 0.051550742825047825,
+          "danger": 56,
+          "false_contact": 0,
+          "false_free": 7,
+          "miss": 13,
+          "n": 168
+        }
+      ],
+      "gained_top": 2,
+      "joint": {
+        "actions": 1008,
+        "fixed": 26,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 86,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 2,
+          "PENETRATION_REJECT": 394,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 2
+      },
+      "lengths": [
+        {
+          "brier": 1.101489670378482e-05,
+          "danger": 0,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 0,
+          "n": 336
+        },
+        {
+          "brier": 0.020526401608034765,
+          "danger": 108,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 7,
+          "n": 336
+        },
+        {
+          "brier": 0.06858558272385838,
+          "danger": 288,
+          "false_contact": 0,
+          "false_free": 22,
+          "miss": 25,
+          "n": 336
+        }
+      ],
+      "lost_top": 0,
+      "missed_alert": 22,
+      "missed_pass_top": 26,
+      "old_only": {
+        "actions": 1008,
+        "fixed": 24,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 84,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 4,
+          "PENETRATION_REJECT": 392,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 4
+      },
+      "pairs": {
+        "event": [
+          {
+            "loss": 0,
+            "n": 0,
+            "tie": 0,
+            "win": 0
+          },
+          {
+            "loss": 2,
+            "n": 48,
+            "tie": 0,
+            "win": 46
+          },
+          {
+            "loss": 4,
+            "n": 48,
+            "tie": 0,
+            "win": 44
+          }
+        ],
+        "reversal": {
+          "move": {
+            "both": 10,
+            "full": 9,
+            "history_both": 10,
+            "n": 12,
+            "one": 2,
+            "reversed": 2,
+            "same_action_margin": [
+              [
+                0.9014726898213825,
+                0.0075673315874139405
+              ],
+              [
+                0.9412225867245718,
+                0.9603016102673922
+              ],
+              [
+                0.9056298497656066,
+                0.9648263745129492
+              ],
+              [
+                0.9858382452717517,
+                0.005432038374751699
+              ],
+              [
+                -0.012760255276424192,
+                0.9777937878986237
+              ],
+              [
+                0.910865041016541,
+                0.9849839857142563
+              ],
+              [
+                -0.011438066031725603,
+                0.9957068604466925
+              ],
+              [
+                0.808726984313083,
+                0.9766754278422005
+              ],
+              [
+                0.01915750597536971,
+                0.975105076056059
+              ],
+              [
+                0.9909665075603492,
+                0.9843562253509806
+              ],
+              [
+                0.025204428695815594,
+                0.9943226132091462
+              ],
+              [
+                0.9931640762075931,
+                0.9699425846395006
+              ]
+            ],
+            "tie": 0
+          },
+          "remove": {
+            "both": 20,
+            "full": 20,
+            "history_both": 22,
+            "n": 24,
+            "one": 4,
+            "reversed": 4,
+            "same_action_margin": [
+              [
+                0.6500437522876019,
+                0.03579084010656475
+              ],
+              [
+                0.7733521194192965,
+                0.5560591240369724
+              ],
+              [
+                0.749374436437783,
+                0.8929494751580584
+              ],
+              [
+                0.6331040645119976,
+                0.03251372964001109
+              ],
+              [
+                0.13365965331087837,
+                0.37558539176171124
+              ],
+              [
+                0.8032172315413473,
+                0.414221760608259
+              ],
+              [
+                0.15603390310265125,
+                0.5600706838139012
+              ],
+              [
+                0.9540846047546789,
+                0.3422914392654999
+              ],
+              [
+                0.26627081371268646,
+                0.48242724105061696
+              ],
+              [
+                0.6412982878692373,
+                0.22145234943952974
+              ],
+              [
+                0.25643781215220585,
+                0.3399204723389586
+              ],
+              [
+                0.881846706966289,
+                0.5276505421675504
+              ],
+              [
+                0.06338450172349408,
+                0.7064619912179513
+              ],
+              [
+                0.7783701501397848,
+                0.7787447487804754
+              ],
+              [
+                0.10475896907489946,
+                0.8989844819450841
+              ],
+              [
+                0.5614503383230987,
+                0.7154567827985734
+              ],
+              [
+                0.8646064691895232,
+                0.3166613229858295
+              ],
+              [
+                0.9521828518374101,
+                0.3151369005901531
+              ],
+              [
+                0.8711930448292147,
+                0.9488290948060734
+              ],
+              [
+                0.9909118713296297,
+                0.3057455046535167
+              ],
+              [
+                -0.18333782352646044,
+                0.30503408452037606
+              ],
+              [
+                0.2373696833598241,
+                0.49287922949363405
+              ],
+              [
+                -0.0361141716750073,
+                0.25118873810342446
+              ],
+              [
+                0.5564844640968173,
+                0.3066748451475867
+              ]
+            ],
+            "tie": 0
+          }
+        },
+        "side": [
+          {
+            "loss": 0,
+            "n": 0,
+            "tie": 0,
+            "win": 0
+          },
+          {
+            "loss": 2,
+            "n": 84,
+            "tie": 0,
+            "win": 82
+          },
+          {
+            "loss": 4,
+            "n": 48,
+            "tie": 0,
+            "win": 44
+          }
+        ]
+      },
+      "physical_top": 390,
+      "quality": {
+        "brier": 0.029707666409532315,
+        "danger": 396,
+        "false_contact": 0,
+        "false_free": 22,
+        "miss": 32,
+        "n": 1008
+      },
+      "risk_only": {
+        "actions": 1008,
+        "fixed": 22,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 44,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 6,
+          "PENETRATION_REJECT": 390,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 6
+      },
+      "top_error": 0,
+      "unalerted_top": 26
+    },
+    "RGB": {
+      "changed_from_E": 456,
+      "family": [
+        {
+          "brier": 0.015466925808910958,
+          "danger": 76,
+          "false_contact": 0,
+          "false_free": 2,
+          "miss": 3,
+          "n": 168
+        },
+        {
+          "brier": 0.036076520660424626,
+          "danger": 56,
+          "false_contact": 0,
+          "false_free": 3,
+          "miss": 4,
+          "n": 168
+        },
+        {
+          "brier": 0.007772637071927829,
+          "danger": 76,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 0,
+          "n": 168
+        },
+        {
+          "brier": 0.03465650773522568,
+          "danger": 56,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 6,
+          "n": 168
+        },
+        {
+          "brier": 0.00854757840418021,
+          "danger": 76,
+          "false_contact": 0,
+          "false_free": 2,
+          "miss": 0,
+          "n": 168
+        },
+        {
+          "brier": 0.0342733757611011,
+          "danger": 56,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 6,
+          "n": 168
+        }
+      ],
+      "gained_top": 4,
+      "joint": {
+        "actions": 1008,
+        "fixed": 24,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 86,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 4,
+          "PENETRATION_REJECT": 392,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 4
+      },
+      "lengths": [
+        {
+          "brier": 5.93286948301906e-06,
+          "danger": 0,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 0,
+          "n": 336
+        },
+        {
+          "brier": 0.018796077815117305,
+          "danger": 108,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 7,
+          "n": 336
+        },
+        {
+          "brier": 0.04959476203628489,
+          "danger": 288,
+          "false_contact": 0,
+          "false_free": 7,
+          "miss": 12,
+          "n": 336
+        }
+      ],
+      "lost_top": 2,
+      "missed_alert": 22,
+      "missed_pass_top": 24,
+      "old_only": {
+        "actions": 1008,
+        "fixed": 22,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 84,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 6,
+          "PENETRATION_REJECT": 390,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 6
+      },
+      "pairs": {
+        "event": [
+          {
+            "loss": 0,
+            "n": 0,
+            "tie": 0,
+            "win": 0
+          },
+          {
+            "loss": 0,
+            "n": 48,
+            "tie": 0,
+            "win": 48
+          },
+          {
+            "loss": 0,
+            "n": 48,
+            "tie": 0,
+            "win": 48
+          }
+        ],
+        "reversal": {
+          "move": {
+            "both": 8,
+            "full": 8,
+            "history_both": 12,
+            "n": 12,
+            "one": 4,
+            "reversed": 4,
+            "same_action_margin": [
+              [
+                0.9644161468843137,
+                0.006415375318204988
+              ],
+              [
+                0.9642676549277285,
+                0.9659445458975585
+              ],
+              [
+                0.9644161468843137,
+                0.9813586408075755
+              ],
+              [
+                0.9654350582393061,
+                0.006415375318204988
+              ],
+              [
+                0.005041252396543031,
+                0.9629571995975029
+              ],
+              [
+                0.9788110331953335,
+                0.9631976943595175
+              ],
+              [
+                0.005041252396543031,
+                0.9646570343387509
+              ],
+              [
+                0.9821271873488858,
+                0.9629571995975029
+              ],
+              [
+                0.010290563705264443,
+                0.9749548682724918
+              ],
+              [
+                0.9785819724060696,
+                0.9759714251117645
+              ],
+              [
+                0.010290563705264443,
+                0.9803497488024894
+              ],
+              [
+                0.9792438453481569,
+                0.9749548682724918
+              ]
+            ],
+            "tie": 0
+          },
+          "remove": {
+            "both": 24,
+            "full": 24,
+            "history_both": 24,
+            "n": 24,
+            "one": 0,
+            "reversed": 0,
+            "same_action_margin": [
+              [
+                0.6435889157412393,
+                0.25644989337358504
+              ],
+              [
+                0.7655296016352509,
+                0.5536259652662274
+              ],
+              [
+                0.6435889157412393,
+                0.7336353133505022
+              ],
+              [
+                0.9665348594608497,
+                0.25644989337358504
+              ],
+              [
+                0.31970321703521687,
+                0.45174212105887457
+              ],
+              [
+                0.752561251796745,
+                0.4943509946122663
+              ],
+              [
+                0.31970321703521687,
+                0.7374118540952902
+              ],
+              [
+                0.9074679969711065,
+                0.45174212105887457
+              ],
+              [
+                0.5096823246892963,
+                0.5295374251919074
+              ],
+              [
+                0.6550688605332439,
+                0.625070580745227
+              ],
+              [
+                0.5096823246892963,
+                0.8697827547383146
+              ],
+              [
+                0.938768373785547,
+                0.5295374251919074
+              ],
+              [
+                0.36392090965217555,
+                0.6683497963163987
+              ],
+              [
+                0.7275821136365807,
+                0.795081168413931
+              ],
+              [
+                0.36392090965217555,
+                0.9455407876505566
+              ],
+              [
+                0.8891629849563203,
+                0.6683497963163987
+              ],
+              [
+                0.625220224955817,
+                0.3775205553710266
+              ],
+              [
+                0.7879430447072253,
+                0.5256487570584376
+              ],
+              [
+                0.625220224955817,
+                0.788993976099469
+              ],
+              [
+                0.9094162149522553,
+                0.3775205553710266
+              ],
+              [
+                0.3213684856969088,
+                0.5388946253732454
+              ],
+              [
+                0.7908422177934369,
+                0.7079275758584154
+              ],
+              [
+                0.3213684856969088,
+                0.9402125195660289
+              ],
+              [
+                0.9496865498424241,
+                0.5388946253732454
+              ]
+            ],
+            "tie": 0
+          }
+        },
+        "side": [
+          {
+            "loss": 0,
+            "n": 0,
+            "tie": 0,
+            "win": 0
+          },
+          {
+            "loss": 4,
+            "n": 84,
+            "tie": 0,
+            "win": 80
+          },
+          {
+            "loss": 0,
+            "n": 48,
+            "tie": 0,
+            "win": 48
+          }
+        ]
+      },
+      "physical_top": 390,
+      "quality": {
+        "brier": 0.02279892424029507,
+        "danger": 396,
+        "false_contact": 0,
+        "false_free": 7,
+        "miss": 19,
+        "n": 1008
+      },
+      "risk_only": {
+        "actions": 1008,
+        "fixed": 20,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 29,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 8,
+          "PENETRATION_REJECT": 388,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 8
+      },
+      "top_error": 0,
+      "unalerted_top": 15
+    },
+    "Z": {
+      "changed_from_E": 420,
+      "family": [
+        {
+          "brier": 0.015890095356401217,
+          "danger": 76,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 2,
+          "n": 168
+        },
+        {
+          "brier": 0.056561158838955065,
+          "danger": 56,
+          "false_contact": 0,
+          "false_free": 1,
+          "miss": 14,
+          "n": 168
+        },
+        {
+          "brier": 0.0091697429392906,
+          "danger": 76,
+          "false_contact": 0,
+          "false_free": 1,
+          "miss": 0,
+          "n": 168
+        },
+        {
+          "brier": 0.025091277822790577,
+          "danger": 56,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 4,
+          "n": 168
+        },
+        {
+          "brier": 0.009017956972165833,
+          "danger": 76,
+          "false_contact": 0,
+          "false_free": 2,
+          "miss": 1,
+          "n": 168
+        },
+        {
+          "brier": 0.02849498834435773,
+          "danger": 56,
+          "false_contact": 0,
+          "false_free": 3,
+          "miss": 4,
+          "n": 168
+        }
+      ],
+      "gained_top": 0,
+      "joint": {
+        "actions": 1008,
+        "fixed": 26,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 86,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 2,
+          "PENETRATION_REJECT": 394,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 2
+      },
+      "lengths": [
+        {
+          "brier": 5.587366064324529e-06,
+          "danger": 0,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 0,
+          "n": 336
+        },
+        {
+          "brier": 0.01912593257443634,
+          "danger": 108,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 7,
+          "n": 336
+        },
+        {
+          "brier": 0.05298109019647986,
+          "danger": 288,
+          "false_contact": 0,
+          "false_free": 7,
+          "miss": 18,
+          "n": 336
+        }
+      ],
+      "lost_top": 0,
+      "missed_alert": 20,
+      "missed_pass_top": 26,
+      "old_only": {
+        "actions": 1008,
+        "fixed": 24,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 84,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 4,
+          "PENETRATION_REJECT": 392,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 4
+      },
+      "pairs": {
+        "event": [
+          {
+            "loss": 0,
+            "n": 0,
+            "tie": 0,
+            "win": 0
+          },
+          {
+            "loss": 6,
+            "n": 48,
+            "tie": 0,
+            "win": 42
+          },
+          {
+            "loss": 0,
+            "n": 48,
+            "tie": 0,
+            "win": 48
+          }
+        ],
+        "reversal": {
+          "move": {
+            "both": 10,
+            "full": 6,
+            "history_both": 6,
+            "n": 12,
+            "one": 2,
+            "reversed": 2,
+            "same_action_margin": [
+              [
+                0.9444514555369841,
+                -0.0030215370639641997
+              ],
+              [
+                0.9495551537185276,
+                0.9525977049375088
+              ],
+              [
+                0.9443991780702989,
+                0.9502968941358342
+              ],
+              [
+                0.9782755135337117,
+                -0.0030154223108119736
+              ],
+              [
+                -0.002699552977321433,
+                0.9460425044616638
+              ],
+              [
+                0.9459857181131852,
+                0.9550650825824684
+              ],
+              [
+                -0.0026962746309657226,
+                0.9866572396126715
+              ],
+              [
+                0.9114565356044838,
+                0.9460423308593546
+              ],
+              [
+                -0.00046538928592702866,
+                0.9627292357140783
+              ],
+              [
+                0.9740708071015589,
+                0.9627549674034183
+              ],
+              [
+                -0.0004494004858498213,
+                0.98075281993586
+              ],
+              [
+                0.9578754764851289,
+                0.9627271404683875
+              ]
+            ],
+            "tie": 0
+          },
+          "remove": {
+            "both": 23,
+            "full": 23,
+            "history_both": 24,
+            "n": 24,
+            "one": 1,
+            "reversed": 1,
+            "same_action_margin": [
+              [
+                0.7676526099121688,
+                0.32228607301636514
+              ],
+              [
+                0.7872836800475661,
+                0.7172622864024496
+              ],
+              [
+                0.7673478608611994,
+                0.5235825496119215
+              ],
+              [
+                0.8463792542533306,
+                0.32236026075482926
+              ],
+              [
+                0.1971582239187849,
+                0.719193976717144
+              ],
+              [
+                0.8477643989174812,
+                0.7694930506515465
+              ],
+              [
+                0.1970152382404029,
+                0.12111148448400477
+              ],
+              [
+                0.8737100451168087,
+                0.7192394954762567
+              ],
+              [
+                0.51598662411956,
+                0.5807318073840066
+              ],
+              [
+                0.4798255708671678,
+                0.5964041829754387
+              ],
+              [
+                0.5157148203097663,
+                0.9542269139285156
+              ],
+              [
+                0.6028372030584985,
+                0.5811869398410341
+              ],
+              [
+                0.3131269954475761,
+                0.7382462983174698
+              ],
+              [
+                0.8149857483232287,
+                0.7481107443692441
+              ],
+              [
+                0.3132892567229437,
+                0.7947171630599785
+              ],
+              [
+                0.709555462133739,
+                0.7384004439413951
+              ],
+              [
+                0.9604170192097882,
+                0.6391931308377393
+              ],
+              [
+                0.9882989510346117,
+                0.4590908701882813
+              ],
+              [
+                0.9604027465356636,
+                0.244536063766989
+              ],
+              [
+                0.9894572343835639,
+                0.6381031814520843
+              ],
+              [
+                0.49180651111966517,
+                0.5737035429074584
+              ],
+              [
+                0.632551699236745,
+                0.4593014518444316
+              ],
+              [
+                0.49118322011578713,
+                0.4070428446910701
+              ],
+              [
+                0.22675219682559378,
+                0.5743361164758062
+              ]
+            ],
+            "tie": 0
+          }
+        },
+        "side": [
+          {
+            "loss": 0,
+            "n": 0,
+            "tie": 0,
+            "win": 0
+          },
+          {
+            "loss": 2,
+            "n": 84,
+            "tie": 0,
+            "win": 82
+          },
+          {
+            "loss": 1,
+            "n": 48,
+            "tie": 0,
+            "win": 47
+          }
+        ]
+      },
+      "physical_top": 388,
+      "quality": {
+        "brier": 0.02403753671232684,
+        "danger": 396,
+        "false_contact": 0,
+        "false_free": 7,
+        "miss": 25,
+        "n": 1008
+      },
+      "risk_only": {
+        "actions": 1008,
+        "fixed": 20,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 27,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 8,
+          "PENETRATION_REJECT": 388,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 8
+      },
+      "top_error": 0,
+      "unalerted_top": 17
+    },
+    "action": {
+      "changed_from_E": 841,
+      "family": [
+        {
+          "brier": 0.1439799093077818,
+          "danger": 76,
+          "false_contact": 0,
+          "false_free": 8,
+          "miss": 28,
+          "n": 168
+        },
+        {
+          "brier": 0.09126199341112592,
+          "danger": 56,
+          "false_contact": 0,
+          "false_free": 8,
+          "miss": 8,
+          "n": 168
+        },
+        {
+          "brier": 0.14397990930778182,
+          "danger": 76,
+          "false_contact": 0,
+          "false_free": 8,
+          "miss": 28,
+          "n": 168
+        },
+        {
+          "brier": 0.09126199341112592,
+          "danger": 56,
+          "false_contact": 0,
+          "false_free": 8,
+          "miss": 8,
+          "n": 168
+        },
+        {
+          "brier": 0.14397990930778182,
+          "danger": 76,
+          "false_contact": 0,
+          "false_free": 8,
+          "miss": 28,
+          "n": 168
+        },
+        {
+          "brier": 0.09126199341112594,
+          "danger": 56,
+          "false_contact": 0,
+          "false_free": 8,
+          "miss": 8,
+          "n": 168
+        }
+      ],
+      "gained_top": 4,
+      "joint": {
+        "actions": 1008,
+        "fixed": 2,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 84,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 26,
+          "PENETRATION_REJECT": 370,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 26
+      },
+      "lengths": [
+        {
+          "brier": 0.000529322159004832,
+          "danger": 0,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 0,
+          "n": 336
+        },
+        {
+          "brier": 0.2296137279389419,
+          "danger": 108,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 108,
+          "n": 336
+        },
+        {
+          "brier": 0.12271980398041486,
+          "danger": 288,
+          "false_contact": 0,
+          "false_free": 48,
+          "miss": 0,
+          "n": 336
+        }
+      ],
+      "lost_top": 360,
+      "missed_alert": 24,
+      "missed_pass_top": 4,
+      "old_only": {
+        "actions": 1008,
+        "fixed": 2,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 84,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 26,
+          "PENETRATION_REJECT": 370,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 26
+      },
+      "pairs": {
+        "event": [
+          {
+            "loss": 0,
+            "n": 0,
+            "tie": 0,
+            "win": 0
+          },
+          {
+            "loss": 0,
+            "n": 48,
+            "tie": 48,
+            "win": 0
+          },
+          {
+            "loss": 0,
+            "n": 48,
+            "tie": 48,
+            "win": 0
+          }
+        ],
+        "reversal": {
+          "move": {
+            "both": 0,
+            "full": 0,
+            "history_both": 0,
+            "n": 12,
+            "one": 0,
+            "reversed": 0,
+            "same_action_margin": [
+              [
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                0.0
+              ]
+            ],
+            "tie": 12
+          },
+          "remove": {
+            "both": 0,
+            "full": 0,
+            "history_both": 0,
+            "n": 24,
+            "one": 0,
+            "reversed": 0,
+            "same_action_margin": [
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ]
+            ],
+            "tie": 24
+          }
+        },
+        "side": [
+          {
+            "loss": 0,
+            "n": 0,
+            "tie": 0,
+            "win": 0
+          },
+          {
+            "loss": 0,
+            "n": 84,
+            "tie": 84,
+            "win": 0
+          },
+          {
+            "loss": 0,
+            "n": 48,
+            "tie": 48,
+            "win": 0
+          }
+        ]
+      },
+      "physical_top": 32,
+      "quality": {
+        "brier": 0.11762095135945388,
+        "danger": 396,
+        "false_contact": 0,
+        "false_free": 48,
+        "miss": 108,
+        "n": 1008
+      },
+      "risk_only": {
+        "actions": 1008,
+        "fixed": 2,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 72,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 26,
+          "PENETRATION_REJECT": 370,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 26
+      },
+      "top_error": 0,
+      "unalerted_top": 8
+    },
+    "opposite_H": {
+      "changed_from_E": 698,
+      "family": [
+        {
+          "brier": 0.024204578108080743,
+          "danger": 76,
+          "false_contact": 0,
+          "false_free": 1,
+          "miss": 7,
+          "n": 168
+        },
+        {
+          "brier": 0.049167156856802556,
+          "danger": 56,
+          "false_contact": 0,
+          "false_free": 4,
+          "miss": 10,
+          "n": 168
+        },
+        {
+          "brier": 0.012954563610479971,
+          "danger": 76,
+          "false_contact": 0,
+          "false_free": 2,
+          "miss": 0,
+          "n": 168
+        },
+        {
+          "brier": 0.03844567554575412,
+          "danger": 56,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 9,
+          "n": 168
+        },
+        {
+          "brier": 0.009004334865142908,
+          "danger": 76,
+          "false_contact": 0,
+          "false_free": 1,
+          "miss": 0,
+          "n": 168
+        },
+        {
+          "brier": 0.04726198691355643,
+          "danger": 56,
+          "false_contact": 0,
+          "false_free": 3,
+          "miss": 12,
+          "n": 168
+        }
+      ],
+      "gained_top": 0,
+      "joint": {
+        "actions": 1008,
+        "fixed": 26,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 86,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 2,
+          "PENETRATION_REJECT": 394,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 2
+      },
+      "lengths": [
+        {
+          "brier": 3.399253658083018e-06,
+          "danger": 0,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 0,
+          "n": 336
+        },
+        {
+          "brier": 0.018366141742680704,
+          "danger": 108,
+          "false_contact": 0,
+          "false_free": 0,
+          "miss": 6,
+          "n": 336
+        },
+        {
+          "brier": 0.07214960695356959,
+          "danger": 288,
+          "false_contact": 0,
+          "false_free": 11,
+          "miss": 32,
+          "n": 336
+        }
+      ],
+      "lost_top": 0,
+      "missed_alert": 14,
+      "missed_pass_top": 26,
+      "old_only": {
+        "actions": 1008,
+        "fixed": 24,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 84,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 4,
+          "PENETRATION_REJECT": 392,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 4
+      },
+      "pairs": {
+        "event": [
+          {
+            "loss": 0,
+            "n": 0,
+            "tie": 0,
+            "win": 0
+          },
+          {
+            "loss": 5,
+            "n": 48,
+            "tie": 0,
+            "win": 43
+          },
+          {
+            "loss": 0,
+            "n": 48,
+            "tie": 0,
+            "win": 48
+          }
+        ],
+        "reversal": {
+          "move": {
+            "both": 8,
+            "full": 8,
+            "history_both": 9,
+            "n": 12,
+            "one": 4,
+            "reversed": 4,
+            "same_action_margin": [
+              [
+                0.9649342231411407,
+                -0.005274773052041222
+              ],
+              [
+                0.9635593081040938,
+                0.9256049426496024
+              ],
+              [
+                0.9633584473411545,
+                0.9697942722492541
+              ],
+              [
+                0.9704523744413672,
+                -0.021739324065752828
+              ],
+              [
+                -0.0013307258514771055,
+                0.9451672259136868
+              ],
+              [
+                0.9597216754279837,
+                0.9272317816697355
+              ],
+              [
+                0.001693511613729451,
+                0.954349677742111
+              ],
+              [
+                0.9713218357807114,
+                0.9084689059831784
+              ],
+              [
+                0.002864331709833221,
+                0.9623149061874933
+              ],
+              [
+                0.9717350848257712,
+                0.9654388834336055
+              ],
+              [
+                0.016302802800955394,
+                0.9754984343752241
+              ],
+              [
+                0.9680619154344348,
+                0.9662247809152055
+              ]
+            ],
+            "tie": 0
+          },
+          "remove": {
+            "both": 20,
+            "full": 20,
+            "history_both": 22,
+            "n": 24,
+            "one": 4,
+            "reversed": 4,
+            "same_action_margin": [
+              [
+                0.5497789272925268,
+                0.2849876821598526
+              ],
+              [
+                0.6253338276750311,
+                0.6138603838592956
+              ],
+              [
+                0.4323817057146383,
+                0.6713361504907841
+              ],
+              [
+                0.6168456171835273,
+                0.21877985391154575
+              ],
+              [
+                0.1332500697341661,
+                0.3845179291690195
+              ],
+              [
+                0.6837347375909653,
+                0.4137657860927124
+              ],
+              [
+                0.43271530315115747,
+                0.4543692842591798
+              ],
+              [
+                0.840371196064964,
+                0.44600687513584014
+              ],
+              [
+                0.5097955899360584,
+                0.5736787980181881
+              ],
+              [
+                0.555048253105366,
+                0.5058920910198906
+              ],
+              [
+                0.3034113905903453,
+                0.6141699889507792
+              ],
+              [
+                0.5762608449147945,
+                0.37139364701044797
+              ],
+              [
+                0.3379414322126653,
+                0.5825218116756734
+              ],
+              [
+                0.6136665887545986,
+                0.5324416359708135
+              ],
+              [
+                0.4986487172558699,
+                0.6641949872628063
+              ],
+              [
+                0.592727900356635,
+                0.6430136132136277
+              ],
+              [
+                0.5472113652009356,
+                0.5847368219768723
+              ],
+              [
+                0.6773909565748935,
+                0.619451658657995
+              ],
+              [
+                0.4029701396370978,
+                0.6588988965164402
+              ],
+              [
+                0.6736406907918036,
+                0.5465560775816917
+              ],
+              [
+                -0.0713163689525303,
+                0.45450500490844614
+              ],
+              [
+                0.6883050476452126,
+                0.45858133893779873
+              ],
+              [
+                -0.12872683406686058,
+                0.5423377407930821
+              ],
+              [
+                0.739252454861786,
+                0.3980220365468303
+              ]
+            ],
+            "tie": 0
+          }
+        },
+        "side": [
+          {
+            "loss": 0,
+            "n": 0,
+            "tie": 0,
+            "win": 0
+          },
+          {
+            "loss": 4,
+            "n": 84,
+            "tie": 0,
+            "win": 80
+          },
+          {
+            "loss": 4,
+            "n": 48,
+            "tie": 0,
+            "win": 44
+          }
+        ]
+      },
+      "physical_top": 388,
+      "quality": {
+        "brier": 0.030173049316636124,
+        "danger": 396,
+        "false_contact": 0,
+        "false_free": 11,
+        "miss": 38,
+        "n": 1008
+      },
+      "risk_only": {
+        "actions": 1008,
+        "fixed": 14,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 25,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 14,
+          "PENETRATION_REJECT": 382,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 14
+      },
+      "top_error": 0,
+      "unalerted_top": 30
+    }
+  }
+}
