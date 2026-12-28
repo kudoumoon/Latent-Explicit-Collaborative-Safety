@@ -45,3 +45,22 @@ class Objectives(unittest.TestCase):
         loss.backward()
         self.assertTrue((score.grad[1] == 0).all())
         self.assertLess(score.grad[0, 0], 0)
+
+    def test_one_group_and_reload(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        import numpy as np
+        rng = np.random.default_rng(11)
+        x = dict(h=rng.normal(size=(3, 4, 1, 64)), moves=np.ones((3, 2, 2)),
+                 mask=np.ones((3, 2, 4), bool), geo=rng.normal(size=(3, 2, 4, 3)),
+                 segment=rng.uniform(size=(3, 2, 4, 4)), index=np.tile(np.arange(4), (3, 2, 1)))
+        y = np.array([[1, 0], [0, 0], [1, -1]])
+        proof = np.zeros_like(x['mask'])
+        proof[0, 0, 0] = True
+        with TemporaryDirectory() as d, patch.object(f, 'EPOCHS', 2):
+            model, trace = f.learn(Path(d)/'fixture.pt', x, y, proof,
+                                   np.arange(3)[None], 'stride', 'cpu', 4, 2401)
+            self.assertEqual(len(trace['losses']), 2)
+            out = f.fit.propose(model, f.train.batch(x, [0], 'cpu'), 'stride', 'cf')
+            self.assertEqual(out['idx'].shape, (1, 2, 4))

@@ -109,7 +109,7 @@ def learn(path, x, y, truth, groups, mode, device, batch_size, seed):
     for epoch in range(EPOCHS):
         order = rng.permutation(groups)
         losses, seen = [], []
-        for offset in range(0, len(order), batch_size, seed):
+        for offset in range(0, len(order), batch_size):
             j = order[offset:offset+batch_size].ravel()
             b = train.batch(x, j, device)
             labels = torch.as_tensor(y[j], dtype=torch.float64, device=device)
