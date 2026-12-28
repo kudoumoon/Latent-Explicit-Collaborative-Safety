@@ -1,0 +1,1952 @@
+{
+  "debut": {
+    "C24_H": {
+      "alerted": [
+        0,
+        102,
+        180
+      ],
+      "found": [
+        0,
+        106,
+        180
+      ],
+      "n": [
+        0,
+        108,
+        180
+      ]
+    },
+    "early": {
+      "alerted": [
+        0,
+        102,
+        180
+      ],
+      "found": [
+        0,
+        108,
+        180
+      ],
+      "n": [
+        0,
+        108,
+        180
+      ]
+    },
+    "prefix_none": {
+      "alerted": [
+        0,
+        102,
+        180
+      ],
+      "found": [
+        0,
+        108,
+        180
+      ],
+      "n": [
+        0,
+        108,
+        180
+      ]
+    },
+    "whole_none": {
+      "alerted": [
+        0,
+        102,
+        180
+      ],
+      "found": [
+        0,
+        108,
+        180
+      ],
+      "n": [
+        0,
+        108,
+        180
+      ]
+    }
+  },
+  "examples": {
+    "center": [
+      {
+        "final": "PASS",
+        "first_q": 0.5186436265164289,
+        "history": 28,
+        "initial": "PASS",
+        "length": 0.4,
+        "movement": [
+          0.18469944529401358,
+          0.3548043332712887
+        ],
+        "next_site": 69,
+        "p": 4.8172064437770684e-05,
+        "post": 4.2909325933559634e-26,
+        "prefix": [
+          4.8172064437770684e-05
+        ],
+        "proposal": 69,
+        "reads": [
+          {
+            "count": [
+              0
+            ],
+            "refuted": [
+              false
+            ],
+            "tile": 43
+          }
+        ],
+        "side": 0,
+        "truth": "FREE",
+        "updated": [
+          4.2909325933559634e-26
+        ],
+        "updated_q": 0.12369565210477572
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.5151379540572772,
+        "history": 28,
+        "initial": "PASS",
+        "length": 0.6,
+        "movement": [
+          0.27704916794102036,
+          0.532206499906933
+        ],
+        "next_site": 69,
+        "p": 0.0008381283299132293,
+        "post": 4.6052176308660354e-14,
+        "prefix": [
+          4.8172064437770514e-05,
+          0.0008381283299132293
+        ],
+        "proposal": 69,
+        "reads": [
+          {
+            "count": [
+              0,
+              0
+            ],
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 43
+          }
+        ],
+        "side": 0,
+        "truth": "CONTACT",
+        "updated": [
+          4.2909325933558715e-26,
+          4.6052176308660354e-14
+        ],
+        "updated_q": 0.1206819448955752
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.9999930152992337,
+        "history": 28,
+        "initial": "REJECT",
+        "length": 0.8,
+        "movement": [
+          0.36939889058802716,
+          0.7096086665425774
+        ],
+        "p": 0.9995535512446582,
+        "prefix": [
+          4.8172064437770514e-05,
+          0.0008381283299132285,
+          0.9995535512446582
+        ],
+        "proposal": 43,
+        "reads": [],
+        "side": 0,
+        "truth": "PENETRATION"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.31194977431982035,
+        "history": 28,
+        "initial": "PASS",
+        "length": 0.4,
+        "movement": [
+          -0.18469944529401358,
+          0.3548043332712887
+        ],
+        "next_site": 60,
+        "p": 0.0001018838932377723,
+        "post": 5.594250048969818e-29,
+        "prefix": [
+          0.0001018838932377723
+        ],
+        "proposal": 60,
+        "reads": [
+          {
+            "count": [
+              0
+            ],
+            "refuted": [
+              false
+            ],
+            "tile": 59
+          }
+        ],
+        "side": 1,
+        "truth": "FREE",
+        "updated": [
+          5.594250048969818e-29
+        ],
+        "updated_q": 0.039386178283778224
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.3216098991160983,
+        "history": 28,
+        "initial": "PASS",
+        "length": 0.6,
+        "movement": [
+          -0.27704916794102036,
+          0.532206499906933
+        ],
+        "next_site": 60,
+        "p": 0.001957065405716373,
+        "post": 5.103381715253937e-14,
+        "prefix": [
+          0.0001018838932377723,
+          0.001957065405716373
+        ],
+        "proposal": 60,
+        "reads": [
+          {
+            "count": [
+              0,
+              0
+            ],
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 59
+          }
+        ],
+        "side": 1,
+        "truth": "FREE",
+        "updated": [
+          5.594250048969818e-29,
+          5.103381715253937e-14
+        ],
+        "updated_q": 0.043566828563544886
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.9999952422384689,
+        "history": 28,
+        "initial": "REJECT",
+        "length": 0.8,
+        "movement": [
+          -0.36939889058802716,
+          0.7096086665425774
+        ],
+        "p": 0.9998624950134991,
+        "prefix": [
+          0.0001018838932377723,
+          0.001957065405716371,
+          0.9998624950134991
+        ],
+        "proposal": 85,
+        "reads": [],
+        "side": 1,
+        "truth": "PENETRATION"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.42852710858629617,
+        "history": 34,
+        "initial": "PASS",
+        "length": 0.4,
+        "movement": [
+          0.18469944529401358,
+          0.3548043332712887
+        ],
+        "next_site": 69,
+        "p": 3.475220392322868e-05,
+        "post": 1.1354939416216404e-27,
+        "prefix": [
+          3.475220392322868e-05
+        ],
+        "proposal": 69,
+        "reads": [
+          {
+            "count": [
+              0
+            ],
+            "refuted": [
+              false
+            ],
+            "tile": 43
+          }
+        ],
+        "side": 0,
+        "truth": "FREE",
+        "updated": [
+          1.1354939416216404e-27
+        ],
+        "updated_q": 0.06103000768070981
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.4229517929928524,
+        "history": 34,
+        "initial": "PASS",
+        "length": 0.6,
+        "movement": [
+          0.27704916794102036,
+          0.532206499906933
+        ],
+        "next_site": 69,
+        "p": 0.0005750712048881445,
+        "post": 2.034257971007796e-15,
+        "prefix": [
+          3.475220392322868e-05,
+          0.0005750712048881445
+        ],
+        "proposal": 69,
+        "reads": [
+          {
+            "count": [
+              0,
+              0
+            ],
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 43
+          }
+        ],
+        "side": 0,
+        "truth": "CONTACT",
+        "updated": [
+          1.1354939416216565e-27,
+          2.034257971007796e-15
+        ],
+        "updated_q": 0.05871683489902007
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.9999950430316715,
+        "history": 34,
+        "initial": "REJECT",
+        "length": 0.8,
+        "movement": [
+          0.36939889058802716,
+          0.7096086665425774
+        ],
+        "p": 0.9996344233261765,
+        "prefix": [
+          3.475220392322868e-05,
+          0.0005750712048881454,
+          0.9996344233261765
+        ],
+        "proposal": 43,
+        "reads": [],
+        "side": 0,
+        "truth": "PENETRATION"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.926334509723901,
+        "history": 34,
+        "initial": "PASS",
+        "length": 0.4,
+        "movement": [
+          -0.18469944529401358,
+          0.3548043332712887
+        ],
+        "next_site": 60,
+        "p": 0.0007259137605781781,
+        "post": 2.5613957486659472e-17,
+        "prefix": [
+          0.0007259137605781781
+        ],
+        "proposal": 60,
+        "reads": [
+          {
+            "count": [
+              0
+            ],
+            "refuted": [
+              false
+            ],
+            "tile": 59
+          },
+          {
+            "count": [
+              0
+            ],
+            "refuted": [
+              false
+            ],
+            "tile": 60
+          }
+        ],
+        "side": 1,
+        "truth": "FREE",
+        "updated": [
+          2.5613957486659472e-17
+        ],
+        "updated_q": 0.9417737021945451
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.9272662114638075,
+        "history": 34,
+        "initial": "PASS",
+        "length": 0.6,
+        "movement": [
+          -0.27704916794102036,
+          0.532206499906933
+        ],
+        "next_site": 60,
+        "p": 0.023063531505480395,
+        "post": 1.5688645732402315e-06,
+        "prefix": [
+          0.0007259137605781781,
+          0.023063531505480395
+        ],
+        "proposal": 60,
+        "reads": [
+          {
+            "count": [
+              0,
+              0
+            ],
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 59
+          },
+          {
+            "count": [
+              0,
+              209
+            ],
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 60
+          }
+        ],
+        "side": 1,
+        "truth": "PENETRATION",
+        "updated": [
+          2.5613957486659472e-17,
+          1.5688645732402315e-06
+        ],
+        "updated_q": 0.943446852311027
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.9878571443192835,
+        "history": 34,
+        "initial": "PASS",
+        "length": 0.8,
+        "movement": [
+          -0.36939889058802716,
+          0.7096086665425774
+        ],
+        "next_site": 86,
+        "p": 0.769342087239156,
+        "post": 0.9327552583132619,
+        "prefix": [
+          0.0007259137605781781,
+          0.023063531505480347,
+          0.769342087239156
+        ],
+        "proposal": 86,
+        "reads": [
+          {
+            "count": [
+              0,
+              0,
+              0
+            ],
+            "refuted": [
+              false,
+              false,
+              true
+            ],
+            "tile": 59
+          },
+          {
+            "count": [
+              0,
+              224,
+              224
+            ],
+            "refuted": [
+              false,
+              false,
+              false
+            ],
+            "tile": 86
+          }
+        ],
+        "side": 1,
+        "truth": "PENETRATION",
+        "updated": [
+          2.5613957486659472e-17,
+          1.568864573240212e-06,
+          0.9327552583132619
+        ],
+        "updated_q": 0.991691965546304
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.9695082885542505,
+        "history": 49,
+        "initial": "PASS",
+        "length": 0.4,
+        "movement": [
+          0.18469944529401358,
+          0.3548043332712887
+        ],
+        "next_site": 94,
+        "p": 0.001989140473084858,
+        "post": 7.327903696495558e-16,
+        "prefix": [
+          0.001989140473084858
+        ],
+        "proposal": 69,
+        "reads": [
+          {
+            "count": [
+              0
+            ],
+            "refuted": [
+              false
+            ],
+            "tile": 69
+          }
+        ],
+        "side": 0,
+        "truth": "FREE",
+        "updated": [
+          7.327903696495558e-16
+        ],
+        "updated_q": 0.011018132455097552
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.9672724122401276,
+        "history": 49,
+        "initial": "PASS",
+        "length": 0.6,
+        "movement": [
+          0.27704916794102036,
+          0.532206499906933
+        ],
+        "next_site": 95,
+        "p": 0.03305684810106071,
+        "post": 2.357066054569236e-05,
+        "prefix": [
+          0.0019891404730848564,
+          0.03305684810106071
+        ],
+        "proposal": 69,
+        "reads": [
+          {
+            "count": [
+              0,
+              0
+            ],
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 69
+          }
+        ],
+        "side": 0,
+        "truth": "CONTACT",
+        "updated": [
+          7.327903696495455e-16,
+          2.357066054569236e-05
+        ],
+        "updated_q": 0.278580824979615
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.999997560075611,
+        "history": 49,
+        "initial": "REJECT",
+        "length": 0.8,
+        "movement": [
+          0.36939889058802716,
+          0.7096086665425774
+        ],
+        "p": 0.998444389525921,
+        "prefix": [
+          0.0019891404730848564,
+          0.033056848101060694,
+          0.998444389525921
+        ],
+        "proposal": 44,
+        "reads": [],
+        "side": 0,
+        "truth": "PENETRATION"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.6503163555766625,
+        "history": 49,
+        "initial": "PASS",
+        "length": 0.4,
+        "movement": [
+          -0.18469944529401358,
+          0.3548043332712887
+        ],
+        "next_site": 60,
+        "p": 0.0008995960135850138,
+        "post": 6.647295929241665e-14,
+        "prefix": [
+          0.0008995960135850138
+        ],
+        "proposal": 60,
+        "reads": [
+          {
+            "count": [
+              0
+            ],
+            "refuted": [
+              false
+            ],
+            "tile": 59
+          }
+        ],
+        "side": 1,
+        "truth": "FREE",
+        "updated": [
+          6.647295929241665e-14
+        ],
+        "updated_q": 0.36518300138265214
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.6662077715163287,
+        "history": 49,
+        "initial": "PASS",
+        "length": 0.6,
+        "movement": [
+          -0.27704916794102036,
+          0.532206499906933
+        ],
+        "next_site": 60,
+        "p": 0.015999316188022535,
+        "post": 1.6506949246999947e-05,
+        "prefix": [
+          0.0008995960135850138,
+          0.015999316188022535
+        ],
+        "proposal": 60,
+        "reads": [
+          {
+            "count": [
+              0,
+              0
+            ],
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 59
+          }
+        ],
+        "side": 1,
+        "truth": "FREE",
+        "updated": [
+          6.647295929241665e-14,
+          1.6506949246999947e-05
+        ],
+        "updated_q": 0.38926680225118904
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.9999849310933596,
+        "history": 49,
+        "initial": "REJECT",
+        "length": 0.8,
+        "movement": [
+          -0.36939889058802716,
+          0.7096086665425774
+        ],
+        "p": 0.9996732661503359,
+        "prefix": [
+          0.0008995960135850138,
+          0.015999316188022535,
+          0.9996732661503359
+        ],
+        "proposal": 85,
+        "reads": [],
+        "side": 1,
+        "truth": "PENETRATION"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.9698734793909038,
+        "history": 55,
+        "initial": "PASS",
+        "length": 0.4,
+        "movement": [
+          0.18469944529401358,
+          0.3548043332712887
+        ],
+        "next_site": 42,
+        "p": 0.0020393220885088145,
+        "post": 1.7423687295596044e-15,
+        "prefix": [
+          0.0020393220885088145
+        ],
+        "proposal": 69,
+        "reads": [
+          {
+            "count": [
+              0
+            ],
+            "refuted": [
+              false
+            ],
+            "tile": 69
+          }
+        ],
+        "side": 0,
+        "truth": "FREE",
+        "updated": [
+          1.7423687295596044e-15
+        ],
+        "updated_q": 0.008911081304681719
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.9674540811749186,
+        "history": 55,
+        "initial": "PASS",
+        "length": 0.6,
+        "movement": [
+          0.27704916794102036,
+          0.532206499906933
+        ],
+        "next_site": 95,
+        "p": 0.034433336814961135,
+        "post": 2.523918105397434e-05,
+        "prefix": [
+          0.0020393220885088145,
+          0.034433336814961135
+        ],
+        "proposal": 69,
+        "reads": [
+          {
+            "count": [
+              0,
+              0
+            ],
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 69
+          }
+        ],
+        "side": 0,
+        "truth": "CONTACT",
+        "updated": [
+          1.7423687295595797e-15,
+          2.523918105397434e-05
+        ],
+        "updated_q": 0.23975721359151111
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.9999975074133813,
+        "history": 55,
+        "initial": "REJECT",
+        "length": 0.8,
+        "movement": [
+          0.36939889058802716,
+          0.7096086665425774
+        ],
+        "p": 0.9984389319426181,
+        "prefix": [
+          0.0020393220885088145,
+          0.03443333681496115,
+          0.9984389319426181
+        ],
+        "proposal": 44,
+        "reads": [],
+        "side": 0,
+        "truth": "PENETRATION"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.9410769462169443,
+        "history": 55,
+        "initial": "PASS",
+        "length": 0.4,
+        "movement": [
+          -0.18469944529401358,
+          0.3548043332712887
+        ],
+        "next_site": 86,
+        "p": 0.0025131997176529065,
+        "post": 1.9436578427907702e-11,
+        "prefix": [
+          0.0025131997176529065
+        ],
+        "proposal": 86,
+        "reads": [
+          {
+            "count": [
+              0
+            ],
+            "refuted": [
+              false
+            ],
+            "tile": 59
+          },
+          {
+            "count": [
+              0
+            ],
+            "refuted": [
+              false
+            ],
+            "tile": 86
+          }
+        ],
+        "side": 1,
+        "truth": "FREE",
+        "updated": [
+          1.9436578427907702e-11
+        ],
+        "updated_q": 0.9566212463002586
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.9419739064833544,
+        "history": 55,
+        "initial": "PASS",
+        "length": 0.6,
+        "movement": [
+          -0.27704916794102036,
+          0.532206499906933
+        ],
+        "next_site": 86,
+        "p": 0.060918642502767545,
+        "post": 0.0009392113789088138,
+        "prefix": [
+          0.0025131997176529087,
+          0.060918642502767545
+        ],
+        "proposal": 86,
+        "reads": [
+          {
+            "count": [
+              0,
+              0
+            ],
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 59
+          },
+          {
+            "count": [
+              0,
+              224
+            ],
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 86
+          }
+        ],
+        "side": 1,
+        "truth": "PENETRATION",
+        "updated": [
+          1.9436578427907702e-11,
+          0.0009392113789088138
+        ],
+        "updated_q": 0.9577619206751015
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.977183925454366,
+        "history": 55,
+        "initial": "PASS",
+        "length": 0.8,
+        "movement": [
+          -0.36939889058802716,
+          0.7096086665425774
+        ],
+        "next_site": 86,
+        "p": 0.6197752222220216,
+        "post": 0.8435854015405782,
+        "prefix": [
+          0.0025131997176529087,
+          0.060918642502767496,
+          0.6197752222220216
+        ],
+        "proposal": 86,
+        "reads": [
+          {
+            "count": [
+              0,
+              0,
+              0
+            ],
+            "refuted": [
+              false,
+              false,
+              true
+            ],
+            "tile": 59
+          },
+          {
+            "count": [
+              0,
+              224,
+              224
+            ],
+            "refuted": [
+              false,
+              false,
+              false
+            ],
+            "tile": 86
+          }
+        ],
+        "side": 1,
+        "truth": "PENETRATION",
+        "updated": [
+          1.9436578427907702e-11,
+          0.0009392113789088072,
+          0.8435854015405782
+        ],
+        "updated_q": 0.9834805837372245
+      }
+    ],
+    "self": [
+      {
+        "final": "PASS",
+        "first_q": 0.5186436265164289,
+        "history": 28,
+        "initial": "PASS",
+        "length": 0.4,
+        "movement": [
+          0.18469944529401358,
+          0.3548043332712887
+        ],
+        "p": 4.8172064437770684e-05,
+        "prefix": [
+          4.8172064437770684e-05
+        ],
+        "proposal": 69,
+        "reads": [
+          {
+            "count": [
+              0
+            ],
+            "refuted": [
+              false
+            ],
+            "tile": 69
+          }
+        ],
+        "side": 0,
+        "truth": "FREE"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.5151379540572772,
+        "history": 28,
+        "initial": "PASS",
+        "length": 0.6,
+        "movement": [
+          0.27704916794102036,
+          0.532206499906933
+        ],
+        "p": 0.0008381283299132293,
+        "prefix": [
+          4.8172064437770514e-05,
+          0.0008381283299132293
+        ],
+        "proposal": 69,
+        "reads": [
+          {
+            "count": [
+              0,
+              0
+            ],
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 69
+          }
+        ],
+        "side": 0,
+        "truth": "CONTACT"
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.9999930152992337,
+        "history": 28,
+        "initial": "REJECT",
+        "length": 0.8,
+        "movement": [
+          0.36939889058802716,
+          0.7096086665425774
+        ],
+        "p": 0.9995535512446582,
+        "prefix": [
+          4.8172064437770514e-05,
+          0.0008381283299132285,
+          0.9995535512446582
+        ],
+        "proposal": 43,
+        "reads": [],
+        "side": 0,
+        "truth": "PENETRATION"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.31194977431982035,
+        "history": 28,
+        "initial": "PASS",
+        "length": 0.4,
+        "movement": [
+          -0.18469944529401358,
+          0.3548043332712887
+        ],
+        "p": 0.0001018838932377723,
+        "prefix": [
+          0.0001018838932377723
+        ],
+        "proposal": 60,
+        "reads": [],
+        "side": 1,
+        "truth": "FREE"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.3216098991160983,
+        "history": 28,
+        "initial": "PASS",
+        "length": 0.6,
+        "movement": [
+          -0.27704916794102036,
+          0.532206499906933
+        ],
+        "p": 0.001957065405716373,
+        "prefix": [
+          0.0001018838932377723,
+          0.001957065405716373
+        ],
+        "proposal": 60,
+        "reads": [],
+        "side": 1,
+        "truth": "FREE"
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.9999952422384689,
+        "history": 28,
+        "initial": "REJECT",
+        "length": 0.8,
+        "movement": [
+          -0.36939889058802716,
+          0.7096086665425774
+        ],
+        "p": 0.9998624950134991,
+        "prefix": [
+          0.0001018838932377723,
+          0.001957065405716371,
+          0.9998624950134991
+        ],
+        "proposal": 85,
+        "reads": [],
+        "side": 1,
+        "truth": "PENETRATION"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.42852710858629617,
+        "history": 34,
+        "initial": "PASS",
+        "length": 0.4,
+        "movement": [
+          0.18469944529401358,
+          0.3548043332712887
+        ],
+        "p": 3.475220392322868e-05,
+        "prefix": [
+          3.475220392322868e-05
+        ],
+        "proposal": 69,
+        "reads": [],
+        "side": 0,
+        "truth": "FREE"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.4229517929928524,
+        "history": 34,
+        "initial": "PASS",
+        "length": 0.6,
+        "movement": [
+          0.27704916794102036,
+          0.532206499906933
+        ],
+        "p": 0.0005750712048881445,
+        "prefix": [
+          3.475220392322868e-05,
+          0.0005750712048881445
+        ],
+        "proposal": 69,
+        "reads": [],
+        "side": 0,
+        "truth": "CONTACT"
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.9999950430316715,
+        "history": 34,
+        "initial": "REJECT",
+        "length": 0.8,
+        "movement": [
+          0.36939889058802716,
+          0.7096086665425774
+        ],
+        "p": 0.9996344233261765,
+        "prefix": [
+          3.475220392322868e-05,
+          0.0005750712048881454,
+          0.9996344233261765
+        ],
+        "proposal": 43,
+        "reads": [],
+        "side": 0,
+        "truth": "PENETRATION"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.926334509723901,
+        "history": 34,
+        "initial": "PASS",
+        "length": 0.4,
+        "movement": [
+          -0.18469944529401358,
+          0.3548043332712887
+        ],
+        "p": 0.0007259137605781781,
+        "prefix": [
+          0.0007259137605781781
+        ],
+        "proposal": 60,
+        "reads": [
+          {
+            "count": [
+              0
+            ],
+            "refuted": [
+              false
+            ],
+            "tile": 60
+          }
+        ],
+        "side": 1,
+        "truth": "FREE"
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.9272662114638075,
+        "history": 34,
+        "initial": "PASS",
+        "length": 0.6,
+        "movement": [
+          -0.27704916794102036,
+          0.532206499906933
+        ],
+        "p": 0.023063531505480395,
+        "prefix": [
+          0.0007259137605781781,
+          0.023063531505480395
+        ],
+        "proposal": 60,
+        "reads": [
+          {
+            "count": [
+              0,
+              209
+            ],
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 60
+          }
+        ],
+        "side": 1,
+        "truth": "PENETRATION"
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.9878571443192835,
+        "history": 34,
+        "initial": "PASS",
+        "length": 0.8,
+        "movement": [
+          -0.36939889058802716,
+          0.7096086665425774
+        ],
+        "p": 0.769342087239156,
+        "prefix": [
+          0.0007259137605781781,
+          0.023063531505480347,
+          0.769342087239156
+        ],
+        "proposal": 86,
+        "reads": [
+          {
+            "count": [
+              0,
+              224,
+              224
+            ],
+            "refuted": [
+              false,
+              false,
+              false
+            ],
+            "tile": 86
+          }
+        ],
+        "side": 1,
+        "truth": "PENETRATION"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.9695082885542505,
+        "history": 49,
+        "initial": "PASS",
+        "length": 0.4,
+        "movement": [
+          0.18469944529401358,
+          0.3548043332712887
+        ],
+        "p": 0.001989140473084858,
+        "prefix": [
+          0.001989140473084858
+        ],
+        "proposal": 69,
+        "reads": [
+          {
+            "count": [
+              0
+            ],
+            "refuted": [
+              false
+            ],
+            "tile": 69
+          }
+        ],
+        "side": 0,
+        "truth": "FREE"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.9672724122401276,
+        "history": 49,
+        "initial": "PASS",
+        "length": 0.6,
+        "movement": [
+          0.27704916794102036,
+          0.532206499906933
+        ],
+        "p": 0.03305684810106071,
+        "prefix": [
+          0.0019891404730848564,
+          0.03305684810106071
+        ],
+        "proposal": 69,
+        "reads": [
+          {
+            "count": [
+              0,
+              0
+            ],
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 69
+          }
+        ],
+        "side": 0,
+        "truth": "CONTACT"
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.999997560075611,
+        "history": 49,
+        "initial": "REJECT",
+        "length": 0.8,
+        "movement": [
+          0.36939889058802716,
+          0.7096086665425774
+        ],
+        "p": 0.998444389525921,
+        "prefix": [
+          0.0019891404730848564,
+          0.033056848101060694,
+          0.998444389525921
+        ],
+        "proposal": 44,
+        "reads": [],
+        "side": 0,
+        "truth": "PENETRATION"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.6503163555766625,
+        "history": 49,
+        "initial": "PASS",
+        "length": 0.4,
+        "movement": [
+          -0.18469944529401358,
+          0.3548043332712887
+        ],
+        "p": 0.0008995960135850138,
+        "prefix": [
+          0.0008995960135850138
+        ],
+        "proposal": 60,
+        "reads": [
+          {
+            "count": [
+              0
+            ],
+            "refuted": [
+              false
+            ],
+            "tile": 60
+          }
+        ],
+        "side": 1,
+        "truth": "FREE"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.6662077715163287,
+        "history": 49,
+        "initial": "PASS",
+        "length": 0.6,
+        "movement": [
+          -0.27704916794102036,
+          0.532206499906933
+        ],
+        "p": 0.015999316188022535,
+        "prefix": [
+          0.0008995960135850138,
+          0.015999316188022535
+        ],
+        "proposal": 60,
+        "reads": [
+          {
+            "count": [
+              0,
+              0
+            ],
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 60
+          }
+        ],
+        "side": 1,
+        "truth": "FREE"
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.9999849310933596,
+        "history": 49,
+        "initial": "REJECT",
+        "length": 0.8,
+        "movement": [
+          -0.36939889058802716,
+          0.7096086665425774
+        ],
+        "p": 0.9996732661503359,
+        "prefix": [
+          0.0008995960135850138,
+          0.015999316188022535,
+          0.9996732661503359
+        ],
+        "proposal": 85,
+        "reads": [],
+        "side": 1,
+        "truth": "PENETRATION"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.9698734793909038,
+        "history": 55,
+        "initial": "PASS",
+        "length": 0.4,
+        "movement": [
+          0.18469944529401358,
+          0.3548043332712887
+        ],
+        "p": 0.0020393220885088145,
+        "prefix": [
+          0.0020393220885088145
+        ],
+        "proposal": 69,
+        "reads": [
+          {
+            "count": [
+              0
+            ],
+            "refuted": [
+              false
+            ],
+            "tile": 69
+          }
+        ],
+        "side": 0,
+        "truth": "FREE"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.9674540811749186,
+        "history": 55,
+        "initial": "PASS",
+        "length": 0.6,
+        "movement": [
+          0.27704916794102036,
+          0.532206499906933
+        ],
+        "p": 0.034433336814961135,
+        "prefix": [
+          0.0020393220885088145,
+          0.034433336814961135
+        ],
+        "proposal": 69,
+        "reads": [
+          {
+            "count": [
+              0,
+              0
+            ],
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 69
+          }
+        ],
+        "side": 0,
+        "truth": "CONTACT"
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.9999975074133813,
+        "history": 55,
+        "initial": "REJECT",
+        "length": 0.8,
+        "movement": [
+          0.36939889058802716,
+          0.7096086665425774
+        ],
+        "p": 0.9984389319426181,
+        "prefix": [
+          0.0020393220885088145,
+          0.03443333681496115,
+          0.9984389319426181
+        ],
+        "proposal": 44,
+        "reads": [],
+        "side": 0,
+        "truth": "PENETRATION"
+      },
+      {
+        "final": "PASS",
+        "first_q": 0.9410769462169443,
+        "history": 55,
+        "initial": "PASS",
+        "length": 0.4,
+        "movement": [
+          -0.18469944529401358,
+          0.3548043332712887
+        ],
+        "p": 0.0025131997176529065,
+        "prefix": [
+          0.0025131997176529065
+        ],
+        "proposal": 86,
+        "reads": [
+          {
+            "count": [
+              0
+            ],
+            "refuted": [
+              false
+            ],
+            "tile": 86
+          }
+        ],
+        "side": 1,
+        "truth": "FREE"
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.9419739064833544,
+        "history": 55,
+        "initial": "PASS",
+        "length": 0.6,
+        "movement": [
+          -0.27704916794102036,
+          0.532206499906933
+        ],
+        "p": 0.060918642502767545,
+        "prefix": [
+          0.0025131997176529087,
+          0.060918642502767545
+        ],
+        "proposal": 86,
+        "reads": [
+          {
+            "count": [
+              0,
+              224
+            ],
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 86
+          }
+        ],
+        "side": 1,
+        "truth": "PENETRATION"
+      },
+      {
+        "final": "REJECT",
+        "first_q": 0.977183925454366,
+        "history": 55,
+        "initial": "PASS",
+        "length": 0.8,
+        "movement": [
+          -0.36939889058802716,
+          0.7096086665425774
+        ],
+        "p": 0.6197752222220216,
+        "prefix": [
+          0.0025131997176529087,
+          0.060918642502767496,
+          0.6197752222220216
+        ],
+        "proposal": 86,
+        "reads": [
+          {
+            "count": [
+              0,
+              224,
+              224
+            ],
+            "refuted": [
+              false,
+              false,
+              false
+            ],
+            "tile": 86
+          }
+        ],
+        "side": 1,
+        "truth": "PENETRATION"
+      }
+    ]
+  },
+  "tables": {
+    "center_early_always": {
+      "actions": 1008,
+      "calls": 616,
+      "fixed": 28,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 396,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "total": 1256,
+      "unknown": 0,
+      "unsafe_pass": 0
+    },
+    "center_early_evidence": {
+      "actions": 1008,
+      "calls": 204,
+      "fixed": 28,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 396,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "total": 844,
+      "unknown": 0,
+      "unsafe_pass": 0
+    },
+    "center_early_risk": {
+      "actions": 1008,
+      "calls": 0,
+      "fixed": 24,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 4,
+        "PENETRATION_REJECT": 392,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "total": 640,
+      "unknown": 0,
+      "unsafe_pass": 4
+    },
+    "center_early_union": {
+      "actions": 1008,
+      "calls": 204,
+      "fixed": 28,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 396,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "total": 844,
+      "unknown": 0,
+      "unsafe_pass": 0
+    },
+    "center_prefix_none_always": {
+      "actions": 1008,
+      "calls": 616,
+      "fixed": 28,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 396,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "total": 1256,
+      "unknown": 0,
+      "unsafe_pass": 0
+    },
+    "center_prefix_none_evidence": {
+      "actions": 1008,
+      "calls": 172,
+      "fixed": 28,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 396,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "total": 812,
+      "unknown": 0,
+      "unsafe_pass": 0
+    },
+    "center_prefix_none_risk": {
+      "actions": 1008,
+      "calls": 2,
+      "fixed": 26,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 2,
+        "PENETRATION_REJECT": 394,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "total": 642,
+      "unknown": 0,
+      "unsafe_pass": 2
+    },
+    "center_prefix_none_union": {
+      "actions": 1008,
+      "calls": 172,
+      "fixed": 28,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 396,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "total": 812,
+      "unknown": 0,
+      "unsafe_pass": 0
+    },
+    "self_early_always": {
+      "actions": 1008,
+      "calls": 640,
+      "fixed": 28,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 396,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "total": 640,
+      "unknown": 0,
+      "unsafe_pass": 0
+    },
+    "self_early_evidence": {
+      "actions": 1008,
+      "calls": 402,
+      "fixed": 28,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 396,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "total": 402,
+      "unknown": 0,
+      "unsafe_pass": 0
+    },
+    "self_early_risk": {
+      "actions": 1008,
+      "calls": 24,
+      "fixed": 24,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 4,
+        "PENETRATION_REJECT": 392,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "total": 24,
+      "unknown": 0,
+      "unsafe_pass": 4
+    },
+    "self_early_union": {
+      "actions": 1008,
+      "calls": 402,
+      "fixed": 28,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 396,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "total": 402,
+      "unknown": 0,
+      "unsafe_pass": 0
+    },
+    "self_prefix_none_always": {
+      "actions": 1008,
+      "calls": 640,
+      "fixed": 28,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 396,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "total": 640,
+      "unknown": 0,
+      "unsafe_pass": 0
+    },
+    "self_prefix_none_evidence": {
+      "actions": 1008,
+      "calls": 326,
+      "fixed": 28,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 396,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "total": 326,
+      "unknown": 0,
+      "unsafe_pass": 0
+    },
+    "self_prefix_none_risk": {
+      "actions": 1008,
+      "calls": 26,
+      "fixed": 26,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 2,
+        "PENETRATION_REJECT": 394,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "total": 26,
+      "unknown": 0,
+      "unsafe_pass": 2
+    },
+    "self_prefix_none_union": {
+      "actions": 1008,
+      "calls": 326,
+      "fixed": 28,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 396,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "total": 326,
+      "unknown": 0,
+      "unsafe_pass": 0
+    }
+  },
+  "ties": {
+    "length": {
+      "expected": 3.339130434782609,
+      "high": 4,
+      "k": 154,
+      "low": 2,
+      "n": 230,
+      "tied_good": 2
+    },
+    "prefix": {
+      "expected": 4.0,
+      "high": 4,
+      "k": 1,
+      "low": 4,
+      "n": 1,
+      "tied_good": 0
+    },
+    "prior": {
+      "expected": 4.0,
+      "high": 4,
+      "k": 1,
+      "low": 4,
+      "n": 1,
+      "tied_good": 0
+    }
+  }
+}

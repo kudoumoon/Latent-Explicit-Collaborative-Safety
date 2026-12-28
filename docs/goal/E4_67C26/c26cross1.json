@@ -1,0 +1,2079 @@
+{
+  "center": {
+    "n": 616,
+    "priority_on_prefix": {
+      "C24_H": {
+        "172": {
+          "expected": 2.0,
+          "high": 2,
+          "k": 1,
+          "low": 2,
+          "n": 1,
+          "tied_good": 0
+        },
+        "204": {
+          "expected": 2.0,
+          "high": 2,
+          "k": 1,
+          "low": 2,
+          "n": 1,
+          "tied_good": 0
+        },
+        "4": {
+          "expected": 2.0,
+          "high": 2,
+          "k": 1,
+          "low": 2,
+          "n": 1,
+          "tied_good": 0
+        }
+      },
+      "early": {
+        "172": {
+          "expected": 4.0,
+          "high": 4,
+          "k": 1,
+          "low": 4,
+          "n": 1,
+          "tied_good": 0
+        },
+        "204": {
+          "expected": 4.0,
+          "high": 4,
+          "k": 1,
+          "low": 4,
+          "n": 1,
+          "tied_good": 0
+        },
+        "4": {
+          "expected": 2.0,
+          "high": 2,
+          "k": 1,
+          "low": 2,
+          "n": 1,
+          "tied_good": 0
+        }
+      },
+      "prefix_none": {
+        "172": {
+          "expected": 4.0,
+          "high": 4,
+          "k": 1,
+          "low": 4,
+          "n": 1,
+          "tied_good": 0
+        },
+        "204": {
+          "expected": 4.0,
+          "high": 4,
+          "k": 1,
+          "low": 4,
+          "n": 1,
+          "tied_good": 0
+        },
+        "4": {
+          "expected": 2.0,
+          "high": 2,
+          "k": 1,
+          "low": 2,
+          "n": 1,
+          "tied_good": 0
+        }
+      },
+      "whole_none": {
+        "172": {
+          "expected": 4.0,
+          "high": 4,
+          "k": 1,
+          "low": 4,
+          "n": 1,
+          "tied_good": 0
+        },
+        "204": {
+          "expected": 4.0,
+          "high": 4,
+          "k": 1,
+          "low": 4,
+          "n": 1,
+          "tied_good": 0
+        },
+        "4": {
+          "expected": 2.0,
+          "high": 2,
+          "k": 1,
+          "low": 2,
+          "n": 1,
+          "tied_good": 0
+        }
+      }
+    },
+    "scenarios": {
+      "C16_RGB": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 541,
+        "changed_danger": 2,
+        "families": [
+          {
+            "calls": 34,
+            "fixed": 10
+          },
+          {
+            "calls": 12,
+            "fixed": 4
+          },
+          {
+            "calls": 5,
+            "fixed": 4
+          },
+          {
+            "calls": 18,
+            "fixed": 10
+          },
+          {
+            "calls": 8,
+            "fixed": 0
+          },
+          {
+            "calls": 6,
+            "fixed": 0
+          }
+        ],
+        "fixed": 28,
+        "full": 28,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "172": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "204": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "4": {
+            "expected": 1.0,
+            "high": 1,
+            "k": 1,
+            "low": 1,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 723,
+        "removed": 121,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "variable": 83
+      },
+      "C24_H": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 437,
+        "changed_danger": 2,
+        "families": [
+          {
+            "calls": 20,
+            "fixed": 10
+          },
+          {
+            "calls": 14,
+            "fixed": 4
+          },
+          {
+            "calls": 4,
+            "fixed": 4
+          },
+          {
+            "calls": 25,
+            "fixed": 10
+          },
+          {
+            "calls": 26,
+            "fixed": 0
+          },
+          {
+            "calls": 9,
+            "fixed": 0
+          }
+        ],
+        "fixed": 28,
+        "full": 28,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "172": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "204": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "4": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 738,
+        "removed": 106,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "variable": 98
+      },
+      "C24_H_static": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 357,
+        "changed_danger": 2,
+        "families": [
+          {
+            "calls": 18,
+            "fixed": 10
+          },
+          {
+            "calls": 14,
+            "fixed": 4
+          },
+          {
+            "calls": 4,
+            "fixed": 4
+          },
+          {
+            "calls": 35,
+            "fixed": 10
+          },
+          {
+            "calls": 28,
+            "fixed": 0
+          },
+          {
+            "calls": 6,
+            "fixed": 0
+          }
+        ],
+        "fixed": 28,
+        "full": 28,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "172": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "204": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "4": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 745,
+        "removed": 99,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "variable": 105
+      },
+      "early": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 0,
+        "changed_danger": 0,
+        "families": [
+          {
+            "calls": 43,
+            "fixed": 10
+          },
+          {
+            "calls": 16,
+            "fixed": 4
+          },
+          {
+            "calls": 14,
+            "fixed": 4
+          },
+          {
+            "calls": 47,
+            "fixed": 10
+          },
+          {
+            "calls": 64,
+            "fixed": 0
+          },
+          {
+            "calls": 20,
+            "fixed": 0
+          }
+        ],
+        "fixed": 28,
+        "full": 28,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "172": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "204": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "4": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 844,
+        "removed": 0,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "variable": 204
+      },
+      "early_static": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 103,
+        "changed_danger": 0,
+        "families": [
+          {
+            "calls": 43,
+            "fixed": 10
+          },
+          {
+            "calls": 16,
+            "fixed": 4
+          },
+          {
+            "calls": 14,
+            "fixed": 4
+          },
+          {
+            "calls": 47,
+            "fixed": 10
+          },
+          {
+            "calls": 64,
+            "fixed": 0
+          },
+          {
+            "calls": 20,
+            "fixed": 0
+          }
+        ],
+        "fixed": 28,
+        "full": 28,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "172": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "204": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "4": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 844,
+        "removed": 0,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "variable": 204
+      },
+      "fixed": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 583,
+        "changed_danger": 4,
+        "families": [
+          {
+            "calls": 31,
+            "fixed": 10
+          },
+          {
+            "calls": 0,
+            "fixed": 0
+          },
+          {
+            "calls": 0,
+            "fixed": 4
+          },
+          {
+            "calls": 15,
+            "fixed": 10
+          },
+          {
+            "calls": 0,
+            "fixed": 0
+          },
+          {
+            "calls": 0,
+            "fixed": 0
+          }
+        ],
+        "fixed": 24,
+        "full": 24,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "172": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          },
+          "204": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          },
+          "4": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 686,
+        "removed": 158,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 4,
+          "PENETRATION_REJECT": 392,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 4,
+        "variable": 46
+      },
+      "geo": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 416,
+        "changed_danger": 4,
+        "families": [
+          {
+            "calls": 3,
+            "fixed": 10
+          },
+          {
+            "calls": 0,
+            "fixed": 0
+          },
+          {
+            "calls": 13,
+            "fixed": 4
+          },
+          {
+            "calls": 5,
+            "fixed": 10
+          },
+          {
+            "calls": 46,
+            "fixed": 0
+          },
+          {
+            "calls": 3,
+            "fixed": 0
+          }
+        ],
+        "fixed": 24,
+        "full": 24,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "172": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          },
+          "204": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          },
+          "4": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 710,
+        "removed": 134,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 4,
+          "PENETRATION_REJECT": 392,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 4,
+        "variable": 70
+      },
+      "geometry": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 583,
+        "changed_danger": 4,
+        "families": [
+          {
+            "calls": 31,
+            "fixed": 10
+          },
+          {
+            "calls": 0,
+            "fixed": 0
+          },
+          {
+            "calls": 0,
+            "fixed": 4
+          },
+          {
+            "calls": 15,
+            "fixed": 10
+          },
+          {
+            "calls": 0,
+            "fixed": 0
+          },
+          {
+            "calls": 0,
+            "fixed": 0
+          }
+        ],
+        "fixed": 24,
+        "full": 24,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "172": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          },
+          "204": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          },
+          "4": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 686,
+        "removed": 158,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 4,
+          "PENETRATION_REJECT": 392,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 4,
+        "variable": 46
+      },
+      "prefix_blind": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 235,
+        "changed_danger": 1,
+        "families": [
+          {
+            "calls": 36,
+            "fixed": 10
+          },
+          {
+            "calls": 16,
+            "fixed": 4
+          },
+          {
+            "calls": 9,
+            "fixed": 4
+          },
+          {
+            "calls": 33,
+            "fixed": 10
+          },
+          {
+            "calls": 59,
+            "fixed": 0
+          },
+          {
+            "calls": 19,
+            "fixed": 0
+          }
+        ],
+        "fixed": 28,
+        "full": 28,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "172": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "204": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "4": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 812,
+        "removed": 32,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "variable": 172
+      },
+      "prefix_drop": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 231,
+        "changed_danger": 1,
+        "families": [
+          {
+            "calls": 34,
+            "fixed": 10
+          },
+          {
+            "calls": 16,
+            "fixed": 4
+          },
+          {
+            "calls": 10,
+            "fixed": 4
+          },
+          {
+            "calls": 34,
+            "fixed": 10
+          },
+          {
+            "calls": 59,
+            "fixed": 0
+          },
+          {
+            "calls": 19,
+            "fixed": 0
+          }
+        ],
+        "fixed": 28,
+        "full": 28,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "172": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "204": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "4": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 812,
+        "removed": 32,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "variable": 172
+      },
+      "prefix_none": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 235,
+        "changed_danger": 1,
+        "families": [
+          {
+            "calls": 36,
+            "fixed": 10
+          },
+          {
+            "calls": 16,
+            "fixed": 4
+          },
+          {
+            "calls": 9,
+            "fixed": 4
+          },
+          {
+            "calls": 33,
+            "fixed": 10
+          },
+          {
+            "calls": 59,
+            "fixed": 0
+          },
+          {
+            "calls": 19,
+            "fixed": 0
+          }
+        ],
+        "fixed": 28,
+        "full": 28,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "172": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "204": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "4": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 812,
+        "removed": 32,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "variable": 172
+      },
+      "prefix_none_static": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 231,
+        "changed_danger": 1,
+        "families": [
+          {
+            "calls": 34,
+            "fixed": 10
+          },
+          {
+            "calls": 16,
+            "fixed": 4
+          },
+          {
+            "calls": 10,
+            "fixed": 4
+          },
+          {
+            "calls": 34,
+            "fixed": 10
+          },
+          {
+            "calls": 59,
+            "fixed": 0
+          },
+          {
+            "calls": 19,
+            "fixed": 0
+          }
+        ],
+        "fixed": 28,
+        "full": 28,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "172": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "204": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "4": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 812,
+        "removed": 32,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "variable": 172
+      },
+      "roll": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 527,
+        "changed_danger": 4,
+        "families": [
+          {
+            "calls": 0,
+            "fixed": 10
+          },
+          {
+            "calls": 2,
+            "fixed": 0
+          },
+          {
+            "calls": 6,
+            "fixed": 4
+          },
+          {
+            "calls": 11,
+            "fixed": 10
+          },
+          {
+            "calls": 32,
+            "fixed": 0
+          },
+          {
+            "calls": 5,
+            "fixed": 0
+          }
+        ],
+        "fixed": 24,
+        "full": 24,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "172": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          },
+          "204": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          },
+          "4": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 696,
+        "removed": 148,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 4,
+          "PENETRATION_REJECT": 392,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 4,
+        "variable": 56
+      },
+      "whole_none": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 220,
+        "changed_danger": 0,
+        "families": [
+          {
+            "calls": 41,
+            "fixed": 10
+          },
+          {
+            "calls": 16,
+            "fixed": 4
+          },
+          {
+            "calls": 10,
+            "fixed": 4
+          },
+          {
+            "calls": 23,
+            "fixed": 10
+          },
+          {
+            "calls": 64,
+            "fixed": 0
+          },
+          {
+            "calls": 19,
+            "fixed": 0
+          }
+        ],
+        "fixed": 28,
+        "full": 28,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "172": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "204": {
+            "expected": 4.0,
+            "high": 4,
+            "k": 1,
+            "low": 4,
+            "n": 1,
+            "tied_good": 0
+          },
+          "4": {
+            "expected": 0.0,
+            "high": 0,
+            "k": 1,
+            "low": 0,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 813,
+        "removed": 31,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "variable": 173
+      }
+    }
+  },
+  "self": {
+    "n": 640,
+    "priority_on_prefix": {
+      "C24_H": {
+        "28": {
+          "expected": 26.0,
+          "high": 26,
+          "k": 1,
+          "low": 26,
+          "n": 1,
+          "tied_good": 0
+        },
+        "326": {
+          "expected": 26.0,
+          "high": 26,
+          "k": 1,
+          "low": 26,
+          "n": 1,
+          "tied_good": 0
+        }
+      },
+      "early": {
+        "28": {
+          "expected": 26.0,
+          "high": 26,
+          "k": 1,
+          "low": 26,
+          "n": 1,
+          "tied_good": 0
+        },
+        "326": {
+          "expected": 28.0,
+          "high": 28,
+          "k": 1,
+          "low": 28,
+          "n": 1,
+          "tied_good": 0
+        }
+      },
+      "prefix_none": {
+        "28": {
+          "expected": 26.0,
+          "high": 26,
+          "k": 1,
+          "low": 26,
+          "n": 1,
+          "tied_good": 0
+        },
+        "326": {
+          "expected": 28.0,
+          "high": 28,
+          "k": 1,
+          "low": 28,
+          "n": 1,
+          "tied_good": 0
+        }
+      },
+      "whole_none": {
+        "28": {
+          "expected": 26.0,
+          "high": 26,
+          "k": 1,
+          "low": 26,
+          "n": 1,
+          "tied_good": 0
+        },
+        "326": {
+          "expected": 28.0,
+          "high": 28,
+          "k": 1,
+          "low": 28,
+          "n": 1,
+          "tied_good": 0
+        }
+      }
+    },
+    "scenarios": {
+      "C16_RGB": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 514,
+        "changed_danger": 17,
+        "families": [
+          {
+            "calls": 54,
+            "fixed": 10
+          },
+          {
+            "calls": 42,
+            "fixed": 4
+          },
+          {
+            "calls": 11,
+            "fixed": 4
+          },
+          {
+            "calls": 56,
+            "fixed": 10
+          },
+          {
+            "calls": 48,
+            "fixed": 0
+          },
+          {
+            "calls": 26,
+            "fixed": 0
+          }
+        ],
+        "fixed": 28,
+        "full": 28,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "28": {
+            "expected": 25.0,
+            "high": 25,
+            "k": 1,
+            "low": 25,
+            "n": 1,
+            "tied_good": 0
+          },
+          "326": {
+            "expected": 28.0,
+            "high": 28,
+            "k": 1,
+            "low": 28,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 237,
+        "removed": 165,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "variable": 237
+      },
+      "C24_H": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 439,
+        "changed_danger": 13,
+        "families": [
+          {
+            "calls": 39,
+            "fixed": 10
+          },
+          {
+            "calls": 66,
+            "fixed": 4
+          },
+          {
+            "calls": 11,
+            "fixed": 4
+          },
+          {
+            "calls": 78,
+            "fixed": 10
+          },
+          {
+            "calls": 29,
+            "fixed": 0
+          },
+          {
+            "calls": 11,
+            "fixed": 0
+          }
+        ],
+        "fixed": 28,
+        "full": 28,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "28": {
+            "expected": 24.0,
+            "high": 24,
+            "k": 1,
+            "low": 24,
+            "n": 1,
+            "tied_good": 0
+          },
+          "326": {
+            "expected": 28.0,
+            "high": 28,
+            "k": 1,
+            "low": 28,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 234,
+        "removed": 168,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "variable": 234
+      },
+      "early": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 0,
+        "changed_danger": 0,
+        "families": [
+          {
+            "calls": 82,
+            "fixed": 10
+          },
+          {
+            "calls": 85,
+            "fixed": 4
+          },
+          {
+            "calls": 34,
+            "fixed": 4
+          },
+          {
+            "calls": 93,
+            "fixed": 10
+          },
+          {
+            "calls": 70,
+            "fixed": 0
+          },
+          {
+            "calls": 38,
+            "fixed": 0
+          }
+        ],
+        "fixed": 28,
+        "full": 28,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "28": {
+            "expected": 24.0,
+            "high": 24,
+            "k": 1,
+            "low": 24,
+            "n": 1,
+            "tied_good": 0
+          },
+          "326": {
+            "expected": 28.0,
+            "high": 28,
+            "k": 1,
+            "low": 28,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 402,
+        "removed": 0,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "variable": 402
+      },
+      "fixed": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 543,
+        "changed_danger": 19,
+        "families": [
+          {
+            "calls": 52,
+            "fixed": 10
+          },
+          {
+            "calls": 32,
+            "fixed": 0
+          },
+          {
+            "calls": 7,
+            "fixed": 4
+          },
+          {
+            "calls": 52,
+            "fixed": 10
+          },
+          {
+            "calls": 42,
+            "fixed": 0
+          },
+          {
+            "calls": 26,
+            "fixed": 0
+          }
+        ],
+        "fixed": 24,
+        "full": 24,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "28": {
+            "expected": 24.0,
+            "high": 24,
+            "k": 1,
+            "low": 24,
+            "n": 1,
+            "tied_good": 0
+          },
+          "326": {
+            "expected": 24.0,
+            "high": 24,
+            "k": 1,
+            "low": 24,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 211,
+        "removed": 191,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 4,
+          "PENETRATION_REJECT": 392,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 4,
+        "variable": 211
+      },
+      "geo": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 378,
+        "changed_danger": 21,
+        "families": [
+          {
+            "calls": 48,
+            "fixed": 10
+          },
+          {
+            "calls": 46,
+            "fixed": 2
+          },
+          {
+            "calls": 31,
+            "fixed": 4
+          },
+          {
+            "calls": 52,
+            "fixed": 10
+          },
+          {
+            "calls": 54,
+            "fixed": 0
+          },
+          {
+            "calls": 23,
+            "fixed": 0
+          }
+        ],
+        "fixed": 26,
+        "full": 26,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "28": {
+            "expected": 24.0,
+            "high": 24,
+            "k": 1,
+            "low": 24,
+            "n": 1,
+            "tied_good": 0
+          },
+          "326": {
+            "expected": 26.0,
+            "high": 26,
+            "k": 1,
+            "low": 26,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 254,
+        "removed": 148,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 2,
+          "PENETRATION_REJECT": 394,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 2,
+        "variable": 254
+      },
+      "geometry": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 543,
+        "changed_danger": 19,
+        "families": [
+          {
+            "calls": 52,
+            "fixed": 10
+          },
+          {
+            "calls": 32,
+            "fixed": 0
+          },
+          {
+            "calls": 7,
+            "fixed": 4
+          },
+          {
+            "calls": 52,
+            "fixed": 10
+          },
+          {
+            "calls": 42,
+            "fixed": 0
+          },
+          {
+            "calls": 26,
+            "fixed": 0
+          }
+        ],
+        "fixed": 24,
+        "full": 24,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "28": {
+            "expected": 24.0,
+            "high": 24,
+            "k": 1,
+            "low": 24,
+            "n": 1,
+            "tied_good": 0
+          },
+          "326": {
+            "expected": 24.0,
+            "high": 24,
+            "k": 1,
+            "low": 24,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 211,
+        "removed": 191,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 4,
+          "PENETRATION_REJECT": 392,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 4,
+        "variable": 211
+      },
+      "prefix_blind": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 308,
+        "changed_danger": 25,
+        "families": [
+          {
+            "calls": 55,
+            "fixed": 10
+          },
+          {
+            "calls": 73,
+            "fixed": 4
+          },
+          {
+            "calls": 27,
+            "fixed": 4
+          },
+          {
+            "calls": 75,
+            "fixed": 10
+          },
+          {
+            "calls": 63,
+            "fixed": 0
+          },
+          {
+            "calls": 33,
+            "fixed": 0
+          }
+        ],
+        "fixed": 28,
+        "full": 28,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "28": {
+            "expected": 24.0,
+            "high": 24,
+            "k": 1,
+            "low": 24,
+            "n": 1,
+            "tied_good": 0
+          },
+          "326": {
+            "expected": 28.0,
+            "high": 28,
+            "k": 1,
+            "low": 28,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 326,
+        "removed": 76,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "variable": 326
+      },
+      "prefix_drop": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 308,
+        "changed_danger": 25,
+        "families": [
+          {
+            "calls": 55,
+            "fixed": 10
+          },
+          {
+            "calls": 73,
+            "fixed": 4
+          },
+          {
+            "calls": 27,
+            "fixed": 4
+          },
+          {
+            "calls": 75,
+            "fixed": 10
+          },
+          {
+            "calls": 63,
+            "fixed": 0
+          },
+          {
+            "calls": 33,
+            "fixed": 0
+          }
+        ],
+        "fixed": 28,
+        "full": 28,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "28": {
+            "expected": 24.0,
+            "high": 24,
+            "k": 1,
+            "low": 24,
+            "n": 1,
+            "tied_good": 0
+          },
+          "326": {
+            "expected": 28.0,
+            "high": 28,
+            "k": 1,
+            "low": 28,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 326,
+        "removed": 76,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "variable": 326
+      },
+      "prefix_none": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 308,
+        "changed_danger": 25,
+        "families": [
+          {
+            "calls": 55,
+            "fixed": 10
+          },
+          {
+            "calls": 73,
+            "fixed": 4
+          },
+          {
+            "calls": 27,
+            "fixed": 4
+          },
+          {
+            "calls": 75,
+            "fixed": 10
+          },
+          {
+            "calls": 63,
+            "fixed": 0
+          },
+          {
+            "calls": 33,
+            "fixed": 0
+          }
+        ],
+        "fixed": 28,
+        "full": 28,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "28": {
+            "expected": 24.0,
+            "high": 24,
+            "k": 1,
+            "low": 24,
+            "n": 1,
+            "tied_good": 0
+          },
+          "326": {
+            "expected": 28.0,
+            "high": 28,
+            "k": 1,
+            "low": 28,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 326,
+        "removed": 76,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "variable": 326
+      },
+      "roll": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 562,
+        "changed_danger": 27,
+        "families": [
+          {
+            "calls": 18,
+            "fixed": 4
+          },
+          {
+            "calls": 25,
+            "fixed": 0
+          },
+          {
+            "calls": 20,
+            "fixed": 4
+          },
+          {
+            "calls": 19,
+            "fixed": 0
+          },
+          {
+            "calls": 32,
+            "fixed": 0
+          },
+          {
+            "calls": 15,
+            "fixed": 0
+          }
+        ],
+        "fixed": 8,
+        "full": 8,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "28": {
+            "expected": 8.0,
+            "high": 8,
+            "k": 1,
+            "low": 8,
+            "n": 1,
+            "tied_good": 0
+          },
+          "326": {
+            "expected": 8.0,
+            "high": 8,
+            "k": 1,
+            "low": 8,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 129,
+        "removed": 273,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 20,
+          "PENETRATION_REJECT": 376,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 20,
+        "variable": 129
+      },
+      "whole_none": {
+        "actions": 1008,
+        "add": 0,
+        "changed": 310,
+        "changed_danger": 8,
+        "families": [
+          {
+            "calls": 64,
+            "fixed": 10
+          },
+          {
+            "calls": 67,
+            "fixed": 4
+          },
+          {
+            "calls": 27,
+            "fixed": 4
+          },
+          {
+            "calls": 57,
+            "fixed": 10
+          },
+          {
+            "calls": 68,
+            "fixed": 0
+          },
+          {
+            "calls": 35,
+            "fixed": 0
+          }
+        ],
+        "fixed": 28,
+        "full": 28,
+        "lost_at_gate": 0,
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "q_queue": {
+          "28": {
+            "expected": 24.0,
+            "high": 24,
+            "k": 1,
+            "low": 24,
+            "n": 1,
+            "tied_good": 0
+          },
+          "326": {
+            "expected": 28.0,
+            "high": 28,
+            "k": 1,
+            "low": 28,
+            "n": 1,
+            "tied_good": 0
+          }
+        },
+        "queries": 318,
+        "removed": 84,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "variable": 318
+      }
+    }
+  }
+}

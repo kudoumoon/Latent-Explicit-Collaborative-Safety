@@ -18,6 +18,8 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.67-C26 · 找到的历史物证，真的改变了动作风险吗？**](docs/goal/E4_67C26/README.md)　受控回放中，障碍被移除与向用户移近对隐藏表征、几何输入的依赖不同。分段头改善同史排序，六次漏警仍在 0.6 米。强对照能用更少复核纠正同样的误放。[逐例干预](docs/goal/E4_67C26/interventions.csv) · [运行原型](docs/goal/E4_67C26/reproduce.md)
+
 [**E4.67-C25 · 给定动作和已有证据，下一次查哪里**](docs/goal/E4_67C25/README.md)　受控回放按已选动作各自复核，首查纠正 28/28 次误放，与 C24、几何加 RGB 持平。固定中心首查后，反馈把二查从 360 次减至 204 次，同额排序未多救回危险动作。动态换动作排序仍不稳定。[运行新原型](docs/goal/E4_67C25/reproduce.md)
 
 [**E4.67-C24 · 第二代隐式机制原型**](docs/goal/E4_67C24/README.md)　受控回放每段复核一块，原 V3 的 28 次危险误放降至 0，C17 同预算剩 3 次，几何加 RGB 也为 0。动态集换史排序改善，未决危险命中仍为 23 次。双层训练尚未稳定改善选址。[运行原型](docs/goal/E4_67C24/reproduce.md)
