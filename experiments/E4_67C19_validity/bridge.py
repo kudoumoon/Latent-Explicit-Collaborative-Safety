@@ -19,7 +19,7 @@ from experiments.E4_67C11_value.ray_extract import _checked
 from experiments.E4_67C16_value import controlled as d
 from experiments.E4_67C18_validity import panel, stress
 
-SPEC = ((25.25, .48, .60), (29., .60, .64), (34.75, .70, .52))
+SPEC = ((26., .48, .60), (29., .60, .64), (34., .70, .52))
 RADII = ((.008, .008), (.008, .020), (.020, .008), (.020, .020))
 PHASES = dict(full=None, sparse=0, mirror=3)
 
