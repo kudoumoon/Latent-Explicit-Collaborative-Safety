@@ -1,0 +1,644 @@
+{
+  "policy": {
+    "A": {
+      "H": {
+        "actions": 1008,
+        "added": 451,
+        "added_without_coarse": 156,
+        "expected_fixed_random_extra": 27.88,
+        "fixed": 28,
+        "fixed_by_group": [
+          10,
+          4,
+          4,
+          10,
+          0,
+          0
+        ],
+        "gains": 2,
+        "losses": 0,
+        "new_cases": [
+          [
+            34,
+            1,
+            1
+          ],
+          [
+            55,
+            1,
+            1
+          ]
+        ],
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 537,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 10.444444444444445,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "RGB": {
+        "actions": 1008,
+        "added": 85,
+        "added_without_coarse": 38,
+        "expected_fixed_random_extra": 26.4,
+        "fixed": 28,
+        "fixed_by_group": [
+          10,
+          4,
+          4,
+          10,
+          0,
+          0
+        ],
+        "gains": 2,
+        "losses": 0,
+        "new_cases": [
+          [
+            34,
+            1,
+            1
+          ],
+          [
+            55,
+            1,
+            1
+          ]
+        ],
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 171,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 10.444444444444445,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "address_only": {
+        "actions": 1008,
+        "added": 0,
+        "added_without_coarse": 0,
+        "expected_fixed_random_extra": 26.0,
+        "fixed": 26,
+        "fixed_by_group": [
+          10,
+          2,
+          4,
+          10,
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 86,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 2,
+          "PENETRATION_REJECT": 394,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 2,
+        "unavailable": 0,
+        "uniform_address_expected": 10.0,
+        "unknown": 0,
+        "unsafe_pass": 2,
+        "wrong_address": 0
+      },
+      "every_pass": {
+        "actions": 1008,
+        "added": 554,
+        "added_without_coarse": 172,
+        "expected_fixed_random_extra": 28.0,
+        "fixed": 28,
+        "fixed_by_group": [
+          10,
+          4,
+          4,
+          10,
+          0,
+          0
+        ],
+        "gains": 2,
+        "losses": 0,
+        "new_cases": [
+          [
+            34,
+            1,
+            1
+          ],
+          [
+            55,
+            1,
+            1
+          ]
+        ],
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 640,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 10.444444444444445,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "geometry": {
+        "actions": 1008,
+        "added": 28,
+        "added_without_coarse": 0,
+        "expected_fixed_random_extra": 24.0,
+        "fixed": 24,
+        "fixed_by_group": [
+          10,
+          0,
+          4,
+          10,
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 2,
+        "new_cases": [],
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 114,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 4,
+          "PENETRATION_REJECT": 392,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 2,
+        "unavailable": 0,
+        "uniform_address_expected": 10.0,
+        "unknown": 0,
+        "unsafe_pass": 4,
+        "wrong_address": 2
+      },
+      "opposite": {
+        "actions": 1008,
+        "added": 437,
+        "added_without_coarse": 132,
+        "expected_fixed_random_extra": 20.0,
+        "fixed": 20,
+        "fixed_by_group": [
+          8,
+          0,
+          4,
+          8,
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 6,
+        "new_cases": [],
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 523,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 8,
+          "PENETRATION_REJECT": 388,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 10.444444444444445,
+        "unknown": 0,
+        "unsafe_pass": 8,
+        "wrong_address": 8
+      },
+      "original": {
+        "actions": 1008,
+        "added": 0,
+        "added_without_coarse": 0,
+        "expected_fixed_random_extra": 26.0,
+        "fixed": 26,
+        "fixed_by_group": [
+          10,
+          2,
+          4,
+          10,
+          0,
+          0
+        ],
+        "new_cases": [],
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 86,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 2,
+          "PENETRATION_REJECT": 394,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 2,
+        "unavailable": 0,
+        "uniform_address_expected": 10.0,
+        "unknown": 0,
+        "unsafe_pass": 2,
+        "wrong_address": 0
+      },
+      "trigger_only": {
+        "actions": 1008,
+        "added": 451,
+        "added_without_coarse": 156,
+        "expected_fixed_random_extra": 26.0,
+        "fixed": 26,
+        "fixed_by_group": [
+          10,
+          2,
+          4,
+          10,
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "queries": 537,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 2,
+          "PENETRATION_REJECT": 394,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 10.444444444444445,
+        "unknown": 0,
+        "unsafe_pass": 2,
+        "wrong_address": 2
+      }
+    },
+    "C": {
+      "H": {
+        "actions": 540,
+        "added": 235,
+        "added_without_coarse": 95,
+        "expected_fixed_random_extra": 32.0,
+        "fixed": 32,
+        "fixed_by_group": [
+          4,
+          12,
+          16
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 348,
+        "normal_reject": 0,
+        "queries": 315,
+        "table": {
+          "CONTACT_PASS": 48,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 300,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 192,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 12.0,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "RGB": {
+        "actions": 540,
+        "added": 36,
+        "added_without_coarse": 32,
+        "expected_fixed_random_extra": 32.0,
+        "fixed": 32,
+        "fixed_by_group": [
+          4,
+          12,
+          16
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 348,
+        "normal_reject": 0,
+        "queries": 116,
+        "table": {
+          "CONTACT_PASS": 48,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 300,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 192,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 12.0,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "address_only": {
+        "actions": 540,
+        "added": 0,
+        "added_without_coarse": 0,
+        "expected_fixed_random_extra": 32.0,
+        "fixed": 32,
+        "fixed_by_group": [
+          4,
+          12,
+          16
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 348,
+        "normal_reject": 0,
+        "queries": 80,
+        "table": {
+          "CONTACT_PASS": 48,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 300,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 192,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 12.0,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "every_pass": {
+        "actions": 540,
+        "added": 300,
+        "added_without_coarse": 116,
+        "expected_fixed_random_extra": 32.0,
+        "fixed": 32,
+        "fixed_by_group": [
+          4,
+          12,
+          16
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 348,
+        "normal_reject": 0,
+        "queries": 380,
+        "table": {
+          "CONTACT_PASS": 48,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 300,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 192,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 12.0,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "geometry": {
+        "actions": 540,
+        "added": 4,
+        "added_without_coarse": 0,
+        "expected_fixed_random_extra": 32.0,
+        "fixed": 32,
+        "fixed_by_group": [
+          4,
+          12,
+          16
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 348,
+        "normal_reject": 0,
+        "queries": 84,
+        "table": {
+          "CONTACT_PASS": 48,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 300,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 192,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 12.0,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "opposite": {
+        "actions": 540,
+        "added": 226,
+        "added_without_coarse": 87,
+        "expected_fixed_random_extra": 28.0,
+        "fixed": 28,
+        "fixed_by_group": [
+          3,
+          10,
+          15
+        ],
+        "gains": 0,
+        "losses": 4,
+        "new_cases": [],
+        "normal_pass": 348,
+        "normal_reject": 0,
+        "queries": 306,
+        "table": {
+          "CONTACT_PASS": 48,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 300,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 4,
+          "PENETRATION_REJECT": 188,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 12.0,
+        "unknown": 0,
+        "unsafe_pass": 4,
+        "wrong_address": 4
+      },
+      "original": {
+        "actions": 540,
+        "added": 0,
+        "added_without_coarse": 0,
+        "expected_fixed_random_extra": 32.0,
+        "fixed": 32,
+        "fixed_by_group": [
+          4,
+          12,
+          16
+        ],
+        "new_cases": [],
+        "normal_pass": 348,
+        "normal_reject": 0,
+        "queries": 80,
+        "table": {
+          "CONTACT_PASS": 48,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 300,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 192,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 12.0,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "trigger_only": {
+        "actions": 540,
+        "added": 235,
+        "added_without_coarse": 95,
+        "expected_fixed_random_extra": 32.0,
+        "fixed": 32,
+        "fixed_by_group": [
+          4,
+          12,
+          16
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 348,
+        "normal_reject": 0,
+        "queries": 315,
+        "table": {
+          "CONTACT_PASS": 48,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 300,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 192,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 12.0,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      }
+    }
+  },
+  "replay": {
+    "A": {
+      "commands": 1008,
+      "executable": 86,
+      "max_error": 1.734723475976807e-17,
+      "queries": 86,
+      "retains": 450
+    },
+    "C": {
+      "commands": 540,
+      "executable": 80,
+      "max_error": 1.214306433183765e-17,
+      "queries": 80,
+      "retains": 240
+    },
+    "D": {
+      "commands": 108,
+      "executable": 0,
+      "max_error": 2.7755575615628914e-17,
+      "queries": 5,
+      "retains": 48
+    }
+  }
+}
