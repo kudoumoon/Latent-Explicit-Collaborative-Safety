@@ -18,7 +18,7 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
-[**E4.67-C18 · 历史物证的时空适用性**](docs/goal/E4_67C18/README.md)　保留 C17 与 V3，验证分段复核、证据更新条件和到达时风险。
+[**E4.67-C18 · 历史物证的时空适用性**](docs/goal/E4_67C18/README.md)　受控开发面板 60 次复核纠正 V3 的 13 次危险误放，维持 425 次正常通行。简单对照同样成功。保留到达时物证核验原型，冻结 C17 与 V3。
 
 [**E4.67-C17 · 动作风险与历史物证**](docs/goal/E4_67C17/README.md)　[单请求调用](docs/goal/E4_67C17/delivery.md) · [审查与复现](docs/goal/E4_67C17/audit.md)　受控开发回放按动作复核，C5 纠正 26/28 次误放，冻结迁移 C4 纠正 32/32。动态面板的预警和地址仅作线索。V3 冻结。
 
