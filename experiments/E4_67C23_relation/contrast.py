@@ -75,6 +75,17 @@ def fit(x, y, groups, actions, trace, mass, key):
     return sol.x, dict(loss=float(sol.fun), residual=residual, steps=int(sol.nit))
 
 
+def restore_phi(field, records, reference):
+    # Preserve C23-A's stack layout and its einsum reduction order.
+    parts = []
+    for key in b.KEYS:
+        row = s.read(field, key, records[key], e.FIELDS)
+        parts.append(e.geometry(row, row['actions'])[0])
+    phi = np.stack(parts)
+    require(np.array_equal(phi, reference), 'physical inputs differ')
+    return phi
+
+
 def history(prior, field, bank, tr, old):
     meta = s.check(prior, s.A1)
     records = s.check(field, b.tokens.FIELD)['records']
@@ -85,7 +96,7 @@ def history(prior, field, bank, tr, old):
     acts = np.stack([s.read(field, k, records[k], ('actions',))['actions'] for k in b.KEYS])
     phi, context, info = e.panel(field, ids, acts, rays)
     oof = s.read(prior, 'training', meta['training'], ('oof__H',))['oof__H']
-    scores, other = [], []
+    scores = []
     for j in (*e.FOLDS, -1):
         cols = tuple('fold'+str(j)+'__'+k for k in ('mu', 'scale', 'coef', 'centre'))
         values = s.read(prior, 'H', meta['weights']['H'], cols)
@@ -105,6 +116,7 @@ def history(prior, field, bank, tr, old):
     moved = np.empty_like(oof)
     for rows, delta in scores:
         moved[rows] = delta
+    phi = restore_phi(field, records, phi)
     return phi, a.project(phi[:b.N], oof), a.project(phi[:b.N], moved)
 
 
