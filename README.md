@@ -18,7 +18,7 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
-[**E4.67-C17 · 动作风险与历史物证**](docs/goal/E4_67C17/README.md)　单个动作按预警或旧物证冲突请求实测复核，受控开发回放纠正 26/28 次误放。保留 V3 对照，研究与审查持续进行。
+[**E4.67-C17 · 动作风险与历史物证**](docs/goal/E4_67C17/README.md)　[单请求调用](docs/goal/E4_67C17/delivery.md) · [审查与复现](docs/goal/E4_67C17/audit.md)　受控开发回放按动作复核，C5 纠正 26/28 次误放，冻结迁移 C4 纠正 32/32。动态面板的预警和地址仅作线索。V3 冻结。
 
 [**E4.67-C16 · 显隐协同安全价值**](docs/goal/E4_67C16/README.md)　[动态面板](docs/goal/E4_67C16/review_results.md) · [受控纠错](docs/goal/E4_67C16/controlled_results.md) · [审查与复现](docs/goal/E4_67C16/audit.md)　受控回放中，几何引导的 H、Z 或原图差分复查均纠正 28/28 次误放。动态面板未建立 DiT 独有的安全收益。保留局部复核，冻结 V3。
 

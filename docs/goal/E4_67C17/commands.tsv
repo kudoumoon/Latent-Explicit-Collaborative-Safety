@@ -1,0 +1,12 @@
+job	module	arguments
+ci28a1	intent	OUT OUTPUTS C16/transfer1 C16/bound1
+ci28blind1	natural	blind OUT C14/field1 C15/tokens2 C11/margin1 C14/target1
+ci28score1	natural	score OUT C17/blind1 89df8d34989719f1842e1828a166be571944346ce52e6a074b5e50801dc1863b C16/gaps1 C15/rolescore1 C11/valueaudit1 C13/clock1
+ci28transfer1	transfer	OUT OUTPUTS C17/a1 5b1982268330b0e88b4d972a4fff97b07d10f59821f98707faf641517c128e18 C16/bound1
+ci28stale1	stale	OUT OUTPUTS C16/bound1 C17/transfer1
+ci28focus1	focus	blind OUT C14/field1 C15/tokens2 C11/margin1 C14/target1
+ci28e2	focus	score OUT C17/focus1 d766df75811c2426036db85a6ba7ce8387f73a47e3d484f5343e234ce5c6871d C17/blind1 C16/gaps1 C15/rolescore1 C11/valueaudit1 C13/clock1
+ci28single1	replay	OUT OUTPUTS C16/bound1 C17/a1 C17/transfer1 C17/stale1
+ci28support1	support	OUT C17/single1 C17/a1 C17/transfer1 C16/bound1
+ci28check1	acceptance	OUT OUTPUTS INCOMING
+ci28check2	acceptance	OUT OUTPUTS INCOMING
