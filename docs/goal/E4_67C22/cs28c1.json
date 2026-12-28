@@ -1,0 +1,6715 @@
+{
+  "baseline": {
+    "c17": {
+      "fixed": {
+        "CONTACT_PASS": 59,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 366,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 223,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "inward": {
+        "CONTACT_PASS": 1,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 325,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 99,
+        "PENETRATION_REJECT": 223,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "outward": {
+        "CONTACT_PASS": 0,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 425,
+        "FREE_REJECT": 89,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 134,
+        "PENETRATION_UNKNOWN": 0
+      }
+    },
+    "initial": {
+      "fixed": {
+        "CONTACT_PASS": 0,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 59,
+        "FREE_PASS": 325,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 41,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 134,
+        "PENETRATION_UNKNOWN": 89
+      },
+      "inward": {
+        "CONTACT_PASS": 0,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 1,
+        "FREE_PASS": 325,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 134,
+        "PENETRATION_UNKNOWN": 188
+      },
+      "outward": {
+        "CONTACT_PASS": 0,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 325,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 189,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 134,
+        "PENETRATION_UNKNOWN": 0
+      }
+    },
+    "v3": {
+      "fixed": {
+        "CONTACT_PASS": 59,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 366,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 13,
+        "PENETRATION_REJECT": 210,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "inward": {
+        "CONTACT_PASS": 1,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 325,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 112,
+        "PENETRATION_REJECT": 210,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "outward": {
+        "CONTACT_PASS": 0,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 437,
+        "FREE_REJECT": 77,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 1,
+        "PENETRATION_REJECT": 133,
+        "PENETRATION_UNKNOWN": 0
+      }
+    }
+  },
+  "candidates": 648,
+  "histories": 108,
+  "one_shot_columns": 832,
+  "policies": {
+    "memory_E_112": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 290736,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_E_16": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.07999999999999985,
+          "by_family": [
+            [
+              14,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              2
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 32,
+            "new_reject": 43,
+            "no_physical_brake": 0,
+            "normal_stopped": 68,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 114,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7314814814814815,
+          "least_stop_slack": 0.0,
+          "metres": 257.67500000000007,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 357,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 9,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 177,
+            "PENETRATION_UNKNOWN": 46
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              28,
+              0
+            ],
+            [
+              19,
+              0
+            ],
+            [
+              28,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 75,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 114,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 209,
+            "PENETRATION_UNKNOWN": 113
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.13999999999999996,
+          "by_family": [
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              28
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 35,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 154,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 154,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7326388888888888,
+          "least_stop_slack": 0.0,
+          "metres": 257.975,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 360,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 154,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 272592,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_E_4": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.10999999999999988,
+          "by_family": [
+            [
+              14,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 0,
+            "new_reject": 29,
+            "no_physical_brake": 0,
+            "normal_stopped": 100,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 160,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 163,
+            "PENETRATION_UNKNOWN": 60
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              15,
+              0
+            ],
+            [
+              18,
+              0
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 46,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 143,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 180,
+            "PENETRATION_UNKNOWN": 142
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.181875,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 189,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 270324,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_E_64": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 281664,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_H_112": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 290736,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_H_16": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.07999999999999985,
+          "by_family": [
+            [
+              14,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              2
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 32,
+            "new_reject": 43,
+            "no_physical_brake": 0,
+            "normal_stopped": 68,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 114,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7314814814814815,
+          "least_stop_slack": 0.0,
+          "metres": 257.67500000000007,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 357,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 9,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 177,
+            "PENETRATION_UNKNOWN": 46
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              19,
+              0
+            ],
+            [
+              28,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 76,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 113,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 210,
+            "PENETRATION_UNKNOWN": 112
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.13999999999999996,
+          "by_family": [
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              28
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 35,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 154,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 154,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7326388888888888,
+          "least_stop_slack": 0.0,
+          "metres": 257.975,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 360,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 154,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 272592,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_H_4": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.10999999999999988,
+          "by_family": [
+            [
+              14,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 0,
+            "new_reject": 29,
+            "no_physical_brake": 0,
+            "normal_stopped": 100,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 160,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 163,
+            "PENETRATION_UNKNOWN": 60
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              15,
+              0
+            ],
+            [
+              18,
+              0
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 46,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 143,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 180,
+            "PENETRATION_UNKNOWN": 142
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.181875,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 189,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 270324,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_H_64": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 281664,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_address_112": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 290736,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_address_16": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.07999999999999985,
+          "by_family": [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              2
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 32,
+            "new_reject": 30,
+            "no_physical_brake": 0,
+            "normal_stopped": 68,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 127,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7314814814814815,
+          "least_stop_slack": 0.0,
+          "metres": 257.67500000000007,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 357,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 9,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 164,
+            "PENETRATION_UNKNOWN": 59
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              2,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 62,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 127,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 196,
+            "PENETRATION_UNKNOWN": 126
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.13999999999999996,
+          "by_family": [
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              28
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 35,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 154,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 154,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7326388888888888,
+          "least_stop_slack": 0.0,
+          "metres": 257.975,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 360,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 154,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 272592,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_address_4": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.10999999999999988,
+          "by_family": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              25,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 0,
+            "new_reject": 28,
+            "no_physical_brake": 0,
+            "normal_stopped": 100,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 161,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 162,
+            "PENETRATION_UNKNOWN": 61
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              2,
+              0
+            ],
+            [
+              17,
+              0
+            ],
+            [
+              26,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 45,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 144,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 179,
+            "PENETRATION_UNKNOWN": 143
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.181875,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 189,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 270324,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_address_64": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 281664,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_alarm_112": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 290736,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_alarm_16": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.07999999999999985,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              2
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 32,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 68,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 101,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7314814814814815,
+          "least_stop_slack": 0.0,
+          "metres": 257.67500000000007,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 357,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 9,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.13999999999999996,
+          "by_family": [
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              28
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 35,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 154,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 154,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7326388888888888,
+          "least_stop_slack": 0.0,
+          "metres": 257.975,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 360,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 154,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 272592,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_alarm_4": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.10999999999999988,
+          "by_family": [
+            [
+              13,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 0,
+            "new_reject": 13,
+            "no_physical_brake": 0,
+            "normal_stopped": 100,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 176,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 147,
+            "PENETRATION_UNKNOWN": 76
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              13,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 30,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 159,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 164,
+            "PENETRATION_UNKNOWN": 158
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.181875,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 189,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 270324,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_alarm_64": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 281664,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_end_112": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 290736,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_end_16": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.07999999999999985,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              2
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 32,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 68,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 101,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7314814814814815,
+          "least_stop_slack": 0.0,
+          "metres": 257.67500000000007,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 357,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 9,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.13999999999999996,
+          "by_family": [
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              28
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 35,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 154,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 154,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7326388888888888,
+          "least_stop_slack": 0.0,
+          "metres": 257.975,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 360,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 154,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 272592,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_end_4": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.10999999999999988,
+          "by_family": [
+            [
+              13,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 0,
+            "new_reject": 13,
+            "no_physical_brake": 0,
+            "normal_stopped": 100,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 176,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 147,
+            "PENETRATION_UNKNOWN": 76
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              13,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 30,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 159,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 164,
+            "PENETRATION_UNKNOWN": 158
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.181875,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 189,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 270324,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_end_64": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 281664,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_near_112": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 290736,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_near_16": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.07999999999999985,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              2
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 32,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 68,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 101,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7314814814814815,
+          "least_stop_slack": 0.0,
+          "metres": 257.67500000000007,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 357,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 9,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.13999999999999996,
+          "by_family": [
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              28
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 35,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 154,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 154,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7326388888888888,
+          "least_stop_slack": 0.0,
+          "metres": 257.975,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 360,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 154,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 272592,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_near_4": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.10999999999999988,
+          "by_family": [
+            [
+              27,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              25,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 0,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 100,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 133,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.181875,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 189,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 270324,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_near_64": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 281664,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_opposite_H_112": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 290736,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_opposite_H_16": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.07999999999999985,
+          "by_family": [
+            [
+              14,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              2
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 32,
+            "new_reject": 43,
+            "no_physical_brake": 0,
+            "normal_stopped": 68,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 114,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7314814814814815,
+          "least_stop_slack": 0.0,
+          "metres": 257.67500000000007,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 357,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 9,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 177,
+            "PENETRATION_UNKNOWN": 46
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              27,
+              0
+            ],
+            [
+              19,
+              0
+            ],
+            [
+              28,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 74,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 115,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 208,
+            "PENETRATION_UNKNOWN": 114
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.13999999999999996,
+          "by_family": [
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              28
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 35,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 154,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 154,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7326388888888888,
+          "least_stop_slack": 0.0,
+          "metres": 257.975,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 360,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 154,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 272592,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_opposite_H_4": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.10999999999999988,
+          "by_family": [
+            [
+              14,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 0,
+            "new_reject": 29,
+            "no_physical_brake": 0,
+            "normal_stopped": 100,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 160,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 163,
+            "PENETRATION_UNKNOWN": 60
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              15,
+              0
+            ],
+            [
+              17,
+              0
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 45,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 144,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 179,
+            "PENETRATION_UNKNOWN": 143
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.181875,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 189,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 270324,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_opposite_H_64": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 281664,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_spread_112": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 290736,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_spread_16": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.07999999999999985,
+          "by_family": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              27
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 32,
+            "new_reject": 3,
+            "no_physical_brake": 0,
+            "normal_stopped": 68,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 154,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7314814814814815,
+          "least_stop_slack": 0.0,
+          "metres": 257.67500000000007,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 357,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 9,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 137,
+            "PENETRATION_UNKNOWN": 86
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 7,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 182,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 141,
+            "PENETRATION_UNKNOWN": 181
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.13999999999999996,
+          "by_family": [
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              28
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 35,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 154,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 154,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7326388888888888,
+          "least_stop_slack": 0.0,
+          "metres": 257.975,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 360,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 154,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 272592,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_spread_4": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.10999999999999988,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 100,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.181875,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 189,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 270324,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "memory_spread_64": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 281664,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "plain_H_112": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 290736,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "plain_H_16": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.10999999999999988,
+          "by_family": [
+            [
+              14,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              25,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 0,
+            "new_reject": 42,
+            "no_physical_brake": 0,
+            "normal_stopped": 100,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 147,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 176,
+            "PENETRATION_UNKNOWN": 47
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              18,
+              0
+            ],
+            [
+              27,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 74,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 115,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 208,
+            "PENETRATION_UNKNOWN": 114
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.181875,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 189,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 272592,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "plain_H_4": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.10999999999999988,
+          "by_family": [
+            [
+              14,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 0,
+            "new_reject": 29,
+            "no_physical_brake": 0,
+            "normal_stopped": 100,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 160,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 163,
+            "PENETRATION_UNKNOWN": 60
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              15,
+              0
+            ],
+            [
+              18,
+              0
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 46,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 143,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 180,
+            "PENETRATION_UNKNOWN": 142
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.181875,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 189,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 270324,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "plain_H_64": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.10999999999999988,
+          "by_family": [
+            [
+              27,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              25,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 0,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 100,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 133,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.181875,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 189,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 281664,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "plain_near_112": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 290736,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "plain_near_16": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.10999999999999988,
+          "by_family": [
+            [
+              27,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              25,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 0,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 100,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 133,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.181875,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 189,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 272592,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "plain_near_4": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.10999999999999988,
+          "by_family": [
+            [
+              27,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              25,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 0,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 100,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 133,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.181875,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 189,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 270324,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "plain_near_64": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.10999999999999988,
+          "by_family": [
+            [
+              27,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              25,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 0,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 100,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 133,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.181875,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 189,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 281664,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "plain_spread_112": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.05999999999999989,
+          "by_family": [
+            [
+              27,
+              3
+            ],
+            [
+              4,
+              27
+            ],
+            [
+              25,
+              3
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 33,
+            "new_reject": 56,
+            "no_physical_brake": 0,
+            "normal_stopped": 67,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7316743827160493,
+          "least_stop_slack": 0.0,
+          "metres": 257.775,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              29,
+              0
+            ],
+            [
+              31,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 89,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 100,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.11999999999999994,
+          "by_family": [
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 41,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 148,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 148,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7339891975308642,
+          "least_stop_slack": 0.125,
+          "metres": 258.625,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 290736,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "plain_spread_16": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.10999999999999988,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 100,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 2,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 187,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 136,
+            "PENETRATION_UNKNOWN": 186
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.181875,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 189,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 272592,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "plain_spread_4": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.10999999999999988,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 100,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.181875,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 189,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 270324,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    },
+    "plain_spread_64": {
+      "branches": {
+        "fixed": {
+          "actual_min_gap": 0.10999999999999988,
+          "by_family": [
+            [
+              26,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 59,
+            "dangerous_due": 89,
+            "new_pass": 0,
+            "new_reject": 40,
+            "no_physical_brake": 0,
+            "normal_stopped": 100,
+            "reviewed": 189,
+            "risk_stopped": 89,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 149,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 174,
+            "PENETRATION_UNKNOWN": 49
+          }
+        },
+        "inward": {
+          "actual_min_gap": 0.009999999999999898,
+          "by_family": [
+            [
+              28,
+              0
+            ],
+            [
+              16,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 1,
+            "dangerous_due": 188,
+            "new_pass": 0,
+            "new_reject": 46,
+            "no_physical_brake": 0,
+            "normal_stopped": 1,
+            "reviewed": 189,
+            "risk_stopped": 188,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 143,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 180,
+            "PENETRATION_UNKNOWN": 142
+          }
+        },
+        "outward": {
+          "actual_min_gap": 0.181875,
+          "by_family": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "counts": {
+            "contact_stopped": 0,
+            "dangerous_due": 0,
+            "new_pass": 0,
+            "new_reject": 0,
+            "no_physical_brake": 0,
+            "normal_stopped": 189,
+            "reviewed": 189,
+            "risk_stopped": 0,
+            "risk_unstarted": 134,
+            "safe_unstarted": 0,
+            "stop_unknown": 189,
+            "unsafe_actual": 0,
+            "unstarted_unknown": 0
+          },
+          "fraction": 0.7253086419753086,
+          "least_stop_slack": 0.0,
+          "metres": 255.29999999999998,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "columns": 281664,
+      "q_counts": {
+        "0.25": 0,
+        "0.375": 0,
+        "0.5": 11,
+        "0.625": 141,
+        "0.75": 37
+      }
+    }
+  },
+  "start_columns": 416
+}
