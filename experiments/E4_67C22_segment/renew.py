@@ -19,8 +19,8 @@ ROUTES = ('near', 'H', 'E', 'opposite_H')
 MODES = ('one', 'early', 'prior', 'renew')
 
 
-def deadlines(grant, two):
-    eligible = grant & (b.TICKS <= (.625 if two else DUE))
+def deadlines(grant, two, limit=.625):
+    eligible = grant & (b.TICKS <= (limit if two else DUE))
     return select_boundary(eligible, b.TICKS, 'latest')
 
 
@@ -55,14 +55,16 @@ def choose(axis, active, focus, budget):
     return cols, len(core), missing
 
 
-def plans(start, a, pred, visible, tag, strategy):
+def plans(start, a, pred, visible, tag, strategy, limit):
     rows = np.argwhere(start['initial'] == 'UNKNOWN')
     length = len(rows)
     require(length == 189, 'shared first decision')
     paired = strategy == 'two'
     size = 64 if paired else 128
-    q = deadlines(start['grant'], strategy != 'one')[tuple(rows.T)]
+    q = deadlines(start['grant'], strategy != 'one', limit)[tuple(rows.T)]
     require(((q >= .5) & (q <= (.625 if paired else .75))).all(), 'first authorization')
+    if strategy != 'one' and limit == .5:
+        require((q == limit).all(), 'no spare planning time')
     out = dict(rows=rows, q=q, t=q-LAG, columns=np.empty((length, size), int),
                cost=np.empty((length, 2), int))
     free, brake = [], []
@@ -183,7 +185,7 @@ def score(start, plan, reply, again, result, truth, f):
     return dict(**row, columns=paid), executed
 
 
-def main(out, scored, fresh, past, earlier):
+def main(out, scored, fresh, past, earlier, limit=.625):
     from . import sensor
     a, pred, scan, start = b.baseline(scored, fresh, past, earlier)
     visible = np.take_along_axis(scan, start['cols'][..., None], axis=1)
@@ -194,7 +196,7 @@ def main(out, scored, fresh, past, earlier):
                     'common prefix')
     parents = [b.value.SCORED, b.b.NEW, b.cover.B_PIN, b.D2]
     sealed = dict(parents=parents, start=b.d.seal(out/'start.npz', start))
-    p = {tag+'_'+style: plans(start, a, pred, visible, tag, style)
+    p = {tag+'_'+style: plans(start, a, pred, visible, tag, style, limit)
          for tag in ROUTES for style in ('one', 'early', 'two')}
     sealed['requests'] = b.d.seal(out/'requests.npz', b.flat(p))
     initial, followup, decisions = {}, {}, {}
@@ -234,7 +236,7 @@ def main(out, scored, fresh, past, earlier):
             k = scene+'_'+key
             row[scene], scores[k] = score(start, *refs[k], decisions[k], truth, f)
     sealed['scores'] = b.d.seal(out/'scores.npz', {**truth, **scores})
-    sealed['summary'] = dump(out/'summary.json', dict(policies=report, delay=LAG, second=DUE))
+    sealed['summary'] = dump(out/'summary.json', dict(policies=report, delay=LAG, second=DUE, first_limit=limit))
     dump(out/'done.json', sealed)
 
 
