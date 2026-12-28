@@ -6,7 +6,8 @@ from .safemove import require
 
 def sweep(x, b, length, rate, start, end):
     """Minimum of distance to the moving body axis plus rate times absolute time."""
-    require(0 <= start <= end <= 1. and abs(rate) < length, 'interval domain')
+    require(0 <= start <= end <= 1. and abs(rate) < length and np.isfinite(x).all()
+            and np.isfinite(b).all() and np.isfinite(length), 'interval domain')
     t = np.clip((x - np.abs(b)*rate/np.sqrt(length**2-rate**2))/length, start, end)
     return np.hypot(x-length*t, b) + rate*t
 

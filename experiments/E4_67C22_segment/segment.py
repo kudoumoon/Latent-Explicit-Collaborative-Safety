@@ -84,11 +84,16 @@ def ordinary(axis, j, q, t, n):
     return cover.complete(b.THETA, core, n)
 
 
-def verify(axis, j, q, t, cols, xyz):
+def verify(axis, j, q, t, cols, xyz, active=None):
     require(0 <= t <= q <= .75 and len(np.unique(cols)) == len(cols), 'causal query')
     x = xyz[:, :2] @ axis
     cross = xyz[:, :2] @ np.array([-axis[1], axis[0]])
-    miss = int((possible(axis, cols, xyz) & necessary(j, q, t)).sum())
+    mask = necessary(j, q, t)
+    if active is not None:
+        active = np.unpackbits(active, count=len(mask)).astype(bool)
+        require(not (active & ~mask).any(), 'irrelevant coverage cell')
+        mask = active
+    miss = int((possible(axis, cols, xyz) & mask).sum())
     dist = sweep(x, cross, d.LENGTHS[j], b.V, q, 1.) - b.V*t
     hit = dist.min() < timed.R
     require(not (hit and not miss), 'opposed suffix proof')
@@ -127,6 +132,10 @@ def schemes(start):
 def execute(start, requests, acquire):
     # acquire hides the simulator and branch from the policy.
     rows, cols = requests['rows'], requests['columns']
+    require(np.array_equal(rows, np.argwhere(requests['q'] >= 0.))
+            and cols.shape[0] == len(rows) and 0 < cols.shape[1] <= 416
+            and ((0 <= cols) & (cols < 832)).all() and (np.diff(np.sort(cols), axis=1) > 0).all(),
+            'request identity or budget')
     state = start['initial'].copy()
     end = np.where(state == 'PASS', 1., -1.)
     distances = np.empty(cols.shape)
@@ -137,7 +146,8 @@ def execute(start, requests, acquire):
         require(start['grant'][k][TICKS == q].item() and state[k] == 'UNKNOWN', 'unearned prefix')
         xyz = acquire(i, t, cols[r])
         distances[r] = np.linalg.norm(xyz[:, :2]-expiry.CAMERA, axis=1)
-        status, proof[r] = verify(tuple(start['axes'][i, s]), j, q, t, cols[r], xyz)
+        active = requests['reachable'][r] if 'reachable' in requests else None
+        status, proof[r] = verify(tuple(start['axes'][i, s]), j, q, t, cols[r], xyz, active)
         state[k], end[k] = resolve(state[k], q, status)
     return dict(state=state, end=end, depth=distances, evidence=proof)
 
