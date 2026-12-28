@@ -25,7 +25,8 @@ def run(out, root, work):
             for k in ('tile', 'request', 'alert', 'conflict', 'retain'):
                 require(getattr(z, k) == f[name+'_'+k][i, s, j], name+' '+k)
             if name == 'D':
-                require(z.requires_new_observation and z.maintenance_candidate is None,
+                require(z.requires_new_observation and z.maintenance_candidate is None
+                        and not z.maintenance_request,
                         'refresh inaccessible')
                 continue
             x = model.x
@@ -40,7 +41,9 @@ def run(out, root, work):
             maintenance_checks += 1
         err = float(np.max(abs(scores-f[name+'_risk'])))
         require(err <= 1e-10, 'score regression')
-        report[name] = dict(actions=scores.size, error=err, maintained=maintenance_checks)
+        report[name] = dict(actions=scores.size, error=err, maintained=maintenance_checks,
+                            pending_new=int(f[name+'_request'].sum()) if name == 'D' else 0,
+                            maintenance_checked=scores.size)
         raw[name+'_risk'], raw[name+'_address'] = scores, chosen
     model = reader.Dynamic(work)
     logits = np.empty((90, 34))

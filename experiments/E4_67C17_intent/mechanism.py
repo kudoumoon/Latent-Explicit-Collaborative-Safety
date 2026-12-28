@@ -125,4 +125,4 @@ def ask(reader, vector, *, axis, base, ids, old_count, old_gap, contrast,
     shift = matched and alternative != int(ids[4])
     return Lead(tuple(map(float, vector)), score, alert, 4, int(ids[4]), 8 if matched else 4,
                 order[0], order, old and base == 'PASS', retain, base == 'PASS' and retain,
-                not matched, alternative, base == 'PASS' and (retain or shift))
+                not matched, alternative, matched and base == 'PASS' and (retain or shift))

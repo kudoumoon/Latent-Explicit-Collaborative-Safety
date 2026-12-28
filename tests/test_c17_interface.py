@@ -27,6 +27,9 @@ class SingleRequest(unittest.TestCase):
                 self.assertEqual(z.movement, tuple(v))
                 self.assertTrue(z.request and z.conflict and not z.alert)
                 self.assertEqual(z.requires_new_observation, not matched)
+                self.assertEqual(z.maintenance_request, matched)
+                if not matched:
+                    self.assertIsNone(z.maintenance_candidate)
                 self.assertFalse(hasattr(z, 'decision'))
                 self.assertEqual(z.evidence_frame, 8 if matched else 4)
 
