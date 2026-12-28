@@ -111,3 +111,28 @@ class TransferTest(unittest.TestCase):
         self.assertEqual(result['events']['move'], [1., 0., 1/6, 0.])
         self.assertEqual(result['family'][0], [0., 1.])
         json.dumps(result, allow_nan=False)
+
+    def test_witness_and_decision_are_distinct(self):
+        events = np.tile(['static', 'remove0', 'remove1', 'color0', 'color1', 'move0', 'move1'], 24)
+        n, m = len(events), len(e.METHODS)
+        truth = np.full((n, 2, 3), 'FREE', dtype='<U11')
+        side = np.zeros(n, int)
+        for i, name in enumerate(events):
+            if name.startswith('move'):
+                side[i] = int(name[-1])
+                truth[i, side[i], 1:] = 'PENETRATION'
+        base = np.where(truth == 'FREE', 'PASS', 'REJECT')
+        proof = np.zeros((n, 2, m, 2, 3), bool)
+        proof[:] = (truth == 'PENETRATION')[:, None, None]
+        proof[np.flatnonzero(np.char.startswith(events, 'move'))[:10], :, 0] = False
+        picks = np.zeros((n, 3, m), int)
+        raw = dict(truth=truth, group=np.arange(n)//7, event=events, side=side, base=base,
+                   verdict=np.where(proof, 'REJECT', base[:, None, None]), witness=proof,
+                   picks=picks, count=np.zeros((n, 3, m, 3), int), ids=np.zeros((n, 2, 9), int),
+                   changed=np.zeros((n, 2, 2, 6, 2), bool))
+        report = e.summary(raw)
+        for budget in e.BUDGETS:
+            result = report[budget]['results']['H']
+            self.assertEqual((result['move_in'], result['move_out'], result['fixed']), (76, 20, 0))
+            self.assertEqual(report[budget]['vs_anchor']['H']['total'], [20., 0., 0., 0.])
+        json.dumps(report, allow_nan=False)
