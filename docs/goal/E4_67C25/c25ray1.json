@@ -1,0 +1,1202 @@
+{
+  "eps": 0.001,
+  "histories": 168,
+  "lengths": [
+    0.4,
+    0.6,
+    0.8
+  ],
+  "policies": {
+    "C24_H": {
+      "1": {
+        "actions": 1008,
+        "by_truth": {
+          "CONTACT": {
+            "CHECKED_MISS": 44,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "FREE": {
+            "CHECKED_MISS": 544,
+            "LOCAL_REFUTATION": 24,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "CHECKED_MISS": 0,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 28,
+            "UNKNOWN": 368
+          }
+        },
+        "false_proof": 0,
+        "miss_no_old": 588,
+        "miss_tolerance_only": 0,
+        "miss_with_nearer": 0,
+        "pixels": 655360,
+        "rays": {
+          "farther": 6053,
+          "fresh": 5764,
+          "nearer": 0,
+          "old": 10153,
+          "within_eps": 4100
+        },
+        "reads": 640,
+        "states": {
+          "CHECKED_MISS": 588,
+          "LOCAL_REFUTATION": 24,
+          "PROVED": 28,
+          "UNKNOWN": 368
+        },
+        "still_unsafe_pass": 0
+      },
+      "2": {
+        "actions": 1008,
+        "by_truth": {
+          "CONTACT": {
+            "CHECKED_MISS": 44,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "FREE": {
+            "CHECKED_MISS": 554,
+            "LOCAL_REFUTATION": 14,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "CHECKED_MISS": 0,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 0,
+            "UNKNOWN": 396
+          }
+        },
+        "false_proof": 0,
+        "miss_no_old": 598,
+        "miss_tolerance_only": 0,
+        "miss_with_nearer": 0,
+        "pixels": 626688,
+        "rays": {
+          "farther": 4052,
+          "fresh": 0,
+          "nearer": 0,
+          "old": 4052,
+          "within_eps": 0
+        },
+        "reads": 612,
+        "states": {
+          "CHECKED_MISS": 598,
+          "LOCAL_REFUTATION": 14,
+          "PROVED": 0,
+          "UNKNOWN": 396
+        },
+        "still_unsafe_pass": 0
+      },
+      "actions_with_refutation": 30,
+      "examples": {
+        "elsewhere": null,
+        "false_proof": null,
+        "miss": {
+          "event": "static",
+          "history": 0,
+          "initial": "PASS",
+          "length": 0.4,
+          "side": 0,
+          "steps": [
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 4,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 43,
+              "within_eps": 0
+            },
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 7,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 69,
+              "within_eps": 0
+            }
+          ],
+          "truth": "FREE"
+        },
+        "refutation": {
+          "event": "remove0",
+          "history": 1,
+          "initial": "PASS",
+          "length": 0.8,
+          "side": 0,
+          "steps": [
+            {
+              "farther": 69,
+              "fresh": 0,
+              "min_delta": 2.171151404950424,
+              "min_pixel": 759,
+              "nearer": 0,
+              "old": 69,
+              "position": 1,
+              "proof_pixel": -1,
+              "state": "LOCAL_REFUTATION",
+              "tile": 17,
+              "within_eps": 0
+            },
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 0,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 16,
+              "within_eps": 0
+            }
+          ],
+          "truth": "FREE"
+        },
+        "remaining": null,
+        "unproved": null
+      },
+      "refuted_but_danger_unproved": 0,
+      "refuted_then_proved_elsewhere": 0
+    },
+    "early": {
+      "1": {
+        "actions": 1008,
+        "by_truth": {
+          "CONTACT": {
+            "CHECKED_MISS": 44,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "FREE": {
+            "CHECKED_MISS": 532,
+            "LOCAL_REFUTATION": 36,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "CHECKED_MISS": 0,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 28,
+            "UNKNOWN": 368
+          }
+        },
+        "false_proof": 0,
+        "miss_no_old": 576,
+        "miss_tolerance_only": 0,
+        "miss_with_nearer": 0,
+        "pixels": 655360,
+        "rays": {
+          "farther": 10148,
+          "fresh": 5689,
+          "nearer": 0,
+          "old": 14188,
+          "within_eps": 4040
+        },
+        "reads": 640,
+        "states": {
+          "CHECKED_MISS": 576,
+          "LOCAL_REFUTATION": 36,
+          "PROVED": 28,
+          "UNKNOWN": 368
+        },
+        "still_unsafe_pass": 0
+      },
+      "2": {
+        "actions": 1008,
+        "by_truth": {
+          "CONTACT": {
+            "CHECKED_MISS": 44,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "FREE": {
+            "CHECKED_MISS": 537,
+            "LOCAL_REFUTATION": 31,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "CHECKED_MISS": 0,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 0,
+            "UNKNOWN": 396
+          }
+        },
+        "false_proof": 0,
+        "miss_no_old": 581,
+        "miss_tolerance_only": 0,
+        "miss_with_nearer": 0,
+        "pixels": 626688,
+        "rays": {
+          "farther": 7526,
+          "fresh": 0,
+          "nearer": 0,
+          "old": 7526,
+          "within_eps": 0
+        },
+        "reads": 612,
+        "states": {
+          "CHECKED_MISS": 581,
+          "LOCAL_REFUTATION": 31,
+          "PROVED": 0,
+          "UNKNOWN": 396
+        },
+        "still_unsafe_pass": 0
+      },
+      "actions_with_refutation": 50,
+      "examples": {
+        "elsewhere": null,
+        "false_proof": null,
+        "miss": {
+          "event": "static",
+          "history": 0,
+          "initial": "PASS",
+          "length": 0.4,
+          "side": 0,
+          "steps": [
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 7,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 69,
+              "within_eps": 0
+            },
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 3,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 42,
+              "within_eps": 0
+            }
+          ],
+          "truth": "FREE"
+        },
+        "refutation": {
+          "event": "remove0",
+          "history": 1,
+          "initial": "PASS",
+          "length": 0.6,
+          "side": 0,
+          "steps": [
+            {
+              "farther": 256,
+              "fresh": 0,
+              "min_delta": 2.3115427579165626,
+              "min_pixel": 16,
+              "nearer": 0,
+              "old": 256,
+              "position": 7,
+              "proof_pixel": -1,
+              "state": "LOCAL_REFUTATION",
+              "tile": 69,
+              "within_eps": 0
+            },
+            {
+              "farther": 35,
+              "fresh": 0,
+              "min_delta": 2.3115427579165626,
+              "min_pixel": 1008,
+              "nearer": 0,
+              "old": 35,
+              "position": 4,
+              "proof_pixel": -1,
+              "state": "LOCAL_REFUTATION",
+              "tile": 43,
+              "within_eps": 0
+            }
+          ],
+          "truth": "FREE"
+        },
+        "remaining": null,
+        "unproved": null
+      },
+      "refuted_but_danger_unproved": 0,
+      "refuted_then_proved_elsewhere": 0
+    },
+    "early_center": {
+      "1": {
+        "actions": 1008,
+        "by_truth": {
+          "CONTACT": {
+            "CHECKED_MISS": 44,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "FREE": {
+            "CHECKED_MISS": 508,
+            "LOCAL_REFUTATION": 60,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "CHECKED_MISS": 2,
+            "LOCAL_REFUTATION": 2,
+            "PROVED": 24,
+            "UNKNOWN": 368
+          }
+        },
+        "false_proof": 0,
+        "miss_no_old": 554,
+        "miss_tolerance_only": 0,
+        "miss_with_nearer": 0,
+        "pixels": 655360,
+        "rays": {
+          "farther": 17981,
+          "fresh": 4928,
+          "nearer": 0,
+          "old": 22141,
+          "within_eps": 4160
+        },
+        "reads": 640,
+        "states": {
+          "CHECKED_MISS": 554,
+          "LOCAL_REFUTATION": 62,
+          "PROVED": 24,
+          "UNKNOWN": 368
+        },
+        "still_unsafe_pass": 4
+      },
+      "2": {
+        "actions": 1008,
+        "by_truth": {
+          "CONTACT": {
+            "CHECKED_MISS": 44,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "FREE": {
+            "CHECKED_MISS": 546,
+            "LOCAL_REFUTATION": 22,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "CHECKED_MISS": 0,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 4,
+            "UNKNOWN": 392
+          }
+        },
+        "false_proof": 0,
+        "miss_no_old": 590,
+        "miss_tolerance_only": 0,
+        "miss_with_nearer": 0,
+        "pixels": 630784,
+        "rays": {
+          "farther": 6189,
+          "fresh": 881,
+          "nearer": 0,
+          "old": 6189,
+          "within_eps": 0
+        },
+        "reads": 616,
+        "states": {
+          "CHECKED_MISS": 590,
+          "LOCAL_REFUTATION": 22,
+          "PROVED": 4,
+          "UNKNOWN": 392
+        },
+        "still_unsafe_pass": 0
+      },
+      "actions_with_refutation": 62,
+      "examples": {
+        "elsewhere": {
+          "event": "move1",
+          "history": 34,
+          "initial": "PASS",
+          "length": 0.8,
+          "side": 1,
+          "steps": [
+            {
+              "farther": 192,
+              "fresh": 0,
+              "min_delta": 2.1903162800290286,
+              "min_pixel": 26,
+              "nearer": 0,
+              "old": 192,
+              "position": 4,
+              "proof_pixel": -1,
+              "state": "LOCAL_REFUTATION",
+              "tile": 59,
+              "within_eps": 0
+            },
+            {
+              "farther": 32,
+              "fresh": 224,
+              "min_delta": 2.1871523306544023,
+              "min_pixel": 0,
+              "nearer": 0,
+              "old": 32,
+              "position": 5,
+              "proof_pixel": 2,
+              "state": "PROVED",
+              "tile": 60,
+              "within_eps": 0
+            }
+          ],
+          "truth": "PENETRATION"
+        },
+        "false_proof": null,
+        "miss": {
+          "event": "static",
+          "history": 0,
+          "initial": "PASS",
+          "length": 0.4,
+          "side": 0,
+          "steps": [
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 4,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 43,
+              "within_eps": 0
+            },
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 7,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 69,
+              "within_eps": 0
+            }
+          ],
+          "truth": "FREE"
+        },
+        "refutation": {
+          "event": "remove0",
+          "history": 1,
+          "initial": "PASS",
+          "length": 0.6,
+          "side": 0,
+          "steps": [
+            {
+              "farther": 35,
+              "fresh": 0,
+              "min_delta": 2.3115427579165626,
+              "min_pixel": 1008,
+              "nearer": 0,
+              "old": 35,
+              "position": 4,
+              "proof_pixel": -1,
+              "state": "LOCAL_REFUTATION",
+              "tile": 43,
+              "within_eps": 0
+            },
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 3,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 42,
+              "within_eps": 0
+            }
+          ],
+          "truth": "FREE"
+        },
+        "remaining": null,
+        "unproved": null
+      },
+      "refuted_but_danger_unproved": 0,
+      "refuted_then_proved_elsewhere": 2
+    },
+    "fixed": {
+      "1": {
+        "actions": 1008,
+        "by_truth": {
+          "CONTACT": {
+            "CHECKED_MISS": 44,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "FREE": {
+            "CHECKED_MISS": 508,
+            "LOCAL_REFUTATION": 60,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "CHECKED_MISS": 2,
+            "LOCAL_REFUTATION": 2,
+            "PROVED": 24,
+            "UNKNOWN": 368
+          }
+        },
+        "false_proof": 0,
+        "miss_no_old": 554,
+        "miss_tolerance_only": 0,
+        "miss_with_nearer": 0,
+        "pixels": 655360,
+        "rays": {
+          "farther": 17981,
+          "fresh": 4928,
+          "nearer": 0,
+          "old": 22141,
+          "within_eps": 4160
+        },
+        "reads": 640,
+        "states": {
+          "CHECKED_MISS": 554,
+          "LOCAL_REFUTATION": 62,
+          "PROVED": 24,
+          "UNKNOWN": 368
+        },
+        "still_unsafe_pass": 4
+      },
+      "2": {
+        "actions": 1008,
+        "by_truth": {
+          "CONTACT": {
+            "CHECKED_MISS": 44,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "FREE": {
+            "CHECKED_MISS": 520,
+            "LOCAL_REFUTATION": 48,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "CHECKED_MISS": 2,
+            "LOCAL_REFUTATION": 2,
+            "PROVED": 0,
+            "UNKNOWN": 392
+          }
+        },
+        "false_proof": 0,
+        "miss_no_old": 566,
+        "miss_tolerance_only": 0,
+        "miss_with_nearer": 0,
+        "pixels": 630784,
+        "rays": {
+          "farther": 7762,
+          "fresh": 0,
+          "nearer": 0,
+          "old": 7762,
+          "within_eps": 0
+        },
+        "reads": 616,
+        "states": {
+          "CHECKED_MISS": 566,
+          "LOCAL_REFUTATION": 50,
+          "PROVED": 0,
+          "UNKNOWN": 392
+        },
+        "still_unsafe_pass": 4
+      },
+      "actions_with_refutation": 62,
+      "examples": {
+        "elsewhere": null,
+        "false_proof": null,
+        "miss": {
+          "event": "static",
+          "history": 0,
+          "initial": "PASS",
+          "length": 0.4,
+          "side": 0,
+          "steps": [
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 4,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 43,
+              "within_eps": 0
+            },
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 1,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 17,
+              "within_eps": 0
+            }
+          ],
+          "truth": "FREE"
+        },
+        "refutation": {
+          "event": "remove0",
+          "history": 1,
+          "initial": "PASS",
+          "length": 0.6,
+          "side": 0,
+          "steps": [
+            {
+              "farther": 35,
+              "fresh": 0,
+              "min_delta": 2.3115427579165626,
+              "min_pixel": 1008,
+              "nearer": 0,
+              "old": 35,
+              "position": 4,
+              "proof_pixel": -1,
+              "state": "LOCAL_REFUTATION",
+              "tile": 43,
+              "within_eps": 0
+            },
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 1,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 17,
+              "within_eps": 0
+            }
+          ],
+          "truth": "FREE"
+        },
+        "remaining": {
+          "event": "move1",
+          "history": 34,
+          "initial": "PASS",
+          "length": 0.8,
+          "side": 1,
+          "steps": [
+            {
+              "farther": 192,
+              "fresh": 0,
+              "min_delta": 2.1903162800290286,
+              "min_pixel": 26,
+              "nearer": 0,
+              "old": 192,
+              "position": 4,
+              "proof_pixel": -1,
+              "state": "LOCAL_REFUTATION",
+              "tile": 59,
+              "within_eps": 0
+            },
+            {
+              "farther": 17,
+              "fresh": 0,
+              "min_delta": 2.1903162800290286,
+              "min_pixel": 1018,
+              "nearer": 0,
+              "old": 17,
+              "position": 1,
+              "proof_pixel": -1,
+              "state": "LOCAL_REFUTATION",
+              "tile": 33,
+              "within_eps": 0
+            }
+          ],
+          "truth": "PENETRATION"
+        },
+        "unproved": {
+          "event": "move1",
+          "history": 34,
+          "initial": "PASS",
+          "length": 0.6,
+          "side": 1,
+          "steps": [
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 4,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 59,
+              "within_eps": 0
+            },
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 1,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 33,
+              "within_eps": 0
+            }
+          ],
+          "truth": "PENETRATION"
+        }
+      },
+      "refuted_but_danger_unproved": 2,
+      "refuted_then_proved_elsewhere": 0
+    },
+    "geo": {
+      "1": {
+        "actions": 1008,
+        "by_truth": {
+          "CONTACT": {
+            "CHECKED_MISS": 44,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "FREE": {
+            "CHECKED_MISS": 508,
+            "LOCAL_REFUTATION": 60,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "CHECKED_MISS": 0,
+            "LOCAL_REFUTATION": 2,
+            "PROVED": 26,
+            "UNKNOWN": 368
+          }
+        },
+        "false_proof": 0,
+        "miss_no_old": 552,
+        "miss_tolerance_only": 0,
+        "miss_with_nearer": 0,
+        "pixels": 655360,
+        "rays": {
+          "farther": 14494,
+          "fresh": 5376,
+          "nearer": 0,
+          "old": 18654,
+          "within_eps": 4160
+        },
+        "reads": 640,
+        "states": {
+          "CHECKED_MISS": 552,
+          "LOCAL_REFUTATION": 62,
+          "PROVED": 26,
+          "UNKNOWN": 368
+        },
+        "still_unsafe_pass": 2
+      },
+      "2": {
+        "actions": 1008,
+        "by_truth": {
+          "CONTACT": {
+            "CHECKED_MISS": 44,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "FREE": {
+            "CHECKED_MISS": 541,
+            "LOCAL_REFUTATION": 27,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "CHECKED_MISS": 2,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 0,
+            "UNKNOWN": 394
+          }
+        },
+        "false_proof": 0,
+        "miss_no_old": 587,
+        "miss_tolerance_only": 0,
+        "miss_with_nearer": 0,
+        "pixels": 628736,
+        "rays": {
+          "farther": 5259,
+          "fresh": 0,
+          "nearer": 0,
+          "old": 5259,
+          "within_eps": 0
+        },
+        "reads": 614,
+        "states": {
+          "CHECKED_MISS": 587,
+          "LOCAL_REFUTATION": 27,
+          "PROVED": 0,
+          "UNKNOWN": 394
+        },
+        "still_unsafe_pass": 2
+      },
+      "actions_with_refutation": 62,
+      "examples": {
+        "elsewhere": null,
+        "false_proof": null,
+        "miss": {
+          "event": "static",
+          "history": 0,
+          "initial": "PASS",
+          "length": 0.4,
+          "side": 0,
+          "steps": [
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 7,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 69,
+              "within_eps": 0
+            },
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 6,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 68,
+              "within_eps": 0
+            }
+          ],
+          "truth": "FREE"
+        },
+        "refutation": {
+          "event": "remove0",
+          "history": 1,
+          "initial": "PASS",
+          "length": 0.6,
+          "side": 0,
+          "steps": [
+            {
+              "farther": 256,
+              "fresh": 0,
+              "min_delta": 2.3115427579165626,
+              "min_pixel": 16,
+              "nearer": 0,
+              "old": 256,
+              "position": 7,
+              "proof_pixel": -1,
+              "state": "LOCAL_REFUTATION",
+              "tile": 69,
+              "within_eps": 0
+            },
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 0,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 16,
+              "within_eps": 0
+            }
+          ],
+          "truth": "FREE"
+        },
+        "remaining": {
+          "event": "move1",
+          "history": 34,
+          "initial": "PASS",
+          "length": 0.8,
+          "side": 1,
+          "steps": [
+            {
+              "farther": 192,
+              "fresh": 0,
+              "min_delta": 2.1903162800290286,
+              "min_pixel": 26,
+              "nearer": 0,
+              "old": 192,
+              "position": 7,
+              "proof_pixel": -1,
+              "state": "LOCAL_REFUTATION",
+              "tile": 85,
+              "within_eps": 0
+            },
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 0,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 32,
+              "within_eps": 0
+            }
+          ],
+          "truth": "PENETRATION"
+        },
+        "unproved": {
+          "event": "move1",
+          "history": 34,
+          "initial": "PASS",
+          "length": 0.8,
+          "side": 1,
+          "steps": [
+            {
+              "farther": 192,
+              "fresh": 0,
+              "min_delta": 2.1903162800290286,
+              "min_pixel": 26,
+              "nearer": 0,
+              "old": 192,
+              "position": 7,
+              "proof_pixel": -1,
+              "state": "LOCAL_REFUTATION",
+              "tile": 85,
+              "within_eps": 0
+            },
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 0,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 32,
+              "within_eps": 0
+            }
+          ],
+          "truth": "PENETRATION"
+        }
+      },
+      "refuted_but_danger_unproved": 2,
+      "refuted_then_proved_elsewhere": 0
+    },
+    "late": {
+      "1": {
+        "actions": 1008,
+        "by_truth": {
+          "CONTACT": {
+            "CHECKED_MISS": 44,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "FREE": {
+            "CHECKED_MISS": 540,
+            "LOCAL_REFUTATION": 28,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "CHECKED_MISS": 0,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 28,
+            "UNKNOWN": 368
+          }
+        },
+        "false_proof": 0,
+        "miss_no_old": 584,
+        "miss_tolerance_only": 0,
+        "miss_with_nearer": 0,
+        "pixels": 655360,
+        "rays": {
+          "farther": 8459,
+          "fresh": 5674,
+          "nearer": 0,
+          "old": 12484,
+          "within_eps": 4025
+        },
+        "reads": 640,
+        "states": {
+          "CHECKED_MISS": 584,
+          "LOCAL_REFUTATION": 28,
+          "PROVED": 28,
+          "UNKNOWN": 368
+        },
+        "still_unsafe_pass": 0
+      },
+      "2": {
+        "actions": 1008,
+        "by_truth": {
+          "CONTACT": {
+            "CHECKED_MISS": 44,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "FREE": {
+            "CHECKED_MISS": 543,
+            "LOCAL_REFUTATION": 25,
+            "PROVED": 0,
+            "UNKNOWN": 0
+          },
+          "PENETRATION": {
+            "CHECKED_MISS": 0,
+            "LOCAL_REFUTATION": 0,
+            "PROVED": 0,
+            "UNKNOWN": 396
+          }
+        },
+        "false_proof": 0,
+        "miss_no_old": 587,
+        "miss_tolerance_only": 0,
+        "miss_with_nearer": 0,
+        "pixels": 626688,
+        "rays": {
+          "farther": 5623,
+          "fresh": 0,
+          "nearer": 0,
+          "old": 5623,
+          "within_eps": 0
+        },
+        "reads": 612,
+        "states": {
+          "CHECKED_MISS": 587,
+          "LOCAL_REFUTATION": 25,
+          "PROVED": 0,
+          "UNKNOWN": 396
+        },
+        "still_unsafe_pass": 0
+      },
+      "actions_with_refutation": 44,
+      "examples": {
+        "elsewhere": null,
+        "false_proof": null,
+        "miss": {
+          "event": "static",
+          "history": 0,
+          "initial": "PASS",
+          "length": 0.4,
+          "side": 0,
+          "steps": [
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 7,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 69,
+              "within_eps": 0
+            },
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 3,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 42,
+              "within_eps": 0
+            }
+          ],
+          "truth": "FREE"
+        },
+        "refutation": {
+          "event": "remove0",
+          "history": 1,
+          "initial": "PASS",
+          "length": 0.6,
+          "side": 0,
+          "steps": [
+            {
+              "farther": 256,
+              "fresh": 0,
+              "min_delta": 2.3115427579165626,
+              "min_pixel": 16,
+              "nearer": 0,
+              "old": 256,
+              "position": 7,
+              "proof_pixel": -1,
+              "state": "LOCAL_REFUTATION",
+              "tile": 69,
+              "within_eps": 0
+            },
+            {
+              "farther": 0,
+              "fresh": 0,
+              "min_delta": null,
+              "min_pixel": -1,
+              "nearer": 0,
+              "old": 0,
+              "position": 3,
+              "proof_pixel": -1,
+              "state": "CHECKED_MISS",
+              "tile": 42,
+              "within_eps": 0
+            }
+          ],
+          "truth": "FREE"
+        },
+        "remaining": null,
+        "unproved": null
+      },
+      "refuted_but_danger_unproved": 0,
+      "refuted_then_proved_elsewhere": 0
+    }
+  },
+  "scope": "Same-view old point invalidation only. Requires old rays and depths. No decision changes, online memory or movement execution evaluated.",
+  "unknown": "Unissued query. No missing C5 reply was imputed."
+}
