@@ -68,7 +68,7 @@ def load(path, device="cpu"):
     return model.to(device).eval()
 
 
-def fit(path, d, y, proof, groups, mode, device, batch_groups):
+def fit(path, d, y, proof, groups, mode, device, batch_groups, share=False):
     """groups indexes rows in d and training targets. Each row appears exactly once."""
     torch.manual_seed(SEED)
     rng = np.random.default_rng(SEED)
@@ -77,7 +77,7 @@ def fit(path, d, y, proof, groups, mode, device, batch_groups):
             and proof.dtype == bool and proof[rows].shape == d["mask"][rows].shape
             and not (proof[rows] & ~d["mask"][rows]).any(), "training labels")
     cfg = dict(streams=d["h"].shape[-2], channels=d["h"].shape[-1],
-               geometry=d["geo"].shape[-1], mode=mode)
+               geometry=d["geo"].shape[-1], mode=mode, share=share)
     model = Reader(**cfg).double().to(device)
     mu, scale = statistics(d, rows)
     model.centre.copy_(torch.from_numpy(mu))

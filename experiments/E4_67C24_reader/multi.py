@@ -196,12 +196,12 @@ def c4_order(root, x, y):
     return order, hit
 
 
-def outcomes(root, x):
+def outcomes(root, x, modes=MODES):
     """Only invoked on predictions re-opened after the blind seal."""
     y = native.targets(root, x, 'dev')
     y['order__C4'], y['hit__C4'] = c4_order(root, x, y)
     y['risk__C4'] = y['c4_risk']
-    for name in MODES:
+    for name in modes:
         idx = x['idx__'+name]
         check_order(idx, x['mask'])
         col = np.maximum(idx, 0)
@@ -220,8 +220,8 @@ def paid_queries(order, hits):
     return (order >= 0) & (np.cumsum(hits, 2)-hits == 0)
 
 
-def metrics(x, y):
-    names = MODES+('C4',)
+def metrics(x, y, modes=MODES):
+    names = modes+('C4',)
     labels, witness, group = y['labels'], y['witness'], x['group']
     block = labels == 'BLOCK'
     free = (labels == 'FREE') & native.USE

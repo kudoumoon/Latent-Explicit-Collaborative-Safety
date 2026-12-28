@@ -10,11 +10,12 @@ from torch.nn import functional as F
 
 
 class Reader(nn.Module):
-    def __init__(self, streams, channels, geometry, width=24, mode="H"):
+    def __init__(self, streams, channels, geometry, width=24, mode="H", share=False):
         super().__init__()
         if mode not in ("H", "geo", "local", "B33"):
             raise ValueError(mode)
         self.mode = mode
+        self.share = share
         self.streams = nn.ModuleList(nn.Linear(channels, width) for _ in range(streams))
         self.register_buffer("centre", torch.zeros(streams, channels))
         self.register_buffer("scale", torch.ones(streams, 1))
@@ -28,7 +29,7 @@ class Reader(nn.Module):
         self.revisit = nn.Sequential(nn.Linear(3*width, width), nn.SiLU(), nn.Linear(width, 1))
         self.risk = nn.Sequential(nn.Linear(6*width, width), nn.SiLU(), nn.Linear(width, 1))
 
-    def forward(self, h, index, geo, segment, moves, mask):
+    def raw(self, h, index, geo, segment, moves, mask):
         # Each token is projected once. Gradients from both tasks reach the projection.
         x = (h-self.centre)/self.scale
         if self.mode == "geo":
@@ -41,7 +42,7 @@ class Reader(nn.Module):
         length = moves.norm(dim=-1, keepdim=True)
         action = self.move(torch.cat([moves, length, moves/length.clamp_min(1.e-10)], -1))
         local = self.norm(self.site(torch.cat((geo, segment), -1)) + v + action.unsqueeze(-2))
-        # Four soft, non-exclusive trajectory segments. An empty segment supplies no fact.
+        # Four soft, non-exclusive trajectory segments. Only invalid sites are hard masked.
         weight = (self.send(local)+torch.log(.01+segment)).masked_fill(~mask[..., None], -1e6)
         weights = weight.softmax(-2)*mask[..., None]
         slots = weights.transpose(-1, -2) @ local
@@ -57,9 +58,15 @@ class Reader(nn.Module):
         risk = self.risk(torch.cat((action, mean, relations.flatten(-2)), -1)).squeeze(-1)
         return risk, self.witness(state).squeeze(-1), state
 
+    def forward(self, **inputs):
+        risk, first, state = self.raw(**inputs)
+        if self.share:
+            risk, _ = mass(risk, first, inputs["mask"])
+        return risk, first, state
+
     def conditional(self, first, state, missed):
         """Only verified local non-hits may enter missed. Occlusion supplies no update."""
-        if self.mode == "local":
+        if self.mode == "local" or self.share:
             return first
         count = missed.sum(-1, keepdim=True)
         past = (state*missed[..., None]).sum(-2, keepdim=True)/count[..., None].clamp_min(1)
@@ -96,7 +103,38 @@ def address_loss(score, target, mask):
     return (row*valid).sum()/valid.sum().clamp_min(1) + .12*(sets*has).sum()/has.sum().clamp_min(1)
 
 
+def mass(u, first, mask):
+    # Padding has no mass. Invalid actions (STOP or excluded) never enter training.
+    count = mask.sum(-1)
+    site = first.masked_fill(~mask, -1e6).logsumexp(-1)-count.clamp_min(1).to(u.dtype).log()
+    return torch.where(count > 0, torch.logaddexp(u, site), u), site
+
+
+def share_objective(model, inputs, y, proof):
+    u, first, _ = model.raw(**inputs)
+    mask = inputs["mask"]
+    risk, _ = mass(u, first, mask)
+    ok = y >= 0
+    hits = (proof & mask)[ok]
+    n = mask[ok].sum(-1)
+    k = hits.sum(-1)
+    if (n == 0).any() or ((k > 0) & (y[ok] != 1)).any():
+        raise ValueError("invalid proof allocation")
+    mean = (first[ok]*hits).sum(-1)/k.clamp_min(1)
+    value = torch.where(k > 0, mean-n.to(u.dtype).log(), u[ok])
+    ce = (F.softplus(risk[ok])-y[ok]*value).mean()
+    lengths = inputs["moves"].norm(dim=-1)
+    eq = torch.isclose(lengths[:, :, None], lengths[:, None], atol=1e-9, rtol=1e-9)
+    pairs = eq & (y[:, :, None] == 1) & (y[:, None] == 0)
+    loss = (F.softplus(risk[:, None]-risk[:, :, None])*pairs).sum()/pairs.sum().clamp_min(1)
+    return ce+.15*loss, torch.stack((ce, loss)).detach()
+
+
 def objective(model, inputs, y, proof, group_size, step):
+    if model.share:
+        if group_size != 1:
+            raise ValueError("V11 share target assumes one history per group")
+        return share_objective(model, inputs, y, proof)
     risk, first, state = model(**inputs)
     valid = y >= 0
     cost = ((F.softplus(risk)-risk*y)*valid).sum()/valid.sum().clamp_min(1)

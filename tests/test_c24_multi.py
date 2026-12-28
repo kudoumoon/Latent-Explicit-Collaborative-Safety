@@ -51,6 +51,9 @@ class MultiExport(unittest.TestCase):
 
     def test_no_dev_targets_before_seal(self):
         x = inputs()
+        # Three distinct locations for the geometry-only control. Equal toy
+        # features create an exact tie whose order can depend on GEMM roundoff.
+        x['geo'][..., :3] = np.eye(3)
         data = m.compact(x, np.broadcast_to(m.native.USE, x['moves'].shape[:2]))
         tr = dict(data, y=np.zeros((2, 34)), proof=np.zeros_like(data['mask']))
 
@@ -62,6 +65,7 @@ class MultiExport(unittest.TestCase):
         with patch.object(m.native, 'targets', side_effect=AssertionError('evaluation')), \
                 patch.object(m.train, 'fit', side_effect=fake_fit):
             with torch.random.fork_rng(devices=[]):
+                torch.manual_seed(m.train.SEED)
                 pred, traces = m.predict(Path('.'), tr, data, 'cpu')
         self.assertEqual(set(traces), set(m.FITS))
         self.assertFalse({'proof', 'label', 'y'} & pred.keys())
