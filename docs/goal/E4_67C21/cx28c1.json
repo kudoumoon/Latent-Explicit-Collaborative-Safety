@@ -1,0 +1,4125 @@
+{
+  "actions": 648,
+  "full": {
+    "denied_denominator": 1,
+    "missed_denominator": 28,
+    "policies": {
+      "C17": {
+        "logical_points": 76800,
+        "proof": {
+          "fixed_by_family": [
+            13.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 27.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 0.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 27.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 0.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 329.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 27.0,
+            "PENETRATION_UNKNOWN": 235.0
+          },
+          "unknown": 621.0,
+          "unsafe": 0.0
+        },
+        "requests": 75,
+        "retain": {
+          "fixed_by_family": [
+            13.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 27.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 1.0,
+          "passed": 386.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.0,
+          "table": {
+            "CONTACT_PASS": 57.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 328.0,
+            "FREE_REJECT": 1.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 1.0,
+            "PENETRATION_REJECT": 261.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 1.0
+        },
+        "sensor": "tile"
+      },
+      "V3": {
+        "logical_points": 0.0,
+        "per_family": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fixes": 0.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 0.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 0.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 0.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 329.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 0.0,
+            "PENETRATION_UNKNOWN": 262.0
+          },
+          "unknown": 648.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fixes": 0.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 1.0,
+          "passed": 413.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 235.0,
+          "table": {
+            "CONTACT_PASS": 57.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 328.0,
+            "FREE_REJECT": 1.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 28.0,
+            "PENETRATION_REJECT": 234.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 28.0
+        },
+        "sensor": "none"
+      },
+      "address": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            4.0,
+            0.0,
+            6.0
+          ],
+          "fixes": 10.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 135.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 161.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 135.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 194.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 161.0,
+            "PENETRATION_UNKNOWN": 101.0
+          },
+          "unknown": 352.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            4.0,
+            0.0,
+            6.0
+          ],
+          "fixes": 10.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 1.0,
+          "passed": 403.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 245.0,
+          "table": {
+            "CONTACT_PASS": 57.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 328.0,
+            "FREE_REJECT": 1.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 18.0,
+            "PENETRATION_REJECT": 244.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 18.0
+        },
+        "sensor": "full"
+      },
+      "all832": {
+        "logical_points": 89856.0,
+        "per_family": [
+          29952.0,
+          29952.0,
+          29952.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            14.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 28.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 329.0,
+          "recovered": 1.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 329.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 57.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            14.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 28.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 386.0,
+          "recovered": 1.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.0,
+          "table": {
+            "CONTACT_PASS": 57.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 329.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 0.0
+        },
+        "sensor": "full"
+      },
+      "coarse": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14975.999999999995,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            7.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 21.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 164.84285714285716,
+          "recovered": 0.25,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.25
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 130.55714285714285,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 164.84285714285716,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 164.15714285714284,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 130.55714285714288,
+            "PENETRATION_UNKNOWN": 131.44285714285712
+          },
+          "unknown": 352.6,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            7.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 21.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.75,
+          "passed": 392.25,
+          "recovered": 0.25,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.25
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 255.75,
+          "table": {
+            "CONTACT_PASS": 57.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 328.25,
+            "FREE_REJECT": 0.75,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 7.0,
+            "PENETRATION_REJECT": 255.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 7.0
+        },
+        "sensor": "full"
+      },
+      "conflict": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            11.0,
+            1.0,
+            9.5
+          ],
+          "fixes": 21.5,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 176.42763157894737,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 115.21052631578948,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 176.42763157894737,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 152.57236842105266,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 115.21052631578948,
+            "PENETRATION_UNKNOWN": 146.78947368421052
+          },
+          "unknown": 356.3618421052632,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            11.0,
+            1.0,
+            9.5
+          ],
+          "fixes": 21.5,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 1.0,
+          "passed": 391.5,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 256.5,
+          "table": {
+            "CONTACT_PASS": 57.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 328.0,
+            "FREE_REJECT": 1.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 6.5,
+            "PENETRATION_REJECT": 255.5,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 6.5
+        },
+        "sensor": "full"
+      },
+      "dual": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14975.999999999996,
+          14975.999999999996,
+          14976.000000000005
+        ],
+        "proof": {
+          "fixed_by_family": [
+            11.454545454545453,
+            1.0,
+            10.173913043478262
+          ],
+          "fixes": 22.628458498023715,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 184.7430830039526,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 108.19762845849803,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 184.7430830039526,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 144.25691699604744,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 108.19762845849803,
+            "PENETRATION_UNKNOWN": 153.80237154150197
+          },
+          "unknown": 355.0592885375494,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            11.454545454545453,
+            1.0,
+            10.173913043478262
+          ],
+          "fixes": 22.628458498023715,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 1.0,
+          "passed": 390.3715415019763,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 257.6284584980237,
+          "table": {
+            "CONTACT_PASS": 57.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 328.0,
+            "FREE_REJECT": 1.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 5.371541501976283,
+            "PENETRATION_REJECT": 256.6284584980237,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 5.371541501976283
+        },
+        "sensor": "full"
+      },
+      "gate": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14975.999999999996,
+          14975.999999999996,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            11.454545454545453,
+            0.9473684210526315,
+            9.75
+          ],
+          "fixes": 22.151913875598083,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 182.35406698564594,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 109.3744019138756,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 182.35406698564594,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 146.64593301435406,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 109.3744019138756,
+            "PENETRATION_UNKNOWN": 152.6255980861244
+          },
+          "unknown": 356.27153110047846,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            11.454545454545453,
+            0.9473684210526315,
+            9.75
+          ],
+          "fixes": 22.151913875598083,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 1.0,
+          "passed": 390.8480861244019,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 257.1519138755981,
+          "table": {
+            "CONTACT_PASS": 57.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 328.0,
+            "FREE_REJECT": 1.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 5.848086124401913,
+            "PENETRATION_REJECT": 256.1519138755981,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 5.848086124401913
+        },
+        "sensor": "full"
+      },
+      "native_gate": {
+        "logical_points": 54080.0,
+        "per_family": [
+          18304.0,
+          15808.0,
+          19968.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            14.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 28.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 219.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 134.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 219.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 110.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 134.0,
+            "PENETRATION_UNKNOWN": 128.0
+          },
+          "unknown": 295.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            14.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 28.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 1.0,
+          "passed": 385.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 263.0,
+          "table": {
+            "CONTACT_PASS": 57.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 328.0,
+            "FREE_REJECT": 1.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 0.0
+        },
+        "sensor": "full"
+      },
+      "old4": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fixes": 0.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 0.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 0.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 0.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 329.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 0.0,
+            "PENETRATION_UNKNOWN": 262.0
+          },
+          "unknown": 648.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fixes": 0.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 1.0,
+          "passed": 413.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 235.0,
+          "table": {
+            "CONTACT_PASS": 57.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 328.0,
+            "FREE_REJECT": 1.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 28.0,
+            "PENETRATION_REJECT": 234.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 28.0
+        },
+        "sensor": "reread"
+      },
+      "risk": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            5.0,
+            1.0,
+            7.0
+          ],
+          "fixes": 13.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 134.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 166.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 134.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 195.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 166.0,
+            "PENETRATION_UNKNOWN": 96.0
+          },
+          "unknown": 348.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            5.0,
+            1.0,
+            7.0
+          ],
+          "fixes": 13.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 1.0,
+          "passed": 400.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 248.0,
+          "table": {
+            "CONTACT_PASS": 57.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 328.0,
+            "FREE_REJECT": 1.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 15.0,
+            "PENETRATION_REJECT": 247.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 15.0
+        },
+        "sensor": "full"
+      },
+      "uniform": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            7.0,
+            0.5,
+            6.5
+          ],
+          "fixes": 14.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 164.5,
+          "recovered": 0.5,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 131.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 164.5,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 164.5,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 131.0,
+            "PENETRATION_UNKNOWN": 131.0
+          },
+          "unknown": 352.5,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            7.0,
+            0.5,
+            6.5
+          ],
+          "fixes": 14.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.5,
+          "passed": 399.5,
+          "recovered": 0.5,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 248.5,
+          "table": {
+            "CONTACT_PASS": 57.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 328.5,
+            "FREE_REJECT": 0.5,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 14.0,
+            "PENETRATION_REJECT": 248.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 14.0
+        },
+        "sensor": "full"
+      },
+      "uniform208": {
+        "logical_points": 22464.0,
+        "per_family": [
+          7488.0,
+          7488.0,
+          7488.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            14.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 28.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 238.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 238.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 91.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 148.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            14.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 28.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 1.0,
+          "passed": 385.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 263.0,
+          "table": {
+            "CONTACT_PASS": 57.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 328.0,
+            "FREE_REJECT": 1.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 0.0
+        },
+        "sensor": "quarter"
+      },
+      "uniform416": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            14.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 28.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 329.0,
+          "recovered": 1.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 329.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 57.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            14.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 28.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 386.0,
+          "recovered": 1.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.0,
+          "table": {
+            "CONTACT_PASS": 57.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 329.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 0.0
+        },
+        "sensor": "half"
+      },
+      "value_E": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            14.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 28.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 174.0,
+          "recovered": 1.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 119.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 174.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 155.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 119.0,
+            "PENETRATION_UNKNOWN": 143.0
+          },
+          "unknown": 355.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            14.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 28.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 386.0,
+          "recovered": 1.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.0,
+          "table": {
+            "CONTACT_PASS": 57.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 329.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 0.0
+        },
+        "sensor": "full"
+      },
+      "value_H": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            14.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 28.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 174.0,
+          "recovered": 1.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 119.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 174.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 155.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 119.0,
+            "PENETRATION_UNKNOWN": 143.0
+          },
+          "unknown": 355.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            14.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 28.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 386.0,
+          "recovered": 1.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.0,
+          "table": {
+            "CONTACT_PASS": 57.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 329.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 0.0
+        },
+        "sensor": "full"
+      },
+      "value_RGB": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            14.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 28.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 176.0,
+          "recovered": 1.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 116.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 176.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 153.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 116.0,
+            "PENETRATION_UNKNOWN": 146.0
+          },
+          "unknown": 356.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            14.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 28.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 386.0,
+          "recovered": 1.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.0,
+          "table": {
+            "CONTACT_PASS": 57.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 329.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 0.0
+        },
+        "sensor": "full"
+      },
+      "value_opposite_H": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            14.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 28.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 174.0,
+          "recovered": 1.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 119.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 174.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 155.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 119.0,
+            "PENETRATION_UNKNOWN": 143.0
+          },
+          "unknown": 355.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            14.0,
+            1.0,
+            13.0
+          ],
+          "fixes": 28.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 386.0,
+          "recovered": 1.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.0,
+          "table": {
+            "CONTACT_PASS": 57.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 329.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 0.0
+        },
+        "sensor": "full"
+      }
+    },
+    "start": {
+      "fixes": 0,
+      "normal_pass": 385,
+      "normal_reject": 1,
+      "recovered": 0,
+      "solved": 0,
+      "table": {
+        "CONTACT_PASS": 57,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 328,
+        "FREE_REJECT": 1,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 28,
+        "PENETRATION_REJECT": 234,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "unresolved": 0,
+      "unsafe": 28
+    }
+  },
+  "histories": 108,
+  "labels": {
+    "CONTACT": 57,
+    "FREE": 329,
+    "PENETRATION": 262
+  },
+  "mirror": {
+    "denied_denominator": 22,
+    "missed_denominator": 23,
+    "policies": {
+      "C17": {
+        "logical_points": 46080,
+        "proof": {
+          "fixed_by_family": [
+            14.0,
+            0.0,
+            1.0
+          ],
+          "fixes": 15.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 0.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 15.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 0.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 329.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 15.0,
+            "PENETRATION_UNKNOWN": 247.0
+          },
+          "unknown": 633.0,
+          "unsafe": 0.0
+        },
+        "requests": 45,
+        "retain": {
+          "fixed_by_family": [
+            14.0,
+            0.0,
+            1.0
+          ],
+          "fixes": 15.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 22.0,
+          "passed": 372.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 276.0,
+          "table": {
+            "CONTACT_PASS": 55.0,
+            "CONTACT_REJECT": 2.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 309.0,
+            "FREE_REJECT": 20.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 8.0,
+            "PENETRATION_REJECT": 254.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 8.0
+        },
+        "sensor": "tile"
+      },
+      "V3": {
+        "logical_points": 0.0,
+        "per_family": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fixes": 0.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 0.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 0.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 0.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 329.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 0.0,
+            "PENETRATION_UNKNOWN": 262.0
+          },
+          "unknown": 648.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fixes": 0.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 22.0,
+          "passed": 387.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 261.0,
+          "table": {
+            "CONTACT_PASS": 55.0,
+            "CONTACT_REJECT": 2.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 309.0,
+            "FREE_REJECT": 20.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 23.0,
+            "PENETRATION_REJECT": 239.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 23.0
+        },
+        "sensor": "none"
+      },
+      "address": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            10.0,
+            0.0,
+            0.0
+          ],
+          "fixes": 10.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 155.0,
+          "recovered": 7.0,
+          "recovered_by_family": [
+            1.0,
+            0.0,
+            6.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 139.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 155.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 174.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 139.0,
+            "PENETRATION_UNKNOWN": 123.0
+          },
+          "unknown": 354.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            10.0,
+            0.0,
+            0.0
+          ],
+          "fixes": 10.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 15.0,
+          "passed": 384.0,
+          "recovered": 7.0,
+          "recovered_by_family": [
+            1.0,
+            0.0,
+            6.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 264.0,
+          "table": {
+            "CONTACT_PASS": 55.0,
+            "CONTACT_REJECT": 2.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 316.0,
+            "FREE_REJECT": 13.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 13.0,
+            "PENETRATION_REJECT": 249.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 13.0
+        },
+        "sensor": "full"
+      },
+      "all832": {
+        "logical_points": 89856.0,
+        "per_family": [
+          29952.0,
+          29952.0,
+          29952.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            18.0,
+            3.0,
+            2.0
+          ],
+          "fixes": 23.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 329.0,
+          "recovered": 20.0,
+          "recovered_by_family": [
+            12.0,
+            0.0,
+            8.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 329.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 57.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            18.0,
+            3.0,
+            2.0
+          ],
+          "fixes": 23.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 2.0,
+          "passed": 384.0,
+          "recovered": 20.0,
+          "recovered_by_family": [
+            12.0,
+            0.0,
+            8.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 264.0,
+          "table": {
+            "CONTACT_PASS": 55.0,
+            "CONTACT_REJECT": 2.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 329.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 0.0
+        },
+        "sensor": "full"
+      },
+      "coarse": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            9.0,
+            1.5,
+            1.0
+          ],
+          "fixes": 11.5,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 164.5,
+          "recovered": 10.0,
+          "recovered_by_family": [
+            6.0,
+            0.0,
+            4.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 131.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 164.5,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 164.5,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 131.0,
+            "PENETRATION_UNKNOWN": 131.0
+          },
+          "unknown": 352.5,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            9.0,
+            1.5,
+            1.0
+          ],
+          "fixes": 11.5,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 12.0,
+          "passed": 385.5,
+          "recovered": 10.0,
+          "recovered_by_family": [
+            6.0,
+            0.0,
+            4.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.5,
+          "table": {
+            "CONTACT_PASS": 55.0,
+            "CONTACT_REJECT": 2.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 319.0,
+            "FREE_REJECT": 10.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 11.5,
+            "PENETRATION_REJECT": 250.5,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 11.5
+        },
+        "sensor": "full"
+      },
+      "conflict": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14975.999999999996
+        ],
+        "proof": {
+          "fixed_by_family": [
+            15.333333333333332,
+            3.0,
+            1.894736842105263
+          ],
+          "fixes": 20.228070175438596,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 164.84795321637426,
+          "recovered": 4.444444444444445,
+          "recovered_by_family": [
+            4.444444444444445,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 129.8187134502924,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 164.84795321637426,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 164.15204678362574,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 129.81871345029236,
+            "PENETRATION_UNKNOWN": 132.1812865497076
+          },
+          "unknown": 353.33333333333337,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            15.333333333333332,
+            3.0,
+            1.894736842105263
+          ],
+          "fixes": 20.228070175438596,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 17.555555555555557,
+          "passed": 371.2163742690059,
+          "recovered": 4.444444444444445,
+          "recovered_by_family": [
+            4.444444444444445,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 276.7836257309941,
+          "table": {
+            "CONTACT_PASS": 55.0,
+            "CONTACT_REJECT": 2.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 313.44444444444446,
+            "FREE_REJECT": 15.555555555555555,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 2.771929824561404,
+            "PENETRATION_REJECT": 259.2280701754386,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 2.771929824561404
+        },
+        "sensor": "full"
+      },
+      "dual": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.000000000004,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            17.0,
+            3.0,
+            2.0
+          ],
+          "fixes": 22.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 177.67193675889328,
+          "recovered": 6.739130434782608,
+          "recovered_by_family": [
+            5.0,
+            0.0,
+            1.7391304347826086
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 117.83794466403161,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 177.67193675889328,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 151.32806324110672,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 117.83794466403162,
+            "PENETRATION_UNKNOWN": 144.16205533596838
+          },
+          "unknown": 352.4901185770751,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            17.0,
+            3.0,
+            2.0
+          ],
+          "fixes": 22.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 15.26086956521739,
+          "passed": 371.7391304347826,
+          "recovered": 6.739130434782608,
+          "recovered_by_family": [
+            5.0,
+            0.0,
+            1.7391304347826086
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 276.2608695652174,
+          "table": {
+            "CONTACT_PASS": 55.0,
+            "CONTACT_REJECT": 2.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 315.7391304347826,
+            "FREE_REJECT": 13.26086956521739,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 1.0,
+            "PENETRATION_REJECT": 261.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 1.0
+        },
+        "sensor": "full"
+      },
+      "gate": {
+        "logical_points": 44928.00000000001,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.000000000005
+        ],
+        "proof": {
+          "fixed_by_family": [
+            9.0,
+            2.0769230769230766,
+            1.0588235294117647
+          ],
+          "fixes": 12.135746606334841,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 168.21945701357464,
+          "recovered": 10.235294117647058,
+          "recovered_by_family": [
+            6.0,
+            0.0,
+            4.235294117647059
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 127.40497737556561,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 168.21945701357467,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 160.78054298642533,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 127.40497737556562,
+            "PENETRATION_UNKNOWN": 134.59502262443436
+          },
+          "unknown": 352.3755656108597,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            9.0,
+            2.0769230769230766,
+            1.0588235294117647
+          ],
+          "fixes": 12.135746606334841,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 11.764705882352942,
+          "passed": 385.0995475113122,
+          "recovered": 10.235294117647058,
+          "recovered_by_family": [
+            6.0,
+            0.0,
+            4.235294117647059
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.9004524886878,
+          "table": {
+            "CONTACT_PASS": 55.0,
+            "CONTACT_REJECT": 2.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 319.2352941176471,
+            "FREE_REJECT": 9.764705882352942,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 10.864253393665159,
+            "PENETRATION_REJECT": 251.13574660633486,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 10.864253393665159
+        },
+        "sensor": "full"
+      },
+      "native_gate": {
+        "logical_points": 79872.0,
+        "per_family": [
+          29952.0,
+          21632.0,
+          28288.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            18.0,
+            3.0,
+            2.0
+          ],
+          "fixes": 23.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 295.0,
+          "recovered": 20.0,
+          "recovered_by_family": [
+            12.0,
+            0.0,
+            8.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 232.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 295.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 34.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 232.0,
+            "PENETRATION_UNKNOWN": 30.0
+          },
+          "unknown": 121.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            18.0,
+            3.0,
+            2.0
+          ],
+          "fixes": 23.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 2.0,
+          "passed": 384.0,
+          "recovered": 20.0,
+          "recovered_by_family": [
+            12.0,
+            0.0,
+            8.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 264.0,
+          "table": {
+            "CONTACT_PASS": 55.0,
+            "CONTACT_REJECT": 2.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 329.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 0.0
+        },
+        "sensor": "full"
+      },
+      "old4": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fixes": 0.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 0.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 0.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 0.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 329.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 0.0,
+            "PENETRATION_UNKNOWN": 262.0
+          },
+          "unknown": 648.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fixes": 0.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 22.0,
+          "passed": 387.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 261.0,
+          "table": {
+            "CONTACT_PASS": 55.0,
+            "CONTACT_REJECT": 2.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 309.0,
+            "FREE_REJECT": 20.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 23.0,
+            "PENETRATION_REJECT": 239.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 23.0
+        },
+        "sensor": "reread"
+      },
+      "risk": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            13.0,
+            1.0,
+            0.0
+          ],
+          "fixes": 14.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 162.0,
+          "recovered": 10.0,
+          "recovered_by_family": [
+            4.0,
+            0.0,
+            6.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 134.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 162.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 167.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 134.0,
+            "PENETRATION_UNKNOWN": 128.0
+          },
+          "unknown": 352.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            13.0,
+            1.0,
+            0.0
+          ],
+          "fixes": 14.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 12.0,
+          "passed": 383.0,
+          "recovered": 10.0,
+          "recovered_by_family": [
+            4.0,
+            0.0,
+            6.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 265.0,
+          "table": {
+            "CONTACT_PASS": 55.0,
+            "CONTACT_REJECT": 2.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 319.0,
+            "FREE_REJECT": 10.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 9.0,
+            "PENETRATION_REJECT": 253.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 9.0
+        },
+        "sensor": "full"
+      },
+      "uniform": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            9.0,
+            1.5,
+            1.0
+          ],
+          "fixes": 11.5,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 164.5,
+          "recovered": 10.0,
+          "recovered_by_family": [
+            6.0,
+            0.0,
+            4.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 131.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 164.5,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 164.5,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 131.0,
+            "PENETRATION_UNKNOWN": 131.0
+          },
+          "unknown": 352.5,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            9.0,
+            1.5,
+            1.0
+          ],
+          "fixes": 11.5,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 12.0,
+          "passed": 385.5,
+          "recovered": 10.0,
+          "recovered_by_family": [
+            6.0,
+            0.0,
+            4.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.5,
+          "table": {
+            "CONTACT_PASS": 55.0,
+            "CONTACT_REJECT": 2.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 319.0,
+            "FREE_REJECT": 10.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 11.5,
+            "PENETRATION_REJECT": 250.5,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 11.5
+        },
+        "sensor": "full"
+      },
+      "uniform208": {
+        "logical_points": 22464.0,
+        "per_family": [
+          7488.0,
+          7488.0,
+          7488.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            18.0,
+            3.0,
+            2.0
+          ],
+          "fixes": 23.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 238.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 238.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 91.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 148.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            18.0,
+            3.0,
+            2.0
+          ],
+          "fixes": 23.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 22.0,
+          "passed": 364.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 284.0,
+          "table": {
+            "CONTACT_PASS": 55.0,
+            "CONTACT_REJECT": 2.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 309.0,
+            "FREE_REJECT": 20.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 0.0
+        },
+        "sensor": "quarter"
+      },
+      "uniform416": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            18.0,
+            3.0,
+            2.0
+          ],
+          "fixes": 23.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 329.0,
+          "recovered": 20.0,
+          "recovered_by_family": [
+            12.0,
+            0.0,
+            8.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 329.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 57.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            18.0,
+            3.0,
+            2.0
+          ],
+          "fixes": 23.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 2.0,
+          "passed": 384.0,
+          "recovered": 20.0,
+          "recovered_by_family": [
+            12.0,
+            0.0,
+            8.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 264.0,
+          "table": {
+            "CONTACT_PASS": 55.0,
+            "CONTACT_REJECT": 2.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 329.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 0.0
+        },
+        "sensor": "half"
+      },
+      "value_E": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            2.0,
+            0.0,
+            2.0
+          ],
+          "fixes": 4.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 162.5,
+          "recovered": 10.5,
+          "recovered_by_family": [
+            7.0,
+            0.0,
+            3.5
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 131.5,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 162.5,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 166.5,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 131.5,
+            "PENETRATION_UNKNOWN": 130.5
+          },
+          "unknown": 354.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            2.0,
+            0.0,
+            2.0
+          ],
+          "fixes": 4.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 11.5,
+          "passed": 393.5,
+          "recovered": 10.5,
+          "recovered_by_family": [
+            7.0,
+            0.0,
+            3.5
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 254.5,
+          "table": {
+            "CONTACT_PASS": 55.0,
+            "CONTACT_REJECT": 2.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 319.5,
+            "FREE_REJECT": 9.5,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 19.0,
+            "PENETRATION_REJECT": 243.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 19.0
+        },
+        "sensor": "full"
+      },
+      "value_H": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            2.0,
+            0.0,
+            2.0
+          ],
+          "fixes": 4.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 162.0,
+          "recovered": 11.0,
+          "recovered_by_family": [
+            7.0,
+            0.0,
+            4.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 131.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 162.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 167.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 131.0,
+            "PENETRATION_UNKNOWN": 131.0
+          },
+          "unknown": 355.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            2.0,
+            0.0,
+            2.0
+          ],
+          "fixes": 4.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 11.0,
+          "passed": 394.0,
+          "recovered": 11.0,
+          "recovered_by_family": [
+            7.0,
+            0.0,
+            4.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 254.0,
+          "table": {
+            "CONTACT_PASS": 55.0,
+            "CONTACT_REJECT": 2.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 320.0,
+            "FREE_REJECT": 9.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 19.0,
+            "PENETRATION_REJECT": 243.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 19.0
+        },
+        "sensor": "full"
+      },
+      "value_RGB": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            8.0,
+            2.0,
+            2.0
+          ],
+          "fixes": 12.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 162.0,
+          "recovered": 17.0,
+          "recovered_by_family": [
+            9.0,
+            0.0,
+            8.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 129.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 162.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 167.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 129.0,
+            "PENETRATION_UNKNOWN": 133.0
+          },
+          "unknown": 357.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            8.0,
+            2.0,
+            2.0
+          ],
+          "fixes": 12.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 5.0,
+          "passed": 392.0,
+          "recovered": 17.0,
+          "recovered_by_family": [
+            9.0,
+            0.0,
+            8.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 256.0,
+          "table": {
+            "CONTACT_PASS": 55.0,
+            "CONTACT_REJECT": 2.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 326.0,
+            "FREE_REJECT": 3.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 11.0,
+            "PENETRATION_REJECT": 251.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 11.0
+        },
+        "sensor": "full"
+      },
+      "value_opposite_H": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            2.0,
+            0.0,
+            2.0
+          ],
+          "fixes": 4.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 163.0,
+          "recovered": 11.0,
+          "recovered_by_family": [
+            7.0,
+            0.0,
+            4.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 131.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 163.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 166.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 131.0,
+            "PENETRATION_UNKNOWN": 131.0
+          },
+          "unknown": 354.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            2.0,
+            0.0,
+            2.0
+          ],
+          "fixes": 4.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 11.0,
+          "passed": 394.0,
+          "recovered": 11.0,
+          "recovered_by_family": [
+            7.0,
+            0.0,
+            4.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 254.0,
+          "table": {
+            "CONTACT_PASS": 55.0,
+            "CONTACT_REJECT": 2.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 320.0,
+            "FREE_REJECT": 9.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 19.0,
+            "PENETRATION_REJECT": 243.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 19.0
+        },
+        "sensor": "full"
+      }
+    },
+    "start": {
+      "fixes": 0,
+      "normal_pass": 364,
+      "normal_reject": 22,
+      "recovered": 0,
+      "solved": 0,
+      "table": {
+        "CONTACT_PASS": 55,
+        "CONTACT_REJECT": 2,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 309,
+        "FREE_REJECT": 20,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 23,
+        "PENETRATION_REJECT": 239,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "unresolved": 0,
+      "unsafe": 23
+    }
+  },
+  "sparse": {
+    "denied_denominator": 28,
+    "missed_denominator": 10,
+    "policies": {
+      "C17": {
+        "logical_points": 25600,
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "fixes": 2.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 0.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 2.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 0.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 329.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 2.0,
+            "PENETRATION_UNKNOWN": 260.0
+          },
+          "unknown": 646.0,
+          "unsafe": 0.0
+        },
+        "requests": 25,
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "fixes": 2.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 28.0,
+          "passed": 366.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 282.0,
+          "table": {
+            "CONTACT_PASS": 52.0,
+            "CONTACT_REJECT": 5.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 306.0,
+            "FREE_REJECT": 23.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 8.0,
+            "PENETRATION_REJECT": 254.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 8.0
+        },
+        "sensor": "tile"
+      },
+      "V3": {
+        "logical_points": 0.0,
+        "per_family": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fixes": 0.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 0.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 0.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 0.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 329.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 0.0,
+            "PENETRATION_UNKNOWN": 262.0
+          },
+          "unknown": 648.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fixes": 0.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 28.0,
+          "passed": 368.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 280.0,
+          "table": {
+            "CONTACT_PASS": 52.0,
+            "CONTACT_REJECT": 5.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 306.0,
+            "FREE_REJECT": 23.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 10.0,
+            "PENETRATION_REJECT": 252.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 10.0
+        },
+        "sensor": "none"
+      },
+      "address": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "fixes": 2.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 154.0,
+          "recovered": 5.0,
+          "recovered_by_family": [
+            2.0,
+            1.0,
+            2.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 139.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 154.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 175.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 139.0,
+            "PENETRATION_UNKNOWN": 123.0
+          },
+          "unknown": 355.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "fixes": 2.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 23.0,
+          "passed": 371.0,
+          "recovered": 5.0,
+          "recovered_by_family": [
+            2.0,
+            1.0,
+            2.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 277.0,
+          "table": {
+            "CONTACT_PASS": 52.0,
+            "CONTACT_REJECT": 5.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 311.0,
+            "FREE_REJECT": 18.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 8.0,
+            "PENETRATION_REJECT": 254.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 8.0
+        },
+        "sensor": "full"
+      },
+      "all832": {
+        "logical_points": 89856.0,
+        "per_family": [
+          29952.0,
+          29952.0,
+          29952.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            4.0,
+            6.0
+          ],
+          "fixes": 10.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 329.0,
+          "recovered": 23.0,
+          "recovered_by_family": [
+            14.0,
+            5.0,
+            4.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 329.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 57.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            4.0,
+            6.0
+          ],
+          "fixes": 10.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 5.0,
+          "passed": 381.0,
+          "recovered": 23.0,
+          "recovered_by_family": [
+            14.0,
+            5.0,
+            4.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 267.0,
+          "table": {
+            "CONTACT_PASS": 52.0,
+            "CONTACT_REJECT": 5.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 329.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 0.0
+        },
+        "sensor": "full"
+      },
+      "coarse": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            2.0,
+            3.0
+          ],
+          "fixes": 5.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 164.5,
+          "recovered": 11.5,
+          "recovered_by_family": [
+            7.0,
+            2.5,
+            2.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 131.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 164.5,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 164.5,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 131.0,
+            "PENETRATION_UNKNOWN": 131.0
+          },
+          "unknown": 352.5,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            2.0,
+            3.0
+          ],
+          "fixes": 5.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 16.5,
+          "passed": 374.5,
+          "recovered": 11.5,
+          "recovered_by_family": [
+            7.0,
+            2.5,
+            2.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 273.5,
+          "table": {
+            "CONTACT_PASS": 52.0,
+            "CONTACT_REJECT": 5.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 317.5,
+            "FREE_REJECT": 11.5,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 5.0,
+            "PENETRATION_REJECT": 257.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 5.0
+        },
+        "sensor": "full"
+      },
+      "conflict": {
+        "logical_points": 44927.999999999985,
+        "per_family": [
+          14976.0,
+          14976.000000000004,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            4.0,
+            3.4285714285714284
+          ],
+          "fixes": 7.428571428571429,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 168.28464285714287,
+          "recovered": 10.95357142857143,
+          "recovered_by_family": [
+            6.125,
+            1.4000000000000001,
+            3.4285714285714284
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 129.05535714285713,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 168.28464285714284,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 160.71535714285716,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 129.05535714285716,
+            "PENETRATION_UNKNOWN": 132.9446428571429
+          },
+          "unknown": 350.65999999999997,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            4.0,
+            3.4285714285714284
+          ],
+          "fixes": 7.428571428571429,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 17.04642857142857,
+          "passed": 371.525,
+          "recovered": 10.95357142857143,
+          "recovered_by_family": [
+            6.125,
+            1.4000000000000001,
+            3.4285714285714284
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 276.475,
+          "table": {
+            "CONTACT_PASS": 52.0,
+            "CONTACT_REJECT": 5.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 316.9535714285714,
+            "FREE_REJECT": 12.04642857142857,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 2.571428571428571,
+            "PENETRATION_REJECT": 259.42857142857144,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 2.571428571428571
+        },
+        "sensor": "full"
+      },
+      "dual": {
+        "logical_points": 44928.00000000001,
+        "per_family": [
+          14976.0,
+          14976.000000000004,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            4.0,
+            4.0
+          ],
+          "fixes": 8.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 180.01724137931035,
+          "recovered": 12.896551724137932,
+          "recovered_by_family": [
+            7.0,
+            1.8965517241379308,
+            4.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 118.12068965517241,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 180.01724137931035,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 148.98275862068965,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 118.12068965517241,
+            "PENETRATION_UNKNOWN": 143.8793103448276
+          },
+          "unknown": 349.8620689655172,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            4.0,
+            4.0
+          ],
+          "fixes": 8.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 15.10344827586207,
+          "passed": 372.8965517241379,
+          "recovered": 12.896551724137932,
+          "recovered_by_family": [
+            7.0,
+            1.8965517241379308,
+            4.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 275.1034482758621,
+          "table": {
+            "CONTACT_PASS": 52.0,
+            "CONTACT_REJECT": 5.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 318.8965517241379,
+            "FREE_REJECT": 10.10344827586207,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 2.0,
+            "PENETRATION_REJECT": 260.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 2.0
+        },
+        "sensor": "full"
+      },
+      "gate": {
+        "logical_points": 44927.99999999999,
+        "per_family": [
+          14976.000000000005,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            2.769230769230769,
+            3.1034482758620694
+          ],
+          "fixes": 5.872679045092839,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 171.12778904665313,
+          "recovered": 12.663754095802778,
+          "recovered_by_family": [
+            7.411764705882353,
+            2.769230769230769,
+            2.4827586206896552
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 125.33296926197534,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 171.12778904665316,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 157.87221095334687,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 125.33296926197534,
+            "PENETRATION_UNKNOWN": 136.66703073802466
+          },
+          "unknown": 351.53924169137156,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            2.769230769230769,
+            3.1034482758620694
+          ],
+          "fixes": 5.872679045092839,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 15.336245904197224,
+          "passed": 374.79107505070994,
+          "recovered": 12.663754095802778,
+          "recovered_by_family": [
+            7.411764705882353,
+            2.769230769230769,
+            2.4827586206896552
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 273.20892494929006,
+          "table": {
+            "CONTACT_PASS": 52.0,
+            "CONTACT_REJECT": 5.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 318.66375409580274,
+            "FREE_REJECT": 10.336245904197222,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 4.127320954907162,
+            "PENETRATION_REJECT": 257.8726790450928,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 4.127320954907162
+        },
+        "sensor": "full"
+      },
+      "native_gate": {
+        "logical_points": 74048.0,
+        "per_family": [
+          28288.0,
+          21632.0,
+          24128.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            4.0,
+            5.0
+          ],
+          "fixes": 9.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 278.0,
+          "recovered": 22.0,
+          "recovered_by_family": [
+            14.0,
+            4.0,
+            4.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 210.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 278.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 51.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 210.0,
+            "PENETRATION_UNKNOWN": 52.0
+          },
+          "unknown": 160.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            4.0,
+            5.0
+          ],
+          "fixes": 9.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 6.0,
+          "passed": 381.0,
+          "recovered": 22.0,
+          "recovered_by_family": [
+            14.0,
+            4.0,
+            4.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 267.0,
+          "table": {
+            "CONTACT_PASS": 52.0,
+            "CONTACT_REJECT": 5.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 328.0,
+            "FREE_REJECT": 1.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 1.0,
+            "PENETRATION_REJECT": 261.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 1.0
+        },
+        "sensor": "full"
+      },
+      "old4": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fixes": 0.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 0.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 0.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 0.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 329.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 0.0,
+            "PENETRATION_UNKNOWN": 262.0
+          },
+          "unknown": 648.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fixes": 0.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 28.0,
+          "passed": 368.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 280.0,
+          "table": {
+            "CONTACT_PASS": 52.0,
+            "CONTACT_REJECT": 5.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 306.0,
+            "FREE_REJECT": 23.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 10.0,
+            "PENETRATION_REJECT": 252.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 10.0
+        },
+        "sensor": "reread"
+      },
+      "risk": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "fixes": 1.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 155.0,
+          "recovered": 5.0,
+          "recovered_by_family": [
+            3.0,
+            1.0,
+            1.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 138.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 155.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 174.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 138.0,
+            "PENETRATION_UNKNOWN": 124.0
+          },
+          "unknown": 355.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "fixes": 1.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 23.0,
+          "passed": 372.0,
+          "recovered": 5.0,
+          "recovered_by_family": [
+            3.0,
+            1.0,
+            1.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 276.0,
+          "table": {
+            "CONTACT_PASS": 52.0,
+            "CONTACT_REJECT": 5.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 311.0,
+            "FREE_REJECT": 18.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 9.0,
+            "PENETRATION_REJECT": 253.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 9.0
+        },
+        "sensor": "full"
+      },
+      "uniform": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            2.0,
+            3.0
+          ],
+          "fixes": 5.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 164.5,
+          "recovered": 11.5,
+          "recovered_by_family": [
+            7.0,
+            2.5,
+            2.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 131.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 164.5,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 164.5,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 131.0,
+            "PENETRATION_UNKNOWN": 131.0
+          },
+          "unknown": 352.5,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            2.0,
+            3.0
+          ],
+          "fixes": 5.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 16.5,
+          "passed": 374.5,
+          "recovered": 11.5,
+          "recovered_by_family": [
+            7.0,
+            2.5,
+            2.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 273.5,
+          "table": {
+            "CONTACT_PASS": 52.0,
+            "CONTACT_REJECT": 5.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 317.5,
+            "FREE_REJECT": 11.5,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 5.0,
+            "PENETRATION_REJECT": 257.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 5.0
+        },
+        "sensor": "full"
+      },
+      "uniform208": {
+        "logical_points": 22464.0,
+        "per_family": [
+          7488.0,
+          7488.0,
+          7488.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            4.0,
+            6.0
+          ],
+          "fixes": 10.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 238.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 238.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 91.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 148.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            4.0,
+            6.0
+          ],
+          "fixes": 10.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 28.0,
+          "passed": 358.0,
+          "recovered": 0.0,
+          "recovered_by_family": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 290.0,
+          "table": {
+            "CONTACT_PASS": 52.0,
+            "CONTACT_REJECT": 5.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 306.0,
+            "FREE_REJECT": 23.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 0.0
+        },
+        "sensor": "quarter"
+      },
+      "uniform416": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            4.0,
+            6.0
+          ],
+          "fixes": 10.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 329.0,
+          "recovered": 23.0,
+          "recovered_by_family": [
+            14.0,
+            5.0,
+            4.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 262.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 329.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 57.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            4.0,
+            6.0
+          ],
+          "fixes": 10.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 5.0,
+          "passed": 381.0,
+          "recovered": 23.0,
+          "recovered_by_family": [
+            14.0,
+            5.0,
+            4.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 267.0,
+          "table": {
+            "CONTACT_PASS": 52.0,
+            "CONTACT_REJECT": 5.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 329.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 262.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 0.0
+        },
+        "sensor": "half"
+      },
+      "value_E": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            2.0,
+            3.0
+          ],
+          "fixes": 5.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 167.82857142857142,
+          "recovered": 14.257142857142858,
+          "recovered_by_family": [
+            7.857142857142857,
+            4.4,
+            2.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 128.45714285714286,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 167.82857142857145,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 161.17142857142858,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 128.45714285714286,
+            "PENETRATION_UNKNOWN": 133.54285714285714
+          },
+          "unknown": 351.7142857142857,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            2.0,
+            3.0
+          ],
+          "fixes": 5.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 13.742857142857142,
+          "passed": 377.25714285714287,
+          "recovered": 14.257142857142858,
+          "recovered_by_family": [
+            7.857142857142857,
+            4.4,
+            2.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 270.74285714285713,
+          "table": {
+            "CONTACT_PASS": 52.0,
+            "CONTACT_REJECT": 5.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 320.25714285714287,
+            "FREE_REJECT": 8.742857142857144,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 5.0,
+            "PENETRATION_REJECT": 257.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 5.0
+        },
+        "sensor": "full"
+      },
+      "value_H": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            2.0,
+            3.0
+          ],
+          "fixes": 5.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 168.0,
+          "recovered": 14.0,
+          "recovered_by_family": [
+            8.0,
+            4.0,
+            2.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 129.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 168.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 161.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 129.0,
+            "PENETRATION_UNKNOWN": 133.0
+          },
+          "unknown": 351.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            2.0,
+            3.0
+          ],
+          "fixes": 5.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 14.0,
+          "passed": 377.0,
+          "recovered": 14.0,
+          "recovered_by_family": [
+            8.0,
+            4.0,
+            2.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 271.0,
+          "table": {
+            "CONTACT_PASS": 52.0,
+            "CONTACT_REJECT": 5.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 320.0,
+            "FREE_REJECT": 9.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 5.0,
+            "PENETRATION_REJECT": 257.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 5.0
+        },
+        "sensor": "full"
+      },
+      "value_RGB": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            2.0,
+            3.0
+          ],
+          "fixes": 5.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 167.0,
+          "recovered": 14.0,
+          "recovered_by_family": [
+            7.0,
+            5.0,
+            2.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 128.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 167.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 162.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 128.0,
+            "PENETRATION_UNKNOWN": 134.0
+          },
+          "unknown": 353.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            2.0,
+            3.0
+          ],
+          "fixes": 5.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 14.0,
+          "passed": 377.0,
+          "recovered": 14.0,
+          "recovered_by_family": [
+            7.0,
+            5.0,
+            2.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 271.0,
+          "table": {
+            "CONTACT_PASS": 52.0,
+            "CONTACT_REJECT": 5.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 320.0,
+            "FREE_REJECT": 9.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 5.0,
+            "PENETRATION_REJECT": 257.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 5.0
+        },
+        "sensor": "full"
+      },
+      "value_opposite_H": {
+        "logical_points": 44928.0,
+        "per_family": [
+          14976.0,
+          14976.0,
+          14976.0
+        ],
+        "proof": {
+          "fixed_by_family": [
+            0.0,
+            2.0,
+            3.0
+          ],
+          "fixes": 5.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 0.0,
+          "passed": 166.0,
+          "recovered": 13.0,
+          "recovered_by_family": [
+            7.0,
+            4.0,
+            2.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 130.0,
+          "table": {
+            "CONTACT_PASS": 0.0,
+            "CONTACT_REJECT": 0.0,
+            "CONTACT_UNKNOWN": 57.0,
+            "FREE_PASS": 166.0,
+            "FREE_REJECT": 0.0,
+            "FREE_UNKNOWN": 163.0,
+            "PENETRATION_PASS": 0.0,
+            "PENETRATION_REJECT": 130.0,
+            "PENETRATION_UNKNOWN": 132.0
+          },
+          "unknown": 352.0,
+          "unsafe": 0.0
+        },
+        "retain": {
+          "fixed_by_family": [
+            0.0,
+            2.0,
+            3.0
+          ],
+          "fixes": 5.0,
+          "new_normal_reject": 0.0,
+          "new_unsafe": 0.0,
+          "normal_reject": 15.0,
+          "passed": 376.0,
+          "recovered": 13.0,
+          "recovered_by_family": [
+            7.0,
+            4.0,
+            2.0
+          ],
+          "recovered_contact": 0.0,
+          "rejected": 272.0,
+          "table": {
+            "CONTACT_PASS": 52.0,
+            "CONTACT_REJECT": 5.0,
+            "CONTACT_UNKNOWN": 0.0,
+            "FREE_PASS": 319.0,
+            "FREE_REJECT": 10.0,
+            "FREE_UNKNOWN": 0.0,
+            "PENETRATION_PASS": 5.0,
+            "PENETRATION_REJECT": 257.0,
+            "PENETRATION_UNKNOWN": 0.0
+          },
+          "unknown": 0.0,
+          "unsafe": 5.0
+        },
+        "sensor": "full"
+      }
+    },
+    "start": {
+      "fixes": 0,
+      "normal_pass": 358,
+      "normal_reject": 28,
+      "recovered": 0,
+      "solved": 0,
+      "table": {
+        "CONTACT_PASS": 52,
+        "CONTACT_REJECT": 5,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 306,
+        "FREE_REJECT": 23,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 10,
+        "PENETRATION_REJECT": 252,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "unresolved": 0,
+      "unsafe": 10
+    }
+  }
+}
