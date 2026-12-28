@@ -17,7 +17,16 @@ class ExpiryTest(unittest.TestCase):
             np.testing.assert_allclose(y, expected, rtol=0., atol=1e-9)
             self.assertEqual(at[0], 0.)
             self.assertEqual(at[-1], 1.)
-            self.assertTrue((piecewise(x, b, .8, v, 4) <= y+1e-10).all())
+            approx = piecewise(x, b, .8, v, 4)
+            self.assertTrue(((approx-y)*np.sign(v) >= -1e-10).all())
+            self.assertTrue((abs(approx-y) <= abs(v)/4+1.e-10).all())
+
+    def test_late_recession(self):
+        x, b = np.array([.8]), np.array([.15])
+        bound, _ = e.costs(x, b, .8, .1)
+        self.assertGreater(bound.min(), .199)
+        self.assertTrue((np.diff(bound[:, 0]) <= 1.e-10).all())
+        self.assertAlmostEqual(bound[0, 0], .25)
 
     def test_longer_does_not_certify_shorter(self):
         margin = .207+.1/6

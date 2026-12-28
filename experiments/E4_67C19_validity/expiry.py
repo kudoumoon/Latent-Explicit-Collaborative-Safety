@@ -28,7 +28,10 @@ SIZES = (1, 4, 16)
 def costs(x, b, length, rate):
     exact, t = extremum(x, b, length, rate)
     values = [piecewise(x, b, length, rate, n) for n in SIZES] + [exact]
-    require(np.all(np.diff(values, axis=0) >= -1.e-12), 'time enclosure')
+    direction = -1. if rate > 0 else 1.
+    require(np.all(direction*np.diff(values, axis=0) >= -1.e-12), 'time enclosure')
+    for n, approx in zip(SIZES, values[:-1], strict=True):
+        require(np.all(np.abs(approx-exact) <= abs(rate)/n+1.e-12), 'endpoint error')
     return np.stack(values), t
 
 

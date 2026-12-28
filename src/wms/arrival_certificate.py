@@ -15,12 +15,12 @@ def extremum(x, b, length, rate):
 
 
 def piecewise(x, b, length, rate, n):
-    """Conservative lower bound using a constant uncertainty radius per interval."""
+    """End-of-interval radius. Upper bound for +v, lower bound for -v."""
     require(isinstance(n, int) and n > 0 and length > abs(rate), 'segments')
     result = np.full(np.broadcast_shapes(x.shape, b.shape), np.inf)
     for j in range(n):
         t = np.clip(x/length, j/n, (j+1)/n)
-        bound = rate*(j if rate >= 0 else (j+1))/n
+        bound = rate*(j+1)/n
         result = np.minimum(result, np.hypot(x-length*t, b)+bound)
     return result
 
