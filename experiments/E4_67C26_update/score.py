@@ -50,7 +50,7 @@ def compare(a, b, unit, scene):
     diff = a.astype(float)-b
     ids, v = p.scoring.by_scene([diff], unit, scene)
     return dict(gain=int((diff > 0).sum()), loss=int((diff < 0).sum()), scenes=ids.tolist(),
-                delta=v.ravel().tolist(), macro=float(v.mean()), leave=p.scoring.leave(v.ravel()))
+                delta=v.ravel().tolist(), macro=float(v.mean()), leave=p.scoring.leave(v.ravel()).tolist())
 
 
 def score(x):
