@@ -87,3 +87,19 @@ class Reversal(unittest.TestCase):
         t = m.cluster(g, p, np.array([0, 1]), np.array([True, False, True]))
         self.assertEqual([t['pair_all'], t['pair_any'], t['macro']], [1, 2, .75])
         self.assertEqual(m.cluster([], [], [], []), {'n': 0})
+
+    def test_coverage_includes_unmatched_directions(self):
+        mapping = np.full((2, 90, 2, 144), -1, int)
+        mapping[0, 0, 0, :4] = [0, 1, 2, 3]
+        actions = np.zeros((90, 34, 3))
+        actions[0, 1, 0] = 1.
+        x = dict(mapping=mapping, actions=actions, errors=np.zeros((90, 3)),
+                 changed=mapping[:, :, 0] >= 0)
+        label = np.full((90, 34), 'BLOCK')
+        y = dict(label=label, v3=np.full(label.shape, 'UNKNOWN'))
+        idx = dict(H=np.broadcast_to(np.arange(4), (90, 34, 4)))
+        report = m.coverage(x, idx, y)
+        self.assertEqual(report['no_match'], 179)
+        self.assertEqual(report['top4']['moving']['matched'], 4)
+        self.assertEqual(report['top4']['moving']['no_match'], 1)
+        self.assertEqual(report['top4']['moving']['addresses'], 8)
