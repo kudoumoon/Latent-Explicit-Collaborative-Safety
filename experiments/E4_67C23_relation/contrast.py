@@ -211,6 +211,15 @@ def main(out, source, prior, field, bank, margin, score):
     pins, fits, keys, state, models = blind(out, source, prior, field, bank, margin)
     print('sealed before scoring', pins, flush=True)
     x = b._npz(out/'predictions.npz', pins['predictions'], keys)
+    # Crosses require the frozen geometry nominations. Preserve the F2 outputs byte for byte.
+    require(pins == dict(weights='9a87d7f77531d9e241607b5188ce3ef90f006757a5fbbc8378bcebd794fbde5e',
+                         training='950eb123fb1da6a627b818e79e0c06bd34703b51af21b74ebbcd678186b23baa',
+                         predictions='82afeb70f1fa93eccadb7efbe0b3289f0f095663d5faacf5f6bfa9c92c5d3806'),
+            'F2 locked estimates')
+    ref = s.read(source, 'predictions', s.check(source, SOURCE)['predictions'],
+                 ('actions', 'ids', 'idx__geo', 'risk__geo'))
+    require(all(np.array_equal(ref[k], x[k]) for k in ('actions', 'ids')), 'control order')
+    x.update(ref)
     report, raw = ev.evaluate(score, x)
     report['fixed'] = r.cross(raw, x)
     report['contrast'], trace = effect(raw, x, state, models)
