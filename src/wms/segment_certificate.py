@@ -12,11 +12,11 @@ def sweep(x, b, length, rate, start, end):
     return np.hypot(x-length*t, b) + rate*t
 
 
-def brake_bound(x, b, length, q, speed, duration=.25, steps=8):
+def brake_bound(x, b, length, q, speed, duration=.25, steps=8, start=0.):
     """Lower bound on separation from a center at time zero, including waiting."""
     require(0 <= q <= 1.-duration and speed >= 0 and steps >= 1 and duration > 0,
             'braking horizon')
-    cost = sweep(x, b, length, -speed, 0., q)
+    cost = sweep(x, b, length, -speed, start, q)
     prev = length*q
     for k in range(1, steps+1):
         u = duration*k/steps
