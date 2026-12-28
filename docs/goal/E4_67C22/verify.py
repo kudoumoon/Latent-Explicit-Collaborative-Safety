@@ -15,7 +15,7 @@ def check(condition, key):
 
 
 def receipts():
-    tasks = ['cs28' + k for k in 'a1 b1 l1 l2 c1 a2 d1 d2 c2 d3'.split()]
+    tasks = ['cs28' + k for k in 'a1 b1 l1 l2 c1 a2 d1 d2 c2 d3 e1 e2 e3'.split()]
     failures = {'cs28d1', 'cs28l1'}
     names = {'runs.csv', 'commands.tsv'} | {k + '.json' for k in tasks if k not in failures}
     for line in (ROOT / 'public.sha256').read_text().splitlines():
@@ -26,7 +26,7 @@ def receipts():
     commands = (ROOT / 'commands.tsv').read_text().splitlines()
     check([s.split('\t')[0] for s in commands] == tasks, 'commands')
     rows = list(csv.DictReader((ROOT / 'runs.csv').read_text().splitlines()))
-    check([r['task'] for r in rows] == tasks and len({r['run'] for r in rows}) == 10, 'runs')
+    check([r['task'] for r in rows] == tasks and len({r['run'] for r in rows}) == 13, 'runs')
     for row in rows:
         failed = row['task'] in failures
         check(row['exit'] == ('1' if failed else '0'), row['task'])
@@ -105,8 +105,41 @@ def motion(data):
     check(d['near_renew']['outward']['table'] == spaced['near_renew']['outward']['table'], 'timing')
 
 
+def retention(data):
+    target = data['d3']['policies']['near_renew']
+    for run, number, extra in [('e1', 23, 30), ('e2', 9, 48), ('e3', 9, 60)]:
+        policies = data[run]['policies']
+        check(len(policies) == number, run)
+        for name, arm in policies.items():
+            k = int(name.rsplit('_', 1)[1])
+            for s in SCENES:
+                row = arm[s]
+                counts(row['table'], s)
+                check(row['actual_min_gap'] >= -.001, (run, name, s))
+                check(row['columns'] == 648*416 + (189 + row['second'])*64, name)
+                check(row['kept'] == k*row['unresolved_first'], name)
+                check(row['second'] == row['original']+row['extended'] <= target[s]['second'], s)
+                if k == 64:
+                    check(row['table'] == target[s]['table'], run)
+                if k == 16 and run != 'e1':
+                    check(row['table'] == policies['greedy_16'][s]['table'], name)
+        out = policies['greedy_16']['outward']
+        check(out['extra_pass'] == extra == sum(out['extension_by_family']), run)
+        check(out['lost_after_grant'] + out['lost_no_grant'] == 61-extra, run)
+        check(out['table']['FREE_PASS'] == 365+extra, run)
+    check(data['e1']['policies']['H_16']['outward']['extra_pass'] == 0, 'credit')
+    check(data['e2']['offline']['16']['possible'] == 61, 'oracle')
+    check(data['e2']['offline']['16']['complete'] == 31, 'complete')
+    check(data['e3']['support']['full'] == 43, 'projection')
+    for s, delta in zip(SCENES, [0, 0, 12]):
+        prior, current = [data[k]['policies']['greedy_16'][s] for k in ('e2', 'e3')]
+        check(current['columns'] == prior['columns'] and current['gain'] == delta
+              and current['loss'] == 0 and current['additional_exact'] == delta, s)
+
+
 if __name__ == '__main__':
     results = receipts()
     learn(results)
     motion(results)
-    print('C22 OK. 10 receipts, 2 preserved failures, 8 summaries and all motion tables checked.')
+    retention(results)
+    print('C22 OK. 13 receipts, 2 preserved failures, 11 summaries and all motion tables checked.')
