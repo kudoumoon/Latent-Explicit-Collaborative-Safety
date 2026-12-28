@@ -1,0 +1,42 @@
+{
+  "dev": {
+    "cf_groups": 30,
+    "f1_groups": 6,
+    "never": 6,
+    "plan_receipt": 30,
+    "reference": 30,
+    "remove": 6,
+    "stay": 6
+  },
+  "paths": {
+    "inventory": true,
+    "physics": true,
+    "tools": true,
+    "urdf": true
+  },
+  "source_sha256": {
+    "dynamic/counterfactual/scripts/access.py": "9ef5269543dae47a58efc7b518ba112cee95e60b8bcd0c3f93ed8a6a412efb5d",
+    "dynamic/counterfactual/scripts/build_cf_topup.py": "b077c6b27d5a8fec582430974355b0e98d85d3cd69f3c0e89b399db6a80cfade",
+    "dynamic/counterfactual/scripts/build_counterfactual.py": "0f1c64320e80c735571004b51cb251ebc7e5c1f6452054559bd37f804af825a6",
+    "dynamic/diverse/ops.py": "186a21ef9dc78c689a1c7162b48eda7c49cbe728e5f9bbc97733f94561bcd269",
+    "dynamic/src/controlled.py": "0b5939e6a6b35780cd5daed8ce65ed481211fa659b29655c42122c2b929fedd6",
+    "dynamic/src/env.sh": "b969368f2df707cfc4ce540eccb16682e22fede3c675668adafa8d5c9ec5a763",
+    "dynamic/src/label.py": "b278708e62768c018440eeb74d43ca52a40758f3dd7a30af2239933385e36983",
+    "dynamic/src/read.py": "3da8e365553a325c4a41ad71be5127218a68a3113e32f0d601f6ce4aeeed2939",
+    "dynamic/src/render.py": "717e8341e33c75bd7f9fc7f6995ee2822cf663c09b7994563f908941ffc1cfee",
+    "dynamic/src/sensor_check.py": "67bdcc90597d075def32bfb026134245c2e50285d9a9883855b5abf792087e9d",
+    "dynamic/src/smoke.py": "a4bf7c3ec88ce9824edf75a749ffb6ff3ed4b43e80dab6816e106c1d68e66c84",
+    "tools/event_render.py": "13f740ba6b25ebf33970c87bfbc73b8fc266ecd573671e064aa227cd2c5d0583",
+    "tools/memory.py": "5bd85eb23df484fdcdb16a5242ebe925d839957655fa6b8e071823de97e88b35",
+    "tools/read_sample.py": "31d50b9d3251df9978504daaf44238d94bf79ca5209d66216f6712e930fa5fa8"
+  },
+  "train": {
+    "cf_groups": 77,
+    "f1_groups": 24,
+    "never": 24,
+    "plan_receipt": 77,
+    "reference": 77,
+    "remove": 24,
+    "stay": 24
+  }
+}
