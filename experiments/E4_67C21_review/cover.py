@@ -259,14 +259,18 @@ def cost_report(trace, prefix):
                 individual_missing=int((trace[prefix+'_unreachable'] > 0).sum()))
 
 
-def wide(out, scored, old, fresh, prev):
+def wide(out, scored, old, fresh, prev, planner=None):
     a = replay.load(scored, value.SCORED, 'observed', ('axes', 'ids'))
     p = replay.load(scored, value.SCORED, 'requests')
     initial = replay.load(prev, B_PIN, 'requests', ('coarse',))['coarse']
     before = np.where(initial > b.AGE, 'REJECT', 'UNKNOWN')
     require((before == 'REJECT').sum() == 105, 'initial')
     data = unpack(a['axes'], before, a['ids'], p)
-    selected, trace = plans(data, (b.AGE, 0.), (208, 416, 832))
+    budgets = (208, 416, 832) if planner is None else (208, 832)
+    if planner is None:
+        selected, trace = plans(data, (b.AGE, 0.), budgets)
+    else:
+        selected, trace = planner(data, initial)
     requested = d.seal(out/'requests.npz', selected)
     plan = d.seal(out/'trace.npz', trace)
     archive = replay.load(old, expiry.SOURCE, 'measurement', ('wide', 'axes'))
@@ -300,7 +304,7 @@ def wide(out, scored, old, fresh, prev):
         results[name] = dict(rejected=int((x == 'REJECT').sum()), passed=int((x == 'PASS').sum()),
                              unresolved=int((x == 'UNKNOWN').sum()), outcomes=outcomes)
     return dict(inputs=[value.SCORED, expiry.SOURCE, b.NEW, B_PIN], requests=requested, trace=plan,
-                evidence=proof_pin, decisions=final), dict(policies=results, budgets=[208, 416, 832],
+                evidence=proof_pin, decisions=final), dict(policies=results, budgets=list(budgets),
                                                          menu=[cost_report(trace, f't{k}') for k in range(2)])
 
 
