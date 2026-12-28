@@ -15,13 +15,16 @@ from experiments.E4_67C11_value.ray_extract import _npz
 from experiments.E4_67C16_value import controlled as d
 from experiments.E4_67C17_intent import replay
 from experiments.E4_67C18_validity import clearance, stress, timed
-from experiments.E4_67C19_validity import expiry, joint, transfer, value
+from experiments.E4_67C19_validity import expiry, value
 
+LEARN = 'f3b74db923689ff3aeb59fcab2368c62a1a0d10ce2ff44f85965ba2a71ca53ea'
 NEW = '54c54c1c8ee3d656d431c7530e81ff534a574b0d94f551f98a6330ede878d3aa'
 DELAYS = (0., 1/24, 1/6)
 AGE = 4/24
 V = expiry.V
-THETA = np.arctan2(joint.ideal_row()[:, 0], joint.ideal_row()[:, 1]+.3)
+# Calibration of C19-E1. No import of the GPU capture and renderer stack.
+SLOPE = (np.arange(416)-207.5)/(d.K[0, 0]/2)
+THETA = np.concatenate([np.arctan(SLOPE)+np.deg2rad(a) for a in (-20., 20.)])
 WIDTH = len(THETA)
 N = 108
 
@@ -168,7 +171,7 @@ def score(entries, gaps, v3):
 def run(out, panel, scored, learned, old, fresh):
     a = replay.load(scored, value.SCORED, 'observed', ('axes', 'ids', 'pose', 'old', 'base'))
     pred = replay.load(scored, value.SCORED, 'requests')
-    forecast = replay.load(learned, transfer.LEARN, 'forecast', ('H', 'E'))
+    forecast = replay.load(learned, LEARN, 'forecast', ('H', 'E'))
     init, anchors = baseline(panel, a)
     choose = subsets(a, pred)
     scheduling = {f'd{j}_{k}': w for j, delay in enumerate(DELAYS)
@@ -225,7 +228,7 @@ def run(out, panel, scored, learned, old, fresh):
     _, gaps, _ = timed.truth(panel, a)
     scoring = d.seal(out/'scores.npz', dict(gaps=gaps))
     table = score(entries, gaps, v3)
-    dump(out/'done.json', dict(inputs=[stress.PANEL, value.SCORED, transfer.LEARN, expiry.SOURCE, NEW],
+    dump(out/'done.json', dict(inputs=[stress.PANEL, value.SCORED, LEARN, expiry.SOURCE, NEW],
                                requests=request, evidence=reduced, decisions=sealed, scores=scoring,
                                summary=dump(out/'summary.json', dict(policies=table, delays=DELAYS,
                                                                     nearest_exceptions=exceptions))))
