@@ -237,7 +237,7 @@ def score(base, x):
     h, a, b = layer.mirrors(labels)
     check((block.sum(), (labels[:, n.USE] == 'FREE').sum(), (labels == 'CONTACT').sum(),
            witness.sum(), len(h), witness[h, a].sum(), len(np.unique(group))) ==
-          (139, 617, 3, 105, 55, 35), 'V11 denominators')
+          (139, 617, 3, 105, 55, 35, 11), 'V11 denominators')
     y['mirrors'] = np.column_stack((h, a, b))
     counts = {s: dict(cells=int(x[s].sum()), positives=int((proof & x[s]).sum()),
                       witnessed=int((proof & x[s]).any(2).sum())) for s in SCOPES}
