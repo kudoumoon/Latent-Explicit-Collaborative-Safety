@@ -42,7 +42,7 @@ def baseline(panel, a):
     v, u = np.indices((60, 80))
     values = []
     for i, row in enumerate(entries):
-        data = _npz(panel/f'{i:03d}.npz', row['obs'], ('dep', 'axes'))
+        data = _npz(panel/f'{i:03d}.npz', row['obs'], ('dep', 'old', 'axes', 'loc'))
         require(np.array_equal(data['axes'], a['axes'][i]), 'coarse alignment')
         xyz = d.unproject((u+.5)*832/80-.5, (v+.5)*480/60-.5, data['dep'][8], a['pose'][i])
         values.append([hit(axis, xyz) for axis in a['axes'][i]])
