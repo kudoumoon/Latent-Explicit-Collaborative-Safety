@@ -1,0 +1,16 @@
+job	module	arguments
+cn28d1	bridge	OUT OUTPUTS C18/e1
+cn28d1r	bridge	OUT OUTPUTS C18/e1
+cn28d2	experiments.E4_67C4_safety.capture	OUT C19/d1r 5ead92547e52dc791143a20c52128ba4a9b0d5ecfdef1b8d8eea0828eb13e1f2 C4_TEXT_CACHE
+cn28da	adapter	OUT C19/d1r
+cn28d2r	experiments.E4_67C4_safety.capture	OUT C19/da 38268ab4dbe9e6af04b8afd16a1114f47b36bd4c8b79790b1d3aa0f2104930f2 C4_TEXT_CACHE
+cn28a1	value	OUT C18/e1 C18/e3 C18/h1 C18/g1
+cn28b1	motion	blind OUT C14/field1 C18/d1
+cn28b2	motion	score OUT C19/b1 4e601d8ee11c30ae50abb4e1525af4db9e49b1714ca8cc370e716aa567dd2a98 C14/target1 C13/clock1
+cn28c1	residual	OUT C17/a1 C16/bound1 C17/transfer1 C18/e3
+cn28d3	transfer	OUT C19/d1r C19/da C19/d2r 72a767122e91faa96c17f55b429ebe434c7edb3d3501dacd5de05f9678b57b75 C17/transfer1 C19/a1 C19/c1
+cn28e1	sensor	OUT C18/e1
+cn28e2	expiry	OUT C19/e1 C18/e1 C18/e3
+cn28e2r	expiry	OUT C19/e1 C18/e1 C18/e3
+cn28f1	opportunity	OUT C18/e1 C18/e3 C18/h1 C18/g1 C17/transfer1 C19/a1 C19/d1r C19/d3
+cn28g1	joint	OUT C18/e1 C18/e3 C19/a1 C19/e2r

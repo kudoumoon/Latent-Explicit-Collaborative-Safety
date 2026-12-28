@@ -1,0 +1,1678 @@
+{
+  "actions": 648,
+  "frontier": [
+    [
+      22,
+      172
+    ],
+    [
+      21,
+      174
+    ],
+    [
+      20,
+      176
+    ],
+    [
+      19,
+      178
+    ],
+    [
+      18,
+      180
+    ],
+    [
+      17,
+      181
+    ],
+    [
+      16,
+      182
+    ],
+    [
+      15,
+      183
+    ],
+    [
+      14,
+      184
+    ],
+    [
+      13,
+      185
+    ],
+    [
+      11,
+      186
+    ]
+  ],
+  "ideal_free": 648,
+  "initial": 105,
+  "policies": {
+    "both_E": {
+      "cost": 54.0,
+      "extra": [
+        21.0,
+        156.79999999999998
+      ],
+      "family": [
+        [
+          2.0,
+          46.8
+        ],
+        [
+          19.0,
+          45.0
+        ],
+        [
+          0.0,
+          65.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 156.8,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 209.2,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 126.0,
+          "PENETRATION_UNKNOWN": 97.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 156.8,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 168.2,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 126.0,
+          "PENETRATION_UNKNOWN": 196.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 156.8,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 357.2,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 126.0,
+          "PENETRATION_UNKNOWN": 8.0
+        }
+      }
+    },
+    "both_H": {
+      "cost": 54.0,
+      "extra": [
+        21.0,
+        155.0
+      ],
+      "family": [
+        [
+          2.0,
+          45.0
+        ],
+        [
+          19.0,
+          45.0
+        ],
+        [
+          0.0,
+          65.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 155.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 211.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 126.0,
+          "PENETRATION_UNKNOWN": 97.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 155.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 170.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 126.0,
+          "PENETRATION_UNKNOWN": 196.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 155.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 359.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 126.0,
+          "PENETRATION_UNKNOWN": 8.0
+        }
+      }
+    },
+    "both_RGB": {
+      "cost": 54.0,
+      "extra": [
+        21.0,
+        155.0
+      ],
+      "family": [
+        [
+          2.0,
+          45.0
+        ],
+        [
+          19.0,
+          45.0
+        ],
+        [
+          0.0,
+          65.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 155.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 211.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 126.0,
+          "PENETRATION_UNKNOWN": 97.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 155.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 170.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 126.0,
+          "PENETRATION_UNKNOWN": 196.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 155.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 359.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 126.0,
+          "PENETRATION_UNKNOWN": 8.0
+        }
+      }
+    },
+    "both_opposite_H": {
+      "cost": 54.0,
+      "extra": [
+        21.0,
+        159.0
+      ],
+      "family": [
+        [
+          2.0,
+          49.0
+        ],
+        [
+          19.0,
+          45.0
+        ],
+        [
+          0.0,
+          65.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 159.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 207.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 126.0,
+          "PENETRATION_UNKNOWN": 97.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 159.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 166.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 126.0,
+          "PENETRATION_UNKNOWN": 196.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 159.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 355.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 126.0,
+          "PENETRATION_UNKNOWN": 8.0
+        }
+      }
+    },
+    "both_prior": {
+      "cost": 54.0,
+      "extra": [
+        18.166666666666664,
+        168.06666666666666
+      ],
+      "family": [
+        [
+          2.0,
+          50.4
+        ],
+        [
+          16.166666666666668,
+          49.66666666666667
+        ],
+        [
+          0.0,
+          68.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 168.06666666666666,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 197.93333333333334,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 123.16666666666667,
+          "PENETRATION_UNKNOWN": 99.83333333333334
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 168.06666666666666,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 156.93333333333334,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 123.16666666666667,
+          "PENETRATION_UNKNOWN": 198.83333333333334
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 168.06666666666666,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 345.9333333333333,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 123.16666666666666,
+          "PENETRATION_UNKNOWN": 10.833333333333332
+        }
+      }
+    },
+    "coarse": {
+      "cost": 54.0,
+      "extra": [
+        19.000000000000004,
+        120.68245614035085
+      ],
+      "family": [
+        [
+          0.0,
+          37.86666666666666
+        ],
+        [
+          19.000000000000004,
+          33.31578947368422
+        ],
+        [
+          0.0,
+          49.5
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 120.68245614035088,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 245.31754385964913,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 124.0,
+          "PENETRATION_UNKNOWN": 99.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 120.68245614035088,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 204.31754385964913,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 124.0,
+          "PENETRATION_UNKNOWN": 198.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 120.68245614035087,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 393.3175438596491,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 124.0,
+          "PENETRATION_UNKNOWN": 10.0
+        }
+      }
+    },
+    "conflict": {
+      "cost": 54.0,
+      "extra": [
+        14.0,
+        173.0
+      ],
+      "family": [
+        [
+          2.0,
+          49.0
+        ],
+        [
+          12.0,
+          55.0
+        ],
+        [
+          0.0,
+          69.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 173.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 193.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 119.0,
+          "PENETRATION_UNKNOWN": 104.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 173.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 152.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 119.0,
+          "PENETRATION_UNKNOWN": 203.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 173.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 341.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 119.0,
+          "PENETRATION_UNKNOWN": 15.0
+        }
+      }
+    },
+    "danger_E": {
+      "cost": 54.0,
+      "extra": [
+        20.0,
+        140.5
+      ],
+      "family": [
+        [
+          2.0,
+          40.5
+        ],
+        [
+          18.0,
+          35.0
+        ],
+        [
+          0.0,
+          65.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 140.5,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 225.5,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 125.0,
+          "PENETRATION_UNKNOWN": 98.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 140.5,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 184.5,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 125.0,
+          "PENETRATION_UNKNOWN": 197.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 140.5,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 373.5,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 125.0,
+          "PENETRATION_UNKNOWN": 9.0
+        }
+      }
+    },
+    "danger_H": {
+      "cost": 54.0,
+      "extra": [
+        20.0,
+        141.0
+      ],
+      "family": [
+        [
+          2.0,
+          41.0
+        ],
+        [
+          18.0,
+          35.0
+        ],
+        [
+          0.0,
+          65.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 141.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 225.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 125.0,
+          "PENETRATION_UNKNOWN": 98.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 141.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 184.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 125.0,
+          "PENETRATION_UNKNOWN": 197.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 141.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 373.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 125.0,
+          "PENETRATION_UNKNOWN": 9.0
+        }
+      }
+    },
+    "danger_RGB": {
+      "cost": 54.0,
+      "extra": [
+        19.0,
+        138.0
+      ],
+      "family": [
+        [
+          2.0,
+          40.0
+        ],
+        [
+          17.0,
+          33.0
+        ],
+        [
+          0.0,
+          65.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 138.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 228.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 124.0,
+          "PENETRATION_UNKNOWN": 99.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 138.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 187.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 124.0,
+          "PENETRATION_UNKNOWN": 198.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 138.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 376.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 124.0,
+          "PENETRATION_UNKNOWN": 10.0
+        }
+      }
+    },
+    "danger_opposite_H": {
+      "cost": 54.0,
+      "extra": [
+        17.0,
+        140.0
+      ],
+      "family": [
+        [
+          0.0,
+          42.0
+        ],
+        [
+          17.0,
+          33.0
+        ],
+        [
+          0.0,
+          65.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 140.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 226.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 122.0,
+          "PENETRATION_UNKNOWN": 101.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 140.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 185.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 122.0,
+          "PENETRATION_UNKNOWN": 200.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 140.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 374.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 122.0,
+          "PENETRATION_UNKNOWN": 12.0
+        }
+      }
+    },
+    "danger_prior": {
+      "cost": 54.0,
+      "extra": [
+        18.166666666666664,
+        168.06666666666666
+      ],
+      "family": [
+        [
+          2.0,
+          50.4
+        ],
+        [
+          16.166666666666668,
+          49.66666666666667
+        ],
+        [
+          0.0,
+          68.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 168.06666666666666,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 197.93333333333334,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 123.16666666666667,
+          "PENETRATION_UNKNOWN": 99.83333333333334
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 168.06666666666666,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 156.93333333333334,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 123.16666666666667,
+          "PENETRATION_UNKNOWN": 198.83333333333334
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 168.06666666666666,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 345.9333333333333,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 123.16666666666666,
+          "PENETRATION_UNKNOWN": 10.833333333333332
+        }
+      }
+    },
+    "free_E": {
+      "cost": 54.0,
+      "extra": [
+        14.000000000000002,
+        181.20000000000002
+      ],
+      "family": [
+        [
+          2.0,
+          54.2
+        ],
+        [
+          12.000000000000002,
+          55.99999999999999
+        ],
+        [
+          0.0,
+          71.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 181.2,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 184.8,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 119.0,
+          "PENETRATION_UNKNOWN": 104.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 181.2,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 143.8,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 119.0,
+          "PENETRATION_UNKNOWN": 203.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 181.2,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 332.8,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 119.0,
+          "PENETRATION_UNKNOWN": 15.0
+        }
+      }
+    },
+    "free_H": {
+      "cost": 54.0,
+      "extra": [
+        14.0,
+        181.0
+      ],
+      "family": [
+        [
+          2.0,
+          54.0
+        ],
+        [
+          12.0,
+          56.0
+        ],
+        [
+          0.0,
+          71.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 181.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 185.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 119.0,
+          "PENETRATION_UNKNOWN": 104.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 181.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 144.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 119.0,
+          "PENETRATION_UNKNOWN": 203.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 181.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 333.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 119.0,
+          "PENETRATION_UNKNOWN": 15.0
+        }
+      }
+    },
+    "free_RGB": {
+      "cost": 54.0,
+      "extra": [
+        14.0,
+        183.0
+      ],
+      "family": [
+        [
+          2.0,
+          56.0
+        ],
+        [
+          12.0,
+          56.0
+        ],
+        [
+          0.0,
+          71.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 183.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 183.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 119.0,
+          "PENETRATION_UNKNOWN": 104.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 183.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 142.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 119.0,
+          "PENETRATION_UNKNOWN": 203.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 183.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 331.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 119.0,
+          "PENETRATION_UNKNOWN": 15.0
+        }
+      }
+    },
+    "free_opposite_H": {
+      "cost": 54.0,
+      "extra": [
+        14.0,
+        180.0
+      ],
+      "family": [
+        [
+          2.0,
+          53.0
+        ],
+        [
+          12.0,
+          56.0
+        ],
+        [
+          0.0,
+          71.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 180.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 186.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 119.0,
+          "PENETRATION_UNKNOWN": 104.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 180.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 145.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 119.0,
+          "PENETRATION_UNKNOWN": 203.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 180.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 334.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 119.0,
+          "PENETRATION_UNKNOWN": 15.0
+        }
+      }
+    },
+    "free_prior": {
+      "cost": 54.0,
+      "extra": [
+        18.400000000000002,
+        167.8
+      ],
+      "family": [
+        [
+          2.0,
+          50.400000000000006
+        ],
+        [
+          16.400000000000002,
+          49.400000000000006
+        ],
+        [
+          0.0,
+          68.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 167.8,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 198.20000000000002,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 123.4,
+          "PENETRATION_UNKNOWN": 99.6
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 167.8,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 157.2,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 123.4,
+          "PENETRATION_UNKNOWN": 198.6
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 167.8,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 346.2,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 123.4,
+          "PENETRATION_UNKNOWN": 10.600000000000001
+        }
+      }
+    },
+    "full": {
+      "cost": 108.0,
+      "extra": [
+        29.0,
+        292.0
+      ],
+      "family": [
+        [
+          2.0,
+          89.0
+        ],
+        [
+          27.0,
+          86.0
+        ],
+        [
+          0.0,
+          117.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 292.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 74.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 134.0,
+          "PENETRATION_UNKNOWN": 89.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 292.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 33.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 134.0,
+          "PENETRATION_UNKNOWN": 188.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 292.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 222.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 134.0,
+          "PENETRATION_UNKNOWN": 0.0
+        }
+      }
+    },
+    "gate": {
+      "cost": 54.000000000000014,
+      "extra": [
+        13.478468899521529,
+        175.37252221462745
+      ],
+      "family": [
+        [
+          1.6363636363636365,
+          51.54545454545455
+        ],
+        [
+          11.842105263157892,
+          55.68421052631581
+        ],
+        [
+          0.0,
+          68.14285714285714
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 175.3725222146275,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 190.62747778537255,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 118.47846889952153,
+          "PENETRATION_UNKNOWN": 104.52153110047847
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 175.3725222146275,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 149.62747778537252,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 118.47846889952153,
+          "PENETRATION_UNKNOWN": 203.52153110047846
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 175.3725222146275,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 338.62747778537255,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 118.47846889952153,
+          "PENETRATION_UNKNOWN": 15.52153110047847
+        }
+      }
+    },
+    "old": {
+      "cost": 54.00000000000001,
+      "extra": [
+        17.666666666666668,
+        164.5931677018633
+      ],
+      "family": [
+        [
+          2.0,
+          48.52173913043478
+        ],
+        [
+          15.666666666666666,
+          50.238095238095234
+        ],
+        [
+          0.0,
+          65.83333333333334
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 164.59316770186336,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 201.40683229813664,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 122.66666666666667,
+          "PENETRATION_UNKNOWN": 100.33333333333333
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 164.59316770186336,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 160.40683229813664,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 122.66666666666667,
+          "PENETRATION_UNKNOWN": 199.33333333333331
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 164.59316770186336,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 349.40683229813664,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 122.66666666666667,
+          "PENETRATION_UNKNOWN": 11.333333333333332
+        }
+      }
+    },
+    "possible": {
+      "cost": 54.0,
+      "extra": [
+        17.666666666666668,
+        168.6380952380952
+      ],
+      "family": [
+        [
+          2.0,
+          50.39999999999999
+        ],
+        [
+          15.666666666666666,
+          50.238095238095234
+        ],
+        [
+          0.0,
+          68.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 168.63809523809525,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 197.36190476190478,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 122.66666666666667,
+          "PENETRATION_UNKNOWN": 100.33333333333333
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 168.63809523809525,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 156.36190476190475,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 122.66666666666667,
+          "PENETRATION_UNKNOWN": 199.33333333333331
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 168.63809523809525,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 345.3619047619048,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 122.66666666666667,
+          "PENETRATION_UNKNOWN": 11.333333333333332
+        }
+      }
+    },
+    "q_E": {
+      "cost": 54.0,
+      "extra": [
+        15.0,
+        110.80000000000001
+      ],
+      "family": [
+        [
+          0.0,
+          34.8
+        ],
+        [
+          15.0,
+          30.0
+        ],
+        [
+          0.0,
+          46.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 110.80000000000001,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 255.20000000000002,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 120.0,
+          "PENETRATION_UNKNOWN": 103.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 110.8,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 214.2,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 120.0,
+          "PENETRATION_UNKNOWN": 202.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 110.8,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 403.2,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 120.0,
+          "PENETRATION_UNKNOWN": 14.0
+        }
+      }
+    },
+    "q_H": {
+      "cost": 54.0,
+      "extra": [
+        15.0,
+        110.0
+      ],
+      "family": [
+        [
+          0.0,
+          33.0
+        ],
+        [
+          15.0,
+          30.0
+        ],
+        [
+          0.0,
+          47.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 110.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 256.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 120.0,
+          "PENETRATION_UNKNOWN": 103.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 110.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 215.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 120.0,
+          "PENETRATION_UNKNOWN": 202.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 110.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 404.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 120.0,
+          "PENETRATION_UNKNOWN": 14.0
+        }
+      }
+    },
+    "q_RGB": {
+      "cost": 54.0,
+      "extra": [
+        15.0,
+        110.0
+      ],
+      "family": [
+        [
+          0.0,
+          33.0
+        ],
+        [
+          15.0,
+          30.0
+        ],
+        [
+          0.0,
+          47.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 110.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 256.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 120.0,
+          "PENETRATION_UNKNOWN": 103.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 110.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 215.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 120.0,
+          "PENETRATION_UNKNOWN": 202.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 110.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 404.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 120.0,
+          "PENETRATION_UNKNOWN": 14.0
+        }
+      }
+    },
+    "q_opposite_H": {
+      "cost": 54.0,
+      "extra": [
+        15.0,
+        115.0
+      ],
+      "family": [
+        [
+          0.0,
+          37.0
+        ],
+        [
+          15.0,
+          30.0
+        ],
+        [
+          0.0,
+          48.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 115.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 251.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 120.0,
+          "PENETRATION_UNKNOWN": 103.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 115.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 210.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 120.0,
+          "PENETRATION_UNKNOWN": 202.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 115.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 399.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 120.0,
+          "PENETRATION_UNKNOWN": 14.0
+        }
+      }
+    },
+    "q_prior": {
+      "cost": 54.0,
+      "extra": [
+        16.0,
+        147.0
+      ],
+      "family": [
+        [
+          2.0,
+          45.0
+        ],
+        [
+          14.0,
+          43.0
+        ],
+        [
+          0.0,
+          59.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 147.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 219.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 121.0,
+          "PENETRATION_UNKNOWN": 102.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 147.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 178.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 121.0,
+          "PENETRATION_UNKNOWN": 201.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 147.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 367.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 121.0,
+          "PENETRATION_UNKNOWN": 13.0
+        }
+      }
+    },
+    "random": {
+      "cost": 54.0,
+      "extra": [
+        14.5,
+        146.0
+      ],
+      "family": [
+        [
+          1.0,
+          44.5
+        ],
+        [
+          13.5,
+          43.0
+        ],
+        [
+          0.0,
+          58.5
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 146.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 220.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 119.5,
+          "PENETRATION_UNKNOWN": 103.5
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 146.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 179.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 119.5,
+          "PENETRATION_UNKNOWN": 202.5
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 146.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 368.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 119.5,
+          "PENETRATION_UNKNOWN": 14.5
+        }
+      }
+    },
+    "risk": {
+      "cost": 54.0,
+      "extra": [
+        15.0,
+        112.0
+      ],
+      "family": [
+        [
+          0.0,
+          35.0
+        ],
+        [
+          15.0,
+          31.0
+        ],
+        [
+          0.0,
+          46.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 112.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 254.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 120.0,
+          "PENETRATION_UNKNOWN": 103.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 112.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 213.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 120.0,
+          "PENETRATION_UNKNOWN": 202.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 112.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 402.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 120.0,
+          "PENETRATION_UNKNOWN": 14.0
+        }
+      }
+    },
+    "skip": {
+      "cost": 0.0,
+      "extra": [
+        0.0,
+        0.0
+      ],
+      "family": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "worlds": {
+        "fixed": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 59.0,
+          "FREE_PASS": 0.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 366.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 105.0,
+          "PENETRATION_UNKNOWN": 118.0
+        },
+        "inward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 1.0,
+          "FREE_PASS": 0.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 325.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 105.0,
+          "PENETRATION_UNKNOWN": 217.0
+        },
+        "outward": {
+          "CONTACT_PASS": 0.0,
+          "CONTACT_REJECT": 0.0,
+          "CONTACT_UNKNOWN": 0.0,
+          "FREE_PASS": 0.0,
+          "FREE_REJECT": 0.0,
+          "FREE_UNKNOWN": 514.0,
+          "PENETRATION_PASS": 0.0,
+          "PENETRATION_REJECT": 105.0,
+          "PENETRATION_UNKNOWN": 29.0
+        }
+      }
+    }
+  },
+  "possible": 300
+}
