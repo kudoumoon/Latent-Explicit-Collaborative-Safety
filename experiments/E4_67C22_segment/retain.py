@@ -196,10 +196,10 @@ def policies():
     return [(f'{tag}_{k}', tag, k) for k in K for tag in TAGS if k not in (0, 64) or tag == 'greedy']
 
 
-def permitted(start, plan, replies, learned):
+def permitted(start, plan, replies, learned, *, arms=None):
     """Recompute stop authorization from the retained measurements alone."""
     grant = {}
-    for name, tag, k in policies():
+    for name, tag, k in (policies() if arms is None else arms):
         used = np.zeros_like(learned['first'], bool)
         for n, (f, r) in enumerate(learned['index']):
             i, side, j = plan['rows'][r]
@@ -218,12 +218,12 @@ def permitted(start, plan, replies, learned):
     return grant
 
 
-def replay(source, start, plan, replies, learned, grant):
+def replay(source, start, plan, replies, learned, grant, *, arms=None):
     """Only the preplanned directions and their observed ranges may cross the second boundary."""
     controls = read(source, 'followup', [s+'_near_renew__'+k for s in SCENES for k in ('index', 'columns')])
     observed = read(source, 'decisions', [s+'_near_renew__xyz' for s in SCENES])
     states = {}
-    for name, tag, k in policies():
+    for name, tag, k in (policies() if arms is None else arms):
         verdict = learned['first'].copy()
         for f, scene in enumerate(SCENES):
             key = scene+'_near_renew__'
@@ -247,7 +247,7 @@ def replay(source, start, plan, replies, learned, grant):
     return states
 
 
-def score(source, start, plan, learned, grant, states):
+def score(source, start, plan, learned, grant, states, *, arms=None):
     reference = read(source, 'decisions', [s+'_near_renew__'+k for s in SCENES for k in ('state', 'clock')])
     truth = read(source, 'scores', ('gap', 'last', 'stopped'))
     gap = truth['gap']
@@ -256,7 +256,7 @@ def score(source, start, plan, learned, grant, states):
     ix = tuple(rows.T)
     family = rows[:, 0] // 36
     stats = {}
-    for name, tag, k in policies():
+    for name, tag, k in (policies() if arms is None else arms):
         current = {}
         for f, scene in enumerate(SCENES):
             key = scene+'_near_renew__'
