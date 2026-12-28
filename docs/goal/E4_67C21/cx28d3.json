@@ -1,0 +1,4970 @@
+{
+  "budgets": [
+    208,
+    832
+  ],
+  "menu": [
+    {
+      "ideal_impossible": 0,
+      "individual_missing": 0,
+      "minimum_all": [
+        272,
+        270,
+        279
+      ],
+      "minmax_per_family": [
+        [
+          272,
+          272
+        ],
+        [
+          270,
+          270
+        ],
+        [
+          279,
+          279
+        ]
+      ]
+    },
+    {
+      "ideal_impossible": 0,
+      "individual_missing": 0,
+      "minimum_all": [
+        245,
+        256,
+        268
+      ],
+      "minmax_per_family": [
+        [
+          245,
+          245
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          268,
+          268
+        ]
+      ]
+    }
+  ],
+  "policies": {
+    "fresh__t0_E": {
+      "outcomes": {
+        "fixed": {
+          "additional": 279,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 252,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 114,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 91
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 252,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 114,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 91
+          }
+        },
+        "inward": {
+          "additional": 279,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 252,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 73,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 190
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 252,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 73,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 190
+          }
+        },
+        "outward": {
+          "additional": 279,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 252,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 262,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 2
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 252,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 262,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 2
+          }
+        }
+      },
+      "passed": 252,
+      "rejected": 132,
+      "unresolved": 264
+    },
+    "fresh__t0_H": {
+      "outcomes": {
+        "fixed": {
+          "additional": 262,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 235,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 131,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 91
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 235,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 131,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 91
+          }
+        },
+        "inward": {
+          "additional": 262,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 235,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 90,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 190
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 235,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 90,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 190
+          }
+        },
+        "outward": {
+          "additional": 262,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 235,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 279,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 2
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 235,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 279,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 2
+          }
+        }
+      },
+      "passed": 235,
+      "rejected": 132,
+      "unresolved": 281
+    },
+    "fresh__t0_cover": {
+      "outcomes": {
+        "fixed": {
+          "additional": 194,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 165,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 201,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 165,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 201,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 194,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 165,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 160,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 165,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 160,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 194,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 165,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 349,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 165,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 349,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 165,
+      "rejected": 134,
+      "unresolved": 349
+    },
+    "fresh__t0_length_mean": {
+      "outcomes": {
+        "fixed": {
+          "additional": 231,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 204,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 162,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 91
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 204,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 162,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 91
+          }
+        },
+        "inward": {
+          "additional": 231,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 204,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 121,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 190
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 204,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 121,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 190
+          }
+        },
+        "outward": {
+          "additional": 231,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 204,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 310,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 2
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 204,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 310,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 2
+          }
+        }
+      },
+      "passed": 204,
+      "rejected": 132,
+      "unresolved": 312
+    },
+    "fresh__t0_margin": {
+      "outcomes": {
+        "fixed": {
+          "additional": 275,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 248,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 118,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 91
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 248,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 118,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 91
+          }
+        },
+        "inward": {
+          "additional": 275,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 248,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 77,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 190
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 248,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 77,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 190
+          }
+        },
+        "outward": {
+          "additional": 275,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 248,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 266,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 2
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 248,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 266,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 2
+          }
+        }
+      },
+      "passed": 248,
+      "rejected": 132,
+      "unresolved": 268
+    },
+    "fresh__t0_opposite_H": {
+      "outcomes": {
+        "fixed": {
+          "additional": 266,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 239,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 127,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 91
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 239,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 127,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 91
+          }
+        },
+        "inward": {
+          "additional": 266,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 239,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 86,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 190
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 239,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 86,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 190
+          }
+        },
+        "outward": {
+          "additional": 266,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 239,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 275,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 2
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 239,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 275,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 2
+          }
+        }
+      },
+      "passed": 239,
+      "rejected": 132,
+      "unresolved": 277
+    },
+    "fresh__t0_pending": {
+      "outcomes": {
+        "fixed": {
+          "additional": 229,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 200,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 166,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 200,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 166,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 229,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 200,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 125,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 200,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 125,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 229,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 200,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 314,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 200,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 314,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 200,
+      "rejected": 134,
+      "unresolved": 314
+    },
+    "fresh__t0_pending_E": {
+      "outcomes": {
+        "fixed": {
+          "additional": 279,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 252,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 114,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 91
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 252,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 114,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 91
+          }
+        },
+        "inward": {
+          "additional": 279,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 252,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 73,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 190
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 252,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 73,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 190
+          }
+        },
+        "outward": {
+          "additional": 279,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 252,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 262,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 2
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 252,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 262,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 2
+          }
+        }
+      },
+      "passed": 252,
+      "rejected": 132,
+      "unresolved": 264
+    },
+    "fresh__t0_pending_H": {
+      "outcomes": {
+        "fixed": {
+          "additional": 262,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 235,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 131,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 91
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 235,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 131,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 91
+          }
+        },
+        "inward": {
+          "additional": 262,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 235,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 90,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 190
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 235,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 90,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 190
+          }
+        },
+        "outward": {
+          "additional": 262,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 235,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 279,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 2
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 235,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 279,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 2
+          }
+        }
+      },
+      "passed": 235,
+      "rejected": 132,
+      "unresolved": 281
+    },
+    "fresh__t0_pending_opposite_H": {
+      "outcomes": {
+        "fixed": {
+          "additional": 266,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 239,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 127,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 91
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 239,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 127,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 91
+          }
+        },
+        "inward": {
+          "additional": 266,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 239,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 86,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 190
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 239,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 86,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 190
+          }
+        },
+        "outward": {
+          "additional": 266,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 239,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 275,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 2
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 239,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 275,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 132,
+            "PENETRATION_UNKNOWN": 2
+          }
+        }
+      },
+      "passed": 239,
+      "rejected": 132,
+      "unresolved": 277
+    },
+    "fresh__t0_short": {
+      "outcomes": {
+        "fixed": {
+          "additional": 236,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 207,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 159,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 207,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 159,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 236,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 207,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 118,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 207,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 118,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 236,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 207,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 307,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 207,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 307,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 207,
+      "rejected": 134,
+      "unresolved": 307
+    },
+    "fresh__t0_side_mean": {
+      "outcomes": {
+        "fixed": {
+          "additional": 245,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 216,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 150,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 216,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 150,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 245,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 216,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 109,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 216,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 109,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 245,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 216,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 298,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 216,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 298,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 216,
+      "rejected": 134,
+      "unresolved": 298
+    },
+    "fresh__t0_side_swap": {
+      "outcomes": {
+        "fixed": {
+          "additional": 232,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 204,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 162,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 133,
+            "PENETRATION_UNKNOWN": 90
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 204,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 162,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 133,
+            "PENETRATION_UNKNOWN": 90
+          }
+        },
+        "inward": {
+          "additional": 232,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 204,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 121,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 133,
+            "PENETRATION_UNKNOWN": 189
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 204,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 121,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 133,
+            "PENETRATION_UNKNOWN": 189
+          }
+        },
+        "outward": {
+          "additional": 232,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 204,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 310,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 133,
+            "PENETRATION_UNKNOWN": 1
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 204,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 310,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 133,
+            "PENETRATION_UNKNOWN": 1
+          }
+        }
+      },
+      "passed": 204,
+      "rejected": 133,
+      "unresolved": 311
+    },
+    "fresh__t1_E": {
+      "outcomes": {
+        "fixed": {
+          "additional": 312,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 283,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 83,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 283,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 83,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 312,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 283,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 42,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 283,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 42,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 312,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 283,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 231,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 283,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 231,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 283,
+      "rejected": 134,
+      "unresolved": 231
+    },
+    "fresh__t1_H": {
+      "outcomes": {
+        "fixed": {
+          "additional": 304,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 275,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 91,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 275,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 91,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 304,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 275,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 50,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 275,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 50,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 304,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 275,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 239,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 275,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 239,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 275,
+      "rejected": 134,
+      "unresolved": 239
+    },
+    "fresh__t1_cover": {
+      "outcomes": {
+        "fixed": {
+          "additional": 230,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 201,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 165,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 201,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 165,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 230,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 201,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 124,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 201,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 124,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 230,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 201,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 313,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 201,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 313,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 201,
+      "rejected": 134,
+      "unresolved": 313
+    },
+    "fresh__t1_length_mean": {
+      "outcomes": {
+        "fixed": {
+          "additional": 265,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 236,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 130,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 236,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 130,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 265,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 236,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 89,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 236,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 89,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 265,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 236,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 278,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 236,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 278,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 236,
+      "rejected": 134,
+      "unresolved": 278
+    },
+    "fresh__t1_margin": {
+      "outcomes": {
+        "fixed": {
+          "additional": 313,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 284,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 82,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 284,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 82,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 313,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 284,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 284,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 313,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 284,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 230,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 284,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 230,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 284,
+      "rejected": 134,
+      "unresolved": 230
+    },
+    "fresh__t1_opposite_H": {
+      "outcomes": {
+        "fixed": {
+          "additional": 308,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 279,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 87,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 279,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 87,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 308,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 279,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 46,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 279,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 46,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 308,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 279,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 235,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 279,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 235,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 279,
+      "rejected": 134,
+      "unresolved": 235
+    },
+    "fresh__t1_pending": {
+      "outcomes": {
+        "fixed": {
+          "additional": 265,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 236,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 130,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 236,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 130,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 265,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 236,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 89,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 236,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 89,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 265,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 236,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 278,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 236,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 278,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 236,
+      "rejected": 134,
+      "unresolved": 278
+    },
+    "fresh__t1_pending_E": {
+      "outcomes": {
+        "fixed": {
+          "additional": 312,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 283,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 83,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 283,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 83,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 312,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 283,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 42,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 283,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 42,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 312,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 283,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 231,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 283,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 231,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 283,
+      "rejected": 134,
+      "unresolved": 231
+    },
+    "fresh__t1_pending_H": {
+      "outcomes": {
+        "fixed": {
+          "additional": 304,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 275,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 91,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 275,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 91,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 304,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 275,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 50,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 275,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 50,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 304,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 275,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 239,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 275,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 239,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 275,
+      "rejected": 134,
+      "unresolved": 239
+    },
+    "fresh__t1_pending_opposite_H": {
+      "outcomes": {
+        "fixed": {
+          "additional": 308,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 279,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 87,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 279,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 87,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 308,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 279,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 46,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 279,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 46,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 308,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 279,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 235,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 279,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 235,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 279,
+      "rejected": 134,
+      "unresolved": 235
+    },
+    "fresh__t1_short": {
+      "outcomes": {
+        "fixed": {
+          "additional": 312,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 283,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 83,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 283,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 83,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 312,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 283,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 42,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 283,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 42,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 312,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 283,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 231,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 283,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 231,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 283,
+      "rejected": 134,
+      "unresolved": 231
+    },
+    "fresh__t1_side_mean": {
+      "outcomes": {
+        "fixed": {
+          "additional": 283,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 254,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 112,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 254,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 112,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 283,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 254,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 71,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 254,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 71,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 283,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 254,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 260,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 254,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 260,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 254,
+      "rejected": 134,
+      "unresolved": 260
+    },
+    "fresh__t1_side_swap": {
+      "outcomes": {
+        "fixed": {
+          "additional": 264,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 235,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 131,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 235,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 131,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 264,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 235,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 90,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 235,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 90,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 264,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 235,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 279,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 235,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 279,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 235,
+      "rejected": 134,
+      "unresolved": 279
+    },
+    "fresh__u832_0": {
+      "outcomes": {
+        "fixed": {
+          "additional": 354,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 354,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 354,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 325,
+      "rejected": 134,
+      "unresolved": 189
+    },
+    "past__t0_E": {
+      "outcomes": {
+        "fixed": {
+          "additional": 250,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 225,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 141,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 93
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 225,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 141,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 93
+          }
+        },
+        "inward": {
+          "additional": 250,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 225,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 100,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 192
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 225,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 100,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 192
+          }
+        },
+        "outward": {
+          "additional": 250,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 225,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 289,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 4
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 225,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 289,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 4
+          }
+        }
+      },
+      "passed": 225,
+      "rejected": 130,
+      "unresolved": 293
+    },
+    "past__t0_H": {
+      "outcomes": {
+        "fixed": {
+          "additional": 245,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 220,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 146,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 93
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 220,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 146,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 93
+          }
+        },
+        "inward": {
+          "additional": 245,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 220,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 105,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 192
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 220,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 105,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 192
+          }
+        },
+        "outward": {
+          "additional": 245,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 220,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 294,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 4
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 220,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 294,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 4
+          }
+        }
+      },
+      "passed": 220,
+      "rejected": 130,
+      "unresolved": 298
+    },
+    "past__t0_cover": {
+      "outcomes": {
+        "fixed": {
+          "additional": 190,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 161,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 205,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 161,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 205,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 190,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 161,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 164,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 161,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 164,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 190,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 161,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 353,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 161,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 353,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 161,
+      "rejected": 134,
+      "unresolved": 353
+    },
+    "past__t0_length_mean": {
+      "outcomes": {
+        "fixed": {
+          "additional": 210,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 185,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 181,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 93
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 185,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 181,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 93
+          }
+        },
+        "inward": {
+          "additional": 210,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 185,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 140,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 192
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 185,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 140,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 192
+          }
+        },
+        "outward": {
+          "additional": 210,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 185,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 329,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 4
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 185,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 329,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 4
+          }
+        }
+      },
+      "passed": 185,
+      "rejected": 130,
+      "unresolved": 333
+    },
+    "past__t0_margin": {
+      "outcomes": {
+        "fixed": {
+          "additional": 251,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 226,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 140,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 93
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 226,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 140,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 93
+          }
+        },
+        "inward": {
+          "additional": 251,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 226,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 99,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 192
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 226,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 99,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 192
+          }
+        },
+        "outward": {
+          "additional": 251,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 226,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 288,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 4
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 226,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 288,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 4
+          }
+        }
+      },
+      "passed": 226,
+      "rejected": 130,
+      "unresolved": 292
+    },
+    "past__t0_opposite_H": {
+      "outcomes": {
+        "fixed": {
+          "additional": 244,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 219,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 147,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 93
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 219,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 147,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 93
+          }
+        },
+        "inward": {
+          "additional": 244,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 219,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 106,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 192
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 219,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 106,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 192
+          }
+        },
+        "outward": {
+          "additional": 244,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 219,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 295,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 4
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 219,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 295,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 4
+          }
+        }
+      },
+      "passed": 219,
+      "rejected": 130,
+      "unresolved": 299
+    },
+    "past__t0_pending": {
+      "outcomes": {
+        "fixed": {
+          "additional": 208,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 179,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 187,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 179,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 187,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 208,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 179,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 146,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 179,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 146,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 208,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 179,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 335,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 179,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 335,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 179,
+      "rejected": 134,
+      "unresolved": 335
+    },
+    "past__t0_pending_E": {
+      "outcomes": {
+        "fixed": {
+          "additional": 250,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 225,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 141,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 93
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 225,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 141,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 93
+          }
+        },
+        "inward": {
+          "additional": 250,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 225,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 100,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 192
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 225,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 100,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 192
+          }
+        },
+        "outward": {
+          "additional": 250,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 225,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 289,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 4
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 225,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 289,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 4
+          }
+        }
+      },
+      "passed": 225,
+      "rejected": 130,
+      "unresolved": 293
+    },
+    "past__t0_pending_H": {
+      "outcomes": {
+        "fixed": {
+          "additional": 245,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 220,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 146,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 93
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 220,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 146,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 93
+          }
+        },
+        "inward": {
+          "additional": 245,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 220,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 105,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 192
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 220,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 105,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 192
+          }
+        },
+        "outward": {
+          "additional": 245,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 220,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 294,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 4
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 220,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 294,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 4
+          }
+        }
+      },
+      "passed": 220,
+      "rejected": 130,
+      "unresolved": 298
+    },
+    "past__t0_pending_opposite_H": {
+      "outcomes": {
+        "fixed": {
+          "additional": 244,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 219,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 147,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 93
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 219,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 147,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 93
+          }
+        },
+        "inward": {
+          "additional": 244,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 219,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 106,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 192
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 219,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 106,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 192
+          }
+        },
+        "outward": {
+          "additional": 244,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 219,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 295,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 4
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 219,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 295,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 130,
+            "PENETRATION_UNKNOWN": 4
+          }
+        }
+      },
+      "passed": 219,
+      "rejected": 130,
+      "unresolved": 299
+    },
+    "past__t0_short": {
+      "outcomes": {
+        "fixed": {
+          "additional": 228,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 199,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 167,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 199,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 167,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 228,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 199,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 126,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 199,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 126,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 228,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 199,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 315,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 199,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 315,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 199,
+      "rejected": 134,
+      "unresolved": 315
+    },
+    "past__t0_side_mean": {
+      "outcomes": {
+        "fixed": {
+          "additional": 237,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 209,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 157,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 133,
+            "PENETRATION_UNKNOWN": 90
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 209,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 157,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 133,
+            "PENETRATION_UNKNOWN": 90
+          }
+        },
+        "inward": {
+          "additional": 237,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 209,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 116,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 133,
+            "PENETRATION_UNKNOWN": 189
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 209,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 116,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 133,
+            "PENETRATION_UNKNOWN": 189
+          }
+        },
+        "outward": {
+          "additional": 237,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 209,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 305,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 133,
+            "PENETRATION_UNKNOWN": 1
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 209,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 305,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 133,
+            "PENETRATION_UNKNOWN": 1
+          }
+        }
+      },
+      "passed": 209,
+      "rejected": 133,
+      "unresolved": 306
+    },
+    "past__t0_side_swap": {
+      "outcomes": {
+        "fixed": {
+          "additional": 215,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 187,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 179,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 133,
+            "PENETRATION_UNKNOWN": 90
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 187,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 179,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 133,
+            "PENETRATION_UNKNOWN": 90
+          }
+        },
+        "inward": {
+          "additional": 215,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 187,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 138,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 133,
+            "PENETRATION_UNKNOWN": 189
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 187,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 138,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 133,
+            "PENETRATION_UNKNOWN": 189
+          }
+        },
+        "outward": {
+          "additional": 215,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 187,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 327,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 133,
+            "PENETRATION_UNKNOWN": 1
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 187,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 327,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 133,
+            "PENETRATION_UNKNOWN": 1
+          }
+        }
+      },
+      "passed": 187,
+      "rejected": 133,
+      "unresolved": 328
+    },
+    "past__t1_E": {
+      "outcomes": {
+        "fixed": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 0,
+      "rejected": 134,
+      "unresolved": 514
+    },
+    "past__t1_H": {
+      "outcomes": {
+        "fixed": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 0,
+      "rejected": 134,
+      "unresolved": 514
+    },
+    "past__t1_cover": {
+      "outcomes": {
+        "fixed": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 0,
+      "rejected": 134,
+      "unresolved": 514
+    },
+    "past__t1_length_mean": {
+      "outcomes": {
+        "fixed": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 0,
+      "rejected": 134,
+      "unresolved": 514
+    },
+    "past__t1_margin": {
+      "outcomes": {
+        "fixed": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 0,
+      "rejected": 134,
+      "unresolved": 514
+    },
+    "past__t1_opposite_H": {
+      "outcomes": {
+        "fixed": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 0,
+      "rejected": 134,
+      "unresolved": 514
+    },
+    "past__t1_pending": {
+      "outcomes": {
+        "fixed": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 0,
+      "rejected": 134,
+      "unresolved": 514
+    },
+    "past__t1_pending_E": {
+      "outcomes": {
+        "fixed": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 0,
+      "rejected": 134,
+      "unresolved": 514
+    },
+    "past__t1_pending_H": {
+      "outcomes": {
+        "fixed": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 0,
+      "rejected": 134,
+      "unresolved": 514
+    },
+    "past__t1_pending_opposite_H": {
+      "outcomes": {
+        "fixed": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 0,
+      "rejected": 134,
+      "unresolved": 514
+    },
+    "past__t1_short": {
+      "outcomes": {
+        "fixed": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 0,
+      "rejected": 134,
+      "unresolved": 514
+    },
+    "past__t1_side_mean": {
+      "outcomes": {
+        "fixed": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 0,
+      "rejected": 134,
+      "unresolved": 514
+    },
+    "past__t1_side_swap": {
+      "outcomes": {
+        "fixed": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 366,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 325,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 29,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 0,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 514,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 0,
+      "rejected": 134,
+      "unresolved": 514
+    },
+    "past__u832_0": {
+      "outcomes": {
+        "fixed": {
+          "additional": 321,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 292,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 74,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 292,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 74,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          }
+        },
+        "inward": {
+          "additional": 321,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 292,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 33,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 292,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 33,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          }
+        },
+        "outward": {
+          "additional": 321,
+          "fixes": 0,
+          "proof": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 292,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 222,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "residual": 0,
+          "restored": 0,
+          "retain": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 292,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 222,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      },
+      "passed": 292,
+      "rejected": 134,
+      "unresolved": 222
+    }
+  }
+}
