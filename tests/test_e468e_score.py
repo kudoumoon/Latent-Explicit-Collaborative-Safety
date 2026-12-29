@@ -22,7 +22,7 @@ class Cost(unittest.TestCase):
     def test_each_length_needs_its_own_count(self):
         z = np.zeros((168,2,3,9))
         z[...,1] = .8
-        v = dict(peak=z,conditional=z,risk=np.ones(z.shape[:-1]))
+        v = dict(site=z,peak=z,conditional=z,risk=np.ones(z.shape[:-1]))
         counts = np.zeros_like(z,dtype=int)
         counts[0,0,2,1] = 4
         report,_ = score.shared({'m':v},np.full(v['risk'].shape,'PASS'),counts,

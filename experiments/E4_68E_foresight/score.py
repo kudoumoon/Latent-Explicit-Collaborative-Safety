@@ -60,6 +60,11 @@ def predictions(v):
     return out
 
 
+def proposals(v):
+    first = v['site'][:, :, 1:].argmax(-1)
+    return dict(predictions(v), risk=np.eye(9)[first]*v['risk'][:, :, 1:, None])
+
+
 def schedule(signal, eligible, joint):
     """At most one initial ticket per direction. No second paid address."""
     require(signal.shape==(*eligible.shape,9) and eligible.ndim==3, 'shape')
@@ -86,7 +91,7 @@ def shared(models, base, counts, ids):
     eligible = base[:,:,1:]=='PASS'
     logs, report = [], {}
     for name, v in models.items():
-        for signal, value in predictions(v).items():
+        for signal, value in proposals(v).items():
             for policy in ('solo','reuse','sum'):
                 ix, trig, priority, rank = schedule(value,eligible,policy=='sum')
                 actual = np.take_along_axis(counts[:,:,1:],ix[...,None,None],-1)[...,0]
@@ -137,17 +142,19 @@ def event_report(p, truth):
 def main(out, root, cache, seg, labels, *pairs):
     models, pins = load(pairs)
     meta = b.replay.m.check(cache,a.s.CACHE)
-    ids = b.replay.m._npz(cache/'panel.npz',meta['panel'],('ids',))['ids']
-    baseline = b.supplemental(labels,ids)
-    base = baseline['base']
+    ids, = a.s.fit.cf.b.select(cache/'panel.npz', meta['panel'], ('ids',))
+    private = b.replay.m.check(labels, b.replay.m.PIN)
+    base, = a.s.fit.cf.b.select(labels/'private.npz', private['private'], ('base',))
     # Freeze the deterministic decision maps before reading scoring labels.
     plans = {}
     for name,v in models.items():
-        for mode,val in predictions(v).items():
+        for mode,val in proposals(v).items():
             for joint in (False,True):
                 plans[name+'_'+mode+str(int(joint))] = np.stack(
                     schedule(val, base[:,:,1:]=='PASS', joint))
     files = {'plans.npz':b.replay.d.seal(out/'plans.npz',plans)}
+    baseline = b.supplemental(labels, ids)
+    require(np.array_equal(baseline['base'],base), 'prior')
     data = a.physical(seg, ids)
     counts = data['counts']
     truth, groups = contrast.validate(ids,counts,baseline['truth'])
