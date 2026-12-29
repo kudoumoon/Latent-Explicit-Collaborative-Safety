@@ -77,7 +77,7 @@ def reduce_rows(rows):
     stats = {}
     for name in sorted({r['name'] for r in rows}):
         part = [r for r in rows if r['name'] == name]
-        stats[name] = dict(n=len(part), positive=sum(r['effect'] > 0 for r in part),
+        stats[name] = dict(n=len(part), positive=int(sum(r['effect'] > 0 for r in part)),
                            parents=len({r['parent'] for r in part}))
         for f in ('energy', 'penalty', 'valid', 'tiles', 'overlap', 'original', 'effect',
                   'delta_component', 'drop', 'rise', 'selectivity', 'stable_effect'):
@@ -94,7 +94,7 @@ def reduce_rows(rows):
                 if a in p and p[a][key] is not None:
                     by[g].append(p[a][key] - p[b][key])
             x = [v for z in by.values() for v in z]
-            out[key] = dict(n=len(x), positive=sum(v > 0 for v in x), parents={
+            out[key] = dict(n=len(x), positive=int(sum(v > 0 for v in x)), parents={
                 int(k): float(np.mean(v)) for k, v in by.items()})
     return stats
 
