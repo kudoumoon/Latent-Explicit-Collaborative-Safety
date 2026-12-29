@@ -8,7 +8,7 @@ from .evaluation import require
 from .reporting import strict_json
 
 
-EXAMPLE_PIN = "217f27b14c4a2ca2636e7dc62f03f1d0509d820bcc4d8981ffc9ec3d0884ac4d"
+EXAMPLE_PIN = "f15267de0e24247406a49e556b1df423c483bfcb66d88ac5ee65a1988580473d"
 
 
 def load_example():
@@ -66,22 +66,34 @@ def replay(data, model):
         def read(site):
             return Measurement(**data["bills"][key][str(site)])
         result = select(case, model, read)
+        # Append provenance after selection. An overlap can be with a different
+        # reader, so it must not be treated as a purchase by this policy.
+        for policy in result.values():
+            for obs in policy["reads"]:
+                obs["in_c5_ledger"] = obs["address"] in data["archive_overlap"][key]
         item = case["readers"][model]
         results.append(dict(request=key, side=case["side"], distance_mm=case["distance_mm"],
                             initial=case["base"], proposal=item["proposal"] if item else None,
                             policies=result, label=data["truth"][key]))
-    return dict(model=model, scope=data["scope"], rows=results)
+    return dict(model=model, history=data["history"], scope=data["scope"], rows=results,
+                model_inference=False, physical_execution=False,
+                pass_semantics="Inherited V3 approval. A miss cannot authorize a path.",
+                read_semantics="T4 replay. in_c5_ledger means some C5 policy paid for this "
+                               "request and site. Other replies are offline reconstructions.",
+                source_sha256=dict(proposals=data["original_proposals"], **data["source"]))
 
 
 def format_example(report):
     model = report["model"]
     lines = ["LECS   /   Offline C5 replay   /   History 34   /   "+model,
              "Each column is a separate policy. A read shows address:hits. * = local refutation.",
+             "~ marks a reconstructed address absent from the C5 ledger for this request.",
              "ID   side  mm   label        V3      risk    center       direct       after center"]
     for row in report["rows"]:
         def show(key):
             p = row["policies"][key]
             paid = ",".join(f"{m['address']}:{m['hits']}" + ("*" if m["refuted"] else "")
+                            + ("" if m["in_c5_ledger"] else "~")
                             for m in p["reads"])
             return (paid or "-") + " " + p["final"][0]
         p = row["proposal"]

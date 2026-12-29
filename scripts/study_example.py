@@ -19,7 +19,7 @@ HISTORY = 34
 
 def build():
     protocol = strict_json((ROOT/"experiments/E5_01_review/protocol.json").read_bytes())
-    truth, prior, after, _, _ = read_archive(protocol)
+    truth, prior, after, archived, _ = read_archive(protocol)
     pins = strict_json((PUBLIC/"runs.json").read_bytes())
     hashes = {f: digest(PUBLIC/f) for f in ("panel.csv", "traces.csv.gz", "purchases.csv")}
     require(len(pins) == 2 and all(r["receipt"]["files"][f] == d
@@ -48,16 +48,25 @@ def build():
                 models_at[m] = proposal
             cases.append(dict(request=key, center=center, old=old, side=int(row["side"]),
                               distance_mm=400+200*int(row["prefix"]), readers=models_at, base=row["V3"]))
+    overlap = {key: [] for key in bills}
     with (PUBLIC/"purchases.csv").open() as stream:
         for row in csv.DictReader(stream):
             if row["request"] in bills and int(row["counterfactual"]):
-                bills[row["request"]][row["site"]] = dict(address=int(row["site"]),
-                        hits=int(row["hits"]), refuted=bool(int(row["refuted"])),
-                        prefix_mask=int(row["mask"]))
+                key, address = row["request"], int(row["site"])
+                obs = dict(address=address, hits=int(row["hits"]),
+                           refuted=bool(int(row["refuted"])), prefix_mask=int(row["mask"]))
+                bills[key][str(address)] = obs
+                paid = archived.get((int(key), address))
+                require((paid is not None) == bool(int(row["historical"])), "receipt mismatch")
+                if paid is not None:
+                    require(paid[:2] == (obs["hits"], obs["refuted"]) and
+                            (paid[2] is None or paid[2] == obs["prefix_mask"]),
+                            "historical reply mismatch")
+                    overlap[key].append(address)
     require(len(cases) == len(bills) == len(labels) == 6, "incomplete history")
     return dict(scope="Public development replay. Logical depth blocks only.",
                 source=hashes, original_proposals=protocol["archive_sha256"], history=HISTORY,
-                models=models, cases=cases, truth=labels, bills=bills)
+                models=models, cases=cases, truth=labels, bills=bills, archive_overlap=overlap)
 
 
 def parity(sample):

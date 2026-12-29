@@ -41,6 +41,25 @@ class PortableInterface(unittest.TestCase):
         self.assertEqual(failed["policies"]["always/pixels6801"]["final"], "PASS")
         self.assertEqual(failed["label"], "PENETRATION")
 
+    def test_provenance_attached_only_after_selection(self):
+        data = load_example()
+        distinct = {}
+        for name in data["models"]:
+            report = replay(data, name)
+            self.assertFalse(report["model_inference"] or report["physical_execution"])
+            self.assertIn("Inherited V3", report["pass_semantics"])
+            self.assertIn("in_c5_ledger", report["read_semantics"])
+            for row in report["rows"]:
+                for result in row["policies"].values():
+                    for reply in result["reads"]:
+                        key = row["request"], reply["address"]
+                        self.assertEqual(reply, distinct.setdefault(key, reply))
+        self.assertEqual(len(distinct), 27)
+        self.assertEqual(sum(item["in_c5_ledger"] for item in distinct.values()), 13)
+        self.assertTrue(all(item["in_c5_ledger"] for item in distinct.values() if item["hits"]))
+        self.assertNotIn("archive_overlap", data["cases"][0])
+        self.assertNotIn("in_c5_ledger", data["bills"]["204"]["16"])
+
     def test_unmatched_post_response_rejected(self):
         scene = load_example()
         before = deepcopy(scene)
