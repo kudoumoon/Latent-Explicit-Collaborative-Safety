@@ -25,7 +25,9 @@ def controls(g, original, trained):
     mean_hist = delta.reshape(a, b//3, 3, c).mean(2).repeat(3, axis=1)
     return dict(frozen=average(logit(original)+g), trained=average(logit(trained)),
                 constant_motion=average(g+delta.mean(-1, keepdims=True)),
-                constant_history=average(g+mean_hist))
+                constant_history=average(g+mean_hist),
+                additive=average(g+mean_hist+delta.mean(-1, keepdims=True)
+                                 - mean_hist.mean(-1, keepdims=True)))
 
 
 def main(out, public, target, geom, *dirs):
