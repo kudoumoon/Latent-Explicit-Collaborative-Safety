@@ -1,0 +1,108 @@
+[
+  {
+    "receipt": {
+      "end": "2026-12-29T20:33:01.028659+00:00",
+      "exit": 0,
+      "files": {
+        "console.log": "986206b2d0e74b8d08a0cbff3ddb9fa17fa1422d3b0aed6597639f06b17b528a",
+        "inputs.json": "8564308ceca8dd919050e16c86319036a3b1e352bc9db764e7ae69a131d42a1a",
+        "packages.json": "ace92771676e298b1396b4e99dc6a3714d1ae109d3e727621f2f1b269e7d7c65",
+        "panel.csv": "70aa8c1cd4dc227e11e46f4285e36e0929bc2f177f99a28c9839678bf6ffc67a",
+        "plan.json": "225a01200d4c53021fb86c4d5fc63d09d3554f011e2b7d1878548d9d6d081a55",
+        "purchases.csv": "6a22e5b38cf5ab54619ff37caec86b59b9d6e60f4eda4fda1d19f697ed3266a1",
+        "start.json": "2090e4b3de45af7d28badd1d351d3afd743f505bf62a38fde9e7138305e21194",
+        "summary.json": "88d9261ba3def88394ef3ffc703c31a71341e626e8f70d8667195a6f49ceb452",
+        "traces.csv.gz": "916d0dae119d07d09ec82e8cbc64384871d523ad5afc89c36d975d1e3289f298",
+        "tree.json": "2b74a964a68cd7a5727d5a3d58bac3ca26eabd5a6be86569e8a2f59cb01412fc"
+      },
+      "seconds": 7.108487397000317
+    },
+    "receipt_sha256": "0b5360be4edbbf1479f3193e7fa6f808806a0418b7b2343285b8b8dcb3a14bd8",
+    "start": {
+      "arch": "x86_64",
+      "backend": "CPU",
+      "branch": "research/lecs-cpu-study",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "experiments.E5_01_review.run",
+        "outputs/E5_01_review/run_20261229_203253_919865"
+      ],
+      "cpus": 24,
+      "dirty": false,
+      "head": "d5d66f4821006bdaff7c1d81d02e335b00f0b51f",
+      "locked": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "PYTHONHASHSEED": "0",
+        "PYTHONNOUSERSITE": "1",
+        "PYTHONPATH": "src:."
+      },
+      "purpose": "development",
+      "python": "3.10.12",
+      "run": "run_20261229_203253_919865",
+      "seed": null,
+      "stage": "E5_01_review",
+      "start": "2026-12-29T20:32:53.919865+00:00",
+      "system": "Linux",
+      "weighting": "Frozen out-of-fold proposals per historical seed. No training. Deterministic logic."
+    }
+  },
+  {
+    "receipt": {
+      "end": "2026-12-29T20:33:17.186299+00:00",
+      "exit": 0,
+      "files": {
+        "console.log": "986206b2d0e74b8d08a0cbff3ddb9fa17fa1422d3b0aed6597639f06b17b528a",
+        "inputs.json": "8564308ceca8dd919050e16c86319036a3b1e352bc9db764e7ae69a131d42a1a",
+        "packages.json": "ace92771676e298b1396b4e99dc6a3714d1ae109d3e727621f2f1b269e7d7c65",
+        "panel.csv": "70aa8c1cd4dc227e11e46f4285e36e0929bc2f177f99a28c9839678bf6ffc67a",
+        "plan.json": "225a01200d4c53021fb86c4d5fc63d09d3554f011e2b7d1878548d9d6d081a55",
+        "purchases.csv": "6a22e5b38cf5ab54619ff37caec86b59b9d6e60f4eda4fda1d19f697ed3266a1",
+        "start.json": "ed699222e3ae0e21e2871c053207c2edd5f51d1e55b6d3276d5f299c64acea0e",
+        "summary.json": "88d9261ba3def88394ef3ffc703c31a71341e626e8f70d8667195a6f49ceb452",
+        "traces.csv.gz": "916d0dae119d07d09ec82e8cbc64384871d523ad5afc89c36d975d1e3289f298",
+        "tree.json": "2b74a964a68cd7a5727d5a3d58bac3ca26eabd5a6be86569e8a2f59cb01412fc"
+      },
+      "seconds": 7.099737520999952
+    },
+    "receipt_sha256": "7bad1e826429b516a9c10fed0d89df96778879621ae3d9aadb7e8cd20e097a9e",
+    "start": {
+      "arch": "x86_64",
+      "backend": "CPU",
+      "branch": "research/lecs-cpu-study",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "experiments.E5_01_review.run",
+        "outputs/E5_01_review/run_20261229_203310_086344"
+      ],
+      "cpus": 24,
+      "dirty": false,
+      "head": "d5d66f4821006bdaff7c1d81d02e335b00f0b51f",
+      "locked": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "PYTHONHASHSEED": "0",
+        "PYTHONNOUSERSITE": "1",
+        "PYTHONPATH": "src:."
+      },
+      "purpose": "reproduction",
+      "python": "3.10.12",
+      "run": "run_20261229_203310_086344",
+      "seed": null,
+      "stage": "E5_01_review",
+      "start": "2026-12-29T20:33:10.086344+00:00",
+      "system": "Linux",
+      "weighting": "Frozen out-of-fold proposals per historical seed. No training. Deterministic logic."
+    }
+  }
+]

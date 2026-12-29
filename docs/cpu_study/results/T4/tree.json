@@ -1,0 +1,606 @@
+{
+  "1/1/adaptive": {
+    "cost": "1",
+    "next": "D",
+    "passed": "0",
+    "rejected": "1/5",
+    "replies": [
+      {
+        "continuation": {
+          "cost": "0",
+          "next": "STOP",
+          "passed": "0",
+          "rejected": "0",
+          "replies": [],
+          "unknown": "1",
+          "value": "0"
+        },
+        "mass": "4/5",
+        "symbol": "no_hit"
+      },
+      {
+        "continuation": {
+          "cost": "0",
+          "next": "STOP",
+          "passed": "0",
+          "rejected": "1",
+          "replies": [],
+          "unknown": "0",
+          "value": "1"
+        },
+        "mass": "1/5",
+        "symbol": "wall"
+      }
+    ],
+    "unknown": "4/5",
+    "value": "19/100"
+  },
+  "1/1/fixed": {
+    "cost": "1",
+    "next": "D",
+    "passed": "0",
+    "rejected": "1/5",
+    "replies": [
+      {
+        "continuation": {
+          "cost": "0",
+          "next": "STOP",
+          "passed": "0",
+          "rejected": "0",
+          "replies": [],
+          "unknown": "1",
+          "value": "0"
+        },
+        "mass": "4/5",
+        "symbol": "no_hit"
+      },
+      {
+        "continuation": {
+          "cost": "0",
+          "next": "STOP",
+          "passed": "0",
+          "rejected": "1",
+          "replies": [],
+          "unknown": "0",
+          "value": "1"
+        },
+        "mass": "1/5",
+        "symbol": "wall"
+      }
+    ],
+    "unknown": "4/5",
+    "value": "19/100"
+  },
+  "1/1/greedy": {
+    "cost": "1",
+    "next": "D",
+    "passed": "0",
+    "rejected": "1/5",
+    "replies": [
+      {
+        "continuation": {
+          "cost": "0",
+          "next": "STOP",
+          "passed": "0",
+          "rejected": "0",
+          "replies": [],
+          "unknown": "1",
+          "value": "0"
+        },
+        "mass": "4/5",
+        "symbol": "no_hit"
+      },
+      {
+        "continuation": {
+          "cost": "0",
+          "next": "STOP",
+          "passed": "0",
+          "rejected": "1",
+          "replies": [],
+          "unknown": "0",
+          "value": "1"
+        },
+        "mass": "1/5",
+        "symbol": "wall"
+      }
+    ],
+    "unknown": "4/5",
+    "value": "19/100"
+  },
+  "1/1/stop": {
+    "cost": "0",
+    "next": "STOP",
+    "passed": "0",
+    "rejected": "0",
+    "replies": [],
+    "unknown": "1",
+    "value": "0"
+  },
+  "1/2/adaptive": {
+    "cost": "2",
+    "next": "A",
+    "passed": "4/5",
+    "rejected": "0",
+    "replies": [
+      {
+        "continuation": {
+          "cost": "1",
+          "next": "B",
+          "passed": "4/5",
+          "rejected": "0",
+          "replies": [
+            {
+              "continuation": {
+                "cost": "0",
+                "next": "STOP",
+                "passed": "1",
+                "rejected": "0",
+                "replies": [],
+                "unknown": "0",
+                "value": "1"
+              },
+              "mass": "4/5",
+              "symbol": "supported"
+            },
+            {
+              "continuation": {
+                "cost": "0",
+                "next": "STOP",
+                "passed": "0",
+                "rejected": "0",
+                "replies": [],
+                "unknown": "1",
+                "value": "0"
+              },
+              "mass": "1/5",
+              "symbol": "no_hit"
+            }
+          ],
+          "unknown": "1/5",
+          "value": "79/100"
+        },
+        "mass": "1/2",
+        "symbol": "left"
+      },
+      {
+        "continuation": {
+          "cost": "1",
+          "next": "C",
+          "passed": "4/5",
+          "rejected": "0",
+          "replies": [
+            {
+              "continuation": {
+                "cost": "0",
+                "next": "STOP",
+                "passed": "1",
+                "rejected": "0",
+                "replies": [],
+                "unknown": "0",
+                "value": "1"
+              },
+              "mass": "4/5",
+              "symbol": "supported"
+            },
+            {
+              "continuation": {
+                "cost": "0",
+                "next": "STOP",
+                "passed": "0",
+                "rejected": "0",
+                "replies": [],
+                "unknown": "1",
+                "value": "0"
+              },
+              "mass": "1/5",
+              "symbol": "no_hit"
+            }
+          ],
+          "unknown": "1/5",
+          "value": "79/100"
+        },
+        "mass": "1/2",
+        "symbol": "right"
+      }
+    ],
+    "unknown": "1/5",
+    "value": "39/50"
+  },
+  "1/2/fixed": {
+    "cost": "2",
+    "next": "A",
+    "passed": "2/5",
+    "rejected": "0",
+    "replies": [
+      {
+        "continuation": {
+          "cost": "1",
+          "next": "B",
+          "passed": "4/5",
+          "rejected": "0",
+          "replies": [
+            {
+              "continuation": {
+                "cost": "0",
+                "next": "STOP",
+                "passed": "1",
+                "rejected": "0",
+                "replies": [],
+                "unknown": "0",
+                "value": "1"
+              },
+              "mass": "4/5",
+              "symbol": "supported"
+            },
+            {
+              "continuation": {
+                "cost": "0",
+                "next": "STOP",
+                "passed": "0",
+                "rejected": "0",
+                "replies": [],
+                "unknown": "1",
+                "value": "0"
+              },
+              "mass": "1/5",
+              "symbol": "no_hit"
+            }
+          ],
+          "unknown": "1/5",
+          "value": "79/100"
+        },
+        "mass": "1/2",
+        "symbol": "left"
+      },
+      {
+        "continuation": {
+          "cost": "1",
+          "next": "B",
+          "passed": "0",
+          "rejected": "0",
+          "replies": [
+            {
+              "continuation": {
+                "cost": "0",
+                "next": "STOP",
+                "passed": "0",
+                "rejected": "0",
+                "replies": [],
+                "unknown": "1",
+                "value": "0"
+              },
+              "mass": "1",
+              "symbol": "no_hit"
+            }
+          ],
+          "unknown": "1",
+          "value": "-1/100"
+        },
+        "mass": "1/2",
+        "symbol": "right"
+      }
+    ],
+    "unknown": "3/5",
+    "value": "19/50"
+  },
+  "1/2/greedy": {
+    "cost": "1",
+    "next": "D",
+    "passed": "0",
+    "rejected": "1/5",
+    "replies": [
+      {
+        "continuation": {
+          "cost": "0",
+          "next": "STOP",
+          "passed": "0",
+          "rejected": "0",
+          "replies": [],
+          "unknown": "1",
+          "value": "0"
+        },
+        "mass": "4/5",
+        "symbol": "no_hit"
+      },
+      {
+        "continuation": {
+          "cost": "0",
+          "next": "STOP",
+          "passed": "0",
+          "rejected": "1",
+          "replies": [],
+          "unknown": "0",
+          "value": "1"
+        },
+        "mass": "1/5",
+        "symbol": "wall"
+      }
+    ],
+    "unknown": "4/5",
+    "value": "19/100"
+  },
+  "1/2/stop": {
+    "cost": "0",
+    "next": "STOP",
+    "passed": "0",
+    "rejected": "0",
+    "replies": [],
+    "unknown": "1",
+    "value": "0"
+  },
+  "5/1/adaptive": {
+    "cost": "1",
+    "next": "D",
+    "passed": "0",
+    "rejected": "1/5",
+    "replies": [
+      {
+        "continuation": {
+          "cost": "0",
+          "next": "STOP",
+          "passed": "0",
+          "rejected": "0",
+          "replies": [],
+          "unknown": "1",
+          "value": "0"
+        },
+        "mass": "4/5",
+        "symbol": "no_hit"
+      },
+      {
+        "continuation": {
+          "cost": "0",
+          "next": "STOP",
+          "passed": "0",
+          "rejected": "1",
+          "replies": [],
+          "unknown": "0",
+          "value": "5"
+        },
+        "mass": "1/5",
+        "symbol": "wall"
+      }
+    ],
+    "unknown": "4/5",
+    "value": "99/100"
+  },
+  "5/1/fixed": {
+    "cost": "1",
+    "next": "D",
+    "passed": "0",
+    "rejected": "1/5",
+    "replies": [
+      {
+        "continuation": {
+          "cost": "0",
+          "next": "STOP",
+          "passed": "0",
+          "rejected": "0",
+          "replies": [],
+          "unknown": "1",
+          "value": "0"
+        },
+        "mass": "4/5",
+        "symbol": "no_hit"
+      },
+      {
+        "continuation": {
+          "cost": "0",
+          "next": "STOP",
+          "passed": "0",
+          "rejected": "1",
+          "replies": [],
+          "unknown": "0",
+          "value": "5"
+        },
+        "mass": "1/5",
+        "symbol": "wall"
+      }
+    ],
+    "unknown": "4/5",
+    "value": "99/100"
+  },
+  "5/1/greedy": {
+    "cost": "1",
+    "next": "D",
+    "passed": "0",
+    "rejected": "1/5",
+    "replies": [
+      {
+        "continuation": {
+          "cost": "0",
+          "next": "STOP",
+          "passed": "0",
+          "rejected": "0",
+          "replies": [],
+          "unknown": "1",
+          "value": "0"
+        },
+        "mass": "4/5",
+        "symbol": "no_hit"
+      },
+      {
+        "continuation": {
+          "cost": "0",
+          "next": "STOP",
+          "passed": "0",
+          "rejected": "1",
+          "replies": [],
+          "unknown": "0",
+          "value": "5"
+        },
+        "mass": "1/5",
+        "symbol": "wall"
+      }
+    ],
+    "unknown": "4/5",
+    "value": "99/100"
+  },
+  "5/1/stop": {
+    "cost": "0",
+    "next": "STOP",
+    "passed": "0",
+    "rejected": "0",
+    "replies": [],
+    "unknown": "1",
+    "value": "0"
+  },
+  "5/2/adaptive": {
+    "cost": "2",
+    "next": "B",
+    "passed": "2/5",
+    "rejected": "1/5",
+    "replies": [
+      {
+        "continuation": {
+          "cost": "1",
+          "next": "A",
+          "passed": "1",
+          "rejected": "0",
+          "replies": [
+            {
+              "continuation": {
+                "cost": "0",
+                "next": "STOP",
+                "passed": "1",
+                "rejected": "0",
+                "replies": [],
+                "unknown": "0",
+                "value": "1"
+              },
+              "mass": "1",
+              "symbol": "left"
+            }
+          ],
+          "unknown": "0",
+          "value": "99/100"
+        },
+        "mass": "2/5",
+        "symbol": "supported"
+      },
+      {
+        "continuation": {
+          "cost": "1",
+          "next": "D",
+          "passed": "0",
+          "rejected": "1/3",
+          "replies": [
+            {
+              "continuation": {
+                "cost": "0",
+                "next": "STOP",
+                "passed": "0",
+                "rejected": "1",
+                "replies": [],
+                "unknown": "0",
+                "value": "5"
+              },
+              "mass": "1/3",
+              "symbol": "wall"
+            },
+            {
+              "continuation": {
+                "cost": "0",
+                "next": "STOP",
+                "passed": "0",
+                "rejected": "0",
+                "replies": [],
+                "unknown": "1",
+                "value": "0"
+              },
+              "mass": "2/3",
+              "symbol": "no_hit"
+            }
+          ],
+          "unknown": "2/3",
+          "value": "497/300"
+        },
+        "mass": "3/5",
+        "symbol": "no_hit"
+      }
+    ],
+    "unknown": "2/5",
+    "value": "69/50"
+  },
+  "5/2/fixed": {
+    "cost": "1",
+    "next": "D",
+    "passed": "0",
+    "rejected": "1/5",
+    "replies": [
+      {
+        "continuation": {
+          "cost": "0",
+          "next": "STOP",
+          "passed": "0",
+          "rejected": "0",
+          "replies": [],
+          "unknown": "1",
+          "value": "0"
+        },
+        "mass": "4/5",
+        "symbol": "no_hit"
+      },
+      {
+        "continuation": {
+          "cost": "0",
+          "next": "STOP",
+          "passed": "0",
+          "rejected": "1",
+          "replies": [],
+          "unknown": "0",
+          "value": "5"
+        },
+        "mass": "1/5",
+        "symbol": "wall"
+      }
+    ],
+    "unknown": "4/5",
+    "value": "99/100"
+  },
+  "5/2/greedy": {
+    "cost": "1",
+    "next": "D",
+    "passed": "0",
+    "rejected": "1/5",
+    "replies": [
+      {
+        "continuation": {
+          "cost": "0",
+          "next": "STOP",
+          "passed": "0",
+          "rejected": "0",
+          "replies": [],
+          "unknown": "1",
+          "value": "0"
+        },
+        "mass": "4/5",
+        "symbol": "no_hit"
+      },
+      {
+        "continuation": {
+          "cost": "0",
+          "next": "STOP",
+          "passed": "0",
+          "rejected": "1",
+          "replies": [],
+          "unknown": "0",
+          "value": "5"
+        },
+        "mass": "1/5",
+        "symbol": "wall"
+      }
+    ],
+    "unknown": "4/5",
+    "value": "99/100"
+  },
+  "5/2/stop": {
+    "cost": "0",
+    "next": "STOP",
+    "passed": "0",
+    "rejected": "0",
+    "replies": [],
+    "unknown": "1",
+    "value": "0"
+  }
+}

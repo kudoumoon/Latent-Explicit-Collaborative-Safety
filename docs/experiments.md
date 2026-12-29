@@ -1,6 +1,6 @@
 # 实验档案
 
-[E2.16-D01 · 连续物证时效核验](cpu_study/T3.md) · [CPU 审查台账](cpu_study/README.md)
+[E5.01-D01 · 单请求付费复核](cpu_study/T4.md) · [E2.16-D01 · 连续物证时效核验](cpu_study/T3.md) · [CPU 审查台账](cpu_study/README.md)
 
 > 按科研问题查阅[论文证据地图](PAPER.md)，按阶段查阅[研究历程](HISTORY.md)，按代码版本查阅[分支与快照](BRANCHES.md)。
 
