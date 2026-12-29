@@ -1,0 +1,22 @@
+{
+  "id": "E5.01-D01",
+  "seed": null,
+  "weighting": "Frozen out-of-fold proposals per historical seed. No training. Deterministic logic.",
+  "inputs": [
+    "docs/goal/E4_68C/c68dispatch1.dispatch_requests.csv",
+    "src/wms", "experiments/E4_52_history_binding", "experiments/E4_53_segment",
+    "experiments/E4_59_recheck", "experiments/E4_61_exchange", "experiments/E4_66C_hy",
+    "experiments/E4_66_admission", "experiments/E4_67C11_value", "experiments/E4_67C16_value",
+    "experiments/E4_67C25_response", "experiments/E4_67C2_local", "experiments/E4_67C3_views",
+    "experiments/E4_67C4_safety", "experiments/E4_67C5_value", "experiments/E4_67C9_motion",
+    "experiments/E4_67C_correspondence", "experiments/E4_68C_future/dispatch.py"
+  ],
+  "archive_sha256": "c284039fc15b59cf20e8285a982f85d9cc5aa440978d7bbad423213c82283f6f",
+  "models": ["delta_old", "geometry", "pixels", "clearance"],
+  "seeds": [6801, 6802, 6803],
+  "workers": 3,
+  "unit": "one 32 x 32 depth block at recorded frame 8 per original request",
+  "plan": "gate p and proposal-specific q at 0.5 separately, OR, neither and always. Center first, stop on verified penetration. After a miss, compare updated proposal, frozen self if new, and top available old-count. Also compare on common support.",
+  "finite_law": "4 worlds with weights 4:1:4:1. Equal proof rewards and rejection reward five separately. Net price 1/100. Budget 2. Deadlines 1 and 2. Break ties by lower expected cost, stop, then lexical order.",
+  "artifacts": ["panel.csv", "purchases.csv", "traces.csv.gz", "summary.json", "tree.json"]
+}
