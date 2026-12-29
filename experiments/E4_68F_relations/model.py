@@ -4,7 +4,8 @@ from torch import nn
 from torch.nn import functional as F
 
 TAPS = (0, 24, 36, 44, 48)
-MODES = ('depth', 'global', 'absolute', 'signed', 'future', 'tail', 'current', 'scramble', 'anchor', 'sensor')
+MODES = ('depth', 'global', 'absolute', 'signed', 'future', 'tail', 'current', 'scramble', 'anchor', 'sensor',
+         'sweep', 'sweep_depth', 'sweep_noaux', 'sweep_mean')
 
 
 def geometry(z, valid, pose, k, action, current=False):
@@ -67,7 +68,7 @@ class Relation(nn.Module):
         self.global_risk = nn.Sequential(nn.Linear(width*2+4, 32), nn.SiLU(), nn.Linear(32, 1))
 
     def hidden(self, h, x):
-        if self.mode in ('depth', 'current', 'sensor'):
+        if self.mode in ('depth', 'current', 'sensor', 'sweep_depth'):
             return torch.zeros_like(x), torch.zeros_like(x)
         if self.mode == 'tail':
             h = h[..., -h.shape[-1]//3:]
@@ -84,7 +85,7 @@ class Relation(nn.Module):
         return (h+ref)*.5, diff.abs() if self.mode == 'absolute' else diff
 
     def forward(self, h, inputs):
-        obs, act, penalty, when = inputs
+        obs, act, penalty, when = inputs[:4]
         x = self.visible(obs)
         mean, diff = self.hidden(h, x)
         if self.mode == 'scramble':
@@ -108,6 +109,9 @@ class Relation(nn.Module):
         risk = base + (weight*warning).sum(-1)
         if self.mode in ('anchor', 'sensor'):
             risk = risk + correction(point, penalty)
+        if self.mode.startswith('sweep'):
+            (g,) = inputs[4:]
+            risk = risk + (g.mean(1, keepdim=True) if self.mode == 'sweep_mean' else g)
         return risk, site.reshape(b, a, t, n), point
 
 

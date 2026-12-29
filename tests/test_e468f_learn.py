@@ -28,8 +28,9 @@ class Relations(unittest.TestCase):
         args = [torch.randn(3, 4, 4), torch.randn(3, 4, 35), torch.rand(3, 4, 35)]
         for name in MODES:
             net = Relation(name, 12)
-            r, s, p = net(h, (x, *args))
-            other = net(h, (x, *(q.flip(1) for q in args)))
+            fields = args + [torch.randn(3, 4)] if name.startswith('sweep') else args
+            r, s, p = net(h, (x, *fields))
+            other = net(h, (x, *(q.flip(1) for q in fields)))
             for v, w in zip((r, s, p), other):
                 torch.testing.assert_close(v.flip(1), w)
             labels = (torch.zeros_like(r), torch.zeros_like(s, dtype=torch.bool),
@@ -45,3 +46,17 @@ class Relations(unittest.TestCase):
         torch.testing.assert_close(correction(q+shift, q), shift.squeeze(-1))
         torch.testing.assert_close(correction(q.repeat(1, 1, 2), q.repeat(1, 1, 2)),
                                    torch.zeros(3, 34))
+
+    def test_sweep_affects_risk_not_proposals_at_fixed_weights(self):
+        net = Relation('sweep', 12)
+        orig = Relation('future', 12)
+        orig.load_state_dict(net.state_dict())
+        h = torch.randn(3, 5, 7, 12)
+        inputs = (torch.randn(3, 5, 7, 16), torch.randn(3, 4, 4),
+                  torch.randn(3, 4, 35), torch.rand(3, 4, 35))
+        g = torch.randn(3, 4)
+        a, b, c = orig(h, inputs)
+        x, y, z = net(h, inputs+(g,))
+        torch.testing.assert_close(a+g, x)
+        torch.testing.assert_close(b, y)
+        torch.testing.assert_close(c, z)

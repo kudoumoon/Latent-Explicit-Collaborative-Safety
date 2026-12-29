@@ -100,7 +100,7 @@ def fit(out, mode, seed, fold, observations, bank, target, device):
             y = tuple(a.index_select(0, local) for a in labels)
             h = None if bank is None else bank.index_select(0, ids)
             outputs = net(h, inputs)
-            loss, parts = objective(outputs, y, mode != 'signed')
+            loss, parts = objective(outputs, y, mode not in ('signed', 'sweep_noaux'))
             optimizer.zero_grad(set_to_none=True)
             loss.backward()
             torch.nn.utils.clip_grad_norm_(net.parameters(), 5., error_if_nonfinite=True)
@@ -154,7 +154,7 @@ def main(out, prepared, target, capture, modes):
     check(torch.cuda.device_count() == 1 and all(m in MODES for m in modes), 'task')
     info = json.loads((prepared/'done.json').read_bytes())
     check(sha(prepared/'public.npz') == info['public'], 'numerical observations')
-    check((capture == '-') == all(m in ('depth', 'current', 'sensor') for m in modes), 'mode')
+    check((capture == '-') == all(m in ('depth', 'current', 'sensor', 'sweep_depth') for m in modes), 'mode')
     check(sha(target) == '435769cb5f77ea1b8788a00dbb408ec5f95a7aa72ef9906432ceaf7af058e333',
           'supervision edition')
     t0 = time.monotonic()
@@ -164,6 +164,11 @@ def main(out, prepared, target, capture, modes):
         raw = arrays(data, device)
     for mode in modes:
         observations = geometry(*raw, current=mode == 'current')
+        if mode.startswith('sweep'):
+            from .closest import geometry as minimum
+            with np.load(prepared/'public.npz') as data:
+                prior = minimum(data['z'], data['valid'], data['k'], data['action'])
+            observations += (torch.as_tensor(prior, device=device, dtype=torch.float32),)
         avg = {}
         for seed in SEEDS:
             pred = {}
