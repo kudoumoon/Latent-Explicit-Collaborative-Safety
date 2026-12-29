@@ -18,6 +18,8 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.68-G · 历史物证怎样参与动作风险判断**](docs/goal/E4_68G/README.md)　[本轮 Goal](docs/goal/E4_68G/GOAL.md)　动作条件选择、跨时对应、集合风险读出与真实深度复核。首轮开发结果及未核验事项。
+
 [**E4.68-F · 找到的物证，风险判断真的用上了吗？**](docs/goal/E4_68F/README.md)　F3 多层 HY 训练、局部物证干预、跨动作深度回看与独立审查。
 
 [**SafeMoveBench 训练 F3 · 物证与动作安全关系评估**](docs/goal/E4_68E_data/README.md)　13 组训练数据的时序、样例、能力边界与补充优先级。
