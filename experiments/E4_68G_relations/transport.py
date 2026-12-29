@@ -145,9 +145,13 @@ def _project(slot, index, weight, k, camera, link, active, depth, valid):
 
 def _score_file(root, transport, out):
     from experiments.E4_68F_relations.targets import Pack
-    from experiments.E4_68F_relations.prepare import ORDER
     from experiments.E4_68F_relations.learn import sha
     from hashlib import sha256
+
+    # Freeze the same ordering as F.prepare without importing the HY capture stack.
+    order = '8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf'
+    receipt = json.loads((transport.parent / 'done.json').read_bytes())
+    _require(sha(transport) == receipt['transport'], 'transport digest')
 
     def load(path, key=None):
         with pack.member(path) as stream:
@@ -166,11 +170,13 @@ def _score_file(root, transport, out):
     src = np.arange(N)[:, None]
     distance = np.maximum(abs(index // 52 - src // 52), abs(index % 52 - src % 52))
     _require(((distance <= RADIUS) | (index == -1)).all(), 'nonlocal address')
+    ordered = np.sort(index, axis=-1)
+    _require(((ordered[..., 1:] < 0) | (np.diff(ordered, axis=-1) != 0)).all(), 'duplicate edge')
     pack = Pack(root)
     roster = [(f'Sample_{i:06d}/', row) for i in range(1, 14)
               for row in pack.read(f'Sample_{i:06d}/metadata/lineage.json')['histories']]
     keys = [r['history_key'] for _, r in roster]
-    _require(len(roster) == 39 and sha256('\n'.join(keys).encode()).hexdigest() == ORDER, 'history order')
+    _require(len(roster) == 39 and sha256('\n'.join(keys).encode()).hexdigest() == order, 'history order')
     rows, sums = [], {}
     for h, (base, r) in enumerate(roster):
         _require(r['split'] == 'train' and r['family'] == 'F3' and r['query_frame'] == 48, 'scope')
