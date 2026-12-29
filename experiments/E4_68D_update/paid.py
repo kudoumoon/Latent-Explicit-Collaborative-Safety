@@ -163,7 +163,17 @@ def study(out, models, panel, bank, truth):
     # All unsafe permits and any normal permit with an unexpected witness.
     # This selection is for publication only. Every miss enters each queue.
     audit = allow & (danger | np.any([a[1] > 0 for a in first], axis=0))
-    scores, legal = {}, {}
+    scores, legal, archive, changes = {}, {}, {}, {}
+    def reassignment(i, s, j, ix, plans, value):
+        if 'flags' not in plans:
+            return
+        motion = plans['post'][0][ix]
+        frozen = plans['flags'][0][ix]
+        if motion != frozen:
+            value['all'] += 1
+            value['unsafe'] += int(danger[ix])
+            value['gain'] += int(bank['counts'][i,s,j,motion]>0 and bank['counts'][i,s,j,frozen]==0)
+            value['loss'] += int(bank['counts'][i,s,j,motion]==0 and bank['counts'][i,s,j,frozen]>0)
     names = 'p post_p empty_p flags_p bayes length q pq source post_q post_pq post_source geometry own'.split()
     with (out/'paid_first.csv').open('x', newline='') as f, (out/'paid_misses.csv').open('x', newline='') as g:
         w, v = (csv.writer(x, lineterminator='\n') for x in (f, g))
@@ -172,7 +182,7 @@ def study(out, models, panel, bank, truth):
         v.writerow(['model', 'address', *key, 'bits', 'tile2', 'count2', 'refuted2',
                     *['rank_'+n for n in names]])
         for b, a in enumerate(first):
-            for i, s, j in zip(*np.where(audit)):
+            for i, s, j in zip(*np.where(allow)):
                 w.writerow([b, FAMILY[i], i, s, j, truth[i,s,j], ids[i,s,b], *a[1:,i,s,j]])
             active = a[1] == 0
             for model, row in [('fixed', None), *models.items()]:
@@ -180,9 +190,15 @@ def study(out, models, panel, bank, truth):
                     plans, bits = fixed(a, static), None
                 else:
                     plans, bits = queues(a, b, row, bank, low)
+                if 'flags' in plans:
+                    change = changes.setdefault(model,dict(all=0,unsafe=0,gain=0,loss=0))
+                    for i,s,j in zip(*np.where(active)):
+                        reassignment(i,s,j,(i,s,j),plans,change)
                 for loc, (site, order) in plans.items():
                     require((site[active] != b).all(), 'repurchase')
                     paid = d.r.pay(active, site, bank)
+                    archive[f'{model}__{loc}__{b}'] = np.stack(
+                        [paid[0],paid[1],paid[2]]+[order[k] for k in names if k in order]).astype(np.int16)
                     hit = paid[1] > 0
                     add_hits(scores.setdefault(model, {}).setdefault(loc, {}), order, hit & danger, b)
                     if np.any(audit & ~danger):
@@ -194,7 +210,9 @@ def study(out, models, panel, bank, truth):
                                     *(order[k][ix] if k in order else '' for k in names)])
     finish(scores)
     finish(legal)
-    report = dict(caps=list(CAPS), center=CENTER, costs=profile(first, truth),
+    compressed = d.r.d.seal(out/'rank_receipts.npz', archive)
+    report = dict(reassigned_by_gap=changes,rank_receipt_columns=names,
+                  caps=list(CAPS), center=CENTER, costs=profile(first, truth),
                   fixed_second=scores, legal_rejected_second=legal,
                   measured=[m for m, r in models.items() if 'paid' in r],
                   scope='C5 offline. Nine counterfactual branches reuse the same permits. '
@@ -218,4 +236,4 @@ def study(out, models, panel, bank, truth):
     with (out/'paid.json').open('x') as stream:
         json.dump(report, stream, sort_keys=True, allow_nan=False, separators=(',', ':'))
         stream.write('\n')
-    return report, {n: d.digest(out/n) for n in ('paid.json', 'paid_first.csv', 'paid_misses.csv')}
+    return report, {'rank_receipts.npz':compressed, **{n:d.digest(out/n) for n in ('paid.json','paid_first.csv','paid_misses.csv')}}
