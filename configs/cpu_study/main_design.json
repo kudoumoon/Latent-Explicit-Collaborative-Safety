@@ -1,0 +1,69 @@
+{
+  "id": "LECS-main-design",
+  "mode": "design_only",
+  "population": "new independent mother scenes, original natural user commands",
+  "tasks": ["single_original_request", "forked_executed_episodes"],
+  "separate_strata": ["natural", "equal_length_double_reversal", "long_blind_reverse", "shared_offline_queue"],
+  "groups": ["mother_scene", "scene_family", "asset_family", "motion_law"],
+  "caps_to_screen_on_development": [0, 1, 2, 4],
+  "charges": ["actual_new_depth_samples", "requested_blocks", "unique_blocks", "state_bytes", "additional_model_ms", "execution_ms", "missed_deadline"],
+  "primary": "PENETRATION/PASS",
+  "joint_guardrails": ["FREE/PASS", "CONTACT/PASS", "CONTACT/REJECT", "UNKNOWN", "TIMEOUT", "FAILED"],
+  "controls": [
+    "unprotected", "current_sweep", "V3_frozen", "C17_frozen", "V4_motion_geometry",
+    "V4_matched_depth", "V4_registered_RGB", "LECS", "always_reject_check", "always_unknown_check"
+  ],
+  "parallel_reference": ["NoPeWorld_original_prediction", "NoPeWorld_motion_edit_separate_track"],
+  "ablations": {
+    "trigger_and_location": {
+      "type": "deployment_switch",
+      "axes": {"risk_priority": [false, true], "learned_address": [false, true]},
+      "fixed": ["same_checkpoint", "physical_checker", "eligible_menu", "deadline", "cost_unit"],
+      "off_address": "geometry",
+      "off_risk": "no alarm priority, evidence nomination still allowed"
+    },
+    "history_intervention": {
+      "type": "matched_input_intervention",
+      "axes": {"patch": ["relevant", "unrelated"], "correspondence": ["locked", "recomputed"]},
+      "fixed": ["source_area", "energy", "clock", "weights"]
+    },
+    "backbone_replacement": {
+      "type": "retrain",
+      "axes": {"input": ["raw_HY", "depth", "latest_two_depth", "registered_RGB", "VAE"]},
+      "fixed": ["no_hidden_side_channels", "budget", "camera", "retraining_budget"]
+    },
+    "action_history": {
+      "type": "retrain",
+      "axes": {"condition": ["original", "no_implicit_action", "permuted_equal_lengths"]},
+      "fixed": ["explicit_motion", "training_budget"]
+    },
+    "future_supervision": {
+      "type": "retrain",
+      "axes": {"target": ["future", "removed", "matched_shuffle"]},
+      "fixed": ["representation_inputs", "optimizer_steps", "split", "retrieval_budget"]
+    },
+    "retention": {
+      "type": "memory_replay",
+      "axes": {"validity": ["static", "arrival_bound"], "write_back": [false, true]},
+      "fixed": ["paid_responses", "byte_budget", "receipt_order"]
+    },
+    "purchase_vs_use": {
+      "type": "cross_policy",
+      "axes": {"address": ["geometry", "depth", "HY"], "update": ["physics", "depth", "HY"]},
+      "fixed": ["paid_prefix", "common_prior", "body", "calibration", "observation_time"]
+    }
+  },
+  "must_lock_before_release": {
+    "dataset_manifest_sha256": null,
+    "development_selected_primary_budget": null,
+    "sampling_unit_and_size": null,
+    "risk_calibration_and_thresholds": null,
+    "correction_and_noninferiority_margins": null,
+    "geometry_and_measurement_error": null,
+    "independent_scene_split": null,
+    "checkpoints_and_seeds": null,
+    "baseline_and_version_hashes": null,
+    "cost_conversion_and_clock": null,
+    "authorized_review_receipt": null
+  }
+}

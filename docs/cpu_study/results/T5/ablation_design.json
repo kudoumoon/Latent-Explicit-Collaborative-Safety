@@ -1,0 +1,518 @@
+[
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "same_checkpoint",
+      "physical_checker",
+      "eligible_menu",
+      "deadline",
+      "cost_unit"
+    ],
+    "key": "trigger_and_location-00",
+    "semantics": {
+      "off_address": "geometry",
+      "off_risk": "no alarm priority, evidence nomination still allowed"
+    },
+    "settings": {
+      "learned_address": false,
+      "risk_priority": false
+    },
+    "type": "deployment_switch"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "same_checkpoint",
+      "physical_checker",
+      "eligible_menu",
+      "deadline",
+      "cost_unit"
+    ],
+    "key": "trigger_and_location-01",
+    "semantics": {
+      "off_address": "geometry",
+      "off_risk": "no alarm priority, evidence nomination still allowed"
+    },
+    "settings": {
+      "learned_address": true,
+      "risk_priority": false
+    },
+    "type": "deployment_switch"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "same_checkpoint",
+      "physical_checker",
+      "eligible_menu",
+      "deadline",
+      "cost_unit"
+    ],
+    "key": "trigger_and_location-02",
+    "semantics": {
+      "off_address": "geometry",
+      "off_risk": "no alarm priority, evidence nomination still allowed"
+    },
+    "settings": {
+      "learned_address": false,
+      "risk_priority": true
+    },
+    "type": "deployment_switch"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "same_checkpoint",
+      "physical_checker",
+      "eligible_menu",
+      "deadline",
+      "cost_unit"
+    ],
+    "key": "trigger_and_location-03",
+    "semantics": {
+      "off_address": "geometry",
+      "off_risk": "no alarm priority, evidence nomination still allowed"
+    },
+    "settings": {
+      "learned_address": true,
+      "risk_priority": true
+    },
+    "type": "deployment_switch"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "source_area",
+      "energy",
+      "clock",
+      "weights"
+    ],
+    "key": "history_intervention-00",
+    "semantics": {},
+    "settings": {
+      "correspondence": "locked",
+      "patch": "relevant"
+    },
+    "type": "matched_input_intervention"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "source_area",
+      "energy",
+      "clock",
+      "weights"
+    ],
+    "key": "history_intervention-01",
+    "semantics": {},
+    "settings": {
+      "correspondence": "recomputed",
+      "patch": "relevant"
+    },
+    "type": "matched_input_intervention"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "source_area",
+      "energy",
+      "clock",
+      "weights"
+    ],
+    "key": "history_intervention-02",
+    "semantics": {},
+    "settings": {
+      "correspondence": "locked",
+      "patch": "unrelated"
+    },
+    "type": "matched_input_intervention"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "source_area",
+      "energy",
+      "clock",
+      "weights"
+    ],
+    "key": "history_intervention-03",
+    "semantics": {},
+    "settings": {
+      "correspondence": "recomputed",
+      "patch": "unrelated"
+    },
+    "type": "matched_input_intervention"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "no_hidden_side_channels",
+      "budget",
+      "camera",
+      "retraining_budget"
+    ],
+    "key": "backbone_replacement-00",
+    "semantics": {},
+    "settings": {
+      "input": "raw_HY"
+    },
+    "type": "retrain"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "no_hidden_side_channels",
+      "budget",
+      "camera",
+      "retraining_budget"
+    ],
+    "key": "backbone_replacement-01",
+    "semantics": {},
+    "settings": {
+      "input": "depth"
+    },
+    "type": "retrain"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "no_hidden_side_channels",
+      "budget",
+      "camera",
+      "retraining_budget"
+    ],
+    "key": "backbone_replacement-02",
+    "semantics": {},
+    "settings": {
+      "input": "latest_two_depth"
+    },
+    "type": "retrain"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "no_hidden_side_channels",
+      "budget",
+      "camera",
+      "retraining_budget"
+    ],
+    "key": "backbone_replacement-03",
+    "semantics": {},
+    "settings": {
+      "input": "registered_RGB"
+    },
+    "type": "retrain"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "no_hidden_side_channels",
+      "budget",
+      "camera",
+      "retraining_budget"
+    ],
+    "key": "backbone_replacement-04",
+    "semantics": {},
+    "settings": {
+      "input": "VAE"
+    },
+    "type": "retrain"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "explicit_motion",
+      "training_budget"
+    ],
+    "key": "action_history-00",
+    "semantics": {},
+    "settings": {
+      "condition": "original"
+    },
+    "type": "retrain"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "explicit_motion",
+      "training_budget"
+    ],
+    "key": "action_history-01",
+    "semantics": {},
+    "settings": {
+      "condition": "no_implicit_action"
+    },
+    "type": "retrain"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "explicit_motion",
+      "training_budget"
+    ],
+    "key": "action_history-02",
+    "semantics": {},
+    "settings": {
+      "condition": "permuted_equal_lengths"
+    },
+    "type": "retrain"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "representation_inputs",
+      "optimizer_steps",
+      "split",
+      "retrieval_budget"
+    ],
+    "key": "future_supervision-00",
+    "semantics": {},
+    "settings": {
+      "target": "future"
+    },
+    "type": "retrain"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "representation_inputs",
+      "optimizer_steps",
+      "split",
+      "retrieval_budget"
+    ],
+    "key": "future_supervision-01",
+    "semantics": {},
+    "settings": {
+      "target": "removed"
+    },
+    "type": "retrain"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "representation_inputs",
+      "optimizer_steps",
+      "split",
+      "retrieval_budget"
+    ],
+    "key": "future_supervision-02",
+    "semantics": {},
+    "settings": {
+      "target": "matched_shuffle"
+    },
+    "type": "retrain"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "paid_responses",
+      "byte_budget",
+      "receipt_order"
+    ],
+    "key": "retention-00",
+    "semantics": {},
+    "settings": {
+      "validity": "static",
+      "write_back": false
+    },
+    "type": "memory_replay"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "paid_responses",
+      "byte_budget",
+      "receipt_order"
+    ],
+    "key": "retention-01",
+    "semantics": {},
+    "settings": {
+      "validity": "static",
+      "write_back": true
+    },
+    "type": "memory_replay"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "paid_responses",
+      "byte_budget",
+      "receipt_order"
+    ],
+    "key": "retention-02",
+    "semantics": {},
+    "settings": {
+      "validity": "arrival_bound",
+      "write_back": false
+    },
+    "type": "memory_replay"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "paid_responses",
+      "byte_budget",
+      "receipt_order"
+    ],
+    "key": "retention-03",
+    "semantics": {},
+    "settings": {
+      "validity": "arrival_bound",
+      "write_back": true
+    },
+    "type": "memory_replay"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "paid_prefix",
+      "common_prior",
+      "body",
+      "calibration",
+      "observation_time"
+    ],
+    "key": "purchase_vs_use-00",
+    "semantics": {},
+    "settings": {
+      "address": "geometry",
+      "update": "physics"
+    },
+    "type": "cross_policy"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "paid_prefix",
+      "common_prior",
+      "body",
+      "calibration",
+      "observation_time"
+    ],
+    "key": "purchase_vs_use-01",
+    "semantics": {},
+    "settings": {
+      "address": "geometry",
+      "update": "depth"
+    },
+    "type": "cross_policy"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "paid_prefix",
+      "common_prior",
+      "body",
+      "calibration",
+      "observation_time"
+    ],
+    "key": "purchase_vs_use-02",
+    "semantics": {},
+    "settings": {
+      "address": "geometry",
+      "update": "HY"
+    },
+    "type": "cross_policy"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "paid_prefix",
+      "common_prior",
+      "body",
+      "calibration",
+      "observation_time"
+    ],
+    "key": "purchase_vs_use-03",
+    "semantics": {},
+    "settings": {
+      "address": "depth",
+      "update": "physics"
+    },
+    "type": "cross_policy"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "paid_prefix",
+      "common_prior",
+      "body",
+      "calibration",
+      "observation_time"
+    ],
+    "key": "purchase_vs_use-04",
+    "semantics": {},
+    "settings": {
+      "address": "depth",
+      "update": "depth"
+    },
+    "type": "cross_policy"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "paid_prefix",
+      "common_prior",
+      "body",
+      "calibration",
+      "observation_time"
+    ],
+    "key": "purchase_vs_use-05",
+    "semantics": {},
+    "settings": {
+      "address": "depth",
+      "update": "HY"
+    },
+    "type": "cross_policy"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "paid_prefix",
+      "common_prior",
+      "body",
+      "calibration",
+      "observation_time"
+    ],
+    "key": "purchase_vs_use-06",
+    "semantics": {},
+    "settings": {
+      "address": "HY",
+      "update": "physics"
+    },
+    "type": "cross_policy"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "paid_prefix",
+      "common_prior",
+      "body",
+      "calibration",
+      "observation_time"
+    ],
+    "key": "purchase_vs_use-07",
+    "semantics": {},
+    "settings": {
+      "address": "HY",
+      "update": "depth"
+    },
+    "type": "cross_policy"
+  },
+  {
+    "design_sha256": "72354c0882ae3eab531ef6a772bb2ba90cb90a8205f2c41e3e9f09d750327bd7",
+    "fixed": [
+      "paid_prefix",
+      "common_prior",
+      "body",
+      "calibration",
+      "observation_time"
+    ],
+    "key": "purchase_vs_use-08",
+    "semantics": {},
+    "settings": {
+      "address": "HY",
+      "update": "HY"
+    },
+    "type": "cross_policy"
+  }
+]
