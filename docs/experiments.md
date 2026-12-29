@@ -1,5 +1,7 @@
 # 实验档案
 
+[E4.68-C · 隐式安全表征和物证复核](goal/E4_68C/README.md) · [运行清单](goal/E4_68C/runs.csv) · [复现](goal/E4_68C/reproduce.md) · [独立审查](goal/E4_68C/audit.md)
+
 [E4 v2 · 研究设计与判定边界](E4_V2.md) · [E4 v1 · E4.01–E4.26 全部档案](../E4%20v1/README.md) · [V3 证据状态](V3_STATUS.md)
 
 [E2.15 · V3 规格](E2_15_V3.md) · [D01 对称距离](../outputs/E2_15_cover/run_20261216_174937_748217/report.md) · [D02 单侧距离与来源投影](../outputs/E2_15_directed/run_20261216_175600_247659/report.md) · [逐例查看](e215/LECS-V3.html)
