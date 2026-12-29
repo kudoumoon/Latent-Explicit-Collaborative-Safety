@@ -20,8 +20,9 @@ def targets(risk, support, mask):
     return dict(risk=risk, support=np.where(use, support, -1))
 
 
-def run(out, root):
-    require(torch.cuda.device_count() == 1, 'GPU')
+def run(out, root, device='cuda'):
+    require(device in ('cpu', 'cuda') and torch.cuda.device_count() == int(device == 'cuda'),
+            'explicit worker device')
     tr, dev = multi.inputs(root, root/'outputs'/b.CACHE, b.PIN)
     ref = native.targets(root, tr, 'train')
     options = targets(tr['y'], ref['witness'], tr['mask'])
@@ -34,23 +35,23 @@ def run(out, root):
     for seed in SEEDS:
         # Isolated process. C24 uses this module constant in manual_seed and permutation.
         train.SEED = seed
-        train.settings('cuda')
+        train.settings(device)
         for mode in ('H', 'geo'):
             for label, y in options.items():
                 base = label+'__'+mode+str(seed)
                 model, traces[base] = train.fit(out/(base+'.pt'), tr, y, tr['proof'],
-                                               groups, mode, 'cuda', batch_groups=4)
+                                               groups, mode, device, batch_groups=4)
                 for roll in ((False, True) if mode == 'H' else (False,)):
                     key = base+('_roll' if roll else '')
                     z, _, order, _ = train.infer(model, dev, np.arange(len(active)), 4,
-                                                   'cuda', roll=roll)
+                                                   device, roll=roll)
                     multi.check_order(order, data['mask'])
                     # The common reference is an identity checked below.
                     data[key] = np.where(active, b.sigmoid(z), np.nan)
                     data['order_'+key] = order
     path = out/'predictions.npz'
     receipt = dict(cache=b.PIN, seeds=SEEDS, epochs=train.EPOCHS, script=digest(__file__),
-                   train=digest(train.__file__), inputs=multi.INPUTS, gpu=train.memory('cuda'),
+                   train=digest(train.__file__), inputs=multi.INPUTS, device=device, gpu=train.memory(device),
                    training=dump(out/'training.json', traces), predictions=multi.save(path, data))
     pin = dump(out/'seal.json', receipt)
     print('sealed', pin, flush=True)
@@ -82,4 +83,4 @@ def run(out, root):
 
 
 if __name__ == '__main__':
-    run(*map(Path, sys.argv[1:]))
+    run(Path(sys.argv[1]), Path(sys.argv[2]), *sys.argv[3:])
