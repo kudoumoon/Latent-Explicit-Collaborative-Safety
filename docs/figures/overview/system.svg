@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="592" viewBox="0 0 1320 592" role="img" aria-labelledby="title desc">
+<title id="title">LECS — two evidence paths, one physical decision</title>
+<desc id="desc">A single proposed motion queries geometric memory and DiT history. Predictions identify what to check. Geometry verifies the motion and gives feedback. Only the coordinator can decide.</desc>
+<defs>
+  <style>
+    text {font-family:Ubuntu,Arial,sans-serif;fill:#10263e}
+    .cap {font-family:'DejaVu Sans Mono',monospace;font-size:16px;letter-spacing:1.4px;font-weight:bold}
+    .title {font-size:26px;font-weight:bold}
+    .body {font-size:20px;fill:#394f67}
+    .teal {fill:#086b62} .violet {fill:#6446a8}
+    .small {font-size:18px;fill:#385169}
+    .wire {fill:none;stroke:#536c81;stroke-linecap:round;stroke-width:2.7;stroke-linejoin:round;marker-end:url(#tip)}
+  </style>
+  <marker id="tip" orient="auto" markerWidth="8" markerHeight="8" refX="6" refY="3"><path d="M0 0L6 3L0 6Z" fill="#536c81"/></marker>
+  <marker id="mint" orient="auto" markerWidth="8" markerHeight="8" refX="6" refY="3"><path d="M0 0L6 3L0 6Z" fill="#148778"/></marker>
+  <marker id="purple" orient="auto" markerWidth="8" markerHeight="8" refX="6" refY="3"><path d="M0 0L6 3L0 6Z" fill="#7b59c1"/></marker>
+  <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.65" fill="#148778"/></pattern>
+</defs>
+<rect width="1320" height="592" fill="#f6f8fb" rx="20"/>
+<text x="36" y="47" class="cap" style="fill:#49647b">LECS  /  SYSTEM</text>
+<text x="1280" y="47" text-anchor="end" class="cap" style="fill:#49647b">02  /  EVIDENCE FLOW</text>
+<path d="M36 68H1284" stroke="#d0dbe4"/>
+<!-- Candidate -->
+<rect x="36" y="195" width="242" height="255" rx="18" fill="#fff" stroke="#c6d3df" stroke-width="2"/>
+<text x="59" y="231" class="cap" style="fill:#49647b">INPUT</text>
+<path d="M74 311L223 269" stroke="#edf3f8" stroke-width="39" stroke-linecap="round"/>
+<path d="M74 311L223 269" stroke="#334e68" stroke-width="3" stroke-dasharray="7 5"/>
+<path d="M206 260L228 268L214 286" stroke="#334e68" stroke-width="3.2" fill="none"/>
+<circle cx="74" cy="311" r="10" fill="#25435d"/><circle cx="74" cy="311" r="4" fill="#fff"/>
+<circle cx="122" cy="297" r="5" fill="#fff" stroke="#25435d" stroke-width="2.5"/>
+<circle cx="170" cy="284" r="5" fill="#fff" stroke="#25435d" stroke-width="2.5"/>
+<text x="59" y="362" class="title">Movement</text>
+<text x="59" y="396" class="body">Body sweep</text>
+<text x="59" y="422" class="body">and arrival times</text>
+<path d="M278 322H315V178H352" class="wire"/>
+<path d="M315 322V473H352" class="wire"/>
+<circle cx="315" cy="322" r="5" fill="#536c81"/>
+<!-- Evidence stores -->
+<rect x="354" y="99" width="453" height="157" rx="18" fill="#e0f6ef" stroke="#a5d8ca" stroke-width="2"/>
+<g transform="translate(379 125)">
+<path d="M0 65L50 41L96 65L46 90Z" fill="#b2e6d7" stroke="#258878" stroke-width="2"/>
+<path d="M50 41V0L96 24V65Z" fill="#87d3bc" stroke="#258878" stroke-width="2"/>
+<path d="M0 65V24L50 0V41Z" fill="url(#dots)" stroke="#258878" stroke-width="2"/>
+<path d="M23 76L72 53M25 53L70 78M74 12V53M51 20L96 44" stroke="#258878" fill="none" stroke-width="1.5"/>
+<circle cx="49" cy="66" r="5" fill="#047165"/>
+</g>
+<text x="500" y="132" class="cap teal">EXPLICIT MEMORY</text>
+<text x="500" y="168" class="title">What is verified?</text>
+<text x="500" y="201" class="body">Surface and free space</text>
+<text x="500" y="229" class="body">Coverage and validity</text>
+<rect x="354" y="394" width="453" height="157" rx="18" fill="#eeeafb" stroke="#cec2eb" stroke-width="2"/>
+<g transform="translate(383 457)" stroke-width="2" stroke="#8163bd">
+<path d="M0 32L46 10L91 32L46 54Z" fill="#c4afe8"/>
+<path d="M0 14L46 -8L91 14L46 36Z" fill="#d4c5f2"/>
+<path d="M0 -4L46 -26L91 -4L46 18Z" fill="#fff"/>
+<path d="M23 -15L68 7M23 7L68 -15" fill="none"/>
+<path d="M46 -4V40" stroke-dasharray="3 3"/>
+<circle cx="46" cy="-4" r="6" fill="#6942bf"/>
+</g>
+<text x="500" y="428" class="cap violet">LATENT HISTORY</text>
+<text x="500" y="464" class="title">What needs review?</text>
+<text x="500" y="497" class="body">Action risk</text>
+<text x="500" y="525" class="body">Evidence locations</text>
+<!-- The feedback paths carry different quantities. -->
+<path d="M386 256V394" fill="none" stroke="#148778" stroke-width="3" marker-end="url(#mint)"/>
+<path d="M775 394V256" fill="none" stroke="#7b59c1" stroke-width="3" marker-end="url(#purple)"/>
+<text x="411" y="301" class="body teal">Geometry and evidence gaps</text>
+<text x="750" y="359" text-anchor="end" class="body violet">Risk cues and review requests</text>
+<path d="M807 178H893M807 473H893" class="wire"/>
+<!-- Decision -->
+<rect x="895" y="99" width="389" height="452" rx="18" fill="#13283f"/>
+<text x="925" y="139" class="cap" style="fill:#91ead7">COORDINATOR</text>
+<text x="925" y="184" class="title" style="fill:white">One decision</text>
+<path d="M925 208H1252" stroke="#3b5168"/>
+<g class="body">
+<circle cx="939" cy="248" r="6" fill="#cfbbfc"/>
+<circle cx="939" cy="305" r="6" fill="#8aeddb"/>
+<circle cx="939" cy="362" r="6" fill="#ffc787"/>
+<path d="M939 260V293M939 317V350" stroke="#71889c" stroke-width="2"/>
+<text x="964" y="255" style="fill:#f0efff">Allocate review budget</text>
+<text x="964" y="312" style="fill:#e1fff7">Check physical evidence</text>
+<text x="964" y="369" style="fill:#ffebce">Resolve conflicts</text>
+</g>
+<path d="M925 403H1252" stroke="#3b5168"/>
+<text x="925" y="442" class="cap" style="fill:#afc5d7">ACTION STATUS</text>
+<text x="925" y="486" style="font-size:23px;fill:#fff;font-weight:bold">Allow · Block · Defer</text>
+<text x="925" y="520" class="small" style="fill:#c8d6e5">Contact can be legal.</text>
+</svg>

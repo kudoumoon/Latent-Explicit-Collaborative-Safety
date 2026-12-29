@@ -1,5 +1,7 @@
 # LECS 研究总览
 
+> 本页保留 E2.15 时的显式机制与当时的研究假设。当前的 DiT 读出、动态复核和证据边界见[方法导览](START_HERE.md)与[论文证据地图](PAPER.md)。
+
 [项目首页](../README.md) · [证据索引](EVIDENCE.md) · [复现指南](REPRODUCE.md) · [研究计划](RESEARCH_PLAN.md) · [固定快照][snapshot]
 
 ## 摘要

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="516" viewBox="0 0 1320 516" role="img" aria-labelledby="title desc">
+<title id="title">How the E4.68-G early reader uses historical features</title>
+<desc id="desc">Frozen HY features enter a three-basis projection. Movement modulates the bases before the first nonlinear bottleneck. Historical sites supply evidence nominations and weight local votes. A geometry prior and background term contribute to risk. The training loss uses measured review responses.</desc>
+<defs>
+<style>
+text {font-family:Ubuntu,Arial,sans-serif;fill:#112a42}
+.title {font-size:25px;font-weight:bold}
+.body {font-size:20px;fill:#435c72}
+.cap {font-family:'DejaVu Sans Mono',monospace;font-size:16px;font-weight:bold;letter-spacing:1px;fill:#4c627c}
+.wire {fill:none;stroke:#506981;stroke-width:2.4;stroke-linejoin:round;marker-end:url(#tip)}
+</style>
+<marker id="tip" orient="auto" markerWidth="8" markerHeight="8" refX="6" refY="3"><path d="M0 0L6 3L0 6Z" fill="#506981"/></marker>
+<g id="grid"><rect width="96" height="62" rx="4" fill="#eee8ff" stroke="#886dbf" stroke-width="2"/>
+<path d="M0 20.6H96M0 41.3H96M24 0V62M48 0V62M72 0V62" fill="none" stroke="#bca9df" stroke-width="1.5"/>
+<path d="M25 21.7H47V40H25Z" fill="#7e5ab7"/></g>
+</defs>
+<rect width="1320" height="516" fill="#f6f8fb" rx="20"/>
+<text x="36" y="46" class="cap">LECS  /  EARLY READER</text>
+<text x="1284" y="46" text-anchor="end" class="cap">03  /  E4.68-G</text>
+<path d="M36 68H1284" stroke="#d0dbe4"/>
+<rect x="36" y="97" width="252" height="272" rx="15" fill="#fff" stroke="#c6d3df" stroke-width="2"/>
+<text x="60" y="133" class="title">Frozen HY</text>
+<g transform="translate(63 180)"><use href="#grid" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#grid" x="59" y="-22"/><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#grid" x="30" y="0"/><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#grid" x="0" y="22"/></g>
+<text x="60" y="301" class="body">Blocks 9, 21, 33</text>
+<text x="60" y="334" class="body">5 slots · 6,144 dims</text>
+<path d="M288 231H334" class="wire"/>
+<rect x="336" y="97" width="310" height="272" rx="15" fill="#eeeafb" stroke="#cec2eb" stroke-width="2"/>
+<text x="360" y="133" class="title">Motion-conditioned</text>
+<text x="360" y="163" class="title">readout</text>
+<g transform="translate(360 191)">
+<path d="M0 0H135 M0 19H135 M0 38H135" stroke="#baa7ec" stroke-width="12"/>
+<path d="M0 0H35M62 0H80M18 19H40M67 19H114M34 38H45M99 38H135" stroke="#7452c3" stroke-width="12"/>
+<path d="M143 0L184 19L143 38 M143 19H184" stroke="#805ebb" stroke-width="2" fill="none"/>
+<path d="M185 19H258" stroke="#8866cb" stroke-width="17"/>
+<path d="M199 19H211M224 19H234M240 19H250" stroke="#51368a" stroke-width="17"/>
+</g>
+<text x="360" y="270" class="body">3 bases × 12 channels</text>
+<text x="360" y="302" class="body">Pair mean + change</text>
+<text x="360" y="334" class="body">Mix before tanh</text>
+<path d="M646 231H693" class="wire"/>
+<rect x="695" y="97" width="267" height="272" rx="15" fill="#fff" stroke="#c6d3df" stroke-width="2"/>
+<text x="718" y="133" class="title">Evidence set</text>
+<g transform="translate(718 175)">
+<rect width="215" height="62" rx="6" fill="#f3f6fa"/>
+<g stroke="#9aaec1" stroke-width="2">
+<path d="M33 9V53M82 9V53M131 9V53M180 9V53"/>
+</g>
+<circle cx="33" cy="31" r="6" fill="#b198e7"/><circle cx="82" cy="17" r="12" fill="#6d49b6"/><circle cx="131" cy="47" r="9" fill="#a48ed6"/><circle cx="180" cy="27" r="7" fill="#8c6cc2"/>
+</g>
+<text x="718" y="270" class="body">Address weights</text>
+<text x="718" y="302" class="body">Local votes</text>
+<text x="718" y="334" class="body">Mean and variance</text>
+<path d="M962 231H991V157H1018" class="wire"/>
+<path d="M991 231V306H1018" class="wire"/>
+<rect x="1020" y="97" width="264" height="123" rx="15" fill="#13283f"/>
+<text x="1043" y="134" class="title" style="fill:#fff">Action risk</text>
+<text x="1043" y="169" class="body" style="fill:#c7d5e5">Set + background</text>
+<text x="1043" y="197" class="body" style="fill:#c7d5e5">+ geometric prior</text>
+<rect x="1020" y="244" width="264" height="125" rx="15" fill="#dff5ed" stroke="#a5d8ca" stroke-width="2"/>
+<text x="1043" y="281" class="title">Evidence sites</text>
+<text x="1043" y="316" class="body">Rank frame regions</text>
+<text x="1043" y="344" class="body">for depth review</text>
+<path d="M491 410V369" class="wire" stroke-dasharray="4 4"/>
+<rect x="36" y="412" width="1248" height="72" rx="12" fill="#e5eef6"/>
+<text x="61" y="454" class="cap">TRAINING ONLY</text>
+<text x="245" y="455" class="body">Risk labels</text><circle cx="388" cy="448" r="3" fill="#8497ac"/>
+<text x="417" y="455" class="body">Source sets</text><circle cx="570" cy="448" r="3" fill="#8497ac"/>
+<text x="599" y="455" class="body">Local event changes</text><circle cx="828" cy="448" r="3" fill="#8497ac"/>
+<text x="857" y="455" class="body">Measured depth replies</text>
+</svg>
