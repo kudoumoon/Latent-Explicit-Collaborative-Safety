@@ -1,5 +1,7 @@
 # 实验档案
 
+[**E4.68-F · 找到的物证，风险判断真的用上了吗？**](goal/E4_68F/README.md)　F3 多层 HY 训练、局部物证干预、跨动作深度回看与独立审查。
+
 [**SafeMoveBench 训练 F3 · 物证与动作安全关系评估**](goal/E4_68E_data/README.md)　13 组训练数据的时序、样例、能力边界与补充优先级。
 
 [E4.68-E · 未来安全关系与物理反馈](goal/E4_68E/README.md) · [复现](goal/E4_68E/reproduce.md) · [独立审查](goal/E4_68E/audit.md) · [F3 v2 核查](goal/E4_68E/F3.md)

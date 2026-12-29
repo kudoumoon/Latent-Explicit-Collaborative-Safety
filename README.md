@@ -18,6 +18,8 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.68-F · 找到的物证，风险判断真的用上了吗？**](docs/goal/E4_68F/README.md)　F3 多层 HY 训练、局部物证干预、跨动作深度回看与独立审查。
+
 [**SafeMoveBench 训练 F3 · 物证与动作安全关系评估**](docs/goal/E4_68E_data/README.md)　13 组训练数据的时序、样例、能力边界与补充优先级。
 
 [**E4.68-E · 复核能消除哪些不确定性**](docs/goal/E4_68E/README.md)　动态回放中，结合旧空闲证据的 32 列与全查 416 列判决一致。首列反馈改变学习模型的复核排序，但主预算下仍未超过按物理排除比例排队。

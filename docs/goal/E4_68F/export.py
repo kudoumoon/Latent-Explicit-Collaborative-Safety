@@ -53,7 +53,7 @@ def export(receipts, out):
         mod, *args = shlex.split(read('config')) if (d/'config').exists() else ['admission']
         run = read('run')
         cmd = shlex.join([translate(x, run) for x in args])
-        commands.append(dict(task=name, module=mod, arguments=cmd))
+        commands.append(dict(task=name, module=mod, arguments='discover' if mod == 'test' and not args else cmd))
         rows.append(dict(task=name, run=run, commit=read('commit'), start=read('start'),
                          end=read('end'), exit=read('exit'),
                          device='gpu'+read('run_device') if (d/'run_device').exists() else 'cpu',
