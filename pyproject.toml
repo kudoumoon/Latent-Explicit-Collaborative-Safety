@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77,<82", "wheel>=0.45"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lecs-safety-study"
+version = "0.1.0.dev0"
+description = "Offline physical evidence checks and paired evaluation for LECS research"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+data = ["numpy>=1.26.4"]
+plots = ["matplotlib>=3.8"]
+geometry = ["numpy>=1.26.4", "pybullet==3.2.7", "opencv-python-headless>=4.11"]
+features = ["numpy>=1.26.4", "torch>=2.7"]
+
+[project.scripts]
+lecs-study = "wms.study.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["wms", "wms.study"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+"wms" = ["smb_counterfactual.sha256"]
+"wms.study" = ["example.json"]

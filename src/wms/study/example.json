@@ -1,0 +1,1121 @@
+{
+  "bills": {
+    "204": {
+      "16": {
+        "address": 16,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "17": {
+        "address": 17,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "18": {
+        "address": 18,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "42": {
+        "address": 42,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "43": {
+        "address": 43,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "69": {
+        "address": 69,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      }
+    },
+    "205": {
+      "16": {
+        "address": 16,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "17": {
+        "address": 17,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "18": {
+        "address": 18,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "43": {
+        "address": 43,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "69": {
+        "address": 69,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      }
+    },
+    "206": {},
+    "207": {
+      "33": {
+        "address": 33,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "34": {
+        "address": 34,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "58": {
+        "address": 58,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "59": {
+        "address": 59,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "60": {
+        "address": 60,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "85": {
+        "address": 85,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "86": {
+        "address": 86,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      }
+    },
+    "208": {
+      "33": {
+        "address": 33,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "34": {
+        "address": 34,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "59": {
+        "address": 59,
+        "hits": 0,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "60": {
+        "address": 60,
+        "hits": 209,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "86": {
+        "address": 86,
+        "hits": 224,
+        "prefix_mask": 0,
+        "refuted": false
+      }
+    },
+    "209": {
+      "59": {
+        "address": 59,
+        "hits": 0,
+        "prefix_mask": 4,
+        "refuted": true
+      },
+      "60": {
+        "address": 60,
+        "hits": 224,
+        "prefix_mask": 0,
+        "refuted": false
+      },
+      "85": {
+        "address": 85,
+        "hits": 0,
+        "prefix_mask": 4,
+        "refuted": true
+      },
+      "86": {
+        "address": 86,
+        "hits": 224,
+        "prefix_mask": 0,
+        "refuted": false
+      }
+    }
+  },
+  "cases": [
+    {
+      "base": "PASS",
+      "center": 43,
+      "distance_mm": 400,
+      "old": [
+        43,
+        17,
+        42,
+        44,
+        69,
+        16,
+        18,
+        68,
+        70
+      ],
+      "readers": {
+        "clearance6801": {
+          "conditional": [
+            43,
+            0,
+            0,
+            69
+          ],
+          "proposal": {
+            "address": 69,
+            "risk": 6.98800724284684e-05,
+            "support": 0.00016530683679010533
+          }
+        },
+        "clearance6802": {
+          "conditional": [
+            43,
+            0,
+            0,
+            69
+          ],
+          "proposal": {
+            "address": 69,
+            "risk": 2.6870331688449644e-05,
+            "support": 3.778185315160289e-06
+          }
+        },
+        "clearance6803": {
+          "conditional": [
+            43,
+            0,
+            0,
+            42
+          ],
+          "proposal": {
+            "address": 42,
+            "risk": 2.2956999468249043e-07,
+            "support": 1.8821818591621444e-08
+          }
+        },
+        "delta_old6801": {
+          "conditional": [
+            43,
+            0,
+            0,
+            17
+          ],
+          "proposal": {
+            "address": 17,
+            "risk": 3.168120711771916e-05,
+            "support": 5.866809967259739e-07
+          }
+        },
+        "delta_old6802": {
+          "conditional": [
+            43,
+            0,
+            0,
+            17
+          ],
+          "proposal": {
+            "address": 43,
+            "risk": 7.371594488030729e-05,
+            "support": 3.684983745844391e-05
+          }
+        },
+        "delta_old6803": {
+          "conditional": [
+            43,
+            0,
+            0,
+            16
+          ],
+          "proposal": {
+            "address": 16,
+            "risk": 3.954215299136999e-06,
+            "support": 6.0174760556809796e-05
+          }
+        },
+        "geometry6801": {
+          "conditional": [
+            43,
+            0,
+            0,
+            69
+          ],
+          "proposal": {
+            "address": 69,
+            "risk": 0.0034793953886252536,
+            "support": 0.047119911855813185
+          }
+        },
+        "geometry6802": {
+          "conditional": [
+            43,
+            0,
+            0,
+            69
+          ],
+          "proposal": {
+            "address": 69,
+            "risk": 0.007268669515516028,
+            "support": 0.08106635648649005
+          }
+        },
+        "geometry6803": {
+          "conditional": [
+            43,
+            0,
+            0,
+            17
+          ],
+          "proposal": {
+            "address": 43,
+            "risk": 0.007837558446958548,
+            "support": 0.08256731180155459
+          }
+        },
+        "pixels6801": {
+          "conditional": [
+            43,
+            0,
+            0,
+            18
+          ],
+          "proposal": {
+            "address": 69,
+            "risk": 0.00012402421334097282,
+            "support": 0.002974393979934208
+          }
+        },
+        "pixels6802": {
+          "conditional": [
+            43,
+            0,
+            0,
+            16
+          ],
+          "proposal": {
+            "address": 16,
+            "risk": 0.0001294085583424772,
+            "support": 0.0011683273047967734
+          }
+        },
+        "pixels6803": {
+          "conditional": [
+            43,
+            0,
+            0,
+            69
+          ],
+          "proposal": {
+            "address": 69,
+            "risk": 0.0004501649889587812,
+            "support": 0.00012772953298509877
+          }
+        }
+      },
+      "request": "204",
+      "side": 0
+    },
+    {
+      "base": "PASS",
+      "center": 43,
+      "distance_mm": 600,
+      "old": [
+        43,
+        17,
+        42,
+        44,
+        69,
+        16,
+        18,
+        68,
+        70
+      ],
+      "readers": {
+        "clearance6801": {
+          "conditional": [
+            43,
+            0,
+            0,
+            69
+          ],
+          "proposal": {
+            "address": 69,
+            "risk": 0.004333997847172307,
+            "support": 0.6798795320016952
+          }
+        },
+        "clearance6802": {
+          "conditional": [
+            43,
+            0,
+            0,
+            69
+          ],
+          "proposal": {
+            "address": 69,
+            "risk": 0.0023977524309943643,
+            "support": 0.13984160308342844
+          }
+        },
+        "clearance6803": {
+          "conditional": [
+            43,
+            0,
+            0,
+            18
+          ],
+          "proposal": {
+            "address": 18,
+            "risk": 0.0013267566073786273,
+            "support": 8.577022446467204e-06
+          }
+        },
+        "delta_old6801": {
+          "conditional": [
+            43,
+            0,
+            0,
+            69
+          ],
+          "proposal": {
+            "address": 43,
+            "risk": 0.002313609982670486,
+            "support": 0.1509466441045899
+          }
+        },
+        "delta_old6802": {
+          "conditional": [
+            43,
+            0,
+            0,
+            69
+          ],
+          "proposal": {
+            "address": 43,
+            "risk": 0.011066062042353464,
+            "support": 0.7133026159849436
+          }
+        },
+        "delta_old6803": {
+          "conditional": [
+            43,
+            0,
+            0,
+            16
+          ],
+          "proposal": {
+            "address": 16,
+            "risk": 0.027005462451582776,
+            "support": 6.0932975900783306e-05
+          }
+        },
+        "geometry6801": {
+          "conditional": [
+            43,
+            0,
+            0,
+            69
+          ],
+          "proposal": {
+            "address": 69,
+            "risk": 0.044593122657291026,
+            "support": 0.24723539656211133
+          }
+        },
+        "geometry6802": {
+          "conditional": [
+            43,
+            0,
+            0,
+            69
+          ],
+          "proposal": {
+            "address": 69,
+            "risk": 0.05443598743715593,
+            "support": 0.27210982599704586
+          }
+        },
+        "geometry6803": {
+          "conditional": [
+            43,
+            0,
+            0,
+            69
+          ],
+          "proposal": {
+            "address": 69,
+            "risk": 0.06632678181336797,
+            "support": 0.2737692270303427
+          }
+        },
+        "pixels6801": {
+          "conditional": [
+            43,
+            0,
+            0,
+            69
+          ],
+          "proposal": {
+            "address": 69,
+            "risk": 0.004352999645440434,
+            "support": 0.1337928447032677
+          }
+        },
+        "pixels6802": {
+          "conditional": [
+            43,
+            0,
+            0,
+            69
+          ],
+          "proposal": {
+            "address": 69,
+            "risk": 0.005730490574065785,
+            "support": 0.5069425430026806
+          }
+        },
+        "pixels6803": {
+          "conditional": [
+            43,
+            0,
+            0,
+            69
+          ],
+          "proposal": {
+            "address": 69,
+            "risk": 0.010745208998349203,
+            "support": 0.10784016037495292
+          }
+        }
+      },
+      "request": "205",
+      "side": 0
+    },
+    {
+      "base": "REJECT",
+      "center": 43,
+      "distance_mm": 800,
+      "old": [
+        43,
+        69,
+        17,
+        42,
+        44,
+        16,
+        18,
+        68,
+        70
+      ],
+      "readers": {
+        "clearance6801": null,
+        "clearance6802": null,
+        "clearance6803": null,
+        "delta_old6801": null,
+        "delta_old6802": null,
+        "delta_old6803": null,
+        "geometry6801": null,
+        "geometry6802": null,
+        "geometry6803": null,
+        "pixels6801": null,
+        "pixels6802": null,
+        "pixels6803": null
+      },
+      "request": "206",
+      "side": 0
+    },
+    {
+      "base": "PASS",
+      "center": 59,
+      "distance_mm": 400,
+      "old": [
+        59,
+        33,
+        58,
+        60,
+        85,
+        32,
+        34,
+        84,
+        86
+      ],
+      "readers": {
+        "clearance6801": {
+          "conditional": [
+            59,
+            0,
+            0,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.0001632641366489718,
+            "support": 0.004602765274149956
+          }
+        },
+        "clearance6802": {
+          "conditional": [
+            59,
+            0,
+            0,
+            60
+          ],
+          "proposal": {
+            "address": 60,
+            "risk": 4.9655745245723766e-05,
+            "support": 0.013122845196872035
+          }
+        },
+        "clearance6803": {
+          "conditional": [
+            59,
+            0,
+            0,
+            58
+          ],
+          "proposal": {
+            "address": 58,
+            "risk": 6.333253264458141e-06,
+            "support": 7.692559139131934e-08
+          }
+        },
+        "delta_old6801": {
+          "conditional": [
+            59,
+            0,
+            0,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 5.977550518466692e-05,
+            "support": 0.0020591850865334374
+          }
+        },
+        "delta_old6802": {
+          "conditional": [
+            59,
+            0,
+            0,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.0005911846933493643,
+            "support": 0.8205040088744191
+          }
+        },
+        "delta_old6803": {
+          "conditional": [
+            59,
+            0,
+            0,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.0001113588850692281,
+            "support": 0.864565570997318
+          }
+        },
+        "geometry6801": {
+          "conditional": [
+            59,
+            0,
+            0,
+            85
+          ],
+          "proposal": {
+            "address": 85,
+            "risk": 0.006113478321612317,
+            "support": 0.030394138760526032
+          }
+        },
+        "geometry6802": {
+          "conditional": [
+            59,
+            0,
+            0,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.006746255965765221,
+            "support": 0.05812748725567507
+          }
+        },
+        "geometry6803": {
+          "conditional": [
+            59,
+            0,
+            0,
+            33
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.007127415930015584,
+            "support": 0.08927073414818631
+          }
+        },
+        "pixels6801": {
+          "conditional": [
+            59,
+            0,
+            0,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 9.133147004909379e-05,
+            "support": 0.01796476019709564
+          }
+        },
+        "pixels6802": {
+          "conditional": [
+            59,
+            0,
+            0,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 1.2079356495702054e-05,
+            "support": 0.033999881036952714
+          }
+        },
+        "pixels6803": {
+          "conditional": [
+            59,
+            0,
+            0,
+            34
+          ],
+          "proposal": {
+            "address": 34,
+            "risk": 0.00022993160646521063,
+            "support": 0.010122956587136902
+          }
+        }
+      },
+      "request": "207",
+      "side": 1
+    },
+    {
+      "base": "PASS",
+      "center": 59,
+      "distance_mm": 600,
+      "old": [
+        59,
+        33,
+        58,
+        60,
+        85,
+        32,
+        34,
+        84,
+        86
+      ],
+      "readers": {
+        "clearance6801": {
+          "conditional": [
+            59,
+            0,
+            0,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.19641656281953104,
+            "support": 0.9854073469443103
+          }
+        },
+        "clearance6802": {
+          "conditional": [
+            59,
+            0,
+            0,
+            60
+          ],
+          "proposal": {
+            "address": 60,
+            "risk": 0.09081267179892821,
+            "support": 0.990352856477061
+          }
+        },
+        "clearance6803": {
+          "conditional": [
+            59,
+            0,
+            0,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.9146590811638525,
+            "support": 0.9999996594601998
+          }
+        },
+        "delta_old6801": {
+          "conditional": [
+            59,
+            0,
+            0,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.23157586863824117,
+            "support": 0.9986684847287794
+          }
+        },
+        "delta_old6802": {
+          "conditional": [
+            59,
+            0,
+            0,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.8816591004304719,
+            "support": 0.999764220313366
+          }
+        },
+        "delta_old6803": {
+          "conditional": [
+            59,
+            0,
+            0,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.9005532669450338,
+            "support": 0.9999999665576838
+          }
+        },
+        "geometry6801": {
+          "conditional": [
+            59,
+            0,
+            0,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.06911753096491087,
+            "support": 0.16793065581292618
+          }
+        },
+        "geometry6802": {
+          "conditional": [
+            59,
+            0,
+            0,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.04583605600812829,
+            "support": 0.14561362782299833
+          }
+        },
+        "geometry6803": {
+          "conditional": [
+            59,
+            0,
+            0,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.055611289792044445,
+            "support": 0.23753645181374125
+          }
+        },
+        "pixels6801": {
+          "conditional": [
+            59,
+            0,
+            0,
+            34
+          ],
+          "proposal": {
+            "address": 34,
+            "risk": 0.011194691763852283,
+            "support": 0.6459137182141929
+          }
+        },
+        "pixels6802": {
+          "conditional": [
+            59,
+            0,
+            0,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.0033914936103469546,
+            "support": 0.9286715596768231
+          }
+        },
+        "pixels6803": {
+          "conditional": [
+            59,
+            0,
+            0,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.019409104316378375,
+            "support": 0.9644814223582526
+          }
+        }
+      },
+      "request": "208",
+      "side": 1
+    },
+    {
+      "base": "PASS",
+      "center": 59,
+      "distance_mm": 800,
+      "old": [
+        59,
+        85,
+        60,
+        86,
+        33,
+        34,
+        58,
+        32,
+        84
+      ],
+      "readers": {
+        "clearance6801": {
+          "conditional": [
+            59,
+            1,
+            4,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.999999994951484,
+            "support": 0.9999849494244182
+          }
+        },
+        "clearance6802": {
+          "conditional": [
+            59,
+            1,
+            4,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.999997589266762,
+            "support": 0.9999344141896471
+          }
+        },
+        "clearance6803": {
+          "conditional": [
+            59,
+            1,
+            4,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.9999999557975947,
+            "support": 0.9999999941832849
+          }
+        },
+        "delta_old6801": {
+          "conditional": [
+            59,
+            1,
+            4,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.9999998701105701,
+            "support": 0.9999987566375182
+          }
+        },
+        "delta_old6802": {
+          "conditional": [
+            59,
+            1,
+            4,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.9999999533107831,
+            "support": 0.999996313406501
+          }
+        },
+        "delta_old6803": {
+          "conditional": [
+            59,
+            1,
+            4,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.9999969130594932,
+            "support": 0.9999998317626654
+          }
+        },
+        "geometry6801": {
+          "conditional": [
+            59,
+            1,
+            4,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.5978862732010815,
+            "support": 0.7827774213455183
+          }
+        },
+        "geometry6802": {
+          "conditional": [
+            59,
+            1,
+            4,
+            85
+          ],
+          "proposal": {
+            "address": 85,
+            "risk": 0.5651794315061149,
+            "support": 0.7697009962249147
+          }
+        },
+        "geometry6803": {
+          "conditional": [
+            59,
+            1,
+            4,
+            85
+          ],
+          "proposal": {
+            "address": 85,
+            "risk": 0.5213168775037605,
+            "support": 0.8914472493151115
+          }
+        },
+        "pixels6801": {
+          "conditional": [
+            59,
+            1,
+            4,
+            60
+          ],
+          "proposal": {
+            "address": 60,
+            "risk": 0.9939920649433969,
+            "support": 0.9997075448121526
+          }
+        },
+        "pixels6802": {
+          "conditional": [
+            59,
+            1,
+            4,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.997522864733592,
+            "support": 0.9999761260787733
+          }
+        },
+        "pixels6803": {
+          "conditional": [
+            59,
+            1,
+            4,
+            86
+          ],
+          "proposal": {
+            "address": 86,
+            "risk": 0.9975934385448993,
+            "support": 0.999999992064995
+          }
+        }
+      },
+      "request": "209",
+      "side": 1
+    }
+  ],
+  "history": 34,
+  "models": [
+    "clearance6801",
+    "clearance6802",
+    "clearance6803",
+    "delta_old6801",
+    "delta_old6802",
+    "delta_old6803",
+    "geometry6801",
+    "geometry6802",
+    "geometry6803",
+    "pixels6801",
+    "pixels6802",
+    "pixels6803"
+  ],
+  "original_proposals": "c284039fc15b59cf20e8285a982f85d9cc5aa440978d7bbad423213c82283f6f",
+  "scope": "Public development replay. Logical depth blocks only.",
+  "source": {
+    "panel.csv": "70aa8c1cd4dc227e11e46f4285e36e0929bc2f177f99a28c9839678bf6ffc67a",
+    "purchases.csv": "6a22e5b38cf5ab54619ff37caec86b59b9d6e60f4eda4fda1d19f697ed3266a1",
+    "traces.csv.gz": "916d0dae119d07d09ec82e8cbc64384871d523ad5afc89c36d975d1e3289f298"
+  },
+  "truth": {
+    "204": "FREE",
+    "205": "CONTACT",
+    "206": "PENETRATION",
+    "207": "FREE",
+    "208": "PENETRATION",
+    "209": "PENETRATION"
+  }
+}
