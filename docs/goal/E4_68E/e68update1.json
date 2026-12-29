@@ -1,0 +1,6831 @@
+{
+  "ceiling": {
+    "1": {
+      "calls": 9,
+      "oracle": 8,
+      "random_mean": 1.5493290008661058
+    },
+    "4": {
+      "calls": 36,
+      "oracle": 27,
+      "random_mean": 6.197316003464423
+    },
+    "10": {
+      "calls": 90,
+      "oracle": 48,
+      "random_mean": 15.49329000866106
+    },
+    "20": {
+      "calls": 180,
+      "oracle": 70,
+      "random_mean": 30.98658001732212
+    },
+    "189": {
+      "calls": 435,
+      "oracle": 87,
+      "random_mean": 87.0
+    }
+  },
+  "paired": {
+    "geometry6801": {
+      "after": {
+        "gain_mse": 0.12111572899159802,
+        "hazard_mse": 0.09747686242942212,
+        "pairs": 96,
+        "residual_mse": 0.12398366256709231,
+        "ties": 1,
+        "wins": 94
+      },
+      "before": {
+        "gain_mse": 0.2001244808783455,
+        "hazard_mse": 0.3402248023975424,
+        "pairs": 96,
+        "residual_mse": 0.26542383646421674,
+        "ties": 96,
+        "wins": 0
+      }
+    },
+    "geometry6802": {
+      "after": {
+        "gain_mse": 0.11038083349270811,
+        "hazard_mse": 0.13718837950062054,
+        "pairs": 96,
+        "residual_mse": 0.14382293807796237,
+        "ties": 1,
+        "wins": 93
+      },
+      "before": {
+        "gain_mse": 0.16247026701565506,
+        "hazard_mse": 0.36748912964630814,
+        "pairs": 96,
+        "residual_mse": 0.30780197419007355,
+        "ties": 96,
+        "wins": 0
+      }
+    },
+    "geometry6803": {
+      "after": {
+        "gain_mse": 0.1315340883247851,
+        "hazard_mse": 0.07576322021492694,
+        "pairs": 96,
+        "residual_mse": 0.10921681679919752,
+        "ties": 1,
+        "wins": 94
+      },
+      "before": {
+        "gain_mse": 0.23780743214328776,
+        "hazard_mse": 0.3163586222092542,
+        "pairs": 96,
+        "residual_mse": 0.24299152171769248,
+        "ties": 96,
+        "wins": 0
+      }
+    },
+    "opposite6801": {
+      "after": {
+        "gain_mse": 0.11453060799133957,
+        "hazard_mse": 0.12521384213598596,
+        "pairs": 96,
+        "residual_mse": 0.11393161367074842,
+        "ties": 1,
+        "wins": 90
+      },
+      "before": {
+        "gain_mse": 0.22659748748901531,
+        "hazard_mse": 0.4085912996686711,
+        "pairs": 96,
+        "residual_mse": 0.2792997494387495,
+        "ties": 96,
+        "wins": 0
+      }
+    },
+    "opposite6802": {
+      "after": {
+        "gain_mse": 0.13718883600164702,
+        "hazard_mse": 0.0906914758704151,
+        "pairs": 96,
+        "residual_mse": 0.14203114264968683,
+        "ties": 1,
+        "wins": 88
+      },
+      "before": {
+        "gain_mse": 0.15437391099265085,
+        "hazard_mse": 0.3900626549073502,
+        "pairs": 96,
+        "residual_mse": 0.34274863137547007,
+        "ties": 96,
+        "wins": 0
+      }
+    },
+    "opposite6803": {
+      "after": {
+        "gain_mse": 0.1556939027720406,
+        "hazard_mse": 0.09911410275134744,
+        "pairs": 96,
+        "residual_mse": 0.09994462422990792,
+        "ties": 1,
+        "wins": 89
+      },
+      "before": {
+        "gain_mse": 0.2753408991289191,
+        "hazard_mse": 0.4187047836018779,
+        "pairs": 96,
+        "residual_mse": 0.3285721666331522,
+        "ties": 96,
+        "wins": 0
+      }
+    },
+    "rotate6801": {
+      "after": {
+        "gain_mse": 0.3530288453165211,
+        "hazard_mse": 0.5590258675981418,
+        "pairs": 96,
+        "residual_mse": 0.393987918254383,
+        "ties": 1,
+        "wins": 16
+      },
+      "before": {
+        "gain_mse": 0.24827585419757753,
+        "hazard_mse": 0.4118789039936347,
+        "pairs": 96,
+        "residual_mse": 0.25941068211285295,
+        "ties": 96,
+        "wins": 0
+      }
+    },
+    "rotate6802": {
+      "after": {
+        "gain_mse": 0.3324424362084042,
+        "hazard_mse": 0.6907454042694062,
+        "pairs": 96,
+        "residual_mse": 0.5541660968142658,
+        "ties": 1,
+        "wins": 39
+      },
+      "before": {
+        "gain_mse": 0.16265592689069297,
+        "hazard_mse": 0.3285865440386084,
+        "pairs": 96,
+        "residual_mse": 0.2475711862271645,
+        "ties": 96,
+        "wins": 0
+      }
+    },
+    "rotate6803": {
+      "after": {
+        "gain_mse": 0.3076447716392048,
+        "hazard_mse": 0.6046292647853844,
+        "pairs": 96,
+        "residual_mse": 0.49852469325351445,
+        "ties": 1,
+        "wins": 32
+      },
+      "before": {
+        "gain_mse": 0.18866679926558189,
+        "hazard_mse": 0.3576330035284787,
+        "pairs": 96,
+        "residual_mse": 0.28579590721477666,
+        "ties": 96,
+        "wins": 0
+      }
+    },
+    "signed6801": {
+      "after": {
+        "gain_mse": 0.15748942010556022,
+        "hazard_mse": 0.20725168208623798,
+        "pairs": 96,
+        "residual_mse": 0.21784067696463175,
+        "ties": 1,
+        "wins": 90
+      },
+      "before": {
+        "gain_mse": 0.20361704494632463,
+        "hazard_mse": 0.44185884997430513,
+        "pairs": 96,
+        "residual_mse": 0.32795555560020434,
+        "ties": 96,
+        "wins": 0
+      }
+    },
+    "signed6802": {
+      "after": {
+        "gain_mse": 0.17100764193026988,
+        "hazard_mse": 0.23567653088601836,
+        "pairs": 96,
+        "residual_mse": 0.2135685817687952,
+        "ties": 1,
+        "wins": 80
+      },
+      "before": {
+        "gain_mse": 0.17615631538979792,
+        "hazard_mse": 0.4274402209310255,
+        "pairs": 96,
+        "residual_mse": 0.3404551920722153,
+        "ties": 96,
+        "wins": 0
+      }
+    },
+    "signed6803": {
+      "after": {
+        "gain_mse": 0.14030118382711176,
+        "hazard_mse": 0.09237040613602981,
+        "pairs": 96,
+        "residual_mse": 0.07323592815808486,
+        "ties": 1,
+        "wins": 84
+      },
+      "before": {
+        "gain_mse": 0.2547216970092293,
+        "hazard_mse": 0.3444397984846695,
+        "pairs": 96,
+        "residual_mse": 0.25530220182530544,
+        "ties": 96,
+        "wins": 0
+      }
+    },
+    "unsigned6801": {
+      "after": {
+        "gain_mse": 0.12568105393851844,
+        "hazard_mse": 0.1410143399300261,
+        "pairs": 96,
+        "residual_mse": 0.17642101591592532,
+        "ties": 1,
+        "wins": 90
+      },
+      "before": {
+        "gain_mse": 0.19415092063505796,
+        "hazard_mse": 0.3386449511020061,
+        "pairs": 96,
+        "residual_mse": 0.24796487632715294,
+        "ties": 96,
+        "wins": 0
+      }
+    },
+    "unsigned6802": {
+      "after": {
+        "gain_mse": 0.18012365996978222,
+        "hazard_mse": 0.21752751938587994,
+        "pairs": 96,
+        "residual_mse": 0.21928853000402942,
+        "ties": 1,
+        "wins": 94
+      },
+      "before": {
+        "gain_mse": 0.15380132792146856,
+        "hazard_mse": 0.40690521490331893,
+        "pairs": 96,
+        "residual_mse": 0.33519289262462904,
+        "ties": 96,
+        "wins": 0
+      }
+    },
+    "unsigned6803": {
+      "after": {
+        "gain_mse": 0.15096540892015298,
+        "hazard_mse": 0.07092083669619276,
+        "pairs": 96,
+        "residual_mse": 0.10717395000650991,
+        "ties": 1,
+        "wins": 92
+      },
+      "before": {
+        "gain_mse": 0.25682503413643737,
+        "hazard_mse": 0.34520696993663985,
+        "pairs": 96,
+        "residual_mse": 0.29163923144497245,
+        "ties": 96,
+        "wins": 0
+      }
+    }
+  },
+  "queues": {
+    "clear_margin": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          3,
+          2,
+          2
+        ],
+        "pending": 428,
+        "restored": 6,
+        "scenes": [
+          1,
+          3,
+          3
+        ],
+        "total": 7
+      },
+      "4": {
+        "blocked": 5,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          9,
+          8,
+          7
+        ],
+        "pending": 411,
+        "restored": 19,
+        "scenes": [
+          5,
+          10,
+          9
+        ],
+        "total": 24
+      },
+      "10": {
+        "blocked": 11,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 134,
+        "family": [
+          15,
+          20,
+          9
+        ],
+        "pending": 391,
+        "restored": 33,
+        "scenes": [
+          11,
+          16,
+          17
+        ],
+        "total": 44
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          40,
+          9
+        ],
+        "pending": 365,
+        "restored": 57,
+        "scenes": [
+          13,
+          26,
+          31
+        ],
+        "total": 70
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "danger_margin": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "10": {
+        "blocked": 0,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "20": {
+        "blocked": 0,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "few_left": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          2,
+          2,
+          2
+        ],
+        "pending": 429,
+        "restored": 6,
+        "scenes": [
+          0,
+          3,
+          3
+        ],
+        "total": 6
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          7,
+          8,
+          7
+        ],
+        "pending": 413,
+        "restored": 22,
+        "scenes": [
+          0,
+          10,
+          12
+        ],
+        "total": 22
+      },
+      "10": {
+        "blocked": 0,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          9,
+          20,
+          8
+        ],
+        "pending": 398,
+        "restored": 37,
+        "scenes": [
+          0,
+          16,
+          21
+        ],
+        "total": 37
+      },
+      "20": {
+        "blocked": 0,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          9,
+          40,
+          8
+        ],
+        "pending": 378,
+        "restored": 57,
+        "scenes": [
+          0,
+          26,
+          31
+        ],
+        "total": 57
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "geometry6801_after": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          3,
+          2,
+          2
+        ],
+        "pending": 428,
+        "restored": 6,
+        "scenes": [
+          1,
+          3,
+          3
+        ],
+        "total": 7
+      },
+      "4": {
+        "blocked": 5,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          8,
+          8,
+          8
+        ],
+        "pending": 411,
+        "restored": 19,
+        "scenes": [
+          5,
+          9,
+          10
+        ],
+        "total": 24
+      },
+      "10": {
+        "blocked": 11,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 134,
+        "family": [
+          15,
+          20,
+          9
+        ],
+        "pending": 391,
+        "restored": 33,
+        "scenes": [
+          11,
+          16,
+          17
+        ],
+        "total": 44
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          18,
+          40,
+          9
+        ],
+        "pending": 368,
+        "restored": 54,
+        "scenes": [
+          13,
+          26,
+          28
+        ],
+        "total": 67
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "geometry6801_after_risk": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          2,
+          0
+        ],
+        "pending": 433,
+        "restored": 2,
+        "scenes": [
+          0,
+          0,
+          2
+        ],
+        "total": 2
+      },
+      "10": {
+        "blocked": 0,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          6,
+          0
+        ],
+        "pending": 429,
+        "restored": 6,
+        "scenes": [
+          0,
+          0,
+          6
+        ],
+        "total": 6
+      },
+      "20": {
+        "blocked": 0,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          6,
+          0
+        ],
+        "pending": 429,
+        "restored": 6,
+        "scenes": [
+          0,
+          0,
+          6
+        ],
+        "total": 6
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "geometry6801_before": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          1,
+          2,
+          0
+        ],
+        "pending": 432,
+        "restored": 3,
+        "scenes": [
+          0,
+          2,
+          1
+        ],
+        "total": 3
+      },
+      "4": {
+        "blocked": 2,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 143,
+        "family": [
+          3,
+          8,
+          4
+        ],
+        "pending": 420,
+        "restored": 13,
+        "scenes": [
+          2,
+          8,
+          5
+        ],
+        "total": 15
+      },
+      "10": {
+        "blocked": 8,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 137,
+        "family": [
+          10,
+          20,
+          5
+        ],
+        "pending": 400,
+        "restored": 27,
+        "scenes": [
+          8,
+          16,
+          11
+        ],
+        "total": 35
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          18,
+          40,
+          6
+        ],
+        "pending": 371,
+        "restored": 51,
+        "scenes": [
+          13,
+          26,
+          25
+        ],
+        "total": 64
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "geometry6801_before_risk": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          0,
+          1,
+          1
+        ],
+        "pending": 433,
+        "restored": 1,
+        "scenes": [
+          1,
+          0,
+          1
+        ],
+        "total": 2
+      },
+      "4": {
+        "blocked": 4,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 141,
+        "family": [
+          3,
+          1,
+          1
+        ],
+        "pending": 430,
+        "restored": 1,
+        "scenes": [
+          4,
+          0,
+          1
+        ],
+        "total": 5
+      },
+      "10": {
+        "blocked": 10,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 135,
+        "family": [
+          9,
+          1,
+          1
+        ],
+        "pending": 424,
+        "restored": 1,
+        "scenes": [
+          10,
+          0,
+          1
+        ],
+        "total": 11
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          13,
+          1,
+          1
+        ],
+        "pending": 420,
+        "restored": 2,
+        "scenes": [
+          13,
+          1,
+          1
+        ],
+        "total": 15
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "geometry6802_after": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          3,
+          2,
+          2
+        ],
+        "pending": 428,
+        "restored": 6,
+        "scenes": [
+          1,
+          3,
+          3
+        ],
+        "total": 7
+      },
+      "4": {
+        "blocked": 5,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          9,
+          8,
+          8
+        ],
+        "pending": 410,
+        "restored": 20,
+        "scenes": [
+          5,
+          10,
+          10
+        ],
+        "total": 25
+      },
+      "10": {
+        "blocked": 11,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 134,
+        "family": [
+          15,
+          20,
+          9
+        ],
+        "pending": 391,
+        "restored": 33,
+        "scenes": [
+          11,
+          16,
+          17
+        ],
+        "total": 44
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          17,
+          40,
+          9
+        ],
+        "pending": 369,
+        "restored": 53,
+        "scenes": [
+          13,
+          26,
+          27
+        ],
+        "total": 66
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "geometry6802_after_risk": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          2,
+          0
+        ],
+        "pending": 433,
+        "restored": 2,
+        "scenes": [
+          0,
+          0,
+          2
+        ],
+        "total": 2
+      },
+      "10": {
+        "blocked": 0,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          5,
+          0
+        ],
+        "pending": 430,
+        "restored": 5,
+        "scenes": [
+          0,
+          0,
+          5
+        ],
+        "total": 5
+      },
+      "20": {
+        "blocked": 0,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          14,
+          0
+        ],
+        "pending": 421,
+        "restored": 14,
+        "scenes": [
+          0,
+          0,
+          14
+        ],
+        "total": 14
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "geometry6802_before": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          2,
+          0
+        ],
+        "pending": 433,
+        "restored": 2,
+        "scenes": [
+          0,
+          1,
+          1
+        ],
+        "total": 2
+      },
+      "4": {
+        "blocked": 2,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 143,
+        "family": [
+          3,
+          8,
+          5
+        ],
+        "pending": 419,
+        "restored": 14,
+        "scenes": [
+          2,
+          8,
+          6
+        ],
+        "total": 16
+      },
+      "10": {
+        "blocked": 8,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 137,
+        "family": [
+          10,
+          20,
+          6
+        ],
+        "pending": 399,
+        "restored": 28,
+        "scenes": [
+          8,
+          16,
+          12
+        ],
+        "total": 36
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          18,
+          40,
+          6
+        ],
+        "pending": 371,
+        "restored": 51,
+        "scenes": [
+          13,
+          26,
+          25
+        ],
+        "total": 64
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "geometry6802_before_risk": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          1,
+          1,
+          0
+        ],
+        "pending": 433,
+        "restored": 1,
+        "scenes": [
+          1,
+          0,
+          1
+        ],
+        "total": 2
+      },
+      "4": {
+        "blocked": 5,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          4,
+          1,
+          2
+        ],
+        "pending": 428,
+        "restored": 2,
+        "scenes": [
+          5,
+          0,
+          2
+        ],
+        "total": 7
+      },
+      "10": {
+        "blocked": 11,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 134,
+        "family": [
+          10,
+          1,
+          2
+        ],
+        "pending": 422,
+        "restored": 2,
+        "scenes": [
+          11,
+          0,
+          2
+        ],
+        "total": 13
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          12,
+          1,
+          2
+        ],
+        "pending": 420,
+        "restored": 2,
+        "scenes": [
+          13,
+          0,
+          2
+        ],
+        "total": 15
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "geometry6803_after": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          3,
+          2,
+          2
+        ],
+        "pending": 428,
+        "restored": 6,
+        "scenes": [
+          1,
+          3,
+          3
+        ],
+        "total": 7
+      },
+      "4": {
+        "blocked": 5,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          9,
+          5,
+          7
+        ],
+        "pending": 414,
+        "restored": 16,
+        "scenes": [
+          5,
+          6,
+          10
+        ],
+        "total": 21
+      },
+      "10": {
+        "blocked": 11,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 134,
+        "family": [
+          15,
+          11,
+          9
+        ],
+        "pending": 400,
+        "restored": 24,
+        "scenes": [
+          11,
+          7,
+          17
+        ],
+        "total": 35
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          19,
+          28,
+          9
+        ],
+        "pending": 379,
+        "restored": 43,
+        "scenes": [
+          13,
+          14,
+          29
+        ],
+        "total": 56
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "geometry6803_after_risk": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          2,
+          0
+        ],
+        "pending": 433,
+        "restored": 2,
+        "scenes": [
+          0,
+          0,
+          2
+        ],
+        "total": 2
+      },
+      "10": {
+        "blocked": 0,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          2,
+          0
+        ],
+        "pending": 433,
+        "restored": 2,
+        "scenes": [
+          0,
+          0,
+          2
+        ],
+        "total": 2
+      },
+      "20": {
+        "blocked": 0,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          2,
+          0
+        ],
+        "pending": 433,
+        "restored": 2,
+        "scenes": [
+          0,
+          0,
+          2
+        ],
+        "total": 2
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "geometry6803_before": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          1,
+          0,
+          1
+        ],
+        "pending": 433,
+        "restored": 1,
+        "scenes": [
+          1,
+          1,
+          0
+        ],
+        "total": 2
+      },
+      "4": {
+        "blocked": 1,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          5,
+          0,
+          4
+        ],
+        "pending": 426,
+        "restored": 8,
+        "scenes": [
+          1,
+          5,
+          3
+        ],
+        "total": 9
+      },
+      "10": {
+        "blocked": 5,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          12,
+          0,
+          5
+        ],
+        "pending": 418,
+        "restored": 12,
+        "scenes": [
+          5,
+          6,
+          6
+        ],
+        "total": 17
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          20,
+          2,
+          5
+        ],
+        "pending": 408,
+        "restored": 14,
+        "scenes": [
+          13,
+          7,
+          7
+        ],
+        "total": 27
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "geometry6803_before_risk": {
+      "1": {
+        "blocked": 2,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 143,
+        "family": [
+          1,
+          0,
+          1
+        ],
+        "pending": 433,
+        "restored": 0,
+        "scenes": [
+          2,
+          0,
+          0
+        ],
+        "total": 2
+      },
+      "4": {
+        "blocked": 5,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          4,
+          0,
+          1
+        ],
+        "pending": 430,
+        "restored": 0,
+        "scenes": [
+          5,
+          0,
+          0
+        ],
+        "total": 5
+      },
+      "10": {
+        "blocked": 11,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 134,
+        "family": [
+          10,
+          0,
+          1
+        ],
+        "pending": 424,
+        "restored": 0,
+        "scenes": [
+          11,
+          0,
+          0
+        ],
+        "total": 11
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          12,
+          0,
+          1
+        ],
+        "pending": 422,
+        "restored": 0,
+        "scenes": [
+          13,
+          0,
+          0
+        ],
+        "total": 13
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "opposite6801_after": {
+      "1": {
+        "blocked": 2,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 143,
+        "family": [
+          3,
+          2,
+          3
+        ],
+        "pending": 427,
+        "restored": 6,
+        "scenes": [
+          2,
+          3,
+          3
+        ],
+        "total": 8
+      },
+      "4": {
+        "blocked": 5,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          9,
+          8,
+          6
+        ],
+        "pending": 412,
+        "restored": 18,
+        "scenes": [
+          5,
+          8,
+          10
+        ],
+        "total": 23
+      },
+      "10": {
+        "blocked": 11,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 134,
+        "family": [
+          15,
+          20,
+          6
+        ],
+        "pending": 394,
+        "restored": 30,
+        "scenes": [
+          11,
+          14,
+          16
+        ],
+        "total": 41
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          18,
+          40,
+          7
+        ],
+        "pending": 370,
+        "restored": 52,
+        "scenes": [
+          13,
+          25,
+          27
+        ],
+        "total": 65
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "opposite6801_after_risk": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "10": {
+        "blocked": 0,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          1,
+          0
+        ],
+        "pending": 434,
+        "restored": 1,
+        "scenes": [
+          0,
+          0,
+          1
+        ],
+        "total": 1
+      },
+      "20": {
+        "blocked": 1,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          1,
+          3,
+          1
+        ],
+        "pending": 430,
+        "restored": 4,
+        "scenes": [
+          1,
+          1,
+          3
+        ],
+        "total": 5
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "opposite6801_before": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          2,
+          0,
+          1
+        ],
+        "pending": 432,
+        "restored": 2,
+        "scenes": [
+          1,
+          2,
+          0
+        ],
+        "total": 3
+      },
+      "4": {
+        "blocked": 4,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 141,
+        "family": [
+          6,
+          6,
+          3
+        ],
+        "pending": 420,
+        "restored": 11,
+        "scenes": [
+          4,
+          8,
+          3
+        ],
+        "total": 15
+      },
+      "10": {
+        "blocked": 9,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 136,
+        "family": [
+          11,
+          14,
+          5
+        ],
+        "pending": 405,
+        "restored": 21,
+        "scenes": [
+          9,
+          12,
+          9
+        ],
+        "total": 30
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          16,
+          28,
+          6
+        ],
+        "pending": 385,
+        "restored": 37,
+        "scenes": [
+          13,
+          20,
+          17
+        ],
+        "total": 50
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "opposite6801_before_risk": {
+      "1": {
+        "blocked": 2,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 143,
+        "family": [
+          1,
+          0,
+          1
+        ],
+        "pending": 433,
+        "restored": 0,
+        "scenes": [
+          2,
+          0,
+          0
+        ],
+        "total": 2
+      },
+      "4": {
+        "blocked": 5,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          4,
+          0,
+          1
+        ],
+        "pending": 430,
+        "restored": 0,
+        "scenes": [
+          5,
+          0,
+          0
+        ],
+        "total": 5
+      },
+      "10": {
+        "blocked": 11,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 134,
+        "family": [
+          10,
+          0,
+          2
+        ],
+        "pending": 423,
+        "restored": 1,
+        "scenes": [
+          11,
+          1,
+          0
+        ],
+        "total": 12
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          13,
+          0,
+          4
+        ],
+        "pending": 418,
+        "restored": 4,
+        "scenes": [
+          13,
+          4,
+          0
+        ],
+        "total": 17
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "opposite6802_after": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          3,
+          2,
+          2
+        ],
+        "pending": 428,
+        "restored": 6,
+        "scenes": [
+          1,
+          3,
+          3
+        ],
+        "total": 7
+      },
+      "4": {
+        "blocked": 1,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          5,
+          7,
+          6
+        ],
+        "pending": 417,
+        "restored": 17,
+        "scenes": [
+          1,
+          7,
+          10
+        ],
+        "total": 18
+      },
+      "10": {
+        "blocked": 1,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          6,
+          18,
+          8
+        ],
+        "pending": 403,
+        "restored": 31,
+        "scenes": [
+          1,
+          14,
+          17
+        ],
+        "total": 32
+      },
+      "20": {
+        "blocked": 4,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 141,
+        "family": [
+          11,
+          32,
+          8
+        ],
+        "pending": 384,
+        "restored": 47,
+        "scenes": [
+          4,
+          19,
+          28
+        ],
+        "total": 51
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "opposite6802_after_risk": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          1,
+          0,
+          0
+        ],
+        "pending": 434,
+        "restored": 1,
+        "scenes": [
+          0,
+          0,
+          1
+        ],
+        "total": 1
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          5,
+          1,
+          0
+        ],
+        "pending": 429,
+        "restored": 6,
+        "scenes": [
+          0,
+          1,
+          5
+        ],
+        "total": 6
+      },
+      "10": {
+        "blocked": 0,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          5,
+          2,
+          0
+        ],
+        "pending": 428,
+        "restored": 7,
+        "scenes": [
+          0,
+          1,
+          6
+        ],
+        "total": 7
+      },
+      "20": {
+        "blocked": 0,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          5,
+          2,
+          0
+        ],
+        "pending": 428,
+        "restored": 7,
+        "scenes": [
+          0,
+          1,
+          6
+        ],
+        "total": 7
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "opposite6802_before": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          2,
+          2,
+          1
+        ],
+        "pending": 430,
+        "restored": 5,
+        "scenes": [
+          0,
+          3,
+          2
+        ],
+        "total": 5
+      },
+      "4": {
+        "blocked": 3,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 142,
+        "family": [
+          6,
+          6,
+          3
+        ],
+        "pending": 420,
+        "restored": 12,
+        "scenes": [
+          3,
+          7,
+          5
+        ],
+        "total": 15
+      },
+      "10": {
+        "blocked": 8,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 137,
+        "family": [
+          11,
+          18,
+          5
+        ],
+        "pending": 401,
+        "restored": 26,
+        "scenes": [
+          8,
+          15,
+          11
+        ],
+        "total": 34
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          17,
+          37,
+          5
+        ],
+        "pending": 376,
+        "restored": 46,
+        "scenes": [
+          13,
+          25,
+          21
+        ],
+        "total": 59
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "opposite6802_before_risk": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          1,
+          0,
+          0
+        ],
+        "pending": 434,
+        "restored": 1,
+        "scenes": [
+          0,
+          0,
+          1
+        ],
+        "total": 1
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          4,
+          0,
+          0
+        ],
+        "pending": 431,
+        "restored": 4,
+        "scenes": [
+          0,
+          1,
+          3
+        ],
+        "total": 4
+      },
+      "10": {
+        "blocked": 0,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          4,
+          0,
+          0
+        ],
+        "pending": 431,
+        "restored": 4,
+        "scenes": [
+          0,
+          1,
+          3
+        ],
+        "total": 4
+      },
+      "20": {
+        "blocked": 0,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          4,
+          0,
+          0
+        ],
+        "pending": 431,
+        "restored": 4,
+        "scenes": [
+          0,
+          1,
+          3
+        ],
+        "total": 4
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "opposite6803_after": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          2,
+          1,
+          2
+        ],
+        "pending": 430,
+        "restored": 5,
+        "scenes": [
+          0,
+          2,
+          3
+        ],
+        "total": 5
+      },
+      "4": {
+        "blocked": 1,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          5,
+          6,
+          8
+        ],
+        "pending": 416,
+        "restored": 18,
+        "scenes": [
+          1,
+          8,
+          10
+        ],
+        "total": 19
+      },
+      "10": {
+        "blocked": 1,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          6,
+          15,
+          9
+        ],
+        "pending": 405,
+        "restored": 29,
+        "scenes": [
+          1,
+          11,
+          18
+        ],
+        "total": 30
+      },
+      "20": {
+        "blocked": 1,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          6,
+          34,
+          9
+        ],
+        "pending": 386,
+        "restored": 48,
+        "scenes": [
+          1,
+          20,
+          28
+        ],
+        "total": 49
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "opposite6803_after_risk": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          1,
+          0
+        ],
+        "pending": 434,
+        "restored": 1,
+        "scenes": [
+          0,
+          0,
+          1
+        ],
+        "total": 1
+      },
+      "10": {
+        "blocked": 1,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          0,
+          1,
+          1
+        ],
+        "pending": 433,
+        "restored": 1,
+        "scenes": [
+          1,
+          0,
+          1
+        ],
+        "total": 2
+      },
+      "20": {
+        "blocked": 1,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          0,
+          1,
+          1
+        ],
+        "pending": 433,
+        "restored": 1,
+        "scenes": [
+          1,
+          0,
+          1
+        ],
+        "total": 2
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "opposite6803_before": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          2,
+          0,
+          0
+        ],
+        "pending": 433,
+        "restored": 2,
+        "scenes": [
+          0,
+          1,
+          1
+        ],
+        "total": 2
+      },
+      "4": {
+        "blocked": 1,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          7,
+          0,
+          3
+        ],
+        "pending": 425,
+        "restored": 9,
+        "scenes": [
+          1,
+          5,
+          4
+        ],
+        "total": 10
+      },
+      "10": {
+        "blocked": 1,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          8,
+          0,
+          4
+        ],
+        "pending": 423,
+        "restored": 11,
+        "scenes": [
+          1,
+          6,
+          5
+        ],
+        "total": 12
+      },
+      "20": {
+        "blocked": 1,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          9,
+          6,
+          4
+        ],
+        "pending": 416,
+        "restored": 18,
+        "scenes": [
+          1,
+          9,
+          9
+        ],
+        "total": 19
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "opposite6803_before_risk": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          2,
+          0
+        ],
+        "pending": 433,
+        "restored": 2,
+        "scenes": [
+          0,
+          1,
+          1
+        ],
+        "total": 2
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          2,
+          0
+        ],
+        "pending": 433,
+        "restored": 2,
+        "scenes": [
+          0,
+          1,
+          1
+        ],
+        "total": 2
+      },
+      "10": {
+        "blocked": 0,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          1,
+          7,
+          0
+        ],
+        "pending": 427,
+        "restored": 8,
+        "scenes": [
+          0,
+          2,
+          6
+        ],
+        "total": 8
+      },
+      "20": {
+        "blocked": 1,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          1,
+          21,
+          1
+        ],
+        "pending": 412,
+        "restored": 22,
+        "scenes": [
+          1,
+          9,
+          13
+        ],
+        "total": 23
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "removed": {
+      "1": {
+        "blocked": 2,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 143,
+        "family": [
+          3,
+          2,
+          3
+        ],
+        "pending": 427,
+        "restored": 6,
+        "scenes": [
+          2,
+          3,
+          3
+        ],
+        "total": 8
+      },
+      "4": {
+        "blocked": 5,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          11,
+          8,
+          7
+        ],
+        "pending": 409,
+        "restored": 21,
+        "scenes": [
+          5,
+          10,
+          11
+        ],
+        "total": 26
+      },
+      "10": {
+        "blocked": 11,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 134,
+        "family": [
+          17,
+          20,
+          9
+        ],
+        "pending": 389,
+        "restored": 35,
+        "scenes": [
+          11,
+          16,
+          19
+        ],
+        "total": 46
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          19,
+          40,
+          9
+        ],
+        "pending": 367,
+        "restored": 55,
+        "scenes": [
+          13,
+          26,
+          29
+        ],
+        "total": 68
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "rotate6801_after": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          1,
+          1,
+          1
+        ],
+        "pending": 432,
+        "restored": 3,
+        "scenes": [
+          0,
+          3,
+          0
+        ],
+        "total": 3
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          2,
+          5,
+          3
+        ],
+        "pending": 425,
+        "restored": 10,
+        "scenes": [
+          0,
+          9,
+          1
+        ],
+        "total": 10
+      },
+      "10": {
+        "blocked": 3,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 142,
+        "family": [
+          6,
+          14,
+          3
+        ],
+        "pending": 412,
+        "restored": 20,
+        "scenes": [
+          3,
+          16,
+          4
+        ],
+        "total": 23
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          15,
+          31,
+          4
+        ],
+        "pending": 385,
+        "restored": 37,
+        "scenes": [
+          13,
+          25,
+          12
+        ],
+        "total": 50
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "rotate6801_after_risk": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          1,
+          2,
+          0
+        ],
+        "pending": 432,
+        "restored": 3,
+        "scenes": [
+          0,
+          1,
+          2
+        ],
+        "total": 3
+      },
+      "4": {
+        "blocked": 3,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 142,
+        "family": [
+          4,
+          8,
+          1
+        ],
+        "pending": 422,
+        "restored": 10,
+        "scenes": [
+          3,
+          4,
+          6
+        ],
+        "total": 13
+      },
+      "10": {
+        "blocked": 9,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 136,
+        "family": [
+          12,
+          18,
+          2
+        ],
+        "pending": 403,
+        "restored": 23,
+        "scenes": [
+          9,
+          12,
+          11
+        ],
+        "total": 32
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          17,
+          34,
+          2
+        ],
+        "pending": 382,
+        "restored": 40,
+        "scenes": [
+          13,
+          18,
+          22
+        ],
+        "total": 53
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "rotate6801_before": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          1,
+          2,
+          0
+        ],
+        "pending": 432,
+        "restored": 2,
+        "scenes": [
+          1,
+          1,
+          1
+        ],
+        "total": 3
+      },
+      "4": {
+        "blocked": 4,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 141,
+        "family": [
+          5,
+          8,
+          0
+        ],
+        "pending": 422,
+        "restored": 9,
+        "scenes": [
+          4,
+          5,
+          4
+        ],
+        "total": 13
+      },
+      "10": {
+        "blocked": 10,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 135,
+        "family": [
+          12,
+          20,
+          0
+        ],
+        "pending": 403,
+        "restored": 22,
+        "scenes": [
+          10,
+          12,
+          10
+        ],
+        "total": 32
+      },
+      "20": {
+        "blocked": 12,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 133,
+        "family": [
+          14,
+          39,
+          2
+        ],
+        "pending": 380,
+        "restored": 43,
+        "scenes": [
+          12,
+          23,
+          20
+        ],
+        "total": 55
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "rotate6801_before_risk": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          1,
+          0,
+          0
+        ],
+        "pending": 434,
+        "restored": 0,
+        "scenes": [
+          1,
+          0,
+          0
+        ],
+        "total": 1
+      },
+      "4": {
+        "blocked": 3,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 142,
+        "family": [
+          3,
+          3,
+          0
+        ],
+        "pending": 429,
+        "restored": 3,
+        "scenes": [
+          3,
+          1,
+          2
+        ],
+        "total": 6
+      },
+      "10": {
+        "blocked": 9,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 136,
+        "family": [
+          9,
+          6,
+          0
+        ],
+        "pending": 420,
+        "restored": 6,
+        "scenes": [
+          9,
+          2,
+          4
+        ],
+        "total": 15
+      },
+      "20": {
+        "blocked": 12,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 133,
+        "family": [
+          15,
+          25,
+          0
+        ],
+        "pending": 395,
+        "restored": 28,
+        "scenes": [
+          12,
+          13,
+          15
+        ],
+        "total": 40
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "rotate6802_after": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          1,
+          1,
+          2
+        ],
+        "pending": 431,
+        "restored": 4,
+        "scenes": [
+          0,
+          3,
+          1
+        ],
+        "total": 4
+      },
+      "4": {
+        "blocked": 2,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 143,
+        "family": [
+          3,
+          4,
+          5
+        ],
+        "pending": 423,
+        "restored": 10,
+        "scenes": [
+          2,
+          9,
+          1
+        ],
+        "total": 12
+      },
+      "10": {
+        "blocked": 8,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 137,
+        "family": [
+          9,
+          15,
+          5
+        ],
+        "pending": 406,
+        "restored": 21,
+        "scenes": [
+          8,
+          15,
+          6
+        ],
+        "total": 29
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          14,
+          32,
+          5
+        ],
+        "pending": 384,
+        "restored": 38,
+        "scenes": [
+          13,
+          25,
+          13
+        ],
+        "total": 51
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "rotate6802_after_risk": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          1,
+          2,
+          0
+        ],
+        "pending": 432,
+        "restored": 2,
+        "scenes": [
+          1,
+          1,
+          1
+        ],
+        "total": 3
+      },
+      "4": {
+        "blocked": 5,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          5,
+          7,
+          4
+        ],
+        "pending": 419,
+        "restored": 11,
+        "scenes": [
+          5,
+          3,
+          8
+        ],
+        "total": 16
+      },
+      "10": {
+        "blocked": 11,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 134,
+        "family": [
+          12,
+          13,
+          6
+        ],
+        "pending": 404,
+        "restored": 20,
+        "scenes": [
+          11,
+          8,
+          12
+        ],
+        "total": 31
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          15,
+          15,
+          8
+        ],
+        "pending": 397,
+        "restored": 25,
+        "scenes": [
+          13,
+          10,
+          15
+        ],
+        "total": 38
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "rotate6802_before": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          1,
+          1,
+          2
+        ],
+        "pending": 431,
+        "restored": 4,
+        "scenes": [
+          0,
+          2,
+          2
+        ],
+        "total": 4
+      },
+      "4": {
+        "blocked": 4,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 141,
+        "family": [
+          6,
+          6,
+          6
+        ],
+        "pending": 417,
+        "restored": 14,
+        "scenes": [
+          4,
+          8,
+          6
+        ],
+        "total": 18
+      },
+      "10": {
+        "blocked": 10,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 135,
+        "family": [
+          13,
+          18,
+          7
+        ],
+        "pending": 397,
+        "restored": 28,
+        "scenes": [
+          10,
+          16,
+          12
+        ],
+        "total": 38
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          16,
+          38,
+          7
+        ],
+        "pending": 374,
+        "restored": 48,
+        "scenes": [
+          13,
+          26,
+          22
+        ],
+        "total": 61
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "rotate6802_before_risk": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          1,
+          0,
+          0
+        ],
+        "pending": 434,
+        "restored": 0,
+        "scenes": [
+          1,
+          0,
+          0
+        ],
+        "total": 1
+      },
+      "4": {
+        "blocked": 5,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          5,
+          0,
+          1
+        ],
+        "pending": 429,
+        "restored": 1,
+        "scenes": [
+          5,
+          1,
+          0
+        ],
+        "total": 6
+      },
+      "10": {
+        "blocked": 11,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 134,
+        "family": [
+          13,
+          0,
+          2
+        ],
+        "pending": 420,
+        "restored": 4,
+        "scenes": [
+          11,
+          4,
+          0
+        ],
+        "total": 15
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          15,
+          3,
+          2
+        ],
+        "pending": 415,
+        "restored": 7,
+        "scenes": [
+          13,
+          5,
+          2
+        ],
+        "total": 20
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "rotate6803_after": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          1,
+          1,
+          2
+        ],
+        "pending": 431,
+        "restored": 3,
+        "scenes": [
+          1,
+          3,
+          0
+        ],
+        "total": 4
+      },
+      "4": {
+        "blocked": 1,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          4,
+          5,
+          4
+        ],
+        "pending": 422,
+        "restored": 12,
+        "scenes": [
+          1,
+          10,
+          2
+        ],
+        "total": 13
+      },
+      "10": {
+        "blocked": 1,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          4,
+          11,
+          4
+        ],
+        "pending": 416,
+        "restored": 18,
+        "scenes": [
+          1,
+          16,
+          2
+        ],
+        "total": 19
+      },
+      "20": {
+        "blocked": 1,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          4,
+          21,
+          4
+        ],
+        "pending": 406,
+        "restored": 28,
+        "scenes": [
+          1,
+          26,
+          2
+        ],
+        "total": 29
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "rotate6803_after_risk": {
+      "1": {
+        "blocked": 2,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 143,
+        "family": [
+          1,
+          1,
+          2
+        ],
+        "pending": 431,
+        "restored": 2,
+        "scenes": [
+          2,
+          0,
+          2
+        ],
+        "total": 4
+      },
+      "4": {
+        "blocked": 5,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          4,
+          6,
+          4
+        ],
+        "pending": 421,
+        "restored": 9,
+        "scenes": [
+          5,
+          3,
+          6
+        ],
+        "total": 14
+      },
+      "10": {
+        "blocked": 11,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 134,
+        "family": [
+          11,
+          16,
+          4
+        ],
+        "pending": 404,
+        "restored": 20,
+        "scenes": [
+          11,
+          8,
+          12
+        ],
+        "total": 31
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          15,
+          30,
+          4
+        ],
+        "pending": 386,
+        "restored": 36,
+        "scenes": [
+          13,
+          17,
+          19
+        ],
+        "total": 49
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "rotate6803_before": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          2,
+          2,
+          0
+        ],
+        "pending": 431,
+        "restored": 4,
+        "scenes": [
+          0,
+          2,
+          2
+        ],
+        "total": 4
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          6,
+          7,
+          2
+        ],
+        "pending": 420,
+        "restored": 15,
+        "scenes": [
+          0,
+          9,
+          6
+        ],
+        "total": 15
+      },
+      "10": {
+        "blocked": 4,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 141,
+        "family": [
+          10,
+          19,
+          3
+        ],
+        "pending": 403,
+        "restored": 28,
+        "scenes": [
+          4,
+          16,
+          12
+        ],
+        "total": 32
+      },
+      "20": {
+        "blocked": 11,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 134,
+        "family": [
+          20,
+          39,
+          3
+        ],
+        "pending": 373,
+        "restored": 51,
+        "scenes": [
+          11,
+          26,
+          25
+        ],
+        "total": 62
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "rotate6803_before_risk": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          1,
+          0,
+          0
+        ],
+        "pending": 434,
+        "restored": 0,
+        "scenes": [
+          1,
+          0,
+          0
+        ],
+        "total": 1
+      },
+      "4": {
+        "blocked": 5,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          4,
+          0,
+          1
+        ],
+        "pending": 430,
+        "restored": 0,
+        "scenes": [
+          5,
+          0,
+          0
+        ],
+        "total": 5
+      },
+      "10": {
+        "blocked": 11,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 134,
+        "family": [
+          10,
+          1,
+          1
+        ],
+        "pending": 423,
+        "restored": 1,
+        "scenes": [
+          11,
+          1,
+          0
+        ],
+        "total": 12
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          12,
+          2,
+          1
+        ],
+        "pending": 420,
+        "restored": 2,
+        "scenes": [
+          13,
+          1,
+          1
+        ],
+        "total": 15
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "signed6801_after": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          3,
+          2,
+          2
+        ],
+        "pending": 428,
+        "restored": 6,
+        "scenes": [
+          1,
+          3,
+          3
+        ],
+        "total": 7
+      },
+      "4": {
+        "blocked": 4,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 141,
+        "family": [
+          8,
+          8,
+          6
+        ],
+        "pending": 413,
+        "restored": 18,
+        "scenes": [
+          4,
+          8,
+          10
+        ],
+        "total": 22
+      },
+      "10": {
+        "blocked": 10,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 135,
+        "family": [
+          15,
+          20,
+          8
+        ],
+        "pending": 392,
+        "restored": 33,
+        "scenes": [
+          10,
+          16,
+          17
+        ],
+        "total": 43
+      },
+      "20": {
+        "blocked": 12,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 133,
+        "family": [
+          18,
+          40,
+          8
+        ],
+        "pending": 369,
+        "restored": 54,
+        "scenes": [
+          12,
+          26,
+          28
+        ],
+        "total": 66
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "signed6801_after_risk": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          2,
+          1
+        ],
+        "pending": 432,
+        "restored": 3,
+        "scenes": [
+          0,
+          0,
+          3
+        ],
+        "total": 3
+      },
+      "10": {
+        "blocked": 0,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          6,
+          1
+        ],
+        "pending": 428,
+        "restored": 7,
+        "scenes": [
+          0,
+          0,
+          7
+        ],
+        "total": 7
+      },
+      "20": {
+        "blocked": 0,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          7,
+          1
+        ],
+        "pending": 427,
+        "restored": 8,
+        "scenes": [
+          0,
+          0,
+          8
+        ],
+        "total": 8
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "signed6801_before": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          2,
+          2,
+          2
+        ],
+        "pending": 429,
+        "restored": 5,
+        "scenes": [
+          1,
+          3,
+          2
+        ],
+        "total": 6
+      },
+      "4": {
+        "blocked": 5,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          6,
+          8,
+          6
+        ],
+        "pending": 415,
+        "restored": 15,
+        "scenes": [
+          5,
+          9,
+          6
+        ],
+        "total": 20
+      },
+      "10": {
+        "blocked": 11,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 134,
+        "family": [
+          13,
+          20,
+          6
+        ],
+        "pending": 396,
+        "restored": 28,
+        "scenes": [
+          11,
+          16,
+          12
+        ],
+        "total": 39
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          15,
+          39,
+          6
+        ],
+        "pending": 375,
+        "restored": 47,
+        "scenes": [
+          13,
+          25,
+          22
+        ],
+        "total": 60
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "signed6801_before_risk": {
+      "1": {
+        "blocked": 2,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 143,
+        "family": [
+          1,
+          0,
+          1
+        ],
+        "pending": 433,
+        "restored": 0,
+        "scenes": [
+          2,
+          0,
+          0
+        ],
+        "total": 2
+      },
+      "4": {
+        "blocked": 5,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          4,
+          1,
+          1
+        ],
+        "pending": 429,
+        "restored": 1,
+        "scenes": [
+          5,
+          1,
+          0
+        ],
+        "total": 6
+      },
+      "10": {
+        "blocked": 11,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 134,
+        "family": [
+          10,
+          11,
+          1
+        ],
+        "pending": 413,
+        "restored": 11,
+        "scenes": [
+          11,
+          6,
+          5
+        ],
+        "total": 22
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          12,
+          27,
+          1
+        ],
+        "pending": 395,
+        "restored": 27,
+        "scenes": [
+          13,
+          14,
+          13
+        ],
+        "total": 40
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "signed6802_after": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          2,
+          2,
+          2
+        ],
+        "pending": 429,
+        "restored": 6,
+        "scenes": [
+          0,
+          3,
+          3
+        ],
+        "total": 6
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          5,
+          7,
+          6
+        ],
+        "pending": 417,
+        "restored": 18,
+        "scenes": [
+          0,
+          8,
+          10
+        ],
+        "total": 18
+      },
+      "10": {
+        "blocked": 0,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          5,
+          18,
+          8
+        ],
+        "pending": 404,
+        "restored": 31,
+        "scenes": [
+          0,
+          14,
+          17
+        ],
+        "total": 31
+      },
+      "20": {
+        "blocked": 6,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 139,
+        "family": [
+          11,
+          38,
+          9
+        ],
+        "pending": 377,
+        "restored": 52,
+        "scenes": [
+          6,
+          24,
+          28
+        ],
+        "total": 58
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "signed6802_after_risk": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "10": {
+        "blocked": 0,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "20": {
+        "blocked": 0,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          5,
+          0
+        ],
+        "pending": 430,
+        "restored": 5,
+        "scenes": [
+          0,
+          2,
+          3
+        ],
+        "total": 5
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "signed6802_before": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          1,
+          0,
+          1
+        ],
+        "pending": 433,
+        "restored": 2,
+        "scenes": [
+          0,
+          2,
+          0
+        ],
+        "total": 2
+      },
+      "4": {
+        "blocked": 4,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 141,
+        "family": [
+          5,
+          3,
+          3
+        ],
+        "pending": 424,
+        "restored": 7,
+        "scenes": [
+          4,
+          5,
+          2
+        ],
+        "total": 11
+      },
+      "10": {
+        "blocked": 9,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 136,
+        "family": [
+          12,
+          14,
+          5
+        ],
+        "pending": 404,
+        "restored": 22,
+        "scenes": [
+          9,
+          14,
+          8
+        ],
+        "total": 31
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          16,
+          33,
+          5
+        ],
+        "pending": 381,
+        "restored": 41,
+        "scenes": [
+          13,
+          23,
+          18
+        ],
+        "total": 54
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "signed6802_before_risk": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          1,
+          0,
+          0
+        ],
+        "pending": 434,
+        "restored": 1,
+        "scenes": [
+          0,
+          0,
+          1
+        ],
+        "total": 1
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          1,
+          1,
+          0
+        ],
+        "pending": 433,
+        "restored": 2,
+        "scenes": [
+          0,
+          1,
+          1
+        ],
+        "total": 2
+      },
+      "10": {
+        "blocked": 0,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          1,
+          11,
+          0
+        ],
+        "pending": 423,
+        "restored": 12,
+        "scenes": [
+          0,
+          7,
+          5
+        ],
+        "total": 12
+      },
+      "20": {
+        "blocked": 0,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          1,
+          27,
+          0
+        ],
+        "pending": 407,
+        "restored": 28,
+        "scenes": [
+          0,
+          14,
+          14
+        ],
+        "total": 28
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "signed6803_after": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          3,
+          2,
+          1
+        ],
+        "pending": 429,
+        "restored": 5,
+        "scenes": [
+          1,
+          2,
+          3
+        ],
+        "total": 6
+      },
+      "4": {
+        "blocked": 4,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 141,
+        "family": [
+          9,
+          8,
+          6
+        ],
+        "pending": 412,
+        "restored": 19,
+        "scenes": [
+          4,
+          9,
+          10
+        ],
+        "total": 23
+      },
+      "10": {
+        "blocked": 9,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 136,
+        "family": [
+          14,
+          20,
+          8
+        ],
+        "pending": 393,
+        "restored": 33,
+        "scenes": [
+          9,
+          16,
+          17
+        ],
+        "total": 42
+      },
+      "20": {
+        "blocked": 12,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 133,
+        "family": [
+          17,
+          40,
+          8
+        ],
+        "pending": 370,
+        "restored": 53,
+        "scenes": [
+          12,
+          26,
+          27
+        ],
+        "total": 65
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "signed6803_after_risk": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "10": {
+        "blocked": 0,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "20": {
+        "blocked": 0,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          1
+        ],
+        "pending": 434,
+        "restored": 1,
+        "scenes": [
+          0,
+          0,
+          1
+        ],
+        "total": 1
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "signed6803_before": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          1,
+          0,
+          0
+        ],
+        "pending": 434,
+        "restored": 1,
+        "scenes": [
+          0,
+          0,
+          1
+        ],
+        "total": 1
+      },
+      "4": {
+        "blocked": 1,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          4,
+          0,
+          2
+        ],
+        "pending": 429,
+        "restored": 5,
+        "scenes": [
+          1,
+          3,
+          2
+        ],
+        "total": 6
+      },
+      "10": {
+        "blocked": 1,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          7,
+          0,
+          4
+        ],
+        "pending": 424,
+        "restored": 10,
+        "scenes": [
+          1,
+          6,
+          4
+        ],
+        "total": 11
+      },
+      "20": {
+        "blocked": 5,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          12,
+          0,
+          4
+        ],
+        "pending": 419,
+        "restored": 11,
+        "scenes": [
+          5,
+          6,
+          5
+        ],
+        "total": 16
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "signed6803_before_risk": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          0,
+          2,
+          1
+        ],
+        "pending": 432,
+        "restored": 2,
+        "scenes": [
+          1,
+          1,
+          1
+        ],
+        "total": 3
+      },
+      "4": {
+        "blocked": 1,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          0,
+          2,
+          1
+        ],
+        "pending": 432,
+        "restored": 2,
+        "scenes": [
+          1,
+          1,
+          1
+        ],
+        "total": 3
+      },
+      "10": {
+        "blocked": 2,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 143,
+        "family": [
+          1,
+          2,
+          3
+        ],
+        "pending": 429,
+        "restored": 4,
+        "scenes": [
+          2,
+          3,
+          1
+        ],
+        "total": 6
+      },
+      "20": {
+        "blocked": 7,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 138,
+        "family": [
+          6,
+          2,
+          3
+        ],
+        "pending": 424,
+        "restored": 4,
+        "scenes": [
+          7,
+          3,
+          1
+        ],
+        "total": 11
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "unsigned6801_after": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          3,
+          2,
+          2
+        ],
+        "pending": 428,
+        "restored": 6,
+        "scenes": [
+          1,
+          3,
+          3
+        ],
+        "total": 7
+      },
+      "4": {
+        "blocked": 4,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 141,
+        "family": [
+          8,
+          8,
+          7
+        ],
+        "pending": 412,
+        "restored": 19,
+        "scenes": [
+          4,
+          9,
+          10
+        ],
+        "total": 23
+      },
+      "10": {
+        "blocked": 10,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 135,
+        "family": [
+          15,
+          20,
+          8
+        ],
+        "pending": 392,
+        "restored": 33,
+        "scenes": [
+          10,
+          16,
+          17
+        ],
+        "total": 43
+      },
+      "20": {
+        "blocked": 12,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 133,
+        "family": [
+          18,
+          40,
+          8
+        ],
+        "pending": 369,
+        "restored": 54,
+        "scenes": [
+          12,
+          26,
+          28
+        ],
+        "total": 66
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "unsigned6801_after_risk": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          1,
+          0
+        ],
+        "pending": 434,
+        "restored": 1,
+        "scenes": [
+          0,
+          0,
+          1
+        ],
+        "total": 1
+      },
+      "10": {
+        "blocked": 0,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          4,
+          0
+        ],
+        "pending": 431,
+        "restored": 4,
+        "scenes": [
+          0,
+          0,
+          4
+        ],
+        "total": 4
+      },
+      "20": {
+        "blocked": 0,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          3,
+          5,
+          0
+        ],
+        "pending": 427,
+        "restored": 8,
+        "scenes": [
+          0,
+          0,
+          8
+        ],
+        "total": 8
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "unsigned6801_before": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          2,
+          2,
+          2
+        ],
+        "pending": 429,
+        "restored": 5,
+        "scenes": [
+          1,
+          3,
+          2
+        ],
+        "total": 6
+      },
+      "4": {
+        "blocked": 5,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          6,
+          8,
+          3
+        ],
+        "pending": 418,
+        "restored": 12,
+        "scenes": [
+          5,
+          7,
+          5
+        ],
+        "total": 17
+      },
+      "10": {
+        "blocked": 11,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 134,
+        "family": [
+          13,
+          20,
+          5
+        ],
+        "pending": 397,
+        "restored": 27,
+        "scenes": [
+          11,
+          16,
+          11
+        ],
+        "total": 38
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          15,
+          40,
+          5
+        ],
+        "pending": 375,
+        "restored": 47,
+        "scenes": [
+          13,
+          26,
+          21
+        ],
+        "total": 60
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "unsigned6801_before_risk": {
+      "1": {
+        "blocked": 2,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 143,
+        "family": [
+          1,
+          0,
+          1
+        ],
+        "pending": 433,
+        "restored": 0,
+        "scenes": [
+          2,
+          0,
+          0
+        ],
+        "total": 2
+      },
+      "4": {
+        "blocked": 5,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 140,
+        "family": [
+          5,
+          0,
+          1
+        ],
+        "pending": 429,
+        "restored": 1,
+        "scenes": [
+          5,
+          1,
+          0
+        ],
+        "total": 6
+      },
+      "10": {
+        "blocked": 10,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 135,
+        "family": [
+          10,
+          5,
+          1
+        ],
+        "pending": 419,
+        "restored": 6,
+        "scenes": [
+          10,
+          2,
+          4
+        ],
+        "total": 16
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          13,
+          7,
+          1
+        ],
+        "pending": 414,
+        "restored": 8,
+        "scenes": [
+          13,
+          4,
+          4
+        ],
+        "total": 21
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "unsigned6802_after": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          2,
+          2,
+          2
+        ],
+        "pending": 429,
+        "restored": 5,
+        "scenes": [
+          1,
+          2,
+          3
+        ],
+        "total": 6
+      },
+      "4": {
+        "blocked": 1,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          4,
+          8,
+          4
+        ],
+        "pending": 419,
+        "restored": 15,
+        "scenes": [
+          1,
+          6,
+          9
+        ],
+        "total": 16
+      },
+      "10": {
+        "blocked": 4,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 141,
+        "family": [
+          8,
+          20,
+          5
+        ],
+        "pending": 402,
+        "restored": 29,
+        "scenes": [
+          4,
+          14,
+          15
+        ],
+        "total": 33
+      },
+      "20": {
+        "blocked": 11,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 134,
+        "family": [
+          16,
+          40,
+          8
+        ],
+        "pending": 371,
+        "restored": 53,
+        "scenes": [
+          11,
+          26,
+          27
+        ],
+        "total": 64
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "unsigned6802_after_risk": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          1,
+          0,
+          1
+        ],
+        "pending": 433,
+        "restored": 2,
+        "scenes": [
+          0,
+          0,
+          2
+        ],
+        "total": 2
+      },
+      "10": {
+        "blocked": 0,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          1,
+          0,
+          1
+        ],
+        "pending": 433,
+        "restored": 2,
+        "scenes": [
+          0,
+          0,
+          2
+        ],
+        "total": 2
+      },
+      "20": {
+        "blocked": 0,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          3,
+          1,
+          1
+        ],
+        "pending": 430,
+        "restored": 5,
+        "scenes": [
+          0,
+          0,
+          5
+        ],
+        "total": 5
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "unsigned6802_before": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          0,
+          1,
+          1
+        ],
+        "pending": 433,
+        "restored": 1,
+        "scenes": [
+          1,
+          1,
+          0
+        ],
+        "total": 2
+      },
+      "4": {
+        "blocked": 2,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 143,
+        "family": [
+          3,
+          5,
+          2
+        ],
+        "pending": 425,
+        "restored": 8,
+        "scenes": [
+          2,
+          6,
+          2
+        ],
+        "total": 10
+      },
+      "10": {
+        "blocked": 8,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 137,
+        "family": [
+          9,
+          16,
+          4
+        ],
+        "pending": 406,
+        "restored": 21,
+        "scenes": [
+          8,
+          14,
+          7
+        ],
+        "total": 29
+      },
+      "20": {
+        "blocked": 13,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          18,
+          35,
+          4
+        ],
+        "pending": 378,
+        "restored": 44,
+        "scenes": [
+          13,
+          24,
+          20
+        ],
+        "total": 57
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "unsigned6802_before_risk": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          1,
+          0,
+          0
+        ],
+        "pending": 434,
+        "restored": 1,
+        "scenes": [
+          0,
+          0,
+          1
+        ],
+        "total": 1
+      },
+      "10": {
+        "blocked": 0,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          4,
+          1,
+          0
+        ],
+        "pending": 430,
+        "restored": 5,
+        "scenes": [
+          0,
+          1,
+          4
+        ],
+        "total": 5
+      },
+      "20": {
+        "blocked": 0,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          4,
+          8,
+          0
+        ],
+        "pending": 423,
+        "restored": 12,
+        "scenes": [
+          0,
+          6,
+          6
+        ],
+        "total": 12
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "unsigned6803_after": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          3,
+          2,
+          1
+        ],
+        "pending": 429,
+        "restored": 5,
+        "scenes": [
+          1,
+          2,
+          3
+        ],
+        "total": 6
+      },
+      "4": {
+        "blocked": 4,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 141,
+        "family": [
+          8,
+          8,
+          6
+        ],
+        "pending": 413,
+        "restored": 18,
+        "scenes": [
+          4,
+          9,
+          9
+        ],
+        "total": 22
+      },
+      "10": {
+        "blocked": 10,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 135,
+        "family": [
+          15,
+          20,
+          8
+        ],
+        "pending": 392,
+        "restored": 33,
+        "scenes": [
+          10,
+          16,
+          17
+        ],
+        "total": 43
+      },
+      "20": {
+        "blocked": 12,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 133,
+        "family": [
+          18,
+          40,
+          8
+        ],
+        "pending": 369,
+        "restored": 54,
+        "scenes": [
+          12,
+          26,
+          28
+        ],
+        "total": 66
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "unsigned6803_after_risk": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          0,
+          0
+        ],
+        "pending": 435,
+        "restored": 0,
+        "scenes": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      "4": {
+        "blocked": 0,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          1,
+          0
+        ],
+        "pending": 434,
+        "restored": 1,
+        "scenes": [
+          0,
+          0,
+          1
+        ],
+        "total": 1
+      },
+      "10": {
+        "blocked": 0,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          2,
+          0
+        ],
+        "pending": 433,
+        "restored": 2,
+        "scenes": [
+          0,
+          0,
+          2
+        ],
+        "total": 2
+      },
+      "20": {
+        "blocked": 0,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          0,
+          2,
+          0
+        ],
+        "pending": 433,
+        "restored": 2,
+        "scenes": [
+          0,
+          0,
+          2
+        ],
+        "total": 2
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "unsigned6803_before": {
+      "1": {
+        "blocked": 0,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 145,
+        "family": [
+          2,
+          0,
+          0
+        ],
+        "pending": 433,
+        "restored": 2,
+        "scenes": [
+          0,
+          1,
+          1
+        ],
+        "total": 2
+      },
+      "4": {
+        "blocked": 1,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          6,
+          0,
+          4
+        ],
+        "pending": 425,
+        "restored": 9,
+        "scenes": [
+          1,
+          5,
+          4
+        ],
+        "total": 10
+      },
+      "10": {
+        "blocked": 1,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          8,
+          0,
+          6
+        ],
+        "pending": 421,
+        "restored": 13,
+        "scenes": [
+          1,
+          6,
+          7
+        ],
+        "total": 14
+      },
+      "20": {
+        "blocked": 1,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          8,
+          0,
+          6
+        ],
+        "pending": 421,
+        "restored": 13,
+        "scenes": [
+          1,
+          6,
+          7
+        ],
+        "total": 14
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    },
+    "unsigned6803_before_risk": {
+      "1": {
+        "blocked": 1,
+        "calls": 9,
+        "columns": 846,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          1,
+          2,
+          1
+        ],
+        "pending": 431,
+        "restored": 3,
+        "scenes": [
+          1,
+          1,
+          2
+        ],
+        "total": 4
+      },
+      "4": {
+        "blocked": 1,
+        "calls": 36,
+        "columns": 1683,
+        "contact_pending": 60,
+        "danger_pending": 144,
+        "family": [
+          2,
+          2,
+          1
+        ],
+        "pending": 430,
+        "restored": 4,
+        "scenes": [
+          1,
+          1,
+          3
+        ],
+        "total": 5
+      },
+      "10": {
+        "blocked": 2,
+        "calls": 90,
+        "columns": 3357,
+        "contact_pending": 60,
+        "danger_pending": 143,
+        "family": [
+          3,
+          2,
+          1
+        ],
+        "pending": 429,
+        "restored": 4,
+        "scenes": [
+          2,
+          1,
+          3
+        ],
+        "total": 6
+      },
+      "20": {
+        "blocked": 2,
+        "calls": 180,
+        "columns": 6147,
+        "contact_pending": 60,
+        "danger_pending": 143,
+        "family": [
+          3,
+          3,
+          1
+        ],
+        "pending": 428,
+        "restored": 5,
+        "scenes": [
+          2,
+          1,
+          4
+        ],
+        "total": 7
+      },
+      "189": {
+        "blocked": 13,
+        "calls": 435,
+        "columns": 14052,
+        "contact_pending": 60,
+        "danger_pending": 132,
+        "family": [
+          21,
+          57,
+          9
+        ],
+        "pending": 348,
+        "restored": 74,
+        "scenes": [
+          13,
+          33,
+          41
+        ],
+        "total": 87
+      }
+    }
+  }
+}

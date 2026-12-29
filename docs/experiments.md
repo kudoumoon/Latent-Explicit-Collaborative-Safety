@@ -1,5 +1,7 @@
 # 实验档案
 
+[E4.68-E · 未来安全关系与物理反馈](goal/E4_68E/README.md) · [复现](goal/E4_68E/reproduce.md) · [独立审查](goal/E4_68E/audit.md) · [F3 v2 核查](goal/E4_68E/F3.md)
+
 [E4.68-D · 时间关系学习与动态证据更新](goal/E4_68D/README.md) · [运行清单](goal/E4_68D/runs.csv) · [复现](goal/E4_68D/reproduce.md) · [独立审查](goal/E4_68D/audit.md)
 
 [E4.68-C · 隐式安全表征和物证复核](goal/E4_68C/README.md) · [运行清单](goal/E4_68C/runs.csv) · [复现](goal/E4_68C/reproduce.md) · [独立审查](goal/E4_68C/audit.md)

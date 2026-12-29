@@ -1,0 +1,62 @@
+{
+  "actions": 616,
+  "address_set": 0.12,
+  "arms": [
+    "Hsingle",
+    "Hreuse",
+    "geosingle",
+    "georeuse",
+    "H",
+    "geo",
+    "shared",
+    "local",
+    "sharedGeo",
+    "space",
+    "pH",
+    "pGeo",
+    "pH_site",
+    "pGeo_site",
+    "coverage",
+    "mass",
+    "sharedStatic",
+    "sharedMax"
+  ],
+  "batch": 4,
+  "budgets": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "clip": 2.0,
+  "cross_action": 0.12,
+  "device": "cuda",
+  "epochs": 24,
+  "fits": [
+    "shared",
+    "local",
+    "sharedGeo"
+  ],
+  "learning_rate": 0.002,
+  "loss_columns": [
+    "total",
+    "address",
+    "shared",
+    "gradient_norm"
+  ],
+  "optimizer": "AdamW",
+  "precision": "float64",
+  "primary": 4,
+  "risk": 80,
+  "seeds": [
+    2401,
+    6801,
+    6802
+  ],
+  "shortlist": 96,
+  "source": "HY contextual B15/B33 hidden BF16, 2x2 FP64 means",
+  "support": 61,
+  "update": "retire paid addresses and covered actions, preserve all other priors",
+  "value": "first-read positive counts normalized per history",
+  "weight_decay": 0.01
+}
