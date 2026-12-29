@@ -71,3 +71,13 @@ class SingleRequest(unittest.TestCase):
             self.svc.future(34, -1)
         with self.assertRaises(ValueError):
             self.svc.read(168, 0, 1)
+
+    def test_split_and_survival_are_distinct(self):
+        for arm in ('split', 'survival'):
+            model = learn.Reader(arm, 3).double().eval()
+            svc = service.Service(self.raw, self.geom, self.ids,
+                                  [(model, self.stats)]*6, self.bank)
+            batch = learn.forecast(model, *learn.a.normalize(self.raw, self.geom, self.stats))
+            ref = service.reference(svc, {k: v.numpy() for k, v in batch.items()})
+            for center in (False, True):
+                service.old.verify(svc.read(17, 0, 2, center), svc, ref)

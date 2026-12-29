@@ -1,4 +1,4 @@
-"""E4.68-B set6801 on C5. No change to the Movement or the frozen A decision rule.
+"""E4.68-B set, split and survival on C5. No change to the Movement or the frozen A decision rule.
 
 svc = Service.from_run(training_folder, done_sha, outputs_root, cache, seg)
 svc.read(34, 1, 1, center=True)  # 0.6 m with one fixed center purchase first
@@ -23,8 +23,9 @@ class Service(old.Service):
 
     def __init__(self, raw, geom, ids, checkpoints, bank):
         require(len(checkpoints) == 6 and all(
-            model.arm == 'set' and not model.training for model, _ in checkpoints),
-            'expected six held-family set readers')
+            model.arm == checkpoints[0][0].arm and model.arm in ('set', 'split', 'survival')
+            and not model.training for model, _ in checkpoints),
+            'expected six held-family readers for one arm')
         require(ids.shape == (168, 2, 9) and np.array_equal(ids, bank['ids']) and
                 bank['base'].shape == contrast.SHAPE and
                 np.isin(bank['base'], ('PASS', 'REJECT')).all(), 'C5 action binding')
@@ -32,10 +33,11 @@ class Service(old.Service):
         self.bank, self.base = bank, bank['base']
 
     @classmethod
-    def from_run(cls, folder, pin, outputs_root, cache, seg):
+    def from_run(cls, folder, pin, outputs_root, cache, seg, arm='set'):
         folder, outputs_root, cache, seg = map(Path, (folder, outputs_root, cache, seg))
         meta = replay.m.check(folder, pin)
-        require(meta['seed'] == 6801 and 'set' in meta['arms'] and
+        require(arm in ('set', 'split', 'survival') and meta['seed'] in learn.a.SEEDS
+                and arm in meta['arms'] and
                 meta['epochs'] == learn.a.EPOCHS and meta['cache'] == learn.a.s.CACHE and
                 meta['capture'] == learn.prior(outputs_root, 'a68capture3')[1] and
                 meta['seg'] == learn.a.SEG and meta['fits'] == digest(folder/'fits.json') and
@@ -44,13 +46,14 @@ class Service(old.Service):
         fits = json.loads((folder/'fits.json').read_bytes())
         models = []
         for k in range(6):
-            path = folder/f'set{k}.pt'
-            record = fits[f'set{k}']
+            path = folder/f'{arm}{k}.pt'
+            record = fits[f'{arm}{k}']
             require(record['weights'] == digest(path) and
                     record['held'] == np.flatnonzero(learn.a.s.chosen.old.FOLD == k).tolist(),
                     'held-family receipt')
             model, ck = learn.reload(path)
-            require((ck['seed'], ck['fold'], ck['epochs']) == (6801, k, learn.a.EPOCHS),
+            require(model.arm == arm and (ck['seed'], ck['fold'], ck['epochs']) ==
+                    (meta['seed'], k, learn.a.EPOCHS),
                     'wrong checkpoint')
             models.append((model, ck['stats']))
         raw, geom, ids = learn.observations(outputs_root, cache)
@@ -101,7 +104,9 @@ def reference(service, pred):
                 other = pred['refute_'+name][:, :, col].reshape(array.shape)
                 array = np.where(flag, other, array)
             if name == 'event':
-                decoded[prefix+'risk'] = 1-expit(-array).cumprod(2)
+                decoded[prefix+'risk'] = (expit(np.logaddexp.accumulate(array, axis=2))
+                                           if service.models[0][0].arm == 'split' else
+                                           1-expit(-array).cumprod(2))
             elif name == 'source':
                 decoded[prefix+'site'] = np.logaddexp.accumulate(array, axis=2)
             else:
@@ -141,6 +146,7 @@ def run(out, raw, geom, ids, checkpoints, pred, bank, truth):
     result.update(requests=len(rows), forecast_directions=len(offers),
                   gap_no_uncovered=sum(b['priority'] < 0 for _, b in offers),
                   gap_changes=sum(a['tile'] != b['tile'] for a, b in offers),
-                  scope='C5 set6801 CPU replay. Raw and gap forecasts are separate, unpurchased '
+                  arm=checkpoints[0][0].arm,
+                  scope='C5 CPU replay. Raw and gap forecasts are separate, unpurchased '
                         'advice. Every executed read is charged per independent simulated request.')
     return result, hashes
