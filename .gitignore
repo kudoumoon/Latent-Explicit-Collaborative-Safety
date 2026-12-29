@@ -86,3 +86,6 @@ events.out.tfevents.*
 
 # C2 per-candidate measurements are private. See docs/goal/E4_67C2/summary.json.
 /outputs/E4_67C2_local/run_*/metrics.json
+
+# E4.68-C publishes both signed V11 configurations under docs/goal/E4_68C/.
+/outputs/E4_68C_future/run_*/config.json

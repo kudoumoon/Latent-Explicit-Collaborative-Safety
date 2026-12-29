@@ -1,0 +1,52 @@
+{
+  "arms": [
+    "H",
+    "plain",
+    "shuffled",
+    "geo",
+    "RGB",
+    "scene"
+  ],
+  "auxiliary": 0.65,
+  "batch": 4,
+  "budget": 96,
+  "changed_targets": 288,
+  "clip": 2.0,
+  "device": "cuda",
+  "epochs": 24,
+  "learning_rate": 0.002,
+  "loss_columns": [
+    "total",
+    "risk",
+    "rank",
+    "address",
+    "next",
+    "gradient_norm"
+  ],
+  "next_available": 2552,
+  "next_eligible": 2472,
+  "next_eligible_by_slot": [
+    556,
+    598,
+    328,
+    330,
+    330,
+    330
+  ],
+  "next_positive": 204,
+  "optimizer": "AdamW",
+  "precision": "float64",
+  "risk": 80,
+  "rows": 616,
+  "seeds": [
+    2401,
+    6801,
+    6802
+  ],
+  "support": 61,
+  "swaps": [
+    "time",
+    "space"
+  ],
+  "weight_decay": 0.01
+}

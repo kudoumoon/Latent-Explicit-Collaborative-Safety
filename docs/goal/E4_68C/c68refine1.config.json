@@ -1,0 +1,80 @@
+{
+  "address_set": 0.12,
+  "batch": 4,
+  "budget": 96,
+  "clip": 2.0,
+  "contrast": 0.15,
+  "device": "cuda",
+  "epochs": 24,
+  "fits": [
+    "rayH",
+    "rayGeo",
+    "rayPlain"
+  ],
+  "learning_rate": 0.002,
+  "length_atol_m": 1e-05,
+  "local": {
+    "cells": 20,
+    "histories": 7,
+    "identical_queries": 0,
+    "pairs": 20,
+    "per_history": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      6,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2
+    ]
+  },
+  "loss_columns": [
+    "total",
+    "address",
+    "paired",
+    "gradient_norm"
+  ],
+  "optimizer": "AdamW",
+  "precision": "float64",
+  "queues": [
+    "geo",
+    "H",
+    "plain"
+  ],
+  "seeds": [
+    2401,
+    6801,
+    6802
+  ],
+  "sites": [
+    "geo",
+    "H",
+    "plain",
+    "rayH",
+    "rayGeo",
+    "rayPlain",
+    "raySpace"
+  ],
+  "weight_decay": 0.01
+}
