@@ -18,7 +18,7 @@ from .targets import Pack
 def sites(pack, sample, key):
     with pack.member(sample + '/scoring/relations/' + key + '.npz') as f, np.load(f) as z:
         ix = (z['txy'][:, 0] == 48) & ((z['source_flags'] & 2) != 0)
-        xy = z['txy'][ix, 1:]
+        xy = z['txy'][ix, 1:].astype(np.int64)
         u = z['synced_min_m'][ix]
         v = (z['motion_speed_bound_m_s'][ix, None]
              + np.linalg.norm(z['velocity_xy_m_s'], axis=1)[None])
@@ -83,6 +83,17 @@ def reduce_rows(rows):
                   'delta_component', 'drop', 'rise', 'selectivity', 'stable_effect'):
             x = [r[f] for r in part if r[f] is not None]
             stats[name][f] = float(np.mean(x)) if x else None
+        stats[name]['by_order'] = {}
+        for label, subset in [('correct', [r for r in part if r['original'] > 0]),
+                              ('tie', [r for r in part if r['original'] == 0]),
+                              ('wrong', [r for r in part if r['original'] < 0])]:
+            stats[name]['by_order'][label] = dict(
+                n=len(subset), positive=int(sum(r['effect'] > 0 for r in subset)))
+        stats[name]['groups'] = {}
+        for g in sorted({r['parent'] for r in part}):
+            sub = [r for r in part if r['parent'] == g]
+            stats[name]['groups'][g] = dict(n=len(sub), effect=float(np.mean(
+                [r['effect'] for r in sub])), positive=int(sum(r['effect'] > 0 for r in sub)))
     for a, b in [('true', 'shifted'), ('matched', 'clear')]:
         out = stats[a+'_vs_'+b] = {}
         pairs = defaultdict(dict)
