@@ -141,19 +141,73 @@ def applicable(obs, now):
     return "active"
 
 
-def incompatible(surface: Surface, free: ClearBox):
-    """A sufficient contradiction test, at the first shared physical time.
+def _at(record, t):
+    """An instantaneous measurement is usable for conflict checks at capture."""
+    if t == record.measured:
+        return Q(record.error)
+    if record.measured < t <= record.expires and record.speed is not None:
+        if (record.persistent if isinstance(record, Surface) else record.no_birth):
+            return record.margin(t)
+    return None
 
-    Moving the comparison later only expands the possible surface position
-    and contracts the empty region. A non-contradiction is not validation.
-    """
+
+def incompatible(surface: Surface, free: ClearBox):
+    """Sufficient exclusion test. A non-contradiction is not validation."""
     t = max(surface.measured, free.measured)
-    if (min(surface.expires, free.expires) < t or surface.speed is None
-            or free.speed is None or not surface.persistent or not free.no_birth):
+    occupied, empty = _at(surface, t), _at(free, t)
+    if occupied is None or empty is None:
         return False
-    margin = surface.margin(t) + free.margin(t)
+    margin = occupied + empty
     return all(lo + margin < x < hi - margin
                for lo, x, hi in zip(free.lower, surface.xyz, free.upper))
+
+
+def _covered_cube(cube, boxes, axis=0):
+    """Whether open boxes cover a closed uncertainty cube. Keep face points."""
+    if not boxes:
+        return False
+    if axis == 3:
+        return True
+    lo, hi = cube[axis]
+    cuts = sorted({lo, hi} | {x for box in boxes for x in box[axis] if lo < x < hi})
+    samples = cuts + [(l+h)/2 for l, h in zip(cuts, cuts[1:])]
+    return all(_covered_cube(cube, [b for b in boxes if b[axis][0] < x < b[axis][1]],
+                             axis + 1) for x in samples)
+
+
+def contradictions(walls, clear):
+    """Detect a sufficient subset of contradictions, not general world consistency.
+
+    Each entry names one occupied record followed by the joint set of
+    exclusion records. Propagate every box to the same physical time first.
+    """
+    for wall in walls:
+        pairs = [box for box in clear if incompatible(wall, box)]
+        if pairs:
+            for box in pairs:
+                yield (wall.key, box.key)
+            continue
+        if len(clear) < 2:
+            continue
+        for t in sorted({max(wall.measured, f.measured) for f in clear}):
+            if t > wall.expires:
+                break
+            r = _at(wall, t)
+            if r is None or r == 0:
+                continue
+            cube = tuple((v-r, v+r) for v in wall.xyz)
+            boxes, names = [], []
+            for f in clear:
+                margin = _at(f, t)
+                if margin is None:
+                    continue
+                box = tuple((l+margin, h-margin) for l, h in zip(f.lower, f.upper))
+                if all(l < h and l < b and a < h for (l, h), (a, b) in zip(box, cube)):
+                    boxes.append(box)
+                    names.append(f.key)
+            if len(boxes) > 1 and _covered_cube(cube, boxes):
+                yield (wall.key, *names)
+                break
 
 
 def _clip(domain, value, slope):
@@ -234,7 +288,7 @@ class Proof:
     witnesses: tuple[tuple[str, Q], ...]
     covered: tuple[Interval, ...]
     unused: tuple[tuple[str, str], ...]
-    conflicts: tuple[tuple[str, str], ...]
+    conflicts: tuple[tuple[str, ...], ...]
 
 
 def verify(motion: Movement, records: tuple[Evidence, ...], *, now: int,
@@ -245,6 +299,7 @@ def verify(motion: Movement, records: tuple[Evidence, ...], *, now: int,
         raise ValueError("verify from this decision instant, including all waiting")
     if type(whole_horizon) is not bool:
         raise ValueError("non-boolean comparison mode")
+    records = tuple(records)
     unused, active, seen = [], [], set()
     for record in records:
         reason = applicable(record, now)
@@ -260,7 +315,8 @@ def verify(motion: Movement, records: tuple[Evidence, ...], *, now: int,
     worst_at = end if whole_horizon else None
     walls = [r for r in active if isinstance(r, Surface)]
     clear = [r for r in active if isinstance(r, ClearBox)]
-    conflict = [(r.key, f.key) for r in walls for f in clear if incompatible(r, f)]
+    conflict = list(contradictions([r for r in records if isinstance(r, Surface)],
+                                   [r for r in records if isinstance(r, ClearBox)]))
     windows, hits = [], []
     for a, b in motion.segments():
         for free in clear:

@@ -64,10 +64,11 @@ def policy(old, bound, observation, current, motion, arm):
             seen = "not_seen" if observation == "missing" else "occluded"
             state, _ = initial.advance(500, feedback=[
                 Feedback(key, "sensor500", seen, 500) for key in ("p0", "v0")])
-        records = state.records
+        records = None
     else:
         raise ValueError(arm)
-    proof = verify(motion, records, now=500, whole_horizon=arm == "whole")
+    proof = (state.read(motion, whole_horizon=arm == "whole") if records is None
+             else verify(motion, records, now=500))
     windows = "|".join(f"{k}@{a}..{b}" for k, a, b in proof.windows)
     witnesses = "|".join(f"{k}@{t}" for k, t in proof.witnesses)
     return proof.decision, proof.reason, windows, witnesses

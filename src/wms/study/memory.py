@@ -7,7 +7,7 @@ from dataclasses import dataclass, replace
 from typing import Literal
 
 from .physical import (Body, ClearBox, Evidence, Movement, Proof, Surface,
-                       applicable, incompatible, integer, name, verify)
+                       applicable, contradictions, integer, name, verify)
 
 
 @dataclass(frozen=True)
@@ -86,8 +86,13 @@ class Snapshot:
         if len(set(ids)) != len(ids):
             raise ValueError("duplicate source")
 
-    def read(self, motion: Movement, body=Body()) -> Proof:
-        result = verify(motion, self.records, now=self.now, body=body)
+        if any(contradictions([r for r in self.records if isinstance(r, Surface)],
+                              [r for r in self.records if isinstance(r, ClearBox)])):
+            object.__setattr__(self, "quarantined", True)
+
+    def read(self, motion: Movement, body=Body(), *, whole_horizon=False) -> Proof:
+        result = verify(motion, self.records, now=self.now, body=body,
+                        whole_horizon=whole_horizon)
         if self.quarantined:
             return replace(result, decision="UNKNOWN", reason="quarantine")
         return result
@@ -119,6 +124,7 @@ class Snapshot:
             elif signal.kind == "contradiction":
                 quarantine = True
             events.append(Event(signal.key, signal.kind, signal.source))
+        received = list(records.values())
         for key, record in tuple(records.items()):
             if record.expires < now:
                 del records[key]
@@ -128,16 +134,17 @@ class Snapshot:
             if obs.available < self.now or obs.key in seen:
                 raise ValueError("backdated or duplicate physical information")
             seen.add(obs.key)
+            received.append(obs)
             if status == "active":
                 records[obs.key] = obs
                 events.append(Event(obs.key, "write", obs.key))
             else:
                 events.append(Event(obs.key, status, obs.key))
-        for w in (r for r in records.values() if isinstance(r, Surface)):
-            for f in (r for r in records.values() if isinstance(r, ClearBox)):
-                if incompatible(w, f):
-                    quarantine = True
-                    events.append(Event(w.key, "conflict", f.key))
+        walls = [r for r in received if isinstance(r, Surface)]
+        clear = [r for r in received if isinstance(r, ClearBox)]
+        for wall, *sources in contradictions(walls, clear):
+            quarantine = True
+            events.extend(Event(wall, "conflict", key) for key in sources)
         # Recompute marginal support after each removal. Redundant pairs may
         # become indispensable when the first is deleted.
         while len(records) > self.slots:

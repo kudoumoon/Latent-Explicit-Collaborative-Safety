@@ -143,3 +143,35 @@ class SpatialValidity(unittest.TestCase):
         self.assertEqual(ops[0].operation, "expired")
         self.assertEqual(snap.read(FORWARD).decision, "UNKNOWN")
         self.assertEqual(self.result(free(5000, speed=None)).unused, (("f", "unknown_speed"),))
+
+    def test_joint_disproof_review_counterexample(self):
+        point = wall(2000, error=50)
+        boxes = (free(2020, "left"), free(4000, "right", lower=(1980, -2000, 0)))
+        self.assertFalse(any(incompatible(point, box) for box in boxes))
+        proof = self.result(point, *boxes)
+        self.assertEqual(proof.conflicts, (("p", "left", "right"),))
+        self.assertEqual(proof.decision, "UNKNOWN")
+        before, _ = Snapshot(1).advance(500, (point, *boxes))
+        self.assertEqual(before.read(FORWARD, whole_horizon=True).reason, "quarantine")
+        # The common face is absent from both open boxes.
+        adjacent = (free(2000, "l"), free(4000, "r", lower=(2000, -2000, 0)))
+        self.assertFalse(self.result(point, *adjacent).conflicts)
+        # Two incompatible time slices must not be treated as simultaneous.
+        later = replace(boxes[1], measured=500, available=500)
+        older = replace(boxes[0], speed=100)
+        self.assertFalse(self.result(replace(point, speed=100), older, later).conflicts)
+
+    def test_measurement_now_can_refute_without_forecast(self):
+        empty = free(1000)
+        for now in (wall(0, measured=500, available=500, speed=None),
+                    wall(0, measured=500, available=500, persistent=False)):
+            self.assertTrue(incompatible(now, empty))
+            self.assertEqual(self.result(empty, now).reason, "conflict")
+            state, _ = Snapshot(3).advance(0, [empty])
+            new, _ = state.advance(500, [now])
+            self.assertEqual(new.read(FORWARD).reason, "quarantine")
+            self.assertNotIn(now, new.records)
+        old = wall(0)
+        instant = free(600, measured=500, available=500, no_birth=False)
+        self.assertTrue(incompatible(old, instant))
+        self.assertEqual(self.result(old, instant).reason, "conflict")
