@@ -40,6 +40,9 @@ def read(path, pin):
     if record['mode'] in ('delta', 'marginal'):
         from . import paired
         require(digest(paired.__file__) == record['objective'], 'paired objective hash')
+    elif record['mode'] in ('pixels', 'late', 'wrong'):
+        from . import sensors
+        require(digest(sensors.__file__) == record['sensor'], 'sensor receipt')
     else:
         require(record['mode'] in train.ARMS, 'unregistered arm')
     require(record['cache'] == train.s.CACHE and record['seg'] == train.SEG and
