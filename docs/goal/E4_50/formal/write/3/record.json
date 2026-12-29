@@ -1,0 +1,65 @@
+{
+  "start": "2026-12-20T18:55:51Z",
+  "end": "2026-12-20T19:30:48Z",
+  "commit": "61fc49e005a090f1e1ed0ba7605b2265ea9c402d",
+  "timeout": "2800",
+  "branch": "research/e4-v2",
+  "exit": 0,
+  "run": "run_20261220_185551_921790",
+  "stage": "E4_50_write_order",
+  "track": "write50_61fc49e005p3",
+  "files": {
+    "events.jsonl": "d50589b0dc4842b91105bd4827762a5d85050865adf7de68033144ba4a4ea5c3",
+    "generations.jsonl": "8ba880c5af4cdfd293e2d083f91c5cf0505242db1684f2753383e26cf4694311",
+    "seal.json": "5c86275bacebcfd48164f43e9ba693e9f7a153dbfbf3d4ee9997cddbcfa0ec4d"
+  },
+  "log_sha256": "308102727289abec84eb970834cf56ec0f3685241063bfe55dd0bf78f80a3b01",
+  "packages_sha256": "19e97fd5a8c385b961313b783133879fb2e1023f66f8d3e282da27dfd4e8c2bd",
+  "command_sha256": "b004895a212601bf20817376ac400b3506fd9d2b0e7ed1fc0867b98e4af943fe",
+  "launch.sh_sha256": "e98caaf80a89b968b5e30d79fd9ae6a2bf4ac239321cf720a0652a12c80267b2",
+  "devices_sha256": "ae19fa0e72c973d1d3b36a6ba4e1214238d1c3ae365c87c3cc9abbea4bef05a3",
+  "status_sha256": "ba051334ebc33f3162a4fd5be48615e03c8dac8ec7977e7c2752dbc1cf981841",
+  "scheduler": {
+    "admission.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "capacity.json": "79c83efd0aeac55fd6bd22fac90450c8825cc7e6a814f79e2937bde50b051723",
+    "nvml.jsonl": "5484bb0e07afd43e829b8ddda07ce2d31f7103362271e7f15c20b4e56d835b84",
+    "torch.jsonl": "930f52d77c137c739bb92ebcbfd92509961d38ef30a5bd59842fe2ab8421d783",
+    "step.json": "696373196d4d1ef9ecede9f43b84aba8a22c06a865182c71f59cbea8f2112ee0",
+    "verified.json": "ebfc5fc83f4b1cfc7970798970dd3dad59bef3b13145e16827be32bcfc6ee8d3"
+  },
+  "launch": {
+    "utc": "2026-12-20T18:55:52Z",
+    "event": "launch",
+    "card": 0,
+    "shared": true,
+    "timeout": 2800,
+    "wait": 0.022479753009974957,
+    "args": [
+      "experiments.E4_50_write_order.generate",
+      "formal",
+      "3"
+    ],
+    "allocator_bytes": 22145925120,
+    "series": true
+  },
+  "capped": {
+    "utc": "2026-12-20T18:55:53Z",
+    "event": "capped",
+    "cap": 22145925120,
+    "total": 50876841984,
+    "torch": "2.8.0+cu128"
+  },
+  "child_exit": {
+    "utc": "2026-12-20T19:30:48Z",
+    "event": "child_exit",
+    "code": 0,
+    "seconds": 2096.0666562810075,
+    "peak": 20327694336,
+    "reserve": 11230314496,
+    "samples": 20432,
+    "peer_changes": 7396,
+    "pressure_samples": 0,
+    "monitor_gaps": 0,
+    "peers": 2
+  }
+}

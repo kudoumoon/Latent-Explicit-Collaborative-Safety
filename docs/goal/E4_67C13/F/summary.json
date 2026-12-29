@@ -1,0 +1,7712 @@
+{
+  "counts": {
+    "actors": {
+      "absent": {
+        "minus": 0,
+        "n": 0,
+        "plus": 0
+      },
+      "both": {
+        "minus": 0,
+        "n": 0,
+        "plus": 0
+      },
+      "first": {
+        "minus": 0,
+        "n": 2,
+        "plus": 2
+      },
+      "hit": {
+        "minus": 0,
+        "n": 13,
+        "plus": 13
+      },
+      "main": {
+        "minus": 0,
+        "n": 13,
+        "plus": 13
+      },
+      "second": {
+        "minus": 0,
+        "n": 11,
+        "plus": 11
+      }
+    },
+    "clear_stable": 2696,
+    "cv_agree": 11,
+    "cv_disagree": 0,
+    "cv_only": 3,
+    "groups": 3,
+    "linear": [
+      [
+        225,
+        18,
+        0,
+        3
+      ],
+      [
+        0,
+        2690,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        5
+      ]
+    ],
+    "missing": 0,
+    "population": {
+      "BLOCK": [
+        [
+          220,
+          4,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "CONTACT": [
+        [
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          5
+        ]
+      ],
+      "FREE": [
+        [
+          0,
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          2696,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          7
+        ]
+      ],
+      "main": [
+        [
+          220,
+          13,
+          0,
+          4
+        ],
+        [
+          0,
+          2696,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          7
+        ]
+      ],
+      "navigation": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "stop": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          90,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "scenes": 3,
+    "stable": 2916
+  },
+  "models": {
+    "G": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 1.0,
+        "groups": 1,
+        "macro": 1.0,
+        "minus": 0,
+        "n": 2,
+        "plus": 2,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 6,
+        "plus": 0,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 6
+      },
+      "hit": {
+        "accuracy": 1.0,
+        "groups": 3,
+        "leave": [
+          1.0,
+          1.0
+        ],
+        "macro": 1.0,
+        "minus": 0,
+        "n": 13,
+        "plus": 13,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 1.0,
+        "groups": 3,
+        "leave": [
+          1.0,
+          1.0
+        ],
+        "macro": 1.0,
+        "minus": 0,
+        "n": 13,
+        "plus": 13,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 1.0,
+        "groups": 3,
+        "leave": [
+          1.0,
+          1.0
+        ],
+        "macro": 1.0,
+        "minus": 0,
+        "n": 13,
+        "plus": 13,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 1.0,
+        "groups": 2,
+        "leave": [
+          1.0,
+          1.0
+        ],
+        "macro": 1.0,
+        "minus": 0,
+        "n": 11,
+        "plus": 11,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.29966735920326115,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "across_H_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.5,
+        "groups": 1,
+        "macro": 0.5,
+        "minus": 1,
+        "n": 2,
+        "plus": 1,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.6666666666666666,
+        "groups": 2,
+        "leave": [
+          0.5,
+          0.75
+        ],
+        "macro": 0.625,
+        "minus": 2,
+        "n": 6,
+        "plus": 4,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.1442767005818747,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "across_H_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.5,
+        "groups": 1,
+        "macro": 0.5,
+        "minus": 1,
+        "n": 2,
+        "plus": 1,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.5,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.75
+        ],
+        "macro": 0.375,
+        "minus": 3,
+        "n": 6,
+        "plus": 3,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.14331708155192813,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "across_Z_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.6666666666666666,
+        "groups": 2,
+        "leave": [
+          0.5,
+          1.0
+        ],
+        "macro": 0.75,
+        "minus": 2,
+        "n": 6,
+        "plus": 4,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.1615495626318108,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "across_Z_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.6666666666666666,
+        "groups": 2,
+        "leave": [
+          0.5,
+          1.0
+        ],
+        "macro": 0.75,
+        "minus": 2,
+        "n": 6,
+        "plus": 4,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.15956903053871904,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "across_global_H_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.3333333333333333,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 4,
+        "n": 6,
+        "plus": 2,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.13337732211652617,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "across_global_H_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.3333333333333333,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 4,
+        "n": 6,
+        "plus": 2,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.1336123192212934,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "across_motion": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 6,
+        "plus": 0,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 6
+      },
+      "hit": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.12781326979286348,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "across_pool_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.16666666666666666,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.25,
+        "minus": 5,
+        "n": 6,
+        "plus": 1,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.1412632905103084,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "across_pool_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.5,
+        "groups": 1,
+        "macro": 0.5,
+        "minus": 1,
+        "n": 2,
+        "plus": 1,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.16666666666666666,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.25,
+        "minus": 5,
+        "n": 6,
+        "plus": 1,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.14157010669827017,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "across_pre": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 6,
+        "plus": 0,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 6
+      },
+      "hit": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.1353001466575069,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "across_rgb_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 6,
+        "plus": 0,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 6
+      },
+      "hit": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.1559321405270419,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "across_rgb_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 6,
+        "plus": 0,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 6
+      },
+      "hit": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.16336479223077516,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "across_shift_H_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.5,
+        "groups": 1,
+        "macro": 0.5,
+        "minus": 1,
+        "n": 2,
+        "plus": 1,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.5,
+        "groups": 2,
+        "leave": [
+          0.5,
+          0.5
+        ],
+        "macro": 0.5,
+        "minus": 3,
+        "n": 6,
+        "plus": 3,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.1592981352464335,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "across_shift_H_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.5,
+        "groups": 1,
+        "macro": 0.5,
+        "minus": 1,
+        "n": 2,
+        "plus": 1,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.6666666666666666,
+        "groups": 2,
+        "leave": [
+          0.5,
+          0.75
+        ],
+        "macro": 0.625,
+        "minus": 2,
+        "n": 6,
+        "plus": 4,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.16123938378801642,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "centre_oracle": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 0,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 2
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 6,
+        "plus": 0,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 6
+      },
+      "hit": {
+        "accuracy": 0.8461538461538461,
+        "groups": 3,
+        "leave": [
+          0.5,
+          1.0
+        ],
+        "macro": 0.6666666666666666,
+        "minus": 0,
+        "n": 13,
+        "plus": 11,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 2
+      },
+      "main": {
+        "accuracy": 0.8461538461538461,
+        "groups": 3,
+        "leave": [
+          0.5,
+          1.0
+        ],
+        "macro": 0.6666666666666666,
+        "minus": 0,
+        "n": 13,
+        "plus": 11,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 2
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.8461538461538461,
+        "groups": 3,
+        "leave": [
+          0.5,
+          1.0
+        ],
+        "macro": 0.6666666666666666,
+        "minus": 0,
+        "n": 13,
+        "plus": 11,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 2
+      },
+      "second": {
+        "accuracy": 1.0,
+        "groups": 2,
+        "leave": [
+          1.0,
+          1.0
+        ],
+        "macro": 1.0,
+        "minus": 0,
+        "n": 11,
+        "plus": 11,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.00102880658436214,
+        "n": 2916,
+        "tied": 2913
+      }
+    },
+    "dual_H_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.6666666666666666,
+        "groups": 2,
+        "leave": [
+          0.5,
+          0.75
+        ],
+        "macro": 0.625,
+        "minus": 2,
+        "n": 6,
+        "plus": 4,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.2727272727272727,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.6666666666666666
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 11,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.18215635772312389,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "dual_H_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.5,
+        "groups": 2,
+        "leave": [
+          0.5,
+          0.5
+        ],
+        "macro": 0.5,
+        "minus": 3,
+        "n": 6,
+        "plus": 3,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.2727272727272727,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.6666666666666666
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 11,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.17939847661497088,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "dual_Z_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.6666666666666666,
+        "groups": 2,
+        "leave": [
+          0.5,
+          1.0
+        ],
+        "macro": 0.75,
+        "minus": 2,
+        "n": 6,
+        "plus": 4,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.2727272727272727,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.6666666666666666
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 11,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.1968406606725057,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "dual_Z_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.5,
+        "groups": 2,
+        "leave": [
+          0.5,
+          0.5
+        ],
+        "macro": 0.5,
+        "minus": 3,
+        "n": 6,
+        "plus": 3,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.2727272727272727,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.6666666666666666
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 11,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.19117840946451925,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "dual_global_H_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.3333333333333333,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 4,
+        "n": 6,
+        "plus": 2,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.2727272727272727,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.6666666666666666
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 11,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.17298840707985125,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "dual_global_H_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.3333333333333333,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 4,
+        "n": 6,
+        "plus": 2,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.2727272727272727,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.6666666666666666
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 11,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.17187679903706043,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "dual_motion": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 6,
+        "plus": 0,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 6
+      },
+      "hit": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.2727272727272727,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.6666666666666666
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 11,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.15884203828260737,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "dual_pool_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.16666666666666666,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.25,
+        "minus": 5,
+        "n": 6,
+        "plus": 1,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.2727272727272727,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.6666666666666666
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 11,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.18306017895554758,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "dual_pool_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.16666666666666666,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.25,
+        "minus": 5,
+        "n": 6,
+        "plus": 1,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.2727272727272727,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.6666666666666666
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 11,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.18137707678254186,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "dual_pre": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 6,
+        "plus": 0,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 6
+      },
+      "hit": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.2727272727272727,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.6666666666666666
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 11,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.17666382735995584,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "dual_rgb_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 6,
+        "plus": 0,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 6
+      },
+      "hit": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.2727272727272727,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.6666666666666666
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 11,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.19374683810356966,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "dual_rgb_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 6,
+        "plus": 0,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 6
+      },
+      "hit": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.2727272727272727,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.6666666666666666
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 11,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.19993339156064008,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "dual_shift_H_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.5,
+        "groups": 2,
+        "leave": [
+          0.5,
+          0.5
+        ],
+        "macro": 0.5,
+        "minus": 3,
+        "n": 6,
+        "plus": 3,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.2727272727272727,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.6666666666666666
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 11,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.19178589329834064,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "dual_shift_H_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.6666666666666666,
+        "groups": 2,
+        "leave": [
+          0.5,
+          0.75
+        ],
+        "macro": 0.625,
+        "minus": 2,
+        "n": 6,
+        "plus": 4,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.2727272727272727,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.6666666666666666
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 11,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.19183280302341185,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "forward": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.5,
+        "groups": 1,
+        "macro": 0.5,
+        "minus": 0,
+        "n": 2,
+        "plus": 1,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 1
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.16666666666666666,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.25
+        ],
+        "macro": 0.125,
+        "minus": 1,
+        "n": 6,
+        "plus": 1,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 4
+      },
+      "hit": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 0,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 7
+      },
+      "main": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 0,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 7
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 0,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 7
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 0,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 6
+      },
+      "stable": {
+        "mean_abs": 0.0016074694266382358,
+        "n": 2916,
+        "tied": 2747
+      }
+    },
+    "forward_strict": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 0,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 2
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 1,
+        "n": 6,
+        "plus": 0,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 5
+      },
+      "hit": {
+        "accuracy": 0.07692307692307693,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.08333333333333333
+        ],
+        "macro": 0.05555555555555555,
+        "minus": 0,
+        "n": 13,
+        "plus": 1,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 12
+      },
+      "main": {
+        "accuracy": 0.07692307692307693,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.08333333333333333
+        ],
+        "macro": 0.05555555555555555,
+        "minus": 0,
+        "n": 13,
+        "plus": 1,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 12
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.07692307692307693,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.08333333333333333
+        ],
+        "macro": 0.05555555555555555,
+        "minus": 0,
+        "n": 13,
+        "plus": 1,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 12
+      },
+      "second": {
+        "accuracy": 0.09090909090909091,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.16666666666666666
+        ],
+        "macro": 0.08333333333333333,
+        "minus": 0,
+        "n": 11,
+        "plus": 1,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 10
+      },
+      "stable": {
+        "mean_abs": 0.0051440329218107,
+        "n": 2916,
+        "tied": 2901
+      }
+    },
+    "only_across_H_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.5,
+        "groups": 1,
+        "macro": 0.5,
+        "minus": 1,
+        "n": 2,
+        "plus": 1,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.6666666666666666,
+        "groups": 2,
+        "leave": [
+          0.5,
+          0.75
+        ],
+        "macro": 0.625,
+        "minus": 2,
+        "n": 6,
+        "plus": 4,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.5,
+          0.5
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.5,
+          0.5
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.5,
+          0.5
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.5,
+          0.5
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.05635677620493325,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_across_H_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.5,
+        "groups": 1,
+        "macro": 0.5,
+        "minus": 1,
+        "n": 2,
+        "plus": 1,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.5,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.75
+        ],
+        "macro": 0.375,
+        "minus": 3,
+        "n": 6,
+        "plus": 3,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.15384615384615385,
+        "groups": 3,
+        "leave": [
+          0.08333333333333331,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 11,
+        "n": 13,
+        "plus": 2,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.15384615384615385,
+        "groups": 3,
+        "leave": [
+          0.08333333333333331,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 11,
+        "n": 13,
+        "plus": 2,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.15384615384615385,
+        "groups": 3,
+        "leave": [
+          0.08333333333333331,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 11,
+        "n": 13,
+        "plus": 2,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.09090909090909091,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.16666666666666666
+        ],
+        "macro": 0.08333333333333333,
+        "minus": 10,
+        "n": 11,
+        "plus": 1,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.05736815758195076,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_across_Z_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.6666666666666666,
+        "groups": 2,
+        "leave": [
+          0.5,
+          1.0
+        ],
+        "macro": 0.75,
+        "minus": 2,
+        "n": 6,
+        "plus": 4,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.07893166316327326,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_across_Z_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.6666666666666666,
+        "groups": 2,
+        "leave": [
+          0.5,
+          1.0
+        ],
+        "macro": 0.75,
+        "minus": 2,
+        "n": 6,
+        "plus": 4,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.15384615384615385,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.16666666666666666
+        ],
+        "macro": 0.1111111111111111,
+        "minus": 11,
+        "n": 13,
+        "plus": 2,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.15384615384615385,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.16666666666666666
+        ],
+        "macro": 0.1111111111111111,
+        "minus": 11,
+        "n": 13,
+        "plus": 2,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.15384615384615385,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.16666666666666666
+        ],
+        "macro": 0.1111111111111111,
+        "minus": 11,
+        "n": 13,
+        "plus": 2,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.18181818181818182,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.16666666666666666,
+        "minus": 9,
+        "n": 11,
+        "plus": 2,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.07558245320804877,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_across_global_H_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.3333333333333333,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 4,
+        "n": 6,
+        "plus": 2,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.0,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 13,
+        "n": 13,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.0,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 13,
+        "n": 13,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.0,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 13,
+        "n": 13,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 11,
+        "n": 11,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.03880166204988077,
+        "n": 2916,
+        "tied": 332
+      }
+    },
+    "only_across_global_H_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.3333333333333333,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 4,
+        "n": 6,
+        "plus": 2,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.0,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 13,
+        "n": 13,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.0,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 13,
+        "n": 13,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.0,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 13,
+        "n": 13,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 11,
+        "n": 11,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.03149042404100438,
+        "n": 2916,
+        "tied": 332
+      }
+    },
+    "only_across_pool_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.5,
+        "groups": 1,
+        "macro": 0.5,
+        "minus": 1,
+        "n": 2,
+        "plus": 1,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.16666666666666666,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.25,
+        "minus": 5,
+        "n": 6,
+        "plus": 1,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.4166666666666667,
+          0.5833333333333334
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.4166666666666667,
+          0.5833333333333334
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.46153846153846156,
+        "groups": 3,
+        "leave": [
+          0.4166666666666667,
+          0.5833333333333334
+        ],
+        "macro": 0.5,
+        "minus": 7,
+        "n": 13,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.33333333333333337,
+          0.6666666666666667
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.05234419304626219,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_across_pool_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.5,
+        "groups": 1,
+        "macro": 0.5,
+        "minus": 1,
+        "n": 2,
+        "plus": 1,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.16666666666666666,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.25,
+        "minus": 5,
+        "n": 6,
+        "plus": 1,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.9230769230769231,
+        "groups": 3,
+        "leave": [
+          0.75,
+          1.0
+        ],
+        "macro": 0.8333333333333334,
+        "minus": 1,
+        "n": 13,
+        "plus": 12,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.9230769230769231,
+        "groups": 3,
+        "leave": [
+          0.75,
+          1.0
+        ],
+        "macro": 0.8333333333333334,
+        "minus": 1,
+        "n": 13,
+        "plus": 12,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.9230769230769231,
+        "groups": 3,
+        "leave": [
+          0.75,
+          1.0
+        ],
+        "macro": 0.8333333333333334,
+        "minus": 1,
+        "n": 13,
+        "plus": 12,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 1.0,
+        "groups": 2,
+        "leave": [
+          1.0,
+          1.0
+        ],
+        "macro": 1.0,
+        "minus": 0,
+        "n": 11,
+        "plus": 11,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.05473796733979146,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_across_rgb_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 6,
+        "plus": 0,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 6
+      },
+      "hit": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.2727272727272727,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.6666666666666666
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 11,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.09434794728170198,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_across_rgb_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 6,
+        "plus": 0,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 6
+      },
+      "hit": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.09991561442466394,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_across_shift_H_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.5,
+        "groups": 1,
+        "macro": 0.5,
+        "minus": 1,
+        "n": 2,
+        "plus": 1,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.5,
+        "groups": 2,
+        "leave": [
+          0.5,
+          0.5
+        ],
+        "macro": 0.5,
+        "minus": 3,
+        "n": 6,
+        "plus": 3,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.6923076923076923,
+        "groups": 3,
+        "leave": [
+          0.5,
+          0.75
+        ],
+        "macro": 0.6666666666666666,
+        "minus": 4,
+        "n": 13,
+        "plus": 9,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.6923076923076923,
+        "groups": 3,
+        "leave": [
+          0.5,
+          0.75
+        ],
+        "macro": 0.6666666666666666,
+        "minus": 4,
+        "n": 13,
+        "plus": 9,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.6923076923076923,
+        "groups": 3,
+        "leave": [
+          0.5,
+          0.75
+        ],
+        "macro": 0.6666666666666666,
+        "minus": 4,
+        "n": 13,
+        "plus": 9,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.7272727272727273,
+        "groups": 2,
+        "leave": [
+          0.5,
+          1.0
+        ],
+        "macro": 0.75,
+        "minus": 3,
+        "n": 11,
+        "plus": 8,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.08904571758306902,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_across_shift_H_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.5,
+        "groups": 1,
+        "macro": 0.5,
+        "minus": 1,
+        "n": 2,
+        "plus": 1,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.6666666666666666,
+        "groups": 2,
+        "leave": [
+          0.5,
+          0.75
+        ],
+        "macro": 0.625,
+        "minus": 2,
+        "n": 6,
+        "plus": 4,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.6153846153846154,
+        "groups": 3,
+        "leave": [
+          0.5,
+          0.6666666666666667
+        ],
+        "macro": 0.6111111111111112,
+        "minus": 5,
+        "n": 13,
+        "plus": 8,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.6153846153846154,
+        "groups": 3,
+        "leave": [
+          0.5,
+          0.6666666666666667
+        ],
+        "macro": 0.6111111111111112,
+        "minus": 5,
+        "n": 13,
+        "plus": 8,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.6153846153846154,
+        "groups": 3,
+        "leave": [
+          0.5,
+          0.6666666666666667
+        ],
+        "macro": 0.6111111111111112,
+        "minus": 5,
+        "n": 13,
+        "plus": 8,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.6363636363636364,
+        "groups": 2,
+        "leave": [
+          0.5000000000000001,
+          0.8333333333333335
+        ],
+        "macro": 0.6666666666666667,
+        "minus": 4,
+        "n": 11,
+        "plus": 7,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.08510262767656733,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_dual_H_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.5,
+        "groups": 1,
+        "macro": 0.5,
+        "minus": 1,
+        "n": 2,
+        "plus": 1,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.6666666666666666,
+        "groups": 2,
+        "leave": [
+          0.5,
+          0.75
+        ],
+        "macro": 0.625,
+        "minus": 2,
+        "n": 6,
+        "plus": 4,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.15384615384615385,
+        "groups": 3,
+        "leave": [
+          0.08333333333333331,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 11,
+        "n": 13,
+        "plus": 2,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.15384615384615385,
+        "groups": 3,
+        "leave": [
+          0.08333333333333331,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 11,
+        "n": 13,
+        "plus": 2,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.15384615384615385,
+        "groups": 3,
+        "leave": [
+          0.08333333333333331,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 11,
+        "n": 13,
+        "plus": 2,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.09090909090909091,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.16666666666666666
+        ],
+        "macro": 0.08333333333333333,
+        "minus": 10,
+        "n": 11,
+        "plus": 1,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.0817629497241586,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_dual_H_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.5,
+        "groups": 1,
+        "macro": 0.5,
+        "minus": 1,
+        "n": 2,
+        "plus": 1,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.5,
+        "groups": 2,
+        "leave": [
+          0.5,
+          0.5
+        ],
+        "macro": 0.5,
+        "minus": 3,
+        "n": 6,
+        "plus": 3,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.07692307692307693,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.25
+        ],
+        "macro": 0.16666666666666666,
+        "minus": 12,
+        "n": 13,
+        "plus": 1,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.07692307692307693,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.25
+        ],
+        "macro": 0.16666666666666666,
+        "minus": 12,
+        "n": 13,
+        "plus": 1,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.07692307692307693,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.25
+        ],
+        "macro": 0.16666666666666666,
+        "minus": 12,
+        "n": 13,
+        "plus": 1,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 11,
+        "n": 11,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.07600622106210705,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_dual_Z_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.5,
+        "groups": 1,
+        "macro": 0.5,
+        "minus": 1,
+        "n": 2,
+        "plus": 1,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.6666666666666666,
+        "groups": 2,
+        "leave": [
+          0.5,
+          1.0
+        ],
+        "macro": 0.75,
+        "minus": 2,
+        "n": 6,
+        "plus": 4,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.16666666666666663,
+          0.41666666666666663
+        ],
+        "macro": 0.27777777777777773,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.16666666666666663,
+          0.41666666666666663
+        ],
+        "macro": 0.27777777777777773,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.16666666666666663,
+          0.41666666666666663
+        ],
+        "macro": 0.27777777777777773,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.18181818181818182,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.16666666666666666,
+        "minus": 9,
+        "n": 11,
+        "plus": 2,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.11124776939061336,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_dual_Z_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.5,
+        "groups": 2,
+        "leave": [
+          0.5,
+          0.5
+        ],
+        "macro": 0.5,
+        "minus": 3,
+        "n": 6,
+        "plus": 3,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.15384615384615385,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.16666666666666666
+        ],
+        "macro": 0.1111111111111111,
+        "minus": 11,
+        "n": 13,
+        "plus": 2,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.15384615384615385,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.16666666666666666
+        ],
+        "macro": 0.1111111111111111,
+        "minus": 11,
+        "n": 13,
+        "plus": 2,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.15384615384615385,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.16666666666666666
+        ],
+        "macro": 0.1111111111111111,
+        "minus": 11,
+        "n": 13,
+        "plus": 2,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.18181818181818182,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.16666666666666666,
+        "minus": 9,
+        "n": 11,
+        "plus": 2,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.10723720918015377,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_dual_global_H_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.3333333333333333,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 4,
+        "n": 6,
+        "plus": 2,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.0,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 13,
+        "n": 13,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.0,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 13,
+        "n": 13,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.0,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 13,
+        "n": 13,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 11,
+        "n": 11,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.0463098697894039,
+        "n": 2916,
+        "tied": 332
+      }
+    },
+    "only_dual_global_H_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.3333333333333333,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 4,
+        "n": 6,
+        "plus": 2,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.0,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 13,
+        "n": 13,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.0,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 13,
+        "n": 13,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.0,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 13,
+        "n": 13,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 11,
+        "n": 11,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.04586122845215019,
+        "n": 2916,
+        "tied": 332
+      }
+    },
+    "only_dual_pool_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.5,
+        "groups": 1,
+        "macro": 0.5,
+        "minus": 1,
+        "n": 2,
+        "plus": 1,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.16666666666666666,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.25,
+        "minus": 5,
+        "n": 6,
+        "plus": 1,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.3076923076923077,
+        "groups": 3,
+        "leave": [
+          0.24999999999999994,
+          0.5833333333333333
+        ],
+        "macro": 0.38888888888888884,
+        "minus": 9,
+        "n": 13,
+        "plus": 4,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.3076923076923077,
+        "groups": 3,
+        "leave": [
+          0.24999999999999994,
+          0.5833333333333333
+        ],
+        "macro": 0.38888888888888884,
+        "minus": 9,
+        "n": 13,
+        "plus": 4,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.3076923076923077,
+        "groups": 3,
+        "leave": [
+          0.24999999999999994,
+          0.5833333333333333
+        ],
+        "macro": 0.38888888888888884,
+        "minus": 9,
+        "n": 13,
+        "plus": 4,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.2727272727272727,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.6666666666666666
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 11,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.08113954323273935,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_dual_pool_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.5,
+        "groups": 1,
+        "macro": 0.5,
+        "minus": 1,
+        "n": 2,
+        "plus": 1,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.16666666666666666,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.25,
+        "minus": 5,
+        "n": 6,
+        "plus": 1,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.5384615384615384,
+        "groups": 3,
+        "leave": [
+          0.49999999999999994,
+          0.5833333333333333
+        ],
+        "macro": 0.5555555555555555,
+        "minus": 6,
+        "n": 13,
+        "plus": 7,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.5384615384615384,
+        "groups": 3,
+        "leave": [
+          0.49999999999999994,
+          0.5833333333333333
+        ],
+        "macro": 0.5555555555555555,
+        "minus": 6,
+        "n": 13,
+        "plus": 7,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.5384615384615384,
+        "groups": 3,
+        "leave": [
+          0.49999999999999994,
+          0.5833333333333333
+        ],
+        "macro": 0.5555555555555555,
+        "minus": 6,
+        "n": 13,
+        "plus": 7,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.5454545454545454,
+        "groups": 2,
+        "leave": [
+          0.4999999999999999,
+          0.6666666666666665
+        ],
+        "macro": 0.5833333333333333,
+        "minus": 5,
+        "n": 11,
+        "plus": 6,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.0820706762422632,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_dual_rgb_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 6,
+        "plus": 0,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 6
+      },
+      "hit": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.23076923076923078,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.3333333333333333
+        ],
+        "macro": 0.2222222222222222,
+        "minus": 10,
+        "n": 13,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.2727272727272727,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.6666666666666666
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 11,
+        "plus": 3,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.11949648829274537,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_dual_rgb_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 6,
+        "plus": 0,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 6
+      },
+      "hit": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 8,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 6,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.11945195860880274,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_dual_shift_H_1051": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 2,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.5,
+        "groups": 2,
+        "leave": [
+          0.5,
+          0.5
+        ],
+        "macro": 0.5,
+        "minus": 3,
+        "n": 6,
+        "plus": 3,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.6153846153846154,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 5,
+        "n": 13,
+        "plus": 8,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.6153846153846154,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 5,
+        "n": 13,
+        "plus": 8,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.6153846153846154,
+        "groups": 3,
+        "leave": [
+          0.25,
+          0.75
+        ],
+        "macro": 0.5,
+        "minus": 5,
+        "n": 13,
+        "plus": 8,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.7272727272727273,
+        "groups": 2,
+        "leave": [
+          0.5,
+          1.0
+        ],
+        "macro": 0.75,
+        "minus": 3,
+        "n": 11,
+        "plus": 8,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.1003300112015155,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "only_dual_shift_H_2027": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.5,
+        "groups": 1,
+        "macro": 0.5,
+        "minus": 1,
+        "n": 2,
+        "plus": 1,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 0
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.6666666666666666,
+        "groups": 2,
+        "leave": [
+          0.5,
+          0.75
+        ],
+        "macro": 0.625,
+        "minus": 2,
+        "n": 6,
+        "plus": 4,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "hit": {
+        "accuracy": 0.8461538461538461,
+        "groups": 3,
+        "leave": [
+          0.6666666666666667,
+          0.9166666666666667
+        ],
+        "macro": 0.7777777777777778,
+        "minus": 2,
+        "n": 13,
+        "plus": 11,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "main": {
+        "accuracy": 0.8461538461538461,
+        "groups": 3,
+        "leave": [
+          0.6666666666666667,
+          0.9166666666666667
+        ],
+        "macro": 0.7777777777777778,
+        "minus": 2,
+        "n": 13,
+        "plus": 11,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.8461538461538461,
+        "groups": 3,
+        "leave": [
+          0.6666666666666667,
+          0.9166666666666667
+        ],
+        "macro": 0.7777777777777778,
+        "minus": 2,
+        "n": 13,
+        "plus": 11,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 0
+      },
+      "second": {
+        "accuracy": 0.9090909090909091,
+        "groups": 2,
+        "leave": [
+          0.8333333333333335,
+          1.0
+        ],
+        "macro": 0.9166666666666667,
+        "minus": 1,
+        "n": 11,
+        "plus": 10,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 0
+      },
+      "stable": {
+        "mean_abs": 0.09342725740142861,
+        "n": 2916,
+        "tied": 0
+      }
+    },
+    "reverse": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 0,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 2
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 6,
+        "plus": 0,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 6
+      },
+      "hit": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 0,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 8
+      },
+      "main": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 0,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 8
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.38461538461538464,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.5
+        ],
+        "macro": 0.3333333333333333,
+        "minus": 0,
+        "n": 13,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 8
+      },
+      "second": {
+        "accuracy": 0.45454545454545453,
+        "groups": 2,
+        "leave": [
+          0.0,
+          1.0
+        ],
+        "macro": 0.5,
+        "minus": 0,
+        "n": 11,
+        "plus": 5,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 6
+      },
+      "stable": {
+        "mean_abs": 0.0021147279623648105,
+        "n": 2916,
+        "tied": 2746
+      }
+    },
+    "reverse_strict": {
+      "absent": {
+        "n": 0,
+        "scenes": 0
+      },
+      "both": {
+        "n": 0,
+        "scenes": 0
+      },
+      "first": {
+        "accuracy": 0.0,
+        "groups": 1,
+        "macro": 0.0,
+        "minus": 0,
+        "n": 2,
+        "plus": 0,
+        "scene_counts": [
+          2
+        ],
+        "scenes": 1,
+        "tie": 2
+      },
+      "flip_vs_stable": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 6,
+        "plus": 0,
+        "scene_counts": [
+          4,
+          2
+        ],
+        "scenes": 2,
+        "tie": 6
+      },
+      "hit": {
+        "accuracy": 0.0,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 13,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 13
+      },
+      "main": {
+        "accuracy": 0.0,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 13,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 13
+      },
+      "minus": {
+        "n": 0,
+        "scenes": 0
+      },
+      "opposite": {
+        "n": 0,
+        "scenes": 0
+      },
+      "plus": {
+        "accuracy": 0.0,
+        "groups": 3,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 13,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          2,
+          5
+        ],
+        "scenes": 3,
+        "tie": 13
+      },
+      "second": {
+        "accuracy": 0.0,
+        "groups": 2,
+        "leave": [
+          0.0,
+          0.0
+        ],
+        "macro": 0.0,
+        "minus": 0,
+        "n": 11,
+        "plus": 0,
+        "scene_counts": [
+          6,
+          5
+        ],
+        "scenes": 2,
+        "tie": 11
+      },
+      "stable": {
+        "mean_abs": 0.006858710562414266,
+        "n": 2916,
+        "tied": 2896
+      }
+    }
+  }
+}

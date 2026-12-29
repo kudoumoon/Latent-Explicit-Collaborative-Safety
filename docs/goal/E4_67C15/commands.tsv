@@ -1,0 +1,22 @@
+job	module	arguments
+cv27tokens1	tokens	OUT C14/field1 C9/prep1 C9/pilot1 C9/full1
+cv27tokens2	tokens	OUT C14/field1 C9/prep1 C9/pilot1 C9/full1
+cv27extent1	extent	OUT DATA C9/prep1 C14/target1 C13/clock1 C11/valueaudit1
+cv27index1	memory	predict OUT C14/slate1 C13/old1 C11/bridge1 C14/rank1
+cv27memscore1	memory	score OUT C15/index1 1bfad50678eb5ad10abe9c71ab67fe66a3bfe76ca2c1ee7e9accf423a2bef3ef C14/target1 C14/outcomes1
+cv27donor1	donor	OUT C15/index1 1bfad50678eb5ad10abe9c71ab67fe66a3bfe76ca2c1ee7e9accf423a2bef3ef C14/target1 C14/outcomes1
+cv27bind1	binding	OUT C15/tokens2 b34a34c1327db6dd7011f69e62ce06988e571486c12aca449717fcde5183205b C14/field1 C14/move1 C13/bank1 C9/prep1 C11/ray2 C11/margin1 C11/bridge1 C11/native0 C9/geo0a C9/geo1a C9/geo2a
+cv27role1	role	OUT C14/field1 C14/move1 C14/target1 C15/tokens2 b34a34c1327db6dd7011f69e62ce06988e571486c12aca449717fcde5183205b
+cv27rolescore1	role_score	OUT C15/role1 4851ea95722f3b8f388658e076ecc42ced984965e7c9695cf74020060dfc4cb7 C14/target1 C11/valueaudit1 C13/clock1 C13/old1 C11/bridge1
+cv27bind2	binding	OUT C15/tokens2 b34a34c1327db6dd7011f69e62ce06988e571486c12aca449717fcde5183205b C14/field1 C14/move1 C13/bank1 C9/prep1 C11/ray2 C11/margin1 C11/bridge1 C11/native0 C9/geo0a C9/geo1a C9/geo2a
+cv27read2	readout	OUT C15/bind2 4180af98e0bc7d12acb683bce10e37893f4a12d7011e2d5ccbdac388a4958f94 C14/target1 C14/outcomes1 C13/clock1 C11/valueaudit1 C11/bridge1
+cv27pool1	competition	OUT C15/role1 4851ea95722f3b8f388658e076ecc42ced984965e7c9695cf74020060dfc4cb7 C15/rolescore1 25c1c0f422df17e6403aafc9c5784284b6f5dd488e52256c4bcc016a65b88bab C13/old1 C11/bridge1
+cv27swap1	swaps	OUT C15/bind2 4180af98e0bc7d12acb683bce10e37893f4a12d7011e2d5ccbdac388a4958f94 C14/target1 C14/outcomes1 C13/clock1 C11/valueaudit1 C11/bridge1
+cv27query1	budget	blind OUT C15/bind2 4180af98e0bc7d12acb683bce10e37893f4a12d7011e2d5ccbdac388a4958f94 C15/role1 4851ea95722f3b8f388658e076ecc42ced984965e7c9695cf74020060dfc4cb7 C13/old1 C11/bridge1 C14/rank1
+cv27pool2	competition	OUT C15/role1 4851ea95722f3b8f388658e076ecc42ced984965e7c9695cf74020060dfc4cb7 C15/rolescore1 25c1c0f422df17e6403aafc9c5784284b6f5dd488e52256c4bcc016a65b88bab C13/old1 C11/bridge1
+cv27read3	readout	OUT C15/bind2 4180af98e0bc7d12acb683bce10e37893f4a12d7011e2d5ccbdac388a4958f94 C14/target1 C14/outcomes1 C13/clock1 C11/valueaudit1 C11/bridge1
+cv27swap2	swaps	OUT C15/bind2 4180af98e0bc7d12acb683bce10e37893f4a12d7011e2d5ccbdac388a4958f94 C14/target1 C14/outcomes1 C13/clock1 C11/valueaudit1 C11/bridge1
+cv27query2	budget	blind OUT C15/bind2 4180af98e0bc7d12acb683bce10e37893f4a12d7011e2d5ccbdac388a4958f94 C15/role1 4851ea95722f3b8f388658e076ecc42ced984965e7c9695cf74020060dfc4cb7 C13/old1 C11/bridge1 C14/rank1
+cv27budget2	budget	score OUT C15/query2 44a74db6bc6c1c44135f1ade10ae248623694eab2084a9f49108634c7b800cbc C14/target1 C14/outcomes1 C13/clock1 C11/valueaudit1
+cv27arrival1	arrival	OUT C15/extent1 29e6b4b0315c7940c350cf19d32e2b20fe8428392adc078367a5a3181f3eee20 C14/join1 C15/read3 d9ec8afab871fdd2a44b4ece5aa42076f1042fcc73b43706200bd30d6e15aa18 C15/budget2 e2400d0f921721defbd7b859f15d78b103dd55cc49c4da86b73793dca2ebd1f9
+cv27arrival2	arrival	OUT C15/extent1 29e6b4b0315c7940c350cf19d32e2b20fe8428392adc078367a5a3181f3eee20 C14/join1 C15/read3 d9ec8afab871fdd2a44b4ece5aa42076f1042fcc73b43706200bd30d6e15aa18 C15/budget2 e2400d0f921721defbd7b859f15d78b103dd55cc49c4da86b73793dca2ebd1f9

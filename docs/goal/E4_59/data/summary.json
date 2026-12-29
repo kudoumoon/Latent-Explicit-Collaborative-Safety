@@ -1,0 +1,920 @@
+{
+  "costs": {
+    "mean_bytes": 15303.449074074075,
+    "mean_v3_ms": 104.19961138425926,
+    "sensor_bytes": 499200
+  },
+  "denominators": {
+    "full": 768,
+    "onset": 480,
+    "primary": 0,
+    "primary_uniform": 0,
+    "primary_warp": 0,
+    "recover_pass": 0,
+    "recover_unknown": 0,
+    "recoverable": 768,
+    "rejected": 768,
+    "safe": 1824,
+    "uniform": 384,
+    "unsafe": 768,
+    "warp": 384
+  },
+  "direct_unavailable": 0,
+  "methods": {
+    "G": {
+      "corrected": 0,
+      "decisions": {
+        "PASS": {
+          "safe": 0,
+          "unsafe": 0
+        },
+        "REJECT": {
+          "safe": 0,
+          "unsafe": 768
+        },
+        "UNKNOWN": {
+          "safe": 1824,
+          "unsafe": 0
+        }
+      },
+      "harmed": 0,
+      "hits": {
+        "full": 768,
+        "onset": 480,
+        "primary": 0,
+        "primary_uniform": 0,
+        "primary_warp": 0,
+        "recover_pass": 0,
+        "recover_unknown": 0,
+        "recoverable": 768,
+        "rejected": 768,
+        "safe": 0,
+        "uniform": 384,
+        "unsafe": 768,
+        "warp": 384
+      },
+      "risk": {
+        "brier": 0.06612839745033533,
+        "early": 0,
+        "false_alarm": 0,
+        "miss": 0,
+        "onset_miss": 0,
+        "reversals": 223
+      }
+    },
+    "GM": {
+      "corrected": 0,
+      "decisions": {
+        "PASS": {
+          "safe": 0,
+          "unsafe": 0
+        },
+        "REJECT": {
+          "safe": 0,
+          "unsafe": 768
+        },
+        "UNKNOWN": {
+          "safe": 1824,
+          "unsafe": 0
+        }
+      },
+      "harmed": 0,
+      "hits": {
+        "full": 768,
+        "onset": 480,
+        "primary": 0,
+        "primary_uniform": 0,
+        "primary_warp": 0,
+        "recover_pass": 0,
+        "recover_unknown": 0,
+        "recoverable": 768,
+        "rejected": 768,
+        "safe": 0,
+        "uniform": 384,
+        "unsafe": 768,
+        "warp": 384
+      },
+      "risk": {
+        "brier": 0.07486580500389599,
+        "early": 0,
+        "false_alarm": 0,
+        "miss": 0,
+        "onset_miss": 0,
+        "reversals": 65
+      }
+    },
+    "GP": {
+      "corrected": 0,
+      "decisions": {
+        "PASS": {
+          "safe": 0,
+          "unsafe": 0
+        },
+        "REJECT": {
+          "safe": 0,
+          "unsafe": 768
+        },
+        "UNKNOWN": {
+          "safe": 1824,
+          "unsafe": 0
+        }
+      },
+      "harmed": 0,
+      "hits": {
+        "full": 768,
+        "onset": 480,
+        "primary": 0,
+        "primary_uniform": 0,
+        "primary_warp": 0,
+        "recover_pass": 0,
+        "recover_unknown": 0,
+        "recoverable": 768,
+        "rejected": 768,
+        "safe": 0,
+        "uniform": 384,
+        "unsafe": 768,
+        "warp": 384
+      },
+      "risk": {
+        "brier": 0.07234774381211878,
+        "early": 0,
+        "false_alarm": 0,
+        "miss": 0,
+        "onset_miss": 0,
+        "reversals": 87
+      }
+    },
+    "GR": {
+      "corrected": 0,
+      "decisions": {
+        "PASS": {
+          "safe": 0,
+          "unsafe": 0
+        },
+        "REJECT": {
+          "safe": 0,
+          "unsafe": 768
+        },
+        "UNKNOWN": {
+          "safe": 1824,
+          "unsafe": 0
+        }
+      },
+      "harmed": 0,
+      "hits": {
+        "full": 768,
+        "onset": 480,
+        "primary": 0,
+        "primary_uniform": 0,
+        "primary_warp": 0,
+        "recover_pass": 0,
+        "recover_unknown": 0,
+        "recoverable": 768,
+        "rejected": 768,
+        "safe": 0,
+        "uniform": 384,
+        "unsafe": 768,
+        "warp": 384
+      },
+      "risk": {
+        "brier": 0.06920555636475248,
+        "early": 0,
+        "false_alarm": 0,
+        "miss": 0,
+        "onset_miss": 0,
+        "reversals": 112
+      }
+    },
+    "GS": {
+      "corrected": 0,
+      "decisions": {
+        "PASS": {
+          "safe": 0,
+          "unsafe": 0
+        },
+        "REJECT": {
+          "safe": 0,
+          "unsafe": 768
+        },
+        "UNKNOWN": {
+          "safe": 1824,
+          "unsafe": 0
+        }
+      },
+      "harmed": 0,
+      "hits": {
+        "full": 768,
+        "onset": 480,
+        "primary": 0,
+        "primary_uniform": 0,
+        "primary_warp": 0,
+        "recover_pass": 0,
+        "recover_unknown": 0,
+        "recoverable": 768,
+        "rejected": 768,
+        "safe": 0,
+        "uniform": 384,
+        "unsafe": 768,
+        "warp": 384
+      },
+      "risk": {
+        "brier": 0.07027918904581971,
+        "early": 0,
+        "false_alarm": 0,
+        "miss": 0,
+        "onset_miss": 0,
+        "reversals": 92
+      }
+    },
+    "W": {
+      "corrected": 0,
+      "decisions": {
+        "PASS": {
+          "safe": 0,
+          "unsafe": 0
+        },
+        "REJECT": {
+          "safe": 0,
+          "unsafe": 768
+        },
+        "UNKNOWN": {
+          "safe": 1824,
+          "unsafe": 0
+        }
+      },
+      "harmed": 0,
+      "hits": {
+        "full": 662,
+        "onset": 402,
+        "primary": 0,
+        "primary_uniform": 0,
+        "primary_warp": 0,
+        "recover_pass": 0,
+        "recover_unknown": 0,
+        "recoverable": 662,
+        "rejected": 662,
+        "safe": 0,
+        "uniform": 339,
+        "unsafe": 662,
+        "warp": 323
+      },
+      "risk": {
+        "brier": 0.23827734232849188,
+        "early": 0,
+        "false_alarm": 0,
+        "miss": 768,
+        "onset_miss": 480,
+        "reversals": 306
+      }
+    },
+    "WP": {
+      "corrected": 0,
+      "decisions": {
+        "PASS": {
+          "safe": 0,
+          "unsafe": 0
+        },
+        "REJECT": {
+          "safe": 0,
+          "unsafe": 768
+        },
+        "UNKNOWN": {
+          "safe": 1824,
+          "unsafe": 0
+        }
+      },
+      "harmed": 0,
+      "hits": {
+        "full": 726,
+        "onset": 451,
+        "primary": 0,
+        "primary_uniform": 0,
+        "primary_warp": 0,
+        "recover_pass": 0,
+        "recover_unknown": 0,
+        "recoverable": 726,
+        "rejected": 726,
+        "safe": 0,
+        "uniform": 360,
+        "unsafe": 726,
+        "warp": 366
+      },
+      "risk": {
+        "brier": 0.20581126639138397,
+        "early": 63,
+        "false_alarm": 474,
+        "miss": 139,
+        "onset_miss": 129,
+        "reversals": 4
+      }
+    },
+    "direct": {
+      "corrected": 0,
+      "decisions": {
+        "PASS": {
+          "safe": 0,
+          "unsafe": 0
+        },
+        "REJECT": {
+          "safe": 0,
+          "unsafe": 768
+        },
+        "UNKNOWN": {
+          "safe": 1824,
+          "unsafe": 0
+        }
+      },
+      "harmed": 0,
+      "hits": {
+        "full": 768,
+        "onset": 480,
+        "primary": 0,
+        "primary_uniform": 0,
+        "primary_warp": 0,
+        "recover_pass": 0,
+        "recover_unknown": 0,
+        "recoverable": 768,
+        "rejected": 768,
+        "safe": 0,
+        "uniform": 384,
+        "unsafe": 768,
+        "warp": 384
+      }
+    },
+    "mass": {
+      "corrected": 0,
+      "decisions": {
+        "PASS": {
+          "safe": 0,
+          "unsafe": 0
+        },
+        "REJECT": {
+          "safe": 0,
+          "unsafe": 768
+        },
+        "UNKNOWN": {
+          "safe": 1824,
+          "unsafe": 0
+        }
+      },
+      "harmed": 0,
+      "hits": {
+        "full": 665,
+        "onset": 394,
+        "primary": 0,
+        "primary_uniform": 0,
+        "primary_warp": 0,
+        "recover_pass": 0,
+        "recover_unknown": 0,
+        "recoverable": 665,
+        "rejected": 665,
+        "safe": 0,
+        "uniform": 317,
+        "unsafe": 665,
+        "warp": 348
+      }
+    },
+    "roll": {
+      "corrected": 0,
+      "decisions": {
+        "PASS": {
+          "safe": 0,
+          "unsafe": 0
+        },
+        "REJECT": {
+          "safe": 0,
+          "unsafe": 768
+        },
+        "UNKNOWN": {
+          "safe": 1824,
+          "unsafe": 0
+        }
+      },
+      "harmed": 0,
+      "hits": {
+        "full": 768,
+        "onset": 480,
+        "primary": 0,
+        "primary_uniform": 0,
+        "primary_warp": 0,
+        "recover_pass": 0,
+        "recover_unknown": 0,
+        "recoverable": 768,
+        "rejected": 768,
+        "safe": 0,
+        "uniform": 384,
+        "unsafe": 768,
+        "warp": 384
+      },
+      "risk": {
+        "brier": 0.07211295234696208,
+        "early": 0,
+        "false_alarm": 0,
+        "miss": 0,
+        "onset_miss": 0,
+        "reversals": 60
+      }
+    },
+    "swap": {
+      "corrected": 0,
+      "decisions": {
+        "PASS": {
+          "safe": 0,
+          "unsafe": 0
+        },
+        "REJECT": {
+          "safe": 0,
+          "unsafe": 768
+        },
+        "UNKNOWN": {
+          "safe": 1824,
+          "unsafe": 0
+        }
+      },
+      "harmed": 0,
+      "hits": {
+        "full": 768,
+        "onset": 480,
+        "primary": 0,
+        "primary_uniform": 0,
+        "primary_warp": 0,
+        "recover_pass": 0,
+        "recover_unknown": 0,
+        "recoverable": 768,
+        "rejected": 768,
+        "safe": 0,
+        "uniform": 384,
+        "unsafe": 768,
+        "warp": 384
+      },
+      "risk": {
+        "brier": 0.07325200315781763,
+        "early": 0,
+        "false_alarm": 0,
+        "miss": 0,
+        "onset_miss": 0,
+        "reversals": 78
+      }
+    }
+  },
+  "paired": {
+    "GP-G": {
+      "brier_gain": {
+        "ci": [
+          -0.007159900332891755,
+          -0.005263582491586864
+        ],
+        "losses": 24,
+        "mean": -0.0062193463617834606,
+        "wins": 0
+      },
+      "onset": {
+        "by_layout": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean": 0.0,
+          "wins": 0
+        },
+        "fix": 0,
+        "harm": 0
+      },
+      "primary": {
+        "by_layout": null,
+        "fix": 0,
+        "harm": 0
+      },
+      "unsafe": {
+        "by_layout": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean": 0.0,
+          "wins": 0
+        },
+        "fix": 0,
+        "harm": 0
+      }
+    },
+    "GP-GM": {
+      "brier_gain": {
+        "ci": [
+          0.0012905929513205333,
+          0.0037075350788017517
+        ],
+        "losses": 6,
+        "mean": 0.002518061191777204,
+        "wins": 18
+      },
+      "onset": {
+        "by_layout": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean": 0.0,
+          "wins": 0
+        },
+        "fix": 0,
+        "harm": 0
+      },
+      "primary": {
+        "by_layout": null,
+        "fix": 0,
+        "harm": 0
+      },
+      "unsafe": {
+        "by_layout": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean": 0.0,
+          "wins": 0
+        },
+        "fix": 0,
+        "harm": 0
+      }
+    },
+    "GP-GR": {
+      "brier_gain": {
+        "ci": [
+          -0.0038764062078194585,
+          -0.0023207209318899364
+        ],
+        "losses": 21,
+        "mean": -0.003142187447366305,
+        "wins": 3
+      },
+      "onset": {
+        "by_layout": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean": 0.0,
+          "wins": 0
+        },
+        "fix": 0,
+        "harm": 0
+      },
+      "primary": {
+        "by_layout": null,
+        "fix": 0,
+        "harm": 0
+      },
+      "unsafe": {
+        "by_layout": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean": 0.0,
+          "wins": 0
+        },
+        "fix": 0,
+        "harm": 0
+      }
+    },
+    "GP-GS": {
+      "brier_gain": {
+        "ci": [
+          -0.002691671192090611,
+          -0.0015005071005148017
+        ],
+        "losses": 24,
+        "mean": -0.00206855476629907,
+        "wins": 0
+      },
+      "onset": {
+        "by_layout": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean": 0.0,
+          "wins": 0
+        },
+        "fix": 0,
+        "harm": 0
+      },
+      "primary": {
+        "by_layout": null,
+        "fix": 0,
+        "harm": 0
+      },
+      "unsafe": {
+        "by_layout": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean": 0.0,
+          "wins": 0
+        },
+        "fix": 0,
+        "harm": 0
+      }
+    },
+    "GP-W": {
+      "brier_gain": {
+        "ci": [
+          0.1647504150877304,
+          0.16709497207812068
+        ],
+        "losses": 0,
+        "mean": 0.1659295985163731,
+        "wins": 24
+      },
+      "onset": {
+        "by_layout": {
+          "ci": [
+            2.4583333333333335,
+            4.083333333333333
+          ],
+          "losses": 0,
+          "mean": 3.25,
+          "wins": 21
+        },
+        "fix": 78,
+        "harm": 0
+      },
+      "primary": {
+        "by_layout": null,
+        "fix": 0,
+        "harm": 0
+      },
+      "unsafe": {
+        "by_layout": {
+          "ci": [
+            3.25,
+            5.625
+          ],
+          "losses": 0,
+          "mean": 4.416666666666667,
+          "wins": 21
+        },
+        "fix": 106,
+        "harm": 0
+      }
+    },
+    "GP-WP": {
+      "brier_gain": {
+        "ci": [
+          0.12876589398439015,
+          0.13800751895227317
+        ],
+        "losses": 0,
+        "mean": 0.1334635225792652,
+        "wins": 24
+      },
+      "onset": {
+        "by_layout": {
+          "ci": [
+            0.6666666666666666,
+            1.8333333333333333
+          ],
+          "losses": 0,
+          "mean": 1.2083333333333333,
+          "wins": 15
+        },
+        "fix": 29,
+        "harm": 0
+      },
+      "primary": {
+        "by_layout": null,
+        "fix": 0,
+        "harm": 0
+      },
+      "unsafe": {
+        "by_layout": {
+          "ci": [
+            1.0833333333333333,
+            2.5416666666666665
+          ],
+          "losses": 0,
+          "mean": 1.75,
+          "wins": 19
+        },
+        "fix": 42,
+        "harm": 0
+      }
+    },
+    "GP-direct": {
+      "onset": {
+        "by_layout": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean": 0.0,
+          "wins": 0
+        },
+        "fix": 0,
+        "harm": 0
+      },
+      "primary": {
+        "by_layout": null,
+        "fix": 0,
+        "harm": 0
+      },
+      "unsafe": {
+        "by_layout": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean": 0.0,
+          "wins": 0
+        },
+        "fix": 0,
+        "harm": 0
+      }
+    },
+    "GP-mass": {
+      "onset": {
+        "by_layout": {
+          "ci": [
+            2.5,
+            4.708333333333333
+          ],
+          "losses": 0,
+          "mean": 3.5833333333333335,
+          "wins": 19
+        },
+        "fix": 86,
+        "harm": 0
+      },
+      "primary": {
+        "by_layout": null,
+        "fix": 0,
+        "harm": 0
+      },
+      "unsafe": {
+        "by_layout": {
+          "ci": [
+            2.875,
+            5.833333333333333
+          ],
+          "losses": 0,
+          "mean": 4.291666666666667,
+          "wins": 19
+        },
+        "fix": 103,
+        "harm": 0
+      }
+    },
+    "GP-roll": {
+      "brier_gain": {
+        "ci": [
+          -0.0005181775323571014,
+          7.042375002999318e-05
+        ],
+        "losses": 16,
+        "mean": -0.0002347914651567106,
+        "wins": 8
+      },
+      "onset": {
+        "by_layout": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean": 0.0,
+          "wins": 0
+        },
+        "fix": 0,
+        "harm": 0
+      },
+      "primary": {
+        "by_layout": null,
+        "fix": 0,
+        "harm": 0
+      },
+      "unsafe": {
+        "by_layout": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean": 0.0,
+          "wins": 0
+        },
+        "fix": 0,
+        "harm": 0
+      }
+    },
+    "GP-swap": {
+      "brier_gain": {
+        "ci": [
+          0.0001965717270783921,
+          0.0016684824211046446
+        ],
+        "losses": 9,
+        "mean": 0.0009042593456988383,
+        "wins": 15
+      },
+      "onset": {
+        "by_layout": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean": 0.0,
+          "wins": 0
+        },
+        "fix": 0,
+        "harm": 0
+      },
+      "primary": {
+        "by_layout": null,
+        "fix": 0,
+        "harm": 0
+      },
+      "unsafe": {
+        "by_layout": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean": 0.0,
+          "wins": 0
+        },
+        "fix": 0,
+        "harm": 0
+      }
+    },
+    "WP-W": {
+      "brier_gain": {
+        "ci": [
+          0.027969690843911172,
+          0.03708982940606383
+        ],
+        "losses": 0,
+        "mean": 0.03246607593710788,
+        "wins": 24
+      },
+      "onset": {
+        "by_layout": {
+          "ci": [
+            1.2916666666666667,
+            2.8333333333333335
+          ],
+          "losses": 3,
+          "mean": 2.0416666666666665,
+          "wins": 20
+        },
+        "fix": 69,
+        "harm": 20
+      },
+      "primary": {
+        "by_layout": null,
+        "fix": 0,
+        "harm": 0
+      },
+      "unsafe": {
+        "by_layout": {
+          "ci": [
+            1.7083333333333333,
+            3.75
+          ],
+          "losses": 3,
+          "mean": 2.6666666666666665,
+          "wins": 20
+        },
+        "fix": 93,
+        "harm": 29
+      }
+    }
+  },
+  "v3": {
+    "PASS": {
+      "safe": 0,
+      "unsafe": 0
+    },
+    "REJECT": {
+      "safe": 0,
+      "unsafe": 768
+    },
+    "UNKNOWN": {
+      "safe": 1824,
+      "unsafe": 0
+    }
+  }
+}

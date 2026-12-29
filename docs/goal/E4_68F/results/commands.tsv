@@ -1,0 +1,40 @@
+task	module	arguments
+f68prep1	prepare	F3 OUT
+f68cap1	capture	OUT f68prep1 975250b49e0893cfadfab638527ce7dfb4d0b8aaa4460661892d8187ef6241cd E452_PACK 0 39
+f68targ1	targets	F3 OUT/targets.npz
+f68fit0	learn	OUT f68prep1 f68targ1/targets.npz - current depth
+f68cap2	capture	OUT f68prep1 975250b49e0893cfadfab638527ce7dfb4d0b8aaa4460661892d8187ef6241cd E452_PACK 0 39
+f68score0	score	OUT f68prep1/public.npz f68targ1/targets.npz current f68fit0/current.npz current_6801 f68fit0/current_6801.npz current_6802 f68fit0/current_6802.npz current_6803 f68fit0/current_6803.npz depth f68fit0/depth.npz depth_6801 f68fit0/depth_6801.npz depth_6802 f68fit0/depth_6802.npz depth_6803 f68fit0/depth_6803.npz
+f68fit2	learn	OUT f68prep1 f68targ1/targets.npz - sensor
+f68score2	score	OUT f68prep1/public.npz f68targ1/targets.npz sensor f68fit2/sensor.npz sensor_6801 f68fit2/sensor_6801.npz sensor_6802 f68fit2/sensor_6802.npz sensor_6803 f68fit2/sensor_6803.npz
+f68look0	relook	F3 f68fit0/depth.npz f68targ1/targets.npz OUT
+f68keep0	retain	f68fit0/depth.npz f68look0 f68targ1/targets.npz OUT
+f68test1	test	discover
+f68test2	test	discover
+f68fit1	learn	OUT f68prep1 f68targ1/targets.npz f68cap2 future signed absolute global tail scramble anchor
+f68test3	test	discover
+f68look1	relook	F3 f68fit1/future.npz f68targ1/targets.npz OUT
+f68local1	locality	OUT f68prep1/public.npz f68targ1/targets.npz current f68fit0/current.npz current_6801 f68fit0/current_6801.npz current_6802 f68fit0/current_6802.npz current_6803 f68fit0/current_6803.npz depth f68fit0/depth.npz depth_6801 f68fit0/depth_6801.npz depth_6802 f68fit0/depth_6802.npz depth_6803 f68fit0/depth_6803.npz absolute f68fit1/absolute.npz absolute_6801 f68fit1/absolute_6801.npz absolute_6802 f68fit1/absolute_6802.npz absolute_6803 f68fit1/absolute_6803.npz anchor f68fit1/anchor.npz anchor_6801 f68fit1/anchor_6801.npz anchor_6802 f68fit1/anchor_6802.npz anchor_6803 f68fit1/anchor_6803.npz future f68fit1/future.npz future_6801 f68fit1/future_6801.npz future_6802 f68fit1/future_6802.npz future_6803 f68fit1/future_6803.npz global f68fit1/global.npz global_6801 f68fit1/global_6801.npz global_6802 f68fit1/global_6802.npz global_6803 f68fit1/global_6803.npz scramble f68fit1/scramble.npz scramble_6801 f68fit1/scramble_6801.npz scramble_6802 f68fit1/scramble_6802.npz scramble_6803 f68fit1/scramble_6803.npz signed f68fit1/signed.npz signed_6801 f68fit1/signed_6801.npz signed_6802 f68fit1/signed_6802.npz signed_6803 f68fit1/signed_6803.npz tail f68fit1/tail.npz tail_6801 f68fit1/tail_6801.npz tail_6802 f68fit1/tail_6802.npz tail_6803 f68fit1/tail_6803.npz sensor f68fit2/sensor.npz sensor_6801 f68fit2/sensor_6801.npz sensor_6802 f68fit2/sensor_6802.npz sensor_6803 f68fit2/sensor_6803.npz
+f68adapt1	adaptive	F3 f68fit1/future.npz f68fit0/depth.npz f68targ1/targets.npz OUT
+f68swap1	exchange	OUT F3 f68prep1 f68cap2 f68targ1/targets.npz f68fit1
+f68score1	score	OUT f68prep1/public.npz f68targ1/targets.npz absolute f68fit1/absolute.npz absolute_6801 f68fit1/absolute_6801.npz absolute_6802 f68fit1/absolute_6802.npz absolute_6803 f68fit1/absolute_6803.npz anchor f68fit1/anchor.npz anchor_6801 f68fit1/anchor_6801.npz anchor_6802 f68fit1/anchor_6802.npz anchor_6803 f68fit1/anchor_6803.npz future f68fit1/future.npz future_6801 f68fit1/future_6801.npz future_6802 f68fit1/future_6802.npz future_6803 f68fit1/future_6803.npz global f68fit1/global.npz global_6801 f68fit1/global_6801.npz global_6802 f68fit1/global_6802.npz global_6803 f68fit1/global_6803.npz scramble f68fit1/scramble.npz scramble_6801 f68fit1/scramble_6801.npz scramble_6802 f68fit1/scramble_6802.npz scramble_6803 f68fit1/scramble_6803.npz signed f68fit1/signed.npz signed_6801 f68fit1/signed_6801.npz signed_6802 f68fit1/signed_6802.npz signed_6803 f68fit1/signed_6803.npz tail f68fit1/tail.npz tail_6801 f68fit1/tail_6801.npz tail_6802 f68fit1/tail_6802.npz tail_6803 f68fit1/tail_6803.npz
+f68keep1	retain	f68fit1/future.npz f68look1 f68targ1/targets.npz OUT
+f68look2	relook	F3 f68fit1/anchor.npz f68targ1/targets.npz OUT
+f68keep2	retain	f68fit1/anchor.npz f68look2 f68targ1/targets.npz OUT
+f68look3	relook	F3 f68fit1/signed.npz f68targ1/targets.npz OUT
+f68keep3	retain	f68fit1/signed.npz f68look3 f68targ1/targets.npz OUT
+f68look4	relook	F3 f68fit1/future_6801.npz f68targ1/targets.npz OUT
+f68look5	relook	F3 f68fit1/future_6802.npz f68targ1/targets.npz OUT
+f68look6	relook	F3 f68fit1/future_6803.npz f68targ1/targets.npz OUT
+f68min1	closest	OUT f68prep1/public.npz f68targ1/targets.npz depth f68fit0/depth.npz future f68fit1/future.npz signed f68fit1/signed.npz anchor f68fit1/anchor.npz
+f68test4	test	discover
+f68fit3	learn	OUT f68prep1 f68targ1/targets.npz - sweep_depth
+f68fit4	learn	OUT f68prep1 f68targ1/targets.npz f68cap2 sweep sweep_noaux sweep_mean
+f68test5	test	discover
+f68score3	score	OUT f68prep1/public.npz f68targ1/targets.npz sweep_depth f68fit3/sweep_depth.npz sweep_depth_6801 f68fit3/sweep_depth_6801.npz sweep_depth_6802 f68fit3/sweep_depth_6802.npz sweep_depth_6803 f68fit3/sweep_depth_6803.npz sweep f68fit4/sweep.npz sweep_6801 f68fit4/sweep_6801.npz sweep_6802 f68fit4/sweep_6802.npz sweep_6803 f68fit4/sweep_6803.npz sweep_mean f68fit4/sweep_mean.npz sweep_mean_6801 f68fit4/sweep_mean_6801.npz sweep_mean_6802 f68fit4/sweep_mean_6802.npz sweep_mean_6803 f68fit4/sweep_mean_6803.npz sweep_noaux f68fit4/sweep_noaux.npz sweep_noaux_6801 f68fit4/sweep_noaux_6801.npz sweep_noaux_6802 f68fit4/sweep_noaux_6802.npz sweep_noaux_6803 f68fit4/sweep_noaux_6803.npz
+f68res1	residual	OUT f68prep1/public.npz f68targ1/targets.npz f68min1/geometry.npz f68fit0 f68fit1 f68fit3 f68fit4
+f68local2	locality	OUT f68prep1/public.npz f68targ1/targets.npz sweep_depth f68fit3/sweep_depth.npz sweep_depth_6801 f68fit3/sweep_depth_6801.npz sweep_depth_6802 f68fit3/sweep_depth_6802.npz sweep_depth_6803 f68fit3/sweep_depth_6803.npz sweep f68fit4/sweep.npz sweep_6801 f68fit4/sweep_6801.npz sweep_6802 f68fit4/sweep_6802.npz sweep_6803 f68fit4/sweep_6803.npz sweep_mean f68fit4/sweep_mean.npz sweep_mean_6801 f68fit4/sweep_mean_6801.npz sweep_mean_6802 f68fit4/sweep_mean_6802.npz sweep_mean_6803 f68fit4/sweep_mean_6803.npz sweep_noaux f68fit4/sweep_noaux.npz sweep_noaux_6801 f68fit4/sweep_noaux_6801.npz sweep_noaux_6802 f68fit4/sweep_noaux_6802.npz sweep_noaux_6803 f68fit4/sweep_noaux_6803.npz
+f68look8	relook	F3 f68fit3/sweep_depth.npz f68targ1/targets.npz OUT
+f68look7	relook	F3 f68fit4/sweep.npz f68targ1/targets.npz OUT
+f68keep8	retain	f68fit3/sweep_depth.npz f68look8 f68targ1/targets.npz OUT
+f68keep7	retain	f68fit4/sweep.npz f68look7 f68targ1/targets.npz OUT

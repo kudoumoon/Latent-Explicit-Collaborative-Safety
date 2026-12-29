@@ -1,0 +1,1232 @@
+{
+  "A": {
+    "audit": {
+      "histories": 168,
+      "original": 86,
+      "pixels_per_direction": 9216,
+      "ray_ties": 14
+    },
+    "policy": {
+      "F_H": {
+        "actions": 1008,
+        "added": 451,
+        "added_without_coarse": 156,
+        "address_diff_on_common_extra": 172,
+        "expected_fixed_random_extra": 27.88,
+        "extra_by_event": {
+          "color0": 66,
+          "color1": 61,
+          "move0": 52,
+          "move1": 58,
+          "remove0": 77,
+          "remove1": 65,
+          "static": 72
+        },
+        "extra_by_length": [
+          264,
+          187,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 42,
+          "FREE": 407,
+          "PENETRATION": 2
+        },
+        "fixed": 28,
+        "fixed_by_group": [
+          10,
+          4,
+          4,
+          10,
+          0,
+          0
+        ],
+        "gains": 2,
+        "losses": 0,
+        "new_cases": [
+          [
+            34,
+            1,
+            1
+          ],
+          [
+            55,
+            1,
+            1
+          ]
+        ],
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "oracle_random_extra": 1.8800000000000001,
+        "queries": 537,
+        "random_tile_extra": 0.4444444444444444,
+        "request_xor_ray": 315,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 10.444444444444445,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "F_RGB": {
+        "actions": 1008,
+        "added": 85,
+        "added_without_coarse": 38,
+        "address_diff_on_common_extra": 69,
+        "expected_fixed_random_extra": 26.4,
+        "extra_by_event": {
+          "color0": 4,
+          "color1": 4,
+          "move0": 17,
+          "move1": 20,
+          "remove0": 22,
+          "remove1": 14,
+          "static": 4
+        },
+        "extra_by_length": [
+          63,
+          22,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 9,
+          "FREE": 74,
+          "PENETRATION": 2
+        },
+        "fixed": 28,
+        "fixed_by_group": [
+          10,
+          4,
+          4,
+          10,
+          0,
+          0
+        ],
+        "gains": 2,
+        "losses": 0,
+        "new_cases": [
+          [
+            34,
+            1,
+            1
+          ],
+          [
+            55,
+            1,
+            1
+          ]
+        ],
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.4,
+        "queries": 171,
+        "random_tile_extra": 0.4444444444444444,
+        "request_xor_ray": 165,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 10.444444444444445,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "H": {
+        "actions": 1008,
+        "added": 218,
+        "added_without_coarse": 108,
+        "address_diff_on_common_extra": 72,
+        "expected_fixed_random_extra": 26.72,
+        "extra_by_event": {
+          "color0": 40,
+          "color1": 44,
+          "move0": 24,
+          "move1": 26,
+          "remove0": 40,
+          "remove1": 44,
+          "static": 0
+        },
+        "extra_by_length": [
+          144,
+          74,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 12,
+          "FREE": 204,
+          "PENETRATION": 2
+        },
+        "fixed": 28,
+        "fixed_by_group": [
+          10,
+          4,
+          4,
+          10,
+          0,
+          0
+        ],
+        "gains": 2,
+        "losses": 0,
+        "new_cases": [
+          [
+            34,
+            1,
+            1
+          ],
+          [
+            55,
+            1,
+            1
+          ]
+        ],
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.72,
+        "queries": 304,
+        "random_tile_extra": 0.4444444444444444,
+        "request_xor_ray": 0,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 10.444444444444445,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "change": {
+        "actions": 1008,
+        "added": 218,
+        "added_without_coarse": 108,
+        "address_diff_on_common_extra": 9,
+        "expected_fixed_random_extra": 26.0,
+        "extra_by_event": {
+          "color0": 40,
+          "color1": 44,
+          "move0": 24,
+          "move1": 26,
+          "remove0": 40,
+          "remove1": 44,
+          "static": 0
+        },
+        "extra_by_length": [
+          144,
+          74,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 12,
+          "FREE": 204,
+          "PENETRATION": 2
+        },
+        "fixed": 26,
+        "fixed_by_group": [
+          10,
+          2,
+          4,
+          10,
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.72,
+        "queries": 304,
+        "random_tile_extra": 0.4444444444444444,
+        "request_xor_ray": 0,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 2,
+          "PENETRATION_REJECT": 394,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 10.444444444444445,
+        "unknown": 0,
+        "unsafe_pass": 2,
+        "wrong_address": 2
+      },
+      "new_only": {
+        "actions": 1008,
+        "added": 0,
+        "added_without_coarse": 0,
+        "address_diff_on_common_extra": 0,
+        "expected_fixed_random_extra": 26.0,
+        "extra_by_event": {
+          "color0": 0,
+          "color1": 0,
+          "move0": 0,
+          "move1": 0,
+          "remove0": 0,
+          "remove1": 0,
+          "static": 0
+        },
+        "extra_by_length": [
+          0,
+          0,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 0,
+          "FREE": 0,
+          "PENETRATION": 0
+        },
+        "fixed": 26,
+        "fixed_by_group": [
+          10,
+          2,
+          4,
+          10,
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.0,
+        "queries": 86,
+        "random_tile_extra": 0.0,
+        "request_xor_ray": 218,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 2,
+          "PENETRATION_REJECT": 394,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 2,
+        "unavailable": 0,
+        "uniform_address_expected": 10.0,
+        "unknown": 0,
+        "unsafe_pass": 2,
+        "wrong_address": 0
+      },
+      "original": {
+        "actions": 1008,
+        "added": 0,
+        "added_without_coarse": 0,
+        "address_diff_on_common_extra": 0,
+        "expected_fixed_random_extra": 26.0,
+        "extra_by_event": {
+          "color0": 0,
+          "color1": 0,
+          "move0": 0,
+          "move1": 0,
+          "remove0": 0,
+          "remove1": 0,
+          "static": 0
+        },
+        "extra_by_length": [
+          0,
+          0,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 0,
+          "FREE": 0,
+          "PENETRATION": 0
+        },
+        "fixed": 26,
+        "fixed_by_group": [
+          10,
+          2,
+          4,
+          10,
+          0,
+          0
+        ],
+        "new_cases": [],
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.0,
+        "queries": 86,
+        "random_tile_extra": 0.0,
+        "request_xor_ray": 218,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 2,
+          "PENETRATION_REJECT": 394,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 2,
+        "unavailable": 0,
+        "uniform_address_expected": 10.0,
+        "unknown": 0,
+        "unsafe_pass": 2,
+        "wrong_address": 0
+      },
+      "outside": {
+        "actions": 1008,
+        "added": 218,
+        "added_without_coarse": 108,
+        "address_diff_on_common_extra": 0,
+        "expected_fixed_random_extra": 26.0,
+        "extra_by_event": {
+          "color0": 40,
+          "color1": 44,
+          "move0": 24,
+          "move1": 26,
+          "remove0": 40,
+          "remove1": 44,
+          "static": 0
+        },
+        "extra_by_length": [
+          144,
+          74,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 12,
+          "FREE": 204,
+          "PENETRATION": 2
+        },
+        "fixed": 26,
+        "fixed_by_group": [
+          10,
+          2,
+          4,
+          10,
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.72,
+        "queries": 304,
+        "random_tile_extra": 0.4444444444444444,
+        "request_xor_ray": 0,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 2,
+          "PENETRATION_REJECT": 394,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 10.444444444444445,
+        "unknown": 0,
+        "unsafe_pass": 2,
+        "wrong_address": 2
+      },
+      "ray": {
+        "actions": 1008,
+        "added": 218,
+        "added_without_coarse": 108,
+        "address_diff_on_common_extra": 0,
+        "expected_fixed_random_extra": 26.0,
+        "extra_by_event": {
+          "color0": 40,
+          "color1": 44,
+          "move0": 24,
+          "move1": 26,
+          "remove0": 40,
+          "remove1": 44,
+          "static": 0
+        },
+        "extra_by_length": [
+          144,
+          74,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 12,
+          "FREE": 204,
+          "PENETRATION": 2
+        },
+        "fixed": 26,
+        "fixed_by_group": [
+          10,
+          2,
+          4,
+          10,
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.72,
+        "queries": 304,
+        "random_tile_extra": 0.4444444444444444,
+        "request_xor_ray": 0,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 2,
+          "PENETRATION_REJECT": 394,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 10.444444444444445,
+        "unknown": 0,
+        "unsafe_pass": 2,
+        "wrong_address": 2
+      },
+      "tie": {
+        "actions": 1008,
+        "added": 218,
+        "added_without_coarse": 108,
+        "address_diff_on_common_extra": 14,
+        "expected_fixed_random_extra": 26.0,
+        "extra_by_event": {
+          "color0": 40,
+          "color1": 44,
+          "move0": 24,
+          "move1": 26,
+          "remove0": 40,
+          "remove1": 44,
+          "static": 0
+        },
+        "extra_by_length": [
+          144,
+          74,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 12,
+          "FREE": 204,
+          "PENETRATION": 2
+        },
+        "fixed": 26,
+        "fixed_by_group": [
+          10,
+          2,
+          4,
+          10,
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.72,
+        "queries": 304,
+        "random_tile_extra": 0.4444444444444444,
+        "request_xor_ray": 0,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 2,
+          "PENETRATION_REJECT": 394,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 10.444444444444445,
+        "unknown": 0,
+        "unsafe_pass": 2,
+        "wrong_address": 2
+      },
+      "wrong": {
+        "actions": 1008,
+        "added": 218,
+        "added_without_coarse": 108,
+        "address_diff_on_common_extra": 58,
+        "expected_fixed_random_extra": 26.72,
+        "extra_by_event": {
+          "color0": 40,
+          "color1": 44,
+          "move0": 24,
+          "move1": 26,
+          "remove0": 40,
+          "remove1": 44,
+          "static": 0
+        },
+        "extra_by_length": [
+          144,
+          74,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 12,
+          "FREE": 204,
+          "PENETRATION": 2
+        },
+        "fixed": 28,
+        "fixed_by_group": [
+          10,
+          4,
+          4,
+          10,
+          0,
+          0
+        ],
+        "gains": 2,
+        "losses": 0,
+        "new_cases": [
+          [
+            34,
+            1,
+            1
+          ],
+          [
+            55,
+            1,
+            1
+          ]
+        ],
+        "normal_pass": 612,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.72,
+        "queries": 304,
+        "random_tile_extra": 0.4444444444444444,
+        "request_xor_ray": 0,
+        "table": {
+          "CONTACT_PASS": 44,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 568,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 396,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 10.444444444444445,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      }
+    }
+  },
+  "C": {
+    "audit": {
+      "histories": 90,
+      "original": 80,
+      "pixels_per_direction": 9216,
+      "ray_ties": 0
+    },
+    "policy": {
+      "F_H": {
+        "actions": 540,
+        "added": 235,
+        "added_without_coarse": 95,
+        "address_diff_on_common_extra": 92,
+        "expected_fixed_random_extra": 32.0,
+        "extra_by_event": {
+          "color0": 43,
+          "color1": 49,
+          "remove0": 52,
+          "remove1": 47,
+          "static": 44
+        },
+        "extra_by_length": [
+          140,
+          95,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 34,
+          "FREE": 201,
+          "PENETRATION": 0
+        },
+        "fixed": 32,
+        "fixed_by_group": [
+          4,
+          12,
+          16
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 348,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.0,
+        "queries": 315,
+        "random_tile_extra": 0.0,
+        "request_xor_ray": 157,
+        "table": {
+          "CONTACT_PASS": 48,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 300,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 192,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 12.0,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "F_RGB": {
+        "actions": 540,
+        "added": 36,
+        "added_without_coarse": 32,
+        "address_diff_on_common_extra": 33,
+        "expected_fixed_random_extra": 32.0,
+        "extra_by_event": {
+          "color0": 1,
+          "color1": 1,
+          "remove0": 16,
+          "remove1": 17,
+          "static": 1
+        },
+        "extra_by_length": [
+          26,
+          10,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 0,
+          "FREE": 36,
+          "PENETRATION": 0
+        },
+        "fixed": 32,
+        "fixed_by_group": [
+          4,
+          12,
+          16
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 348,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.0,
+        "queries": 116,
+        "random_tile_extra": 0.0,
+        "request_xor_ray": 90,
+        "table": {
+          "CONTACT_PASS": 48,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 300,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 192,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 12.0,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "H": {
+        "actions": 540,
+        "added": 120,
+        "added_without_coarse": 74,
+        "address_diff_on_common_extra": 35,
+        "expected_fixed_random_extra": 32.0,
+        "extra_by_event": {
+          "color0": 30,
+          "color1": 30,
+          "remove0": 30,
+          "remove1": 30,
+          "static": 0
+        },
+        "extra_by_length": [
+          72,
+          48,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 12,
+          "FREE": 108,
+          "PENETRATION": 0
+        },
+        "fixed": 32,
+        "fixed_by_group": [
+          4,
+          12,
+          16
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 348,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.0,
+        "queries": 200,
+        "random_tile_extra": 0.0,
+        "request_xor_ray": 0,
+        "table": {
+          "CONTACT_PASS": 48,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 300,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 192,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 12.0,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "change": {
+        "actions": 540,
+        "added": 120,
+        "added_without_coarse": 74,
+        "address_diff_on_common_extra": 22,
+        "expected_fixed_random_extra": 32.0,
+        "extra_by_event": {
+          "color0": 30,
+          "color1": 30,
+          "remove0": 30,
+          "remove1": 30,
+          "static": 0
+        },
+        "extra_by_length": [
+          72,
+          48,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 12,
+          "FREE": 108,
+          "PENETRATION": 0
+        },
+        "fixed": 32,
+        "fixed_by_group": [
+          4,
+          12,
+          16
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 348,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.0,
+        "queries": 200,
+        "random_tile_extra": 0.0,
+        "request_xor_ray": 0,
+        "table": {
+          "CONTACT_PASS": 48,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 300,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 192,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 12.0,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "new_only": {
+        "actions": 540,
+        "added": 0,
+        "added_without_coarse": 0,
+        "address_diff_on_common_extra": 0,
+        "expected_fixed_random_extra": 32.0,
+        "extra_by_event": {
+          "color0": 0,
+          "color1": 0,
+          "remove0": 0,
+          "remove1": 0,
+          "static": 0
+        },
+        "extra_by_length": [
+          0,
+          0,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 0,
+          "FREE": 0,
+          "PENETRATION": 0
+        },
+        "fixed": 32,
+        "fixed_by_group": [
+          4,
+          12,
+          16
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 348,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.0,
+        "queries": 80,
+        "random_tile_extra": 0.0,
+        "request_xor_ray": 120,
+        "table": {
+          "CONTACT_PASS": 48,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 300,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 192,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 12.0,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "original": {
+        "actions": 540,
+        "added": 0,
+        "added_without_coarse": 0,
+        "address_diff_on_common_extra": 0,
+        "expected_fixed_random_extra": 32.0,
+        "extra_by_event": {
+          "color0": 0,
+          "color1": 0,
+          "remove0": 0,
+          "remove1": 0,
+          "static": 0
+        },
+        "extra_by_length": [
+          0,
+          0,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 0,
+          "FREE": 0,
+          "PENETRATION": 0
+        },
+        "fixed": 32,
+        "fixed_by_group": [
+          4,
+          12,
+          16
+        ],
+        "new_cases": [],
+        "normal_pass": 348,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.0,
+        "queries": 80,
+        "random_tile_extra": 0.0,
+        "request_xor_ray": 120,
+        "table": {
+          "CONTACT_PASS": 48,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 300,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 192,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 12.0,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "outside": {
+        "actions": 540,
+        "added": 120,
+        "added_without_coarse": 74,
+        "address_diff_on_common_extra": 0,
+        "expected_fixed_random_extra": 32.0,
+        "extra_by_event": {
+          "color0": 30,
+          "color1": 30,
+          "remove0": 30,
+          "remove1": 30,
+          "static": 0
+        },
+        "extra_by_length": [
+          72,
+          48,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 12,
+          "FREE": 108,
+          "PENETRATION": 0
+        },
+        "fixed": 32,
+        "fixed_by_group": [
+          4,
+          12,
+          16
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 348,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.0,
+        "queries": 200,
+        "random_tile_extra": 0.0,
+        "request_xor_ray": 0,
+        "table": {
+          "CONTACT_PASS": 48,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 300,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 192,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 12.0,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "ray": {
+        "actions": 540,
+        "added": 120,
+        "added_without_coarse": 74,
+        "address_diff_on_common_extra": 0,
+        "expected_fixed_random_extra": 32.0,
+        "extra_by_event": {
+          "color0": 30,
+          "color1": 30,
+          "remove0": 30,
+          "remove1": 30,
+          "static": 0
+        },
+        "extra_by_length": [
+          72,
+          48,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 12,
+          "FREE": 108,
+          "PENETRATION": 0
+        },
+        "fixed": 32,
+        "fixed_by_group": [
+          4,
+          12,
+          16
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 348,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.0,
+        "queries": 200,
+        "random_tile_extra": 0.0,
+        "request_xor_ray": 0,
+        "table": {
+          "CONTACT_PASS": 48,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 300,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 192,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 12.0,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "tie": {
+        "actions": 540,
+        "added": 120,
+        "added_without_coarse": 74,
+        "address_diff_on_common_extra": 0,
+        "expected_fixed_random_extra": 32.0,
+        "extra_by_event": {
+          "color0": 30,
+          "color1": 30,
+          "remove0": 30,
+          "remove1": 30,
+          "static": 0
+        },
+        "extra_by_length": [
+          72,
+          48,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 12,
+          "FREE": 108,
+          "PENETRATION": 0
+        },
+        "fixed": 32,
+        "fixed_by_group": [
+          4,
+          12,
+          16
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 348,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.0,
+        "queries": 200,
+        "random_tile_extra": 0.0,
+        "request_xor_ray": 0,
+        "table": {
+          "CONTACT_PASS": 48,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 300,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 192,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 12.0,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      },
+      "wrong": {
+        "actions": 540,
+        "added": 120,
+        "added_without_coarse": 74,
+        "address_diff_on_common_extra": 20,
+        "expected_fixed_random_extra": 32.0,
+        "extra_by_event": {
+          "color0": 30,
+          "color1": 30,
+          "remove0": 30,
+          "remove1": 30,
+          "static": 0
+        },
+        "extra_by_length": [
+          72,
+          48,
+          0
+        ],
+        "extra_truth": {
+          "CONTACT": 12,
+          "FREE": 108,
+          "PENETRATION": 0
+        },
+        "fixed": 32,
+        "fixed_by_group": [
+          4,
+          12,
+          16
+        ],
+        "gains": 0,
+        "losses": 0,
+        "new_cases": [],
+        "normal_pass": 348,
+        "normal_reject": 0,
+        "oracle_random_extra": 0.0,
+        "queries": 200,
+        "random_tile_extra": 0.0,
+        "request_xor_ray": 0,
+        "table": {
+          "CONTACT_PASS": 48,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 300,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 192,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unasked": 0,
+        "unavailable": 0,
+        "uniform_address_expected": 12.0,
+        "unknown": 0,
+        "unsafe_pass": 0,
+        "wrong_address": 0
+      }
+    }
+  }
+}

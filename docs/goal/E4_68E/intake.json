@@ -1,0 +1,354 @@
+{
+  "f3lecs1": {
+    "commit": "22d497721b0686fe66487ff42b12788b4962be7c",
+    "data": {
+      "candidates": 1326,
+      "counts": {
+        "dispatch": {
+          "ALT_BLOCK": 332,
+          "ALT_CONTACT": 4,
+          "ALT_FREE": 912,
+          "ORIGINAL_BLOCK": 13,
+          "ORIGINAL_FREE": 26,
+          "STOP_FREE": 39
+        },
+        "evidence": {
+          "BLOCK_LOCATABLE_PROXY": 79,
+          "BLOCK_LOCATABLE_WORLD_PROXY": 28,
+          "BLOCK_OBJECT_ONLY": 4,
+          "BLOCK_UNDETERMINED": 234,
+          "CONTACT_LOCATABLE_PROXY": 1,
+          "CONTACT_LOCATABLE_WORLD_PROXY": 3,
+          "FREE_NOT_APPLICABLE": 977
+        },
+        "flip_block": {
+          "LOCATABLE_PROXY": 50,
+          "OBJECT_ONLY": 4
+        },
+        "flip_event_frame": {
+          "0": 40,
+          "11": 1,
+          "27": 1,
+          "28": 3,
+          "30": 1,
+          "31": 1,
+          "33": 2,
+          "34": 1,
+          "None": 4
+        },
+        "flip_local_refutation": {
+          "False": 52,
+          "True": 2
+        },
+        "flip_owner": {
+          "active": 54
+        },
+        "hazard_flips": {
+          "prismatic": 26,
+          "revolute": 19
+        },
+        "labels": {
+          "BLOCK": 345,
+          "CONTACT": 4,
+          "FREE": 977
+        },
+        "parents": {
+          "Sample_000001": 2,
+          "Sample_000002": 3,
+          "Sample_000003": 10,
+          "Sample_000004": 6,
+          "Sample_000005": 1,
+          "Sample_000006": 2,
+          "Sample_000007": 4,
+          "Sample_000008": 4,
+          "Sample_000009": 3,
+          "Sample_000010": 2,
+          "Sample_000011": 2,
+          "Sample_000012": 3,
+          "Sample_000013": 3
+        },
+        "roles": {
+          "ALT": 32,
+          "ORIGINAL": 13
+        },
+        "trios": {
+          "BLOCK_BLOCK_BLOCK": 97,
+          "BLOCK_BLOCK_FREE": 9,
+          "BLOCK_CONTACT_FREE": 1,
+          "BLOCK_FREE_FREE": 35,
+          "CONTACT_CONTACT_CONTACT": 1,
+          "FREE_FREE_FREE": 299
+        }
+      },
+      "histories": 39,
+      "parents": 13,
+      "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c"
+    },
+    "end": "2026-12-29T13:36:07Z",
+    "exit": "0",
+    "files": {
+      "check_f3.py": "611698a6d7a73fca4818345408b62dcb0224e07ca3df5e19844bda6bd2eb07a1",
+      "error": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "hash": "ac11db95a31f8b43bc67c31496cadf1c6a7d98f5c145b5a0684c6e0e99f278ba",
+      "intake.sh": "b55267b9b55dfa0d5abf6dc8d9c879e5116845f259c4b5ce3682a5c26468780f",
+      "result.json": "2fbee4aef57a379fbe3048563e097ef5fe2440c6adcb042ea61f4219081cbc96"
+    },
+    "start": "2026-12-29T13:32:35Z"
+  },
+  "frame1": {
+    "commit": "22d497721b0686fe66487ff42b12788b4962be7c",
+    "data": {
+      "counts": {
+        "affected_block": {
+          "active": 50,
+          "before_only": 0,
+          "frame48": 50,
+          "grid4_match": 50,
+          "interior_only": 0,
+          "n": 54,
+          "old_grid4_match": 47,
+          "radius_10": 50,
+          "radius_20": 50,
+          "radius_5": 50,
+          "zero_and_final": 40
+        },
+        "danger_pairs": {
+          "n": 90,
+          "same_pose_sequence": 90
+        },
+        "equal_all": {
+          "combined": 0,
+          "depth": 0,
+          "rgb": 0,
+          "valid_mask": 87
+        },
+        "equal_at_0": {
+          "combined": 0,
+          "depth": 0,
+          "rgb": 0,
+          "valid_mask": 90
+        },
+        "equal_at_24": {
+          "combined": 0,
+          "depth": 0,
+          "rgb": 0,
+          "valid_mask": 90
+        },
+        "equal_at_36": {
+          "combined": 0,
+          "depth": 0,
+          "rgb": 0,
+          "valid_mask": 90
+        },
+        "equal_at_47": {
+          "combined": 0,
+          "depth": 0,
+          "rgb": 0,
+          "valid_mask": 90
+        },
+        "history_pairs": {
+          "n": 39,
+          "same_pose_sequence": 39
+        },
+        "last_frame_with_difference": {
+          "47": 90
+        }
+      },
+      "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c"
+    },
+    "end": "2026-12-29T13:37:21Z",
+    "exit": "0",
+    "files": {
+      "audit.sh": "159cc64fcaa454b7c31dc064a35120f5de45d5dfed76abc3041e384d8b4da40d",
+      "check_f3.py": "611698a6d7a73fca4818345408b62dcb0224e07ca3df5e19844bda6bd2eb07a1",
+      "error": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "frame_audit.py": "7ea37318912997c8c22adcdbc984c8d7126cfa55b488bb625004643f6e3f34eb",
+      "result.json": "54ef4f92c3721f183a0eba860e5174bfbd8fd4bebc5e7fe79c6989c1755d0619",
+      "source.sha256": "82d413905a95d7f104e1a3d2d94454f8c380806f27481b4209c8d1b2d811e684"
+    },
+    "start": "2026-12-29T13:37:18Z"
+  },
+  "pack_run": {
+    "bulk_paused": true,
+    "commit": "22d497721b0686fe66487ff42b12788b4962be7c",
+    "counters": {
+      "a0_clock_cells": 936,
+      "active_contact_links": 1693602,
+      "bracket_checks": 1171,
+      "censored_fixed": 21,
+      "censored_joint_upper_corrected": 19,
+      "clear_physical_prefixes": 869,
+      "derived_length_probes": 4671,
+      "fixed_probe_False": 2181,
+      "fixed_probe_None": 10044,
+      "fixed_probe_True": 760,
+      "fixed_witnesses": 265,
+      "historical_projection_tests": 147426300,
+      "independent_full_point_sweeps": 2650,
+      "lecs_single_action": 1326,
+      "legacy_pilot_runs": 1,
+      "native_length_pairs": 390,
+      "negative_api_tests": 65,
+      "owner_bank_reads": 39,
+      "pilot_edges_identical": 1076,
+      "pilot_pixels_identical": 1243,
+      "tensor_only_children": 78,
+      "trajectory_pairs": 51147900,
+      "verified_active_pixels": 1504350,
+      "verified_candidates": 1326,
+      "verified_joint_poses": 1911,
+      "verified_root_poses": 1911,
+      "verified_wait_intervals": 156
+    },
+    "denials": 260,
+    "differences": 0,
+    "end": "2026-12-29T13:38:13Z",
+    "exit": "0",
+    "external_signoff": "PENDING_LECS",
+    "files": {
+      "F3_13_joint_v2_verify_01.log": "1f447aaa14c81e327bbe00d31fe3697f6511c679e820aa7aa1a1e606f1fd0b78",
+      "F3_13_joint_v2_verify_02.log": "9342e6fa041e02fc90eca0f5ba55f7f65fc24f2fd84745346770990c416dc891",
+      "F3_13_joint_v2_verify_03.log": "4e599633b7f458253f8e0ed91ca35495ecac368c1ca08440b760daf76e743224",
+      "F3_13_joint_v2_verify_04.log": "65441d0c0ad9ca6b967dfed4b30ae32916c16d5f789055fc25ee4818214d580b",
+      "F3_13_joint_v2_verify_05.log": "b2dc4acfdcfdd14068a9e3454c72c7ec43b225f51a8be126686068be572057ae",
+      "F3_13_joint_v2_verify_06.log": "a4a71ac34d50a16393328cd1c942034106045841d014434a4ec32a2e736b0e73",
+      "F3_13_joint_v2_verify_07.log": "48c24211864ed1a75e4ae1cab44a5f74890ec35780b73c8414651f6b2c42a4ad",
+      "F3_13_joint_v2_verify_08.log": "70cb9fefbaba95d562dce1556a218deec012a6d57f31b67baaf0ccd64fc6cf3c",
+      "F3_13_joint_v2_verify_09.log": "02a172f907f53ccb238bb7bf1f2ed291e274aa992609786e40134ac0c4688626",
+      "F3_13_joint_v2_verify_10.log": "db9537c76e3303929d16aa72ffaca0a05f4751a16afc4572979bbe8bb75a3f32",
+      "F3_13_joint_v2_verify_11.log": "2707d3603110d3425e8ecc46b01f717473e5acf42cd8f7e0e0aa048164250e46",
+      "F3_13_joint_v2_verify_12.log": "1d88f1d46f01a92148a7f79e317f52bc214e68ee6ec155ed3f88e01a2d7898d7",
+      "F3_13_joint_v2_verify_13.log": "8d64e10b83e562cd249ab628e59f0a3d832163590a860846284b980e97c7b159",
+      "check.sh": "3c63622e38c59d356bfedd21244d780918f803bc40ce7ecf28c9d9006bc332e2",
+      "log": "b3e1b88279410456626994101284e776ea667856a4bfa56f40e35ec6968afb84"
+    },
+    "n": 13,
+    "seal": [
+      "OK 848 files, 1326 keyed rows, index sha256 a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+      "OK 848 files, 1326 keyed rows, index sha256 a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c"
+    ],
+    "start": "2026-12-29T13:31:03Z",
+    "status": "PASSED_LOCAL_INTEROP"
+  },
+  "recent1": {
+    "commit": "22d497721b0686fe66487ff42b12788b4962be7c",
+    "data": {
+      "depth": {
+        "own_36": {
+          "depth": 26,
+          "grid": 26,
+          "n": 39,
+          "validity": 0
+        },
+        "own_42": {
+          "depth": 26,
+          "grid": 26,
+          "n": 39,
+          "validity": 0
+        },
+        "own_47": {
+          "depth": 26,
+          "grid": 26,
+          "n": 39,
+          "validity": 0
+        },
+        "pairs_36": {
+          "between_depth": 90,
+          "between_grid": 90,
+          "between_validity": 0,
+          "both_changed_depth": 43,
+          "both_changed_grid": 43,
+          "both_changed_validity": 0,
+          "different_flag_depth": 47,
+          "different_flag_grid": 47,
+          "different_flag_validity": 0,
+          "n": 90
+        },
+        "pairs_42": {
+          "between_depth": 90,
+          "between_grid": 90,
+          "between_validity": 0,
+          "both_changed_depth": 43,
+          "both_changed_grid": 43,
+          "both_changed_validity": 0,
+          "different_flag_depth": 47,
+          "different_flag_grid": 47,
+          "different_flag_validity": 0,
+          "n": 90
+        },
+        "pairs_47": {
+          "between_depth": 90,
+          "between_grid": 90,
+          "between_validity": 0,
+          "both_changed_depth": 43,
+          "both_changed_grid": 43,
+          "both_changed_validity": 0,
+          "different_flag_depth": 47,
+          "different_flag_grid": 47,
+          "different_flag_validity": 0,
+          "n": 90
+        }
+      },
+      "movements": {
+        "contact": {
+          "groups": 2,
+          "n": 4,
+          "scenes": 2
+        },
+        "contacts": 4,
+        "equal_mixed": {
+          "groups": 13,
+          "n": 36,
+          "scenes": 13
+        },
+        "flip": {
+          "groups": 12,
+          "n": 27,
+          "scenes": 12
+        },
+        "groups": 13,
+        "histories": 39,
+        "pairs": 39,
+        "reverse": {
+          "groups": 2,
+          "n": 2,
+          "scenes": 2
+        },
+        "reverse_equal": {
+          "groups": 0,
+          "n": 0,
+          "scenes": 0
+        },
+        "scenes": 13,
+        "stable_block": {
+          "groups": 1,
+          "n": 3,
+          "scenes": 1
+        },
+        "stable_equal": {
+          "groups": 12,
+          "n": 27,
+          "scenes": 12
+        },
+        "stable_free": {
+          "groups": 12,
+          "n": 27,
+          "scenes": 12
+        }
+      },
+      "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c"
+    },
+    "end": "2026-12-29T13:38:29Z",
+    "exit": "0",
+    "files": {
+      "audit.sh": "08d6994f081b44431544c5a8e49318b15d8eda4d5207d427ce3cd723f11b4106",
+      "check_f3.py": "611698a6d7a73fca4818345408b62dcb0224e07ca3df5e19844bda6bd2eb07a1",
+      "error": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "recent_audit.py": "0942708e88708bf6b49c6e34ce499dc26c85ef4af361d234acc72590afa64491",
+      "result.json": "44331bdb743d7a425e82aa4d2de14a40bb67f7bffb4ce9a13c8e6eea0147ec70",
+      "source.sha256": "ce0fffe6a811da6a28d338e7e6507514e606335421931f34844075e0f64d8df6"
+    },
+    "start": "2026-12-29T13:38:28Z"
+  },
+  "stamp": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c"
+}

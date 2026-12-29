@@ -1,0 +1,52 @@
+{
+  "actions": 616,
+  "address_set": 0.12,
+  "anchors": [
+    "H",
+    "geo"
+  ],
+  "arms": [
+    "pair",
+    "blind",
+    "pairGeo",
+    "pairSpace",
+    "static",
+    "H",
+    "geo",
+    "same",
+    "other",
+    "complement"
+  ],
+  "batch": 4,
+  "budget": 96,
+  "clip": 2.0,
+  "conditional_weight": 0.5,
+  "device": "cuda",
+  "epochs": 24,
+  "fits": [
+    "pair",
+    "blind",
+    "pairGeo"
+  ],
+  "learning_rate": 0.002,
+  "loss_columns": [
+    "total",
+    "first",
+    "conditional",
+    "gradient_norm"
+  ],
+  "optimizer": "AdamW",
+  "precision": "float64",
+  "recoverable_actions": 36,
+  "recoverable_misses": 102,
+  "risk": 80,
+  "seeds": [
+    2401,
+    6801,
+    6802
+  ],
+  "support": 61,
+  "train_anchors": "nominal top four plus best other slot if new",
+  "training_misses": 2621,
+  "weight_decay": 0.01
+}

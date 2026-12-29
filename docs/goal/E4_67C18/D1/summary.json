@@ -1,0 +1,113 @@
+{
+  "budget": 4,
+  "clocks": {
+    "early": [
+      0.0,
+      0.3333333333333333,
+      0.6666666666666666,
+      1.0,
+      1.0
+    ],
+    "late": [
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.6666666666666666,
+      1.0
+    ]
+  },
+  "dev": 90,
+  "events": {
+    "excluded": 337,
+    "pairs": 1082448,
+    "positive": 6232,
+    "valid": 7517
+  },
+  "fits": {
+    "H": {
+      "risk": {
+        "iterations": 92,
+        "loss": 0.3210112155570583,
+        "residual": 8.850029549641297e-09
+      },
+      "sensitivity": {
+        "alarm_flip": 112,
+        "changed_top4_set": 1676,
+        "early_higher": 1971,
+        "late_higher": 999,
+        "mean_abs_logit_delta": 0.36198843961686744,
+        "moving": 2970
+      },
+      "sources": {
+        "-1": {
+          "histories": 231,
+          "residual": 1.1709383462843448e-17
+        },
+        "0": {
+          "histories": 177,
+          "residual": 1.1926223897340549e-17
+        },
+        "1": {
+          "histories": 189,
+          "residual": 8.673617379884035e-18
+        },
+        "2": {
+          "histories": 192,
+          "residual": 6.7220534694101275e-18
+        },
+        "3": {
+          "histories": 189,
+          "residual": 1.5720931501039814e-17
+        },
+        "4": {
+          "histories": 177,
+          "residual": 1.734723475976807e-17
+        }
+      }
+    },
+    "geo": {
+      "risk": {
+        "iterations": 86,
+        "loss": 0.31436624974961386,
+        "residual": 9.884719271401055e-09
+      },
+      "sensitivity": {
+        "alarm_flip": 106,
+        "changed_top4_set": 1559,
+        "early_higher": 2009,
+        "late_higher": 961,
+        "mean_abs_logit_delta": 0.35709469216068324,
+        "moving": 2970
+      },
+      "sources": {
+        "-1": {
+          "histories": 231,
+          "residual": 4.228388472693467e-18
+        },
+        "0": {
+          "histories": 177,
+          "residual": 5.204170427930421e-18
+        },
+        "1": {
+          "histories": 189,
+          "residual": 6.288372600415926e-18
+        },
+        "2": {
+          "histories": 192,
+          "residual": 4.7704895589362195e-18
+        },
+        "3": {
+          "histories": 189,
+          "residual": 8.239936510889834e-18
+        },
+        "4": {
+          "histories": 177,
+          "residual": 7.37257477290143e-18
+        }
+      }
+    }
+  },
+  "ridge": 0.001,
+  "teacher_error": 1.3183898417423734e-16,
+  "train": 231
+}

@@ -1,0 +1,3115 @@
+{
+  "actions": 648,
+  "histories": 108,
+  "initial_cost": 269568,
+  "modes": {
+    "all416": {
+      "cost": 416,
+      "extra": 78624,
+      "scenes": {
+        "fixed": {
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          }
+        },
+        "inward": {
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          }
+        },
+        "outward": {
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          }
+        }
+      }
+    },
+    "cover1": {
+      "cost": 1,
+      "extra": 189,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 2,
+          "branch_ambiguous": 98,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 189,
+            "PENETRATION_UNKNOWN": 34
+          },
+          "eliminated_danger": 583,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 189,
+            "PENETRATION_UNKNOWN": 34
+          },
+          "mean_shrink": 0.04796022447431643,
+          "refuted": 0,
+          "removed": 3626,
+          "resolved": 55,
+          "unresolved_danger": 34
+        },
+        "inward": {
+          "ambiguous": 1,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 210,
+            "PENETRATION_UNKNOWN": 112
+          },
+          "eliminated_danger": 450,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 210,
+            "PENETRATION_UNKNOWN": 112
+          },
+          "mean_shrink": 0.01693570382983733,
+          "refuted": 0,
+          "removed": 1624,
+          "resolved": 76,
+          "unresolved_danger": 112
+        },
+        "outward": {
+          "ambiguous": 1,
+          "branch_ambiguous": 95,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 726,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.07180133058326527,
+          "refuted": 56,
+          "removed": 6491,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "cover16": {
+      "cost": 16,
+      "extra": 3024,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 0,
+          "branch_ambiguous": 96,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 357,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 9,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "eliminated_danger": 587,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "mean_shrink": 0.8621993473874454,
+          "refuted": 0,
+          "removed": 90468,
+          "resolved": 88,
+          "unresolved_danger": 33
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "eliminated_danger": 450,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "mean_shrink": 0.7533631378401988,
+          "refuted": 31,
+          "removed": 81195,
+          "resolved": 89,
+          "unresolved_danger": 99
+        },
+        "outward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 94,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 156,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 731,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.9126408711993529,
+          "refuted": 140,
+          "removed": 96732,
+          "resolved": 33,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "cover32": {
+      "cost": 32,
+      "extra": 6048,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 0,
+          "branch_ambiguous": 96,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "eliminated_danger": 587,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "mean_shrink": 0.908979003327864,
+          "refuted": 0,
+          "removed": 97051,
+          "resolved": 89,
+          "unresolved_danger": 33
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "eliminated_danger": 450,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "mean_shrink": 0.8032891621864053,
+          "refuted": 34,
+          "removed": 88015,
+          "resolved": 89,
+          "unresolved_danger": 99
+        },
+        "outward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 94,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 731,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.9613833761234011,
+          "refuted": 173,
+          "removed": 103579,
+          "resolved": 41,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "cover4": {
+      "cost": 4,
+      "extra": 756,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 0,
+          "branch_ambiguous": 96,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "eliminated_danger": 587,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "mean_shrink": 0.2687756778334244,
+          "refuted": 0,
+          "removed": 24946,
+          "resolved": 56,
+          "unresolved_danger": 33
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "eliminated_danger": 450,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "mean_shrink": 0.18091706048043507,
+          "refuted": 15,
+          "removed": 17869,
+          "resolved": 89,
+          "unresolved_danger": 99
+        },
+        "outward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 94,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 731,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.3052581530761874,
+          "refuted": 91,
+          "removed": 29527,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "left1": {
+      "cost": 1,
+      "extra": 189,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 2,
+          "branch_ambiguous": 97,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 189,
+            "PENETRATION_UNKNOWN": 34
+          },
+          "eliminated_danger": 548,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 189,
+            "PENETRATION_UNKNOWN": 34
+          },
+          "mean_shrink": 0.0533793726828018,
+          "refuted": 0,
+          "removed": 4336,
+          "resolved": 55,
+          "unresolved_danger": 34
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 111,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 196,
+            "PENETRATION_UNKNOWN": 126
+          },
+          "eliminated_danger": 426,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 196,
+            "PENETRATION_UNKNOWN": 126
+          },
+          "mean_shrink": 0.025809035512371164,
+          "refuted": 2,
+          "removed": 2842,
+          "resolved": 62,
+          "unresolved_danger": 126
+        },
+        "outward": {
+          "ambiguous": 2,
+          "branch_ambiguous": 106,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 714,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.0708757726838294,
+          "refuted": 32,
+          "removed": 6578,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "left16": {
+      "cost": 16,
+      "extra": 3024,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 2,
+          "branch_ambiguous": 97,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 189,
+            "PENETRATION_UNKNOWN": 34
+          },
+          "eliminated_danger": 548,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 189,
+            "PENETRATION_UNKNOWN": 34
+          },
+          "mean_shrink": 0.45271727638844206,
+          "refuted": 0,
+          "removed": 48037,
+          "resolved": 55,
+          "unresolved_danger": 34
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 111,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 196,
+            "PENETRATION_UNKNOWN": 126
+          },
+          "eliminated_danger": 426,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 196,
+            "PENETRATION_UNKNOWN": 126
+          },
+          "mean_shrink": 0.40839618873856764,
+          "refuted": 7,
+          "removed": 44947,
+          "resolved": 62,
+          "unresolved_danger": 126
+        },
+        "outward": {
+          "ambiguous": 2,
+          "branch_ambiguous": 106,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 714,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.46815411098765825,
+          "refuted": 54,
+          "removed": 49919,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "left32": {
+      "cost": 32,
+      "extra": 6048,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 2,
+          "branch_ambiguous": 97,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 189,
+            "PENETRATION_UNKNOWN": 34
+          },
+          "eliminated_danger": 548,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 189,
+            "PENETRATION_UNKNOWN": 34
+          },
+          "mean_shrink": 0.45271727638844206,
+          "refuted": 0,
+          "removed": 48037,
+          "resolved": 55,
+          "unresolved_danger": 34
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 111,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 196,
+            "PENETRATION_UNKNOWN": 126
+          },
+          "eliminated_danger": 426,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 196,
+            "PENETRATION_UNKNOWN": 126
+          },
+          "mean_shrink": 0.40839618873856764,
+          "refuted": 7,
+          "removed": 44947,
+          "resolved": 62,
+          "unresolved_danger": 126
+        },
+        "outward": {
+          "ambiguous": 2,
+          "branch_ambiguous": 106,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 714,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.46815411098765825,
+          "refuted": 54,
+          "removed": 49919,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "left4": {
+      "cost": 4,
+      "extra": 756,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 2,
+          "branch_ambiguous": 97,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 189,
+            "PENETRATION_UNKNOWN": 34
+          },
+          "eliminated_danger": 548,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 189,
+            "PENETRATION_UNKNOWN": 34
+          },
+          "mean_shrink": 0.2277800995483236,
+          "refuted": 0,
+          "removed": 21457,
+          "resolved": 55,
+          "unresolved_danger": 34
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 111,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 196,
+            "PENETRATION_UNKNOWN": 126
+          },
+          "eliminated_danger": 426,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 196,
+            "PENETRATION_UNKNOWN": 126
+          },
+          "mean_shrink": 0.18140344608816078,
+          "refuted": 6,
+          "removed": 18053,
+          "resolved": 62,
+          "unresolved_danger": 126
+        },
+        "outward": {
+          "ambiguous": 2,
+          "branch_ambiguous": 106,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 714,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.24347210010815035,
+          "refuted": 53,
+          "removed": 23359,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "mixed1": {
+      "cost": 1,
+      "extra": 189,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 3,
+          "branch_ambiguous": 98,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 188,
+            "PENETRATION_UNKNOWN": 35
+          },
+          "eliminated_danger": 581,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 188,
+            "PENETRATION_UNKNOWN": 35
+          },
+          "mean_shrink": 0.051382028549260945,
+          "refuted": 0,
+          "removed": 4015,
+          "resolved": 54,
+          "unresolved_danger": 35
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "eliminated_danger": 450,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "mean_shrink": 0.004622957917689952,
+          "refuted": 0,
+          "removed": 340,
+          "resolved": 89,
+          "unresolved_danger": 99
+        },
+        "outward": {
+          "ambiguous": 3,
+          "branch_ambiguous": 111,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 705,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.07872740716037686,
+          "refuted": 30,
+          "removed": 7678,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "mixed16": {
+      "cost": 16,
+      "extra": 3024,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 0,
+          "branch_ambiguous": 96,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 341,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 25,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "eliminated_danger": 587,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "mean_shrink": 0.7885021404946599,
+          "refuted": 0,
+          "removed": 82104,
+          "resolved": 72,
+          "unresolved_danger": 33
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "eliminated_danger": 450,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "mean_shrink": 0.6828122993532014,
+          "refuted": 34,
+          "removed": 73068,
+          "resolved": 89,
+          "unresolved_danger": 99
+        },
+        "outward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 94,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 341,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 173,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 731,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.8409065132901973,
+          "refuted": 173,
+          "removed": 88632,
+          "resolved": 16,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "mixed32": {
+      "cost": 32,
+      "extra": 6048,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 0,
+          "branch_ambiguous": 96,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "eliminated_danger": 587,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "mean_shrink": 0.908979003327864,
+          "refuted": 0,
+          "removed": 97051,
+          "resolved": 89,
+          "unresolved_danger": 33
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "eliminated_danger": 450,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "mean_shrink": 0.8032891621864053,
+          "refuted": 34,
+          "removed": 88015,
+          "resolved": 89,
+          "unresolved_danger": 99
+        },
+        "outward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 94,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 731,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.9613833761234011,
+          "refuted": 173,
+          "removed": 103579,
+          "resolved": 41,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "mixed4": {
+      "cost": 4,
+      "extra": 756,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 0,
+          "branch_ambiguous": 96,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "eliminated_danger": 587,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "mean_shrink": 0.1965012453353474,
+          "refuted": 0,
+          "removed": 16564,
+          "resolved": 56,
+          "unresolved_danger": 33
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "eliminated_danger": 450,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "mean_shrink": 0.08673781116401715,
+          "refuted": 14,
+          "removed": 7386,
+          "resolved": 89,
+          "unresolved_danger": 99
+        },
+        "outward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 94,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 731,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.25434222615169494,
+          "refuted": 149,
+          "removed": 24016,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "near1": {
+      "cost": 1,
+      "extra": 189,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 0,
+          "branch_ambiguous": 96,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "eliminated_danger": 587,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "mean_shrink": 0.04625493194006225,
+          "refuted": 0,
+          "removed": 3497,
+          "resolved": 56,
+          "unresolved_danger": 33
+        },
+        "inward": {
+          "ambiguous": 1,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 210,
+            "PENETRATION_UNKNOWN": 112
+          },
+          "eliminated_danger": 450,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 210,
+            "PENETRATION_UNKNOWN": 112
+          },
+          "mean_shrink": 0.015278919371255724,
+          "refuted": 0,
+          "removed": 1567,
+          "resolved": 76,
+          "unresolved_danger": 112
+        },
+        "outward": {
+          "ambiguous": 1,
+          "branch_ambiguous": 95,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 729,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.07007525157738542,
+          "refuted": 58,
+          "removed": 6352,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "near16": {
+      "cost": 16,
+      "extra": 3024,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 0,
+          "branch_ambiguous": 96,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 341,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 25,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "eliminated_danger": 587,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "mean_shrink": 0.7865968698563603,
+          "refuted": 0,
+          "removed": 81880,
+          "resolved": 72,
+          "unresolved_danger": 33
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "eliminated_danger": 450,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "mean_shrink": 0.6809070287149017,
+          "refuted": 34,
+          "removed": 72844,
+          "resolved": 89,
+          "unresolved_danger": 99
+        },
+        "outward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 94,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 341,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 173,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 731,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.8390012426518973,
+          "refuted": 173,
+          "removed": 88408,
+          "resolved": 16,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "near32": {
+      "cost": 32,
+      "extra": 6048,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 0,
+          "branch_ambiguous": 96,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "eliminated_danger": 587,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "mean_shrink": 0.908979003327864,
+          "refuted": 0,
+          "removed": 97051,
+          "resolved": 89,
+          "unresolved_danger": 33
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "eliminated_danger": 450,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "mean_shrink": 0.8032891621864053,
+          "refuted": 34,
+          "removed": 88015,
+          "resolved": 89,
+          "unresolved_danger": 99
+        },
+        "outward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 94,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 731,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.9613833761234011,
+          "refuted": 173,
+          "removed": 103579,
+          "resolved": 41,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "near4": {
+      "cost": 4,
+      "extra": 756,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 0,
+          "branch_ambiguous": 96,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "eliminated_danger": 587,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "mean_shrink": 0.1847143849906221,
+          "refuted": 0,
+          "removed": 15450,
+          "resolved": 56,
+          "unresolved_danger": 33
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "eliminated_danger": 450,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "mean_shrink": 0.11817596714359559,
+          "refuted": 28,
+          "removed": 10782,
+          "resolved": 89,
+          "unresolved_danger": 99
+        },
+        "outward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 94,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 731,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.2399541690501617,
+          "refuted": 151,
+          "removed": 22495,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "right1": {
+      "cost": 1,
+      "extra": 189,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 1,
+          "branch_ambiguous": 97,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 188,
+            "PENETRATION_UNKNOWN": 35
+          },
+          "eliminated_danger": 582,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 188,
+            "PENETRATION_UNKNOWN": 35
+          },
+          "mean_shrink": 0.04629798064386209,
+          "refuted": 0,
+          "removed": 3650,
+          "resolved": 54,
+          "unresolved_danger": 35
+        },
+        "inward": {
+          "ambiguous": 2,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 208,
+            "PENETRATION_UNKNOWN": 114
+          },
+          "eliminated_danger": 447,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 208,
+            "PENETRATION_UNKNOWN": 114
+          },
+          "mean_shrink": 0.027663233779110633,
+          "refuted": 12,
+          "removed": 2083,
+          "resolved": 74,
+          "unresolved_danger": 114
+        },
+        "outward": {
+          "ambiguous": 3,
+          "branch_ambiguous": 97,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 724,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.07296702796231262,
+          "refuted": 29,
+          "removed": 7031,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "right16": {
+      "cost": 16,
+      "extra": 3024,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 1,
+          "branch_ambiguous": 97,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 188,
+            "PENETRATION_UNKNOWN": 35
+          },
+          "eliminated_danger": 582,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 188,
+            "PENETRATION_UNKNOWN": 35
+          },
+          "mean_shrink": 0.4372158145227555,
+          "refuted": 0,
+          "removed": 47877,
+          "resolved": 54,
+          "unresolved_danger": 35
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 208,
+            "PENETRATION_UNKNOWN": 114
+          },
+          "eliminated_danger": 447,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 208,
+            "PENETRATION_UNKNOWN": 114
+          },
+          "mean_shrink": 0.38970987404226054,
+          "refuted": 27,
+          "removed": 42780,
+          "resolved": 74,
+          "unresolved_danger": 114
+        },
+        "outward": {
+          "ambiguous": 1,
+          "branch_ambiguous": 95,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 727,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.46442685648123816,
+          "refuted": 61,
+          "removed": 51372,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "right32": {
+      "cost": 32,
+      "extra": 6048,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 1,
+          "branch_ambiguous": 97,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 188,
+            "PENETRATION_UNKNOWN": 35
+          },
+          "eliminated_danger": 582,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 188,
+            "PENETRATION_UNKNOWN": 35
+          },
+          "mean_shrink": 0.4372158145227555,
+          "refuted": 0,
+          "removed": 47877,
+          "resolved": 54,
+          "unresolved_danger": 35
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 208,
+            "PENETRATION_UNKNOWN": 114
+          },
+          "eliminated_danger": 447,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 208,
+            "PENETRATION_UNKNOWN": 114
+          },
+          "mean_shrink": 0.38970987404226054,
+          "refuted": 27,
+          "removed": 42780,
+          "resolved": 74,
+          "unresolved_danger": 114
+        },
+        "outward": {
+          "ambiguous": 1,
+          "branch_ambiguous": 95,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 727,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.46442685648123816,
+          "refuted": 61,
+          "removed": 51372,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "right4": {
+      "cost": 4,
+      "extra": 756,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 1,
+          "branch_ambiguous": 97,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 188,
+            "PENETRATION_UNKNOWN": 35
+          },
+          "eliminated_danger": 582,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 188,
+            "PENETRATION_UNKNOWN": 35
+          },
+          "mean_shrink": 0.22644927415017638,
+          "refuted": 0,
+          "removed": 22507,
+          "resolved": 54,
+          "unresolved_danger": 35
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 208,
+            "PENETRATION_UNKNOWN": 114
+          },
+          "eliminated_danger": 447,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 208,
+            "PENETRATION_UNKNOWN": 114
+          },
+          "mean_shrink": 0.17835213621815763,
+          "refuted": 27,
+          "removed": 17350,
+          "resolved": 74,
+          "unresolved_danger": 114
+        },
+        "outward": {
+          "ambiguous": 1,
+          "branch_ambiguous": 95,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 727,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.2535963100867711,
+          "refuted": 61,
+          "removed": 25991,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "spread1": {
+      "cost": 1,
+      "extra": 189,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 188,
+          "branch_ambiguous": 188,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "eliminated_danger": 0,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "mean_shrink": 0.0,
+          "refuted": 0,
+          "removed": 0,
+          "resolved": 0,
+          "unresolved_danger": 89
+        },
+        "inward": {
+          "ambiguous": 188,
+          "branch_ambiguous": 188,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "eliminated_danger": 0,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "mean_shrink": 0.0,
+          "refuted": 0,
+          "removed": 0,
+          "resolved": 0,
+          "unresolved_danger": 188
+        },
+        "outward": {
+          "ambiguous": 188,
+          "branch_ambiguous": 188,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 0,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.0,
+          "refuted": 0,
+          "removed": 0,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "spread16": {
+      "cost": 16,
+      "extra": 3024,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 136,
+          "branch_ambiguous": 170,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "eliminated_danger": 156,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "mean_shrink": 0.045748023251652434,
+          "refuted": 0,
+          "removed": 4393,
+          "resolved": 0,
+          "unresolved_danger": 89
+        },
+        "inward": {
+          "ambiguous": 136,
+          "branch_ambiguous": 168,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 136,
+            "PENETRATION_UNKNOWN": 186
+          },
+          "eliminated_danger": 115,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 136,
+            "PENETRATION_UNKNOWN": 186
+          },
+          "mean_shrink": 0.04011914785022696,
+          "refuted": 0,
+          "removed": 3903,
+          "resolved": 2,
+          "unresolved_danger": 186
+        },
+        "outward": {
+          "ambiguous": 134,
+          "branch_ambiguous": 155,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 208,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.051454615283350574,
+          "refuted": 0,
+          "removed": 4950,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "spread32": {
+      "cost": 32,
+      "extra": 6048,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 70,
+          "branch_ambiguous": 134,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 160,
+            "PENETRATION_UNKNOWN": 63
+          },
+          "eliminated_danger": 371,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 160,
+            "PENETRATION_UNKNOWN": 63
+          },
+          "mean_shrink": 0.09121729469990944,
+          "refuted": 0,
+          "removed": 9297,
+          "resolved": 26,
+          "unresolved_danger": 63
+        },
+        "inward": {
+          "ambiguous": 70,
+          "branch_ambiguous": 138,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 165,
+            "PENETRATION_UNKNOWN": 157
+          },
+          "eliminated_danger": 290,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 165,
+            "PENETRATION_UNKNOWN": 157
+          },
+          "mean_shrink": 0.08260314698920802,
+          "refuted": 0,
+          "removed": 8391,
+          "resolved": 31,
+          "unresolved_danger": 157
+        },
+        "outward": {
+          "ambiguous": 63,
+          "branch_ambiguous": 117,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 490,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.105200935888795,
+          "refuted": 2,
+          "removed": 11076,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "spread4": {
+      "cost": 4,
+      "extra": 756,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 188,
+          "branch_ambiguous": 188,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "eliminated_danger": 0,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 89
+          },
+          "mean_shrink": 0.0,
+          "refuted": 0,
+          "removed": 0,
+          "resolved": 0,
+          "unresolved_danger": 89
+        },
+        "inward": {
+          "ambiguous": 188,
+          "branch_ambiguous": 188,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "eliminated_danger": 0,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 188
+          },
+          "mean_shrink": 0.0,
+          "refuted": 0,
+          "removed": 0,
+          "resolved": 0,
+          "unresolved_danger": 188
+        },
+        "outward": {
+          "ambiguous": 188,
+          "branch_ambiguous": 188,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 0,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.0,
+          "refuted": 0,
+          "removed": 0,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "stab1": {
+      "cost": 1,
+      "extra": 189,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 0,
+          "branch_ambiguous": 96,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "eliminated_danger": 587,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "mean_shrink": 0.04625493194006225,
+          "refuted": 0,
+          "removed": 3497,
+          "resolved": 56,
+          "unresolved_danger": 33
+        },
+        "inward": {
+          "ambiguous": 1,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 210,
+            "PENETRATION_UNKNOWN": 112
+          },
+          "eliminated_danger": 450,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 210,
+            "PENETRATION_UNKNOWN": 112
+          },
+          "mean_shrink": 0.015278919371255724,
+          "refuted": 0,
+          "removed": 1567,
+          "resolved": 76,
+          "unresolved_danger": 112
+        },
+        "outward": {
+          "ambiguous": 1,
+          "branch_ambiguous": 95,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 729,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.07007525157738542,
+          "refuted": 58,
+          "removed": 6352,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "stab16": {
+      "cost": 16,
+      "extra": 3024,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 0,
+          "branch_ambiguous": 96,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 357,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 9,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "eliminated_danger": 587,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "mean_shrink": 0.8018256165531573,
+          "refuted": 0,
+          "removed": 82826,
+          "resolved": 88,
+          "unresolved_danger": 33
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "eliminated_danger": 450,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "mean_shrink": 0.6955433049623725,
+          "refuted": 33,
+          "removed": 73753,
+          "resolved": 89,
+          "unresolved_danger": 99
+        },
+        "outward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 94,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 360,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 154,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 731,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.8545813521594892,
+          "refuted": 172,
+          "removed": 89375,
+          "resolved": 35,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "stab32": {
+      "cost": 32,
+      "extra": 6048,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 0,
+          "branch_ambiguous": 96,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 358,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 8,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "eliminated_danger": 587,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "mean_shrink": 0.908979003327864,
+          "refuted": 0,
+          "removed": 97051,
+          "resolved": 89,
+          "unresolved_danger": 33
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "eliminated_danger": 450,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "mean_shrink": 0.8032891621864053,
+          "refuted": 34,
+          "removed": 88015,
+          "resolved": 89,
+          "unresolved_danger": 99
+        },
+        "outward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 94,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 366,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 148,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 731,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.9613833761234011,
+          "refuted": 173,
+          "removed": 103579,
+          "resolved": 41,
+          "unresolved_danger": 0
+        }
+      }
+    },
+    "stab4": {
+      "cost": 4,
+      "extra": 756,
+      "scenes": {
+        "fixed": {
+          "ambiguous": 0,
+          "branch_ambiguous": 96,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "eliminated_danger": 587,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 59,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 41,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 190,
+            "PENETRATION_UNKNOWN": 33
+          },
+          "mean_shrink": 0.1847143849906221,
+          "refuted": 0,
+          "removed": 15450,
+          "resolved": 56,
+          "unresolved_danger": 33
+        },
+        "inward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 99,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "eliminated_danger": 450,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 1,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 0,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 223,
+            "PENETRATION_UNKNOWN": 99
+          },
+          "mean_shrink": 0.11817596714359559,
+          "refuted": 28,
+          "removed": 10782,
+          "resolved": 89,
+          "unresolved_danger": 99
+        },
+        "outward": {
+          "ambiguous": 0,
+          "branch_ambiguous": 94,
+          "carry": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "eliminated_danger": 731,
+          "false_pass": 0,
+          "false_reject": 0,
+          "fresh": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 325,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 189,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 134,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "mean_shrink": 0.2399541690501617,
+          "refuted": 151,
+          "removed": 22495,
+          "resolved": 0,
+          "unresolved_danger": 0
+        }
+      }
+    }
+  },
+  "pending": 189,
+  "scenes": [
+    "inward",
+    "fixed",
+    "outward"
+  ]
+}

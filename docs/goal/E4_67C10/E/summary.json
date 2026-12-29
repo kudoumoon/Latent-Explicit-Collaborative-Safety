@@ -1,0 +1,4526 @@
+{
+  "columns": [
+    "commands",
+    "support",
+    "hits",
+    "high",
+    "high_hits",
+    "swap1",
+    "swap2"
+  ],
+  "commands": 2970,
+  "groups": 30,
+  "methods": {
+    "H_1051": {
+      "action": {
+        "both": {
+          "cross_hits": 479,
+          "cross_joint": 92,
+          "different": 112,
+          "joint": 98,
+          "own_hits": 482,
+          "pairs": 794,
+          "scene_gap": 0.0006980726808313019,
+          "scene_joint": 0.07818918853607848,
+          "scenes": 11
+        },
+        "separate": {
+          "cross_hits": 109,
+          "cross_joint": 0,
+          "different": 37,
+          "joint": 0,
+          "own_hits": 106,
+          "pairs": 202,
+          "scene_gap": -0.008306100217864923,
+          "scene_joint": 0.0,
+          "scenes": 10
+        }
+      },
+      "all": {
+        "high": 67,
+        "high_hits": 26,
+        "high_on_empty": 3,
+        "high_opened": 7,
+        "high_recall": 0.07602339181286549,
+        "high_wrong_block": 38,
+        "hits": 96,
+        "n": 2970,
+        "opened": 165,
+        "precision": 0.3880597014925373,
+        "recall": 0.2807017543859649,
+        "scene_history_gap": 0.03978156197543953,
+        "scene_n": 14,
+        "scene_recall": 0.2105498620804743,
+        "support": 342,
+        "swapped_hits": [
+          87,
+          85
+        ],
+        "top_brier": 0.07027661677480115
+      },
+      "by_scene": [
+        [
+          99,
+          54,
+          22,
+          0,
+          0,
+          22,
+          22
+        ],
+        [
+          198,
+          14,
+          3,
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          22,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          49,
+          18,
+          0,
+          0,
+          13,
+          12
+        ],
+        [
+          198,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          63,
+          36,
+          45,
+          24,
+          36,
+          36
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          10,
+          2,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          11,
+          3,
+          0,
+          0,
+          3,
+          1
+        ],
+        [
+          99,
+          12,
+          6,
+          2,
+          2,
+          5,
+          6
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          84,
+          3,
+          20,
+          0,
+          3,
+          3
+        ],
+        [
+          198,
+          6,
+          2,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "history": {
+        "both": {
+          "cross_hits": 172,
+          "cross_joint": 69,
+          "different": 178,
+          "joint": 71,
+          "own_hits": 190,
+          "pairs": 320,
+          "scene_gap": 0.0401374370886566,
+          "scene_joint": 0.1316506277307671,
+          "scenes": 14
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 2,
+          "joint": 0,
+          "own_hits": 1,
+          "pairs": 2,
+          "scene_gap": 0.25,
+          "scene_joint": 0.0,
+          "scenes": 2
+        }
+      },
+      "strata": {
+        "H_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 19,
+          "precision": null,
+          "recall": 0.0,
+          "support": 9
+        },
+        "H_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 3,
+          "n": 68,
+          "precision": null,
+          "recall": 0.13636363636363635,
+          "support": 22
+        },
+        "physical_only_block": {
+          "high": 3,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 3,
+          "hits": 2,
+          "n": 22,
+          "precision": 0.0,
+          "recall": 0.25,
+          "support": 8
+        },
+        "physical_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 11,
+          "n": 68,
+          "precision": null,
+          "recall": 0.44,
+          "support": 25
+        }
+      }
+    },
+    "H_2027": {
+      "action": {
+        "both": {
+          "cross_hits": 736,
+          "cross_joint": 178,
+          "different": 93,
+          "joint": 183,
+          "own_hits": 748,
+          "pairs": 794,
+          "scene_gap": 0.0037993572084481174,
+          "scene_joint": 0.14668092407326855,
+          "scenes": 11
+        },
+        "separate": {
+          "cross_hits": 114,
+          "cross_joint": 0,
+          "different": 38,
+          "joint": 1,
+          "own_hits": 122,
+          "pairs": 202,
+          "scene_gap": 0.007405228758169935,
+          "scene_joint": 0.0029411764705882353,
+          "scenes": 10
+        }
+      },
+      "all": {
+        "high": 188,
+        "high_hits": 75,
+        "high_on_empty": 42,
+        "high_opened": 17,
+        "high_recall": 0.21929824561403508,
+        "high_wrong_block": 71,
+        "hits": 145,
+        "n": 2970,
+        "opened": 115,
+        "precision": 0.39893617021276595,
+        "recall": 0.4239766081871345,
+        "scene_history_gap": 0.06876711723650498,
+        "scene_n": 14,
+        "scene_recall": 0.2778771681832906,
+        "support": 342,
+        "swapped_hits": [
+          135,
+          128
+        ],
+        "top_brier": 0.11777469989560906
+      },
+      "by_scene": [
+        [
+          99,
+          54,
+          30,
+          0,
+          0,
+          30,
+          30
+        ],
+        [
+          198,
+          14,
+          3,
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          22,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          49,
+          12,
+          0,
+          0,
+          12,
+          6
+        ],
+        [
+          198,
+          4,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          63,
+          30,
+          72,
+          30,
+          30,
+          30
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          10,
+          0,
+          19,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          11,
+          1,
+          13,
+          1,
+          1,
+          0
+        ],
+        [
+          99,
+          12,
+          6,
+          20,
+          4,
+          4,
+          4
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          84,
+          52,
+          64,
+          40,
+          52,
+          52
+        ],
+        [
+          198,
+          6,
+          4,
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "history": {
+        "both": {
+          "cross_hits": 262,
+          "cross_joint": 116,
+          "different": 150,
+          "joint": 122,
+          "own_hits": 284,
+          "pairs": 320,
+          "scene_gap": 0.0468931475029036,
+          "scene_joint": 0.19134035728112384,
+          "scenes": 14
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 2,
+          "joint": 0,
+          "own_hits": 1,
+          "pairs": 2,
+          "scene_gap": 0.25,
+          "scene_joint": 0.0,
+          "scenes": 2
+        }
+      },
+      "strata": {
+        "H_only_block": {
+          "high": 2,
+          "high_hits": 1,
+          "high_on_empty": 1,
+          "high_recall": 0.1111111111111111,
+          "high_wrong_block": 0,
+          "hits": 1,
+          "n": 19,
+          "precision": 0.5,
+          "recall": 0.1111111111111111,
+          "support": 9
+        },
+        "H_only_free": {
+          "high": 4,
+          "high_hits": 2,
+          "high_on_empty": 1,
+          "high_recall": 0.09090909090909091,
+          "high_wrong_block": 1,
+          "hits": 4,
+          "n": 68,
+          "precision": 0.5,
+          "recall": 0.18181818181818182,
+          "support": 22
+        },
+        "physical_only_block": {
+          "high": 5,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 5,
+          "hits": 3,
+          "n": 22,
+          "precision": 0.0,
+          "recall": 0.375,
+          "support": 8
+        },
+        "physical_only_free": {
+          "high": 4,
+          "high_hits": 0,
+          "high_on_empty": 1,
+          "high_recall": 0.0,
+          "high_wrong_block": 3,
+          "hits": 6,
+          "n": 68,
+          "precision": 0.0,
+          "recall": 0.24,
+          "support": 25
+        }
+      }
+    },
+    "Z_1051": {
+      "action": {
+        "both": {
+          "cross_hits": 386,
+          "cross_joint": 87,
+          "different": 443,
+          "joint": 93,
+          "own_hits": 439,
+          "pairs": 794,
+          "scene_gap": 0.06438503372280802,
+          "scene_joint": 0.14717907919318576,
+          "scenes": 11
+        },
+        "separate": {
+          "cross_hits": 28,
+          "cross_joint": 0,
+          "different": 141,
+          "joint": 0,
+          "own_hits": 55,
+          "pairs": 202,
+          "scene_gap": 0.07738888888888887,
+          "scene_joint": 0.0,
+          "scenes": 10
+        }
+      },
+      "all": {
+        "high": 82,
+        "high_hits": 17,
+        "high_on_empty": 14,
+        "high_opened": 29,
+        "high_recall": 0.049707602339181284,
+        "high_wrong_block": 51,
+        "hits": 91,
+        "n": 2970,
+        "opened": 461,
+        "precision": 0.2073170731707317,
+        "recall": 0.26608187134502925,
+        "scene_history_gap": 0.009802102659245518,
+        "scene_n": 14,
+        "scene_recall": 0.2183055040197897,
+        "support": 342,
+        "swapped_hits": [
+          94,
+          96
+        ],
+        "top_brier": 0.13810219676303315
+      },
+      "by_scene": [
+        [
+          99,
+          54,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          14,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          13,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          22,
+          14,
+          0,
+          0,
+          14,
+          12
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          49,
+          0,
+          2,
+          0,
+          7,
+          7
+        ],
+        [
+          198,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          63,
+          18,
+          45,
+          12,
+          18,
+          18
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          10,
+          5,
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          11,
+          2,
+          13,
+          2,
+          4,
+          5
+        ],
+        [
+          99,
+          12,
+          3,
+          2,
+          0,
+          3,
+          3
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          84,
+          45,
+          4,
+          3,
+          44,
+          44
+        ],
+        [
+          198,
+          6,
+          4,
+          0,
+          0,
+          1,
+          4
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "history": {
+        "both": {
+          "cross_hits": 190,
+          "cross_joint": 74,
+          "different": 106,
+          "joint": 73,
+          "own_hits": 177,
+          "pairs": 320,
+          "scene_gap": -0.0004887727448703107,
+          "scene_joint": 0.15287041645926663,
+          "scenes": 14
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 2,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 2,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 2
+        }
+      },
+      "strata": {
+        "H_only_block": {
+          "high": 1,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 1,
+          "hits": 3,
+          "n": 19,
+          "precision": 0.0,
+          "recall": 0.3333333333333333,
+          "support": 9
+        },
+        "H_only_free": {
+          "high": 2,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 2,
+          "hits": 4,
+          "n": 68,
+          "precision": 0.0,
+          "recall": 0.18181818181818182,
+          "support": 22
+        },
+        "physical_only_block": {
+          "high": 4,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 4,
+          "hits": 1,
+          "n": 22,
+          "precision": 0.0,
+          "recall": 0.125,
+          "support": 8
+        },
+        "physical_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 2,
+          "n": 68,
+          "precision": null,
+          "recall": 0.08,
+          "support": 25
+        }
+      }
+    },
+    "Z_2027": {
+      "action": {
+        "both": {
+          "cross_hits": 376,
+          "cross_joint": 114,
+          "different": 666,
+          "joint": 289,
+          "own_hits": 789,
+          "pairs": 794,
+          "scene_gap": 0.18420930764500307,
+          "scene_joint": 0.19248262404610364,
+          "scenes": 11
+        },
+        "separate": {
+          "cross_hits": 10,
+          "cross_joint": 0,
+          "different": 192,
+          "joint": 37,
+          "own_hits": 162,
+          "pairs": 202,
+          "scene_gap": 0.2291797385620915,
+          "scene_joint": 0.10800000000000001,
+          "scenes": 10
+        }
+      },
+      "all": {
+        "high": 13,
+        "high_hits": 9,
+        "high_on_empty": 0,
+        "high_opened": 11,
+        "high_recall": 0.02631578947368421,
+        "high_wrong_block": 4,
+        "hits": 149,
+        "n": 2970,
+        "opened": 598,
+        "precision": 0.6923076923076923,
+        "recall": 0.43567251461988304,
+        "scene_history_gap": 0.030615557911476275,
+        "scene_n": 14,
+        "scene_recall": 0.29317077480342785,
+        "support": 342,
+        "swapped_hits": [
+          145,
+          145
+        ],
+        "top_brier": 0.05331466963767311
+      },
+      "by_scene": [
+        [
+          99,
+          54,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          14,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          7,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          99,
+          22,
+          17,
+          0,
+          0,
+          14,
+          14
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          49,
+          8,
+          0,
+          0,
+          11,
+          7
+        ],
+        [
+          198,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          63,
+          36,
+          12,
+          9,
+          36,
+          36
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          10,
+          4,
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          11,
+          4,
+          1,
+          0,
+          4,
+          6
+        ],
+        [
+          99,
+          12,
+          5,
+          0,
+          0,
+          4,
+          5
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          84,
+          71,
+          0,
+          0,
+          71,
+          71
+        ],
+        [
+          198,
+          6,
+          3,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "history": {
+        "both": {
+          "cross_hits": 290,
+          "cross_joint": 131,
+          "different": 108,
+          "joint": 130,
+          "own_hits": 296,
+          "pairs": 320,
+          "scene_gap": 0.026035617499032132,
+          "scene_joint": 0.2448039378352967,
+          "scenes": 14
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 2,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 2,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 2
+        }
+      },
+      "strata": {
+        "H_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 3,
+          "n": 19,
+          "precision": null,
+          "recall": 0.3333333333333333,
+          "support": 9
+        },
+        "H_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 4,
+          "n": 68,
+          "precision": null,
+          "recall": 0.18181818181818182,
+          "support": 22
+        },
+        "physical_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 3,
+          "n": 22,
+          "precision": null,
+          "recall": 0.375,
+          "support": 8
+        },
+        "physical_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 1,
+          "n": 68,
+          "precision": null,
+          "recall": 0.04,
+          "support": 25
+        }
+      }
+    },
+    "global_H_1051": {
+      "action": {
+        "both": {
+          "cross_hits": 3,
+          "cross_joint": 0,
+          "different": 40,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 794,
+          "scene_gap": -0.0011363636363636365,
+          "scene_joint": 0.0,
+          "scenes": 11
+        },
+        "separate": {
+          "cross_hits": 3,
+          "cross_joint": 0,
+          "different": 22,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 202,
+          "scene_gap": -0.004411764705882353,
+          "scene_joint": 0.0,
+          "scenes": 10
+        }
+      },
+      "all": {
+        "high": 0,
+        "high_hits": 0,
+        "high_on_empty": 0,
+        "high_opened": 0,
+        "high_recall": 0.0,
+        "high_wrong_block": 0,
+        "hits": 0,
+        "n": 2970,
+        "opened": 427,
+        "precision": null,
+        "recall": 0.0,
+        "scene_history_gap": 0.0,
+        "scene_n": 14,
+        "scene_recall": 0.0,
+        "support": 342,
+        "swapped_hits": [
+          0,
+          0
+        ],
+        "top_brier": 1.4016984254440184e-05
+      },
+      "by_scene": [
+        [
+          99,
+          54,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          22,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          49,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          63,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          84,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "history": {
+        "both": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 67,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 320,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 14
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 1,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 2,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 2
+        }
+      },
+      "strata": {
+        "H_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 19,
+          "precision": null,
+          "recall": 0.0,
+          "support": 9
+        },
+        "H_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 68,
+          "precision": null,
+          "recall": 0.0,
+          "support": 22
+        },
+        "physical_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 22,
+          "precision": null,
+          "recall": 0.0,
+          "support": 8
+        },
+        "physical_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 68,
+          "precision": null,
+          "recall": 0.0,
+          "support": 25
+        }
+      }
+    },
+    "global_H_2027": {
+      "action": {
+        "both": {
+          "cross_hits": 54,
+          "cross_joint": 4,
+          "different": 776,
+          "joint": 5,
+          "own_hits": 164,
+          "pairs": 794,
+          "scene_gap": 0.04794635223710458,
+          "scene_joint": 0.0019592476489028216,
+          "scenes": 11
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 202,
+          "joint": 0,
+          "own_hits": 23,
+          "pairs": 202,
+          "scene_gap": 0.032630718954248364,
+          "scene_joint": 0.0,
+          "scenes": 10
+        }
+      },
+      "all": {
+        "high": 0,
+        "high_hits": 0,
+        "high_on_empty": 0,
+        "high_opened": 0,
+        "high_recall": 0.0,
+        "high_wrong_block": 0,
+        "hits": 31,
+        "n": 2970,
+        "opened": 996,
+        "precision": null,
+        "recall": 0.09064327485380116,
+        "scene_history_gap": -0.006486880466472304,
+        "scene_n": 14,
+        "scene_recall": 0.052897782489619224,
+        "support": 342,
+        "swapped_hits": [
+          35,
+          32
+        ],
+        "top_brier": 0.010331176285906228
+      },
+      "by_scene": [
+        [
+          99,
+          54,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          22,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          49,
+          5,
+          0,
+          0,
+          8,
+          6
+        ],
+        [
+          198,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          63,
+          9,
+          0,
+          0,
+          9,
+          9
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          10,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          11,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          99,
+          12,
+          3,
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          84,
+          13,
+          0,
+          0,
+          13,
+          13
+        ],
+        [
+          198,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "history": {
+        "both": {
+          "cross_hits": 67,
+          "cross_joint": 25,
+          "different": 89,
+          "joint": 24,
+          "own_hits": 62,
+          "pairs": 320,
+          "scene_gap": -0.009436701509872242,
+          "scene_joint": 0.04112742658038825,
+          "scenes": 14
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 1,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 2,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 2
+        }
+      },
+      "strata": {
+        "H_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 1,
+          "n": 19,
+          "precision": null,
+          "recall": 0.1111111111111111,
+          "support": 9
+        },
+        "H_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 68,
+          "precision": null,
+          "recall": 0.0,
+          "support": 22
+        },
+        "physical_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 22,
+          "precision": null,
+          "recall": 0.0,
+          "support": 8
+        },
+        "physical_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 68,
+          "precision": null,
+          "recall": 0.0,
+          "support": 25
+        }
+      }
+    },
+    "ray_1051": {
+      "action": {
+        "both": {
+          "cross_hits": 64,
+          "cross_joint": 6,
+          "different": 794,
+          "joint": 6,
+          "own_hits": 176,
+          "pairs": 794,
+          "scene_gap": 0.06032424559070326,
+          "scene_joint": 0.0027548209366391185,
+          "scenes": 11
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 202,
+          "joint": 0,
+          "own_hits": 35,
+          "pairs": 202,
+          "scene_gap": 0.045127450980392156,
+          "scene_joint": 0.0,
+          "scenes": 10
+        }
+      },
+      "all": {
+        "high": 0,
+        "high_hits": 0,
+        "high_on_empty": 0,
+        "high_opened": 0,
+        "high_recall": 0.0,
+        "high_wrong_block": 0,
+        "hits": 33,
+        "n": 2970,
+        "opened": 882,
+        "precision": null,
+        "recall": 0.09649122807017543,
+        "scene_history_gap": 0.0,
+        "scene_n": 14,
+        "scene_recall": 0.06734252142415408,
+        "support": 342,
+        "swapped_hits": [
+          33,
+          33
+        ],
+        "top_brier": 0.011050017736532625
+      },
+      "by_scene": [
+        [
+          99,
+          54,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          22,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          49,
+          6,
+          0,
+          0,
+          6,
+          6
+        ],
+        [
+          198,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          63,
+          12,
+          0,
+          0,
+          12,
+          12
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          11,
+          3,
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          99,
+          12,
+          3,
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          84,
+          9,
+          0,
+          0,
+          9,
+          9
+        ],
+        [
+          198,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "history": {
+        "both": {
+          "cross_hits": 66,
+          "cross_joint": 33,
+          "different": 0,
+          "joint": 33,
+          "own_hits": 66,
+          "pairs": 320,
+          "scene_gap": 0.0,
+          "scene_joint": 0.07356479177036669,
+          "scenes": 14
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 0,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 2,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 2
+        }
+      },
+      "strata": {
+        "H_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 19,
+          "precision": null,
+          "recall": 0.0,
+          "support": 9
+        },
+        "H_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 68,
+          "precision": null,
+          "recall": 0.0,
+          "support": 22
+        },
+        "physical_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 22,
+          "precision": null,
+          "recall": 0.0,
+          "support": 8
+        },
+        "physical_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 68,
+          "precision": null,
+          "recall": 0.0,
+          "support": 25
+        }
+      }
+    },
+    "ray_2027": {
+      "action": {
+        "both": {
+          "cross_hits": 21,
+          "cross_joint": 0,
+          "different": 794,
+          "joint": 2,
+          "own_hits": 91,
+          "pairs": 794,
+          "scene_gap": 0.037258953168044076,
+          "scene_joint": 0.0015151515151515152,
+          "scenes": 11
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 202,
+          "joint": 0,
+          "own_hits": 21,
+          "pairs": 202,
+          "scene_gap": 0.03226470588235294,
+          "scene_joint": 0.0,
+          "scenes": 10
+        }
+      },
+      "all": {
+        "high": 0,
+        "high_hits": 0,
+        "high_on_empty": 0,
+        "high_opened": 0,
+        "high_recall": 0.0,
+        "high_wrong_block": 0,
+        "hits": 18,
+        "n": 2970,
+        "opened": 810,
+        "precision": null,
+        "recall": 0.05263157894736842,
+        "scene_history_gap": 0.0,
+        "scene_n": 14,
+        "scene_recall": 0.03940277409665165,
+        "support": 342,
+        "swapped_hits": [
+          18,
+          18
+        ],
+        "top_brier": 0.008124262405373582
+      },
+      "by_scene": [
+        [
+          99,
+          54,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          22,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          49,
+          9,
+          0,
+          0,
+          9,
+          9
+        ],
+        [
+          198,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          63,
+          6,
+          0,
+          0,
+          6,
+          6
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          11,
+          3,
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          99,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          84,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "history": {
+        "both": {
+          "cross_hits": 36,
+          "cross_joint": 15,
+          "different": 0,
+          "joint": 15,
+          "own_hits": 36,
+          "pairs": 320,
+          "scene_gap": 0.0,
+          "scene_joint": 0.04106520657043305,
+          "scenes": 14
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 0,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 2,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 2
+        }
+      },
+      "strata": {
+        "H_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 19,
+          "precision": null,
+          "recall": 0.0,
+          "support": 9
+        },
+        "H_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 68,
+          "precision": null,
+          "recall": 0.0,
+          "support": 22
+        },
+        "physical_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 22,
+          "precision": null,
+          "recall": 0.0,
+          "support": 8
+        },
+        "physical_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 68,
+          "precision": null,
+          "recall": 0.0,
+          "support": 25
+        }
+      }
+    },
+    "replace_1051": {
+      "action": {
+        "both": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 88,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 794,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 11
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 22,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 202,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 10
+        }
+      },
+      "all": {
+        "high": 56,
+        "high_hits": 0,
+        "high_on_empty": 4,
+        "high_opened": 9,
+        "high_recall": 0.0,
+        "high_wrong_block": 52,
+        "hits": 0,
+        "n": 2970,
+        "opened": 169,
+        "precision": 0.0,
+        "recall": 0.0,
+        "scene_history_gap": 0.0,
+        "scene_n": 14,
+        "scene_recall": 0.0,
+        "support": 342,
+        "swapped_hits": [
+          0,
+          0
+        ],
+        "top_brier": 0.07013127526519208
+      },
+      "by_scene": [
+        [
+          99,
+          54,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          22,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          49,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          63,
+          0,
+          36,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          12,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          84,
+          0,
+          18,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "history": {
+        "both": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 169,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 320,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 14
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 2,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 2,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 2
+        }
+      },
+      "strata": {
+        "H_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 19,
+          "precision": null,
+          "recall": 0.0,
+          "support": 9
+        },
+        "H_only_free": {
+          "high": 1,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 1,
+          "hits": 0,
+          "n": 68,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 22
+        },
+        "physical_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 22,
+          "precision": null,
+          "recall": 0.0,
+          "support": 8
+        },
+        "physical_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 68,
+          "precision": null,
+          "recall": 0.0,
+          "support": 25
+        }
+      }
+    },
+    "replace_2027": {
+      "action": {
+        "both": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 129,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 794,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 11
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 64,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 202,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 10
+        }
+      },
+      "all": {
+        "high": 179,
+        "high_hits": 0,
+        "high_on_empty": 40,
+        "high_opened": 21,
+        "high_recall": 0.0,
+        "high_wrong_block": 139,
+        "hits": 0,
+        "n": 2970,
+        "opened": 125,
+        "precision": 0.0,
+        "recall": 0.0,
+        "scene_history_gap": 0.0,
+        "scene_n": 14,
+        "scene_recall": 0.0,
+        "support": 342,
+        "swapped_hits": [
+          0,
+          0
+        ],
+        "top_brier": 0.1328595474903939
+      },
+      "by_scene": [
+        [
+          99,
+          54,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          22,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          49,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          63,
+          0,
+          68,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          10,
+          0,
+          19,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          11,
+          0,
+          14,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          12,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          84,
+          0,
+          62,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "history": {
+        "both": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 160,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 320,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 14
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 2,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 2,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 2
+        }
+      },
+      "strata": {
+        "H_only_block": {
+          "high": 2,
+          "high_hits": 0,
+          "high_on_empty": 1,
+          "high_recall": 0.0,
+          "high_wrong_block": 1,
+          "hits": 0,
+          "n": 19,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 9
+        },
+        "H_only_free": {
+          "high": 5,
+          "high_hits": 0,
+          "high_on_empty": 1,
+          "high_recall": 0.0,
+          "high_wrong_block": 4,
+          "hits": 0,
+          "n": 68,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 22
+        },
+        "physical_only_block": {
+          "high": 5,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 5,
+          "hits": 0,
+          "n": 22,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 8
+        },
+        "physical_only_free": {
+          "high": 4,
+          "high_hits": 0,
+          "high_on_empty": 1,
+          "high_recall": 0.0,
+          "high_wrong_block": 3,
+          "hits": 0,
+          "n": 68,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 25
+        }
+      }
+    },
+    "rgb_1051": {
+      "action": {
+        "both": {
+          "cross_hits": 392,
+          "cross_joint": 79,
+          "different": 144,
+          "joint": 80,
+          "own_hits": 389,
+          "pairs": 794,
+          "scene_gap": 0.00734717868338558,
+          "scene_joint": 0.04946209746366486,
+          "scenes": 11
+        },
+        "separate": {
+          "cross_hits": 60,
+          "cross_joint": 0,
+          "different": 49,
+          "joint": 0,
+          "own_hits": 67,
+          "pairs": 202,
+          "scene_gap": 0.020833333333333332,
+          "scene_joint": 0.0,
+          "scenes": 10
+        }
+      },
+      "all": {
+        "high": 54,
+        "high_hits": 0,
+        "high_on_empty": 51,
+        "high_opened": 3,
+        "high_recall": 0.0,
+        "high_wrong_block": 3,
+        "hits": 68,
+        "n": 2970,
+        "opened": 139,
+        "precision": 0.0,
+        "recall": 0.19883040935672514,
+        "scene_history_gap": 0.0011595547309833029,
+        "scene_n": 14,
+        "scene_recall": 0.09608843537414966,
+        "support": 342,
+        "swapped_hits": [
+          67,
+          65
+        ],
+        "top_brier": 0.06230136674931591
+      },
+      "by_scene": [
+        [
+          99,
+          54,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          54,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          7,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          99,
+          22,
+          5,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          49,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          63,
+          33,
+          0,
+          0,
+          33,
+          33
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          11,
+          3,
+          0,
+          0,
+          2,
+          3
+        ],
+        [
+          99,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          84,
+          27,
+          0,
+          0,
+          27,
+          27
+        ],
+        [
+          198,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "history": {
+        "both": {
+          "cross_hits": 132,
+          "cross_joint": 61,
+          "different": 121,
+          "joint": 61,
+          "own_hits": 135,
+          "pairs": 320,
+          "scene_gap": -0.0007936507936507928,
+          "scene_joint": 0.0688706376859687,
+          "scenes": 14
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 2,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 2,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 2
+        }
+      },
+      "strata": {
+        "H_only_block": {
+          "high": 1,
+          "high_hits": 0,
+          "high_on_empty": 1,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 1,
+          "n": 19,
+          "precision": 0.0,
+          "recall": 0.1111111111111111,
+          "support": 9
+        },
+        "H_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 1,
+          "n": 68,
+          "precision": null,
+          "recall": 0.045454545454545456,
+          "support": 22
+        },
+        "physical_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 22,
+          "precision": null,
+          "recall": 0.0,
+          "support": 8
+        },
+        "physical_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 68,
+          "precision": null,
+          "recall": 0.0,
+          "support": 25
+        }
+      }
+    },
+    "rgb_2027": {
+      "action": {
+        "both": {
+          "cross_hits": 332,
+          "cross_joint": 59,
+          "different": 108,
+          "joint": 62,
+          "own_hits": 345,
+          "pairs": 794,
+          "scene_gap": 0.04924242424242424,
+          "scene_joint": 0.050693059117824006,
+          "scenes": 11
+        },
+        "separate": {
+          "cross_hits": 45,
+          "cross_joint": 0,
+          "different": 30,
+          "joint": 0,
+          "own_hits": 48,
+          "pairs": 202,
+          "scene_gap": 0.034999999999999996,
+          "scene_joint": 0.0,
+          "scenes": 10
+        }
+      },
+      "all": {
+        "high": 2,
+        "high_hits": 0,
+        "high_on_empty": 1,
+        "high_opened": 1,
+        "high_recall": 0.0,
+        "high_wrong_block": 1,
+        "hits": 61,
+        "n": 2970,
+        "opened": 211,
+        "precision": 0.0,
+        "recall": 0.1783625730994152,
+        "scene_history_gap": 0.005936920222634512,
+        "scene_n": 14,
+        "scene_recall": 0.13552875695732838,
+        "support": 342,
+        "swapped_hits": [
+          60,
+          66
+        ],
+        "top_brier": 0.03129895019557687
+      },
+      "by_scene": [
+        [
+          99,
+          54,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          7,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          99,
+          22,
+          0,
+          0,
+          0,
+          4,
+          8
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          49,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          63,
+          18,
+          0,
+          0,
+          18,
+          18
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          10,
+          3,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          11,
+          5,
+          0,
+          0,
+          2,
+          3
+        ],
+        [
+          99,
+          12,
+          4,
+          0,
+          0,
+          4,
+          4
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          84,
+          30,
+          0,
+          0,
+          30,
+          30
+        ],
+        [
+          198,
+          6,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "history": {
+        "both": {
+          "cross_hits": 126,
+          "cross_joint": 51,
+          "different": 114,
+          "joint": 55,
+          "own_hits": 120,
+          "pairs": 320,
+          "scene_gap": 0.008333333333333333,
+          "scene_joint": 0.1100326309385543,
+          "scenes": 14
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 2,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 2,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 2
+        }
+      },
+      "strata": {
+        "H_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 1,
+          "n": 19,
+          "precision": null,
+          "recall": 0.1111111111111111,
+          "support": 9
+        },
+        "H_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 68,
+          "precision": null,
+          "recall": 0.0,
+          "support": 22
+        },
+        "physical_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 1,
+          "n": 22,
+          "precision": null,
+          "recall": 0.125,
+          "support": 8
+        },
+        "physical_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 1,
+          "n": 68,
+          "precision": null,
+          "recall": 0.04,
+          "support": 25
+        }
+      }
+    },
+    "shift_H_1051": {
+      "action": {
+        "both": {
+          "cross_hits": 22,
+          "cross_joint": 2,
+          "different": 21,
+          "joint": 2,
+          "own_hits": 22,
+          "pairs": 794,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0015151515151515152,
+          "scenes": 11
+        },
+        "separate": {
+          "cross_hits": 5,
+          "cross_joint": 0,
+          "different": 5,
+          "joint": 0,
+          "own_hits": 5,
+          "pairs": 202,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 10
+        }
+      },
+      "all": {
+        "high": 0,
+        "high_hits": 0,
+        "high_on_empty": 0,
+        "high_opened": 0,
+        "high_recall": 0.0,
+        "high_wrong_block": 0,
+        "hits": 4,
+        "n": 2970,
+        "opened": 106,
+        "precision": null,
+        "recall": 0.011695906432748537,
+        "scene_history_gap": 0.0,
+        "scene_n": 14,
+        "scene_recall": 0.0058309037900874635,
+        "support": 342,
+        "swapped_hits": [
+          4,
+          4
+        ],
+        "top_brier": 0.0017340616758601604
+      },
+      "by_scene": [
+        [
+          99,
+          54,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          22,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          49,
+          4,
+          0,
+          0,
+          4,
+          4
+        ],
+        [
+          198,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          63,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          84,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "history": {
+        "both": {
+          "cross_hits": 8,
+          "cross_joint": 2,
+          "different": 176,
+          "joint": 2,
+          "own_hits": 8,
+          "pairs": 320,
+          "scene_gap": 0.0,
+          "scene_joint": 0.003484320557491289,
+          "scenes": 14
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 1,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 2,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 2
+        }
+      },
+      "strata": {
+        "H_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 19,
+          "precision": null,
+          "recall": 0.0,
+          "support": 9
+        },
+        "H_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 68,
+          "precision": null,
+          "recall": 0.0,
+          "support": 22
+        },
+        "physical_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 22,
+          "precision": null,
+          "recall": 0.0,
+          "support": 8
+        },
+        "physical_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 68,
+          "precision": null,
+          "recall": 0.0,
+          "support": 25
+        }
+      }
+    },
+    "shift_H_2027": {
+      "action": {
+        "both": {
+          "cross_hits": 8,
+          "cross_joint": 1,
+          "different": 22,
+          "joint": 1,
+          "own_hits": 8,
+          "pairs": 794,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0007575757575757576,
+          "scenes": 11
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 16,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 202,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 10
+        }
+      },
+      "all": {
+        "high": 0,
+        "high_hits": 0,
+        "high_on_empty": 0,
+        "high_opened": 0,
+        "high_recall": 0.0,
+        "high_wrong_block": 0,
+        "hits": 2,
+        "n": 2970,
+        "opened": 101,
+        "precision": null,
+        "recall": 0.005847953216374269,
+        "scene_history_gap": 0.0,
+        "scene_n": 14,
+        "scene_recall": 0.0029154518950437317,
+        "support": 342,
+        "swapped_hits": [
+          2,
+          2
+        ],
+        "top_brier": 0.0015259077364736596
+      },
+      "by_scene": [
+        [
+          99,
+          54,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          22,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          49,
+          2,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          198,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          63,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          84,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          198,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "history": {
+        "both": {
+          "cross_hits": 4,
+          "cross_joint": 0,
+          "different": 117,
+          "joint": 0,
+          "own_hits": 4,
+          "pairs": 320,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 14
+        },
+        "separate": {
+          "cross_hits": 0,
+          "cross_joint": 0,
+          "different": 1,
+          "joint": 0,
+          "own_hits": 0,
+          "pairs": 2,
+          "scene_gap": 0.0,
+          "scene_joint": 0.0,
+          "scenes": 2
+        }
+      },
+      "strata": {
+        "H_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 19,
+          "precision": null,
+          "recall": 0.0,
+          "support": 9
+        },
+        "H_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 68,
+          "precision": null,
+          "recall": 0.0,
+          "support": 22
+        },
+        "physical_only_block": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 22,
+          "precision": null,
+          "recall": 0.0,
+          "support": 8
+        },
+        "physical_only_free": {
+          "high": 0,
+          "high_hits": 0,
+          "high_on_empty": 0,
+          "high_recall": 0.0,
+          "high_wrong_block": 0,
+          "hits": 0,
+          "n": 68,
+          "precision": null,
+          "recall": 0.0,
+          "support": 25
+        }
+      }
+    }
+  },
+  "scenes": 22,
+  "stops": 90,
+  "threshold": 0.9
+}

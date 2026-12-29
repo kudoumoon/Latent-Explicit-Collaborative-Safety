@@ -1,0 +1,65 @@
+{
+  "train": {
+    "calls": 67,
+    "reasons": {
+      "short": 21,
+      "paired": 38,
+      "unpaired": 4,
+      "sparse_under_50pct": 4
+    },
+    "scope": {
+      "include": 64,
+      "repeat": 3
+    },
+    "paired": 38,
+    "units": 17,
+    "views": 342,
+    "matches": 27022,
+    "all_hard": 0,
+    "possible": 2102500,
+    "pairs": 18481,
+    "shifted": 330,
+    "pos_correct": 18016,
+    "rotation_correct": 18481,
+    "hard": 0,
+    "active": 162,
+    "hard_units": 0,
+    "active_units": 4,
+    "action_paths": {
+      "native": 38
+    }
+  },
+  "dev": {
+    "calls": 58,
+    "reasons": {
+      "unpaired": 4,
+      "paired": 33,
+      "short": 19,
+      "sparse_under_50pct": 2
+    },
+    "scope": {
+      "include": 56,
+      "repeat": 2
+    },
+    "paired": 33,
+    "units": 12,
+    "views": 297,
+    "matches": 22703,
+    "all_hard": 0,
+    "possible": 1840647,
+    "pairs": 15667,
+    "shifted": 285,
+    "pos_correct": 15283,
+    "rotation_correct": 15667,
+    "hard": 0,
+    "active": 323,
+    "hard_units": 0,
+    "active_units": 3,
+    "action_paths": {
+      "native": 25,
+      "unchecked": 8
+    }
+  },
+  "proceed": false,
+  "cross_split_clips": 0
+}

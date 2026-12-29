@@ -1,0 +1,2552 @@
+{
+  "gap_order": [
+    "-",
+    "0",
+    "+"
+  ],
+  "grid": {
+    "known": 206396,
+    "retained": 19506,
+    "samples": 432000,
+    "scope": 211878,
+    "tied": 18,
+    "valid": 432000
+  },
+  "order": [
+    "neither",
+    "FREE_only",
+    "BLOCK_only",
+    "both"
+  ],
+  "sets": [
+    "raw",
+    "common_retained",
+    "shared"
+  ],
+  "strata": {
+    "all": {
+      "n": 180,
+      "old": [
+        105,
+        3,
+        3,
+        69
+      ],
+      "other_sources": [
+        94,
+        2,
+        5,
+        79
+      ],
+      "outside_common_unique": [
+        89,
+        0,
+        3,
+        88
+      ],
+      "raw": {
+        "cv": [
+          60,
+          26,
+          15,
+          79
+        ],
+        "enter": [
+          87,
+          27,
+          12,
+          54
+        ],
+        "enter_without_static": [
+          132,
+          14,
+          8,
+          26
+        ],
+        "insufficient_static": [
+          124,
+          7,
+          9,
+          40
+        ],
+        "static": [
+          94,
+          0,
+          0,
+          86
+        ],
+        "tied_static": [
+          180,
+          0,
+          0,
+          0
+        ],
+        "unique_static": [
+          94,
+          0,
+          0,
+          86
+        ]
+      },
+      "retained": {
+        "cv": [
+          67,
+          25,
+          14,
+          74
+        ],
+        "enter": [
+          91,
+          23,
+          12,
+          54
+        ],
+        "enter_without_static": [
+          134,
+          12,
+          8,
+          26
+        ],
+        "insufficient_static": [
+          130,
+          6,
+          10,
+          34
+        ],
+        "static": [
+          94,
+          0,
+          0,
+          86
+        ],
+        "tied_static": [
+          180,
+          0,
+          0,
+          0
+        ],
+        "unique_static": [
+          94,
+          2,
+          0,
+          84
+        ]
+      },
+      "same": {
+        "common_retained": {
+          "both_known": {
+            "comparable_pairs": 176,
+            "cv": {
+              "gap": [
+                39,
+                111,
+                30
+              ],
+              "pairs": [
+                65,
+                23,
+                15,
+                73
+              ],
+              "points": [
+                33410,
+                346,
+                282,
+                1337
+              ]
+            },
+            "reverse": {
+              "gap": [
+                10,
+                151,
+                19
+              ],
+              "pairs": [
+                104,
+                10,
+                10,
+                52
+              ],
+              "points": [
+                33143,
+                132,
+                425,
+                1675
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                180,
+                0
+              ],
+              "pairs": [
+                92,
+                0,
+                0,
+                84
+              ],
+              "points": [
+                33666,
+                0,
+                0,
+                1709
+              ]
+            }
+          },
+          "both_unique": {
+            "comparable_pairs": 176,
+            "cv": {
+              "gap": [
+                39,
+                111,
+                30
+              ],
+              "pairs": [
+                65,
+                23,
+                15,
+                73
+              ],
+              "points": [
+                33410,
+                346,
+                282,
+                1337
+              ]
+            },
+            "reverse": {
+              "gap": [
+                10,
+                151,
+                19
+              ],
+              "pairs": [
+                104,
+                10,
+                10,
+                52
+              ],
+              "points": [
+                33143,
+                132,
+                425,
+                1675
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                180,
+                0
+              ],
+              "pairs": [
+                92,
+                0,
+                0,
+                84
+              ],
+              "points": [
+                33666,
+                0,
+                0,
+                1709
+              ]
+            }
+          },
+          "pairs": 176,
+          "points": 38272,
+          "tied": 0,
+          "unique": 35375,
+          "unsupported": 2897
+        },
+        "raw": {
+          "both_known": {
+            "comparable_pairs": 180,
+            "cv": {
+              "gap": [
+                40,
+                101,
+                39
+              ],
+              "pairs": [
+                62,
+                24,
+                15,
+                79
+              ],
+              "points": [
+                416117,
+                2999,
+                3252,
+                18072
+              ]
+            },
+            "reverse": {
+              "gap": [
+                10,
+                150,
+                20
+              ],
+              "pairs": [
+                108,
+                8,
+                6,
+                58
+              ],
+              "points": [
+                398100,
+                1230,
+                5028,
+                36082
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                180,
+                0
+              ],
+              "pairs": [
+                94,
+                0,
+                0,
+                86
+              ],
+              "points": [
+                413450,
+                0,
+                0,
+                26990
+              ]
+            }
+          },
+          "both_unique": {
+            "comparable_pairs": 180,
+            "cv": {
+              "gap": [
+                40,
+                101,
+                39
+              ],
+              "pairs": [
+                62,
+                24,
+                15,
+                79
+              ],
+              "points": [
+                416089,
+                2999,
+                3252,
+                18072
+              ]
+            },
+            "reverse": {
+              "gap": [
+                10,
+                150,
+                20
+              ],
+              "pairs": [
+                108,
+                8,
+                6,
+                58
+              ],
+              "points": [
+                398072,
+                1230,
+                5028,
+                36082
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                180,
+                0
+              ],
+              "pairs": [
+                94,
+                0,
+                0,
+                86
+              ],
+              "points": [
+                413422,
+                0,
+                0,
+                26990
+              ]
+            }
+          },
+          "pairs": 180,
+          "points": 458571,
+          "tied": 28,
+          "unique": 440412,
+          "unsupported": 18131
+        },
+        "shared": {
+          "both_known": {
+            "comparable_pairs": 84,
+            "cv": {
+              "gap": [
+                15,
+                156,
+                9
+              ],
+              "pairs": [
+                26,
+                13,
+                7,
+                38
+              ],
+              "points": [
+                729,
+                83,
+                57,
+                840
+              ]
+            },
+            "reverse": {
+              "gap": [
+                8,
+                161,
+                11
+              ],
+              "pairs": [
+                24,
+                8,
+                9,
+                43
+              ],
+              "points": [
+                470,
+                42,
+                176,
+                1021
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                180,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                84
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                1709
+              ]
+            }
+          },
+          "both_unique": {
+            "comparable_pairs": 84,
+            "cv": {
+              "gap": [
+                15,
+                156,
+                9
+              ],
+              "pairs": [
+                26,
+                13,
+                7,
+                38
+              ],
+              "points": [
+                729,
+                83,
+                57,
+                840
+              ]
+            },
+            "reverse": {
+              "gap": [
+                8,
+                161,
+                11
+              ],
+              "pairs": [
+                24,
+                8,
+                9,
+                43
+              ],
+              "points": [
+                470,
+                42,
+                176,
+                1021
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                180,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                84
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                1709
+              ]
+            }
+          },
+          "pairs": 86,
+          "points": 1944,
+          "tied": 0,
+          "unique": 1709,
+          "unsupported": 235
+        }
+      },
+      "starts": [
+        180,
+        0,
+        0,
+        0
+      ],
+      "v3": [
+        84,
+        0,
+        2,
+        94
+      ]
+    },
+    "neither": {
+      "n": 84,
+      "old": [
+        84,
+        0,
+        0,
+        0
+      ],
+      "other_sources": [
+        84,
+        0,
+        0,
+        0
+      ],
+      "outside_common_unique": [
+        84,
+        0,
+        0,
+        0
+      ],
+      "raw": {
+        "cv": [
+          39,
+          11,
+          8,
+          26
+        ],
+        "enter": [
+          39,
+          11,
+          8,
+          26
+        ],
+        "enter_without_static": [
+          39,
+          11,
+          8,
+          26
+        ],
+        "insufficient_static": [
+          84,
+          0,
+          0,
+          0
+        ],
+        "static": [
+          84,
+          0,
+          0,
+          0
+        ],
+        "tied_static": [
+          84,
+          0,
+          0,
+          0
+        ],
+        "unique_static": [
+          84,
+          0,
+          0,
+          0
+        ]
+      },
+      "retained": {
+        "cv": [
+          40,
+          10,
+          8,
+          26
+        ],
+        "enter": [
+          40,
+          10,
+          8,
+          26
+        ],
+        "enter_without_static": [
+          40,
+          10,
+          8,
+          26
+        ],
+        "insufficient_static": [
+          84,
+          0,
+          0,
+          0
+        ],
+        "static": [
+          84,
+          0,
+          0,
+          0
+        ],
+        "tied_static": [
+          84,
+          0,
+          0,
+          0
+        ],
+        "unique_static": [
+          84,
+          0,
+          0,
+          0
+        ]
+      },
+      "same": {
+        "common_retained": {
+          "both_known": {
+            "comparable_pairs": 80,
+            "cv": {
+              "gap": [
+                12,
+                55,
+                17
+              ],
+              "pairs": [
+                38,
+                8,
+                8,
+                26
+              ],
+              "points": [
+                16056,
+                113,
+                190,
+                310
+              ]
+            },
+            "reverse": {
+              "gap": [
+                0,
+                84,
+                0
+              ],
+              "pairs": [
+                80,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                16669,
+                0,
+                0,
+                0
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                84,
+                0
+              ],
+              "pairs": [
+                80,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                16669,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "both_unique": {
+            "comparable_pairs": 80,
+            "cv": {
+              "gap": [
+                12,
+                55,
+                17
+              ],
+              "pairs": [
+                38,
+                8,
+                8,
+                26
+              ],
+              "points": [
+                16056,
+                113,
+                190,
+                310
+              ]
+            },
+            "reverse": {
+              "gap": [
+                0,
+                84,
+                0
+              ],
+              "pairs": [
+                80,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                16669,
+                0,
+                0,
+                0
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                84,
+                0
+              ],
+              "pairs": [
+                80,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                16669,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "pairs": 80,
+          "points": 17921,
+          "tied": 0,
+          "unique": 16669,
+          "unsupported": 1252
+        },
+        "raw": {
+          "both_known": {
+            "comparable_pairs": 84,
+            "cv": {
+              "gap": [
+                13,
+                51,
+                20
+              ],
+              "pairs": [
+                41,
+                9,
+                8,
+                26
+              ],
+              "points": [
+                182127,
+                888,
+                2229,
+                1405
+              ]
+            },
+            "reverse": {
+              "gap": [
+                0,
+                84,
+                0
+              ],
+              "pairs": [
+                84,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                186649,
+                0,
+                0,
+                0
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                84,
+                0
+              ],
+              "pairs": [
+                84,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                186649,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "both_unique": {
+            "comparable_pairs": 84,
+            "cv": {
+              "gap": [
+                13,
+                51,
+                20
+              ],
+              "pairs": [
+                41,
+                9,
+                8,
+                26
+              ],
+              "points": [
+                182107,
+                888,
+                2229,
+                1405
+              ]
+            },
+            "reverse": {
+              "gap": [
+                0,
+                84,
+                0
+              ],
+              "pairs": [
+                84,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                186629,
+                0,
+                0,
+                0
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                84,
+                0
+              ],
+              "pairs": [
+                84,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                186629,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "pairs": 84,
+          "points": 191582,
+          "tied": 20,
+          "unique": 186629,
+          "unsupported": 4933
+        },
+        "shared": {
+          "both_known": {
+            "comparable_pairs": 0,
+            "cv": {
+              "gap": [
+                0,
+                84,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "reverse": {
+              "gap": [
+                0,
+                84,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                84,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "both_unique": {
+            "comparable_pairs": 0,
+            "cv": {
+              "gap": [
+                0,
+                84,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "reverse": {
+              "gap": [
+                0,
+                84,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                84,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "pairs": 0,
+          "points": 0,
+          "tied": 0,
+          "unique": 0,
+          "unsupported": 0
+        }
+      },
+      "starts": [
+        84,
+        0,
+        0,
+        0
+      ],
+      "v3": [
+        84,
+        0,
+        0,
+        0
+      ]
+    },
+    "old_only": {
+      "n": 8,
+      "old": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "other_sources": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "outside_common_unique": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "raw": {
+        "cv": [
+          5,
+          3,
+          0,
+          0
+        ],
+        "enter": [
+          5,
+          3,
+          0,
+          0
+        ],
+        "enter_without_static": [
+          5,
+          3,
+          0,
+          0
+        ],
+        "insufficient_static": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "static": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "tied_static": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "unique_static": [
+          8,
+          0,
+          0,
+          0
+        ]
+      },
+      "retained": {
+        "cv": [
+          6,
+          2,
+          0,
+          0
+        ],
+        "enter": [
+          6,
+          2,
+          0,
+          0
+        ],
+        "enter_without_static": [
+          6,
+          2,
+          0,
+          0
+        ],
+        "insufficient_static": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "static": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "tied_static": [
+          8,
+          0,
+          0,
+          0
+        ],
+        "unique_static": [
+          8,
+          0,
+          0,
+          0
+        ]
+      },
+      "same": {
+        "common_retained": {
+          "both_known": {
+            "comparable_pairs": 8,
+            "cv": {
+              "gap": [
+                2,
+                6,
+                0
+              ],
+              "pairs": [
+                6,
+                2,
+                0,
+                0
+              ],
+              "points": [
+                1498,
+                16,
+                0,
+                0
+              ]
+            },
+            "reverse": {
+              "gap": [
+                0,
+                8,
+                0
+              ],
+              "pairs": [
+                6,
+                0,
+                0,
+                2
+              ],
+              "points": [
+                1376,
+                0,
+                0,
+                138
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                8,
+                0
+              ],
+              "pairs": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                1514,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "both_unique": {
+            "comparable_pairs": 8,
+            "cv": {
+              "gap": [
+                2,
+                6,
+                0
+              ],
+              "pairs": [
+                6,
+                2,
+                0,
+                0
+              ],
+              "points": [
+                1498,
+                16,
+                0,
+                0
+              ]
+            },
+            "reverse": {
+              "gap": [
+                0,
+                8,
+                0
+              ],
+              "pairs": [
+                6,
+                0,
+                0,
+                2
+              ],
+              "points": [
+                1376,
+                0,
+                0,
+                138
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                8,
+                0
+              ],
+              "pairs": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                1514,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "pairs": 8,
+          "points": 1655,
+          "tied": 0,
+          "unique": 1514,
+          "unsupported": 141
+        },
+        "raw": {
+          "both_known": {
+            "comparable_pairs": 8,
+            "cv": {
+              "gap": [
+                3,
+                5,
+                0
+              ],
+              "pairs": [
+                5,
+                3,
+                0,
+                0
+              ],
+              "points": [
+                18774,
+                155,
+                0,
+                0
+              ]
+            },
+            "reverse": {
+              "gap": [
+                0,
+                8,
+                0
+              ],
+              "pairs": [
+                6,
+                0,
+                0,
+                2
+              ],
+              "points": [
+                16633,
+                0,
+                0,
+                2296
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                8,
+                0
+              ],
+              "pairs": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                18929,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "both_unique": {
+            "comparable_pairs": 8,
+            "cv": {
+              "gap": [
+                3,
+                5,
+                0
+              ],
+              "pairs": [
+                5,
+                3,
+                0,
+                0
+              ],
+              "points": [
+                18774,
+                155,
+                0,
+                0
+              ]
+            },
+            "reverse": {
+              "gap": [
+                0,
+                8,
+                0
+              ],
+              "pairs": [
+                6,
+                0,
+                0,
+                2
+              ],
+              "points": [
+                16633,
+                0,
+                0,
+                2296
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                8,
+                0
+              ],
+              "pairs": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                18929,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "pairs": 8,
+          "points": 19579,
+          "tied": 0,
+          "unique": 18929,
+          "unsupported": 650
+        },
+        "shared": {
+          "both_known": {
+            "comparable_pairs": 0,
+            "cv": {
+              "gap": [
+                0,
+                8,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "reverse": {
+              "gap": [
+                0,
+                8,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                8,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "both_unique": {
+            "comparable_pairs": 0,
+            "cv": {
+              "gap": [
+                0,
+                8,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "reverse": {
+              "gap": [
+                0,
+                8,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                8,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "pairs": 0,
+          "points": 0,
+          "tied": 0,
+          "unique": 0,
+          "unsupported": 0
+        }
+      },
+      "starts": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "v3": [
+        0,
+        0,
+        0,
+        8
+      ]
+    },
+    "one": {
+      "n": 2,
+      "old": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "other_sources": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "outside_common_unique": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "raw": {
+        "cv": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "enter": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "enter_without_static": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "insufficient_static": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "static": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "tied_static": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "unique_static": [
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      "retained": {
+        "cv": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "enter": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "enter_without_static": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "insufficient_static": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "static": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "tied_static": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "unique_static": [
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      "same": {
+        "common_retained": {
+          "both_known": {
+            "comparable_pairs": 2,
+            "cv": {
+              "gap": [
+                0,
+                2,
+                0
+              ],
+              "pairs": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                489,
+                0,
+                0,
+                0
+              ]
+            },
+            "reverse": {
+              "gap": [
+                0,
+                2,
+                0
+              ],
+              "pairs": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                489,
+                0,
+                0,
+                0
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                2,
+                0
+              ],
+              "pairs": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                489,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "both_unique": {
+            "comparable_pairs": 2,
+            "cv": {
+              "gap": [
+                0,
+                2,
+                0
+              ],
+              "pairs": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                489,
+                0,
+                0,
+                0
+              ]
+            },
+            "reverse": {
+              "gap": [
+                0,
+                2,
+                0
+              ],
+              "pairs": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                489,
+                0,
+                0,
+                0
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                2,
+                0
+              ],
+              "pairs": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                489,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "pairs": 2,
+          "points": 508,
+          "tied": 0,
+          "unique": 489,
+          "unsupported": 19
+        },
+        "raw": {
+          "both_known": {
+            "comparable_pairs": 2,
+            "cv": {
+              "gap": [
+                0,
+                2,
+                0
+              ],
+              "pairs": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                5498,
+                0,
+                0,
+                0
+              ]
+            },
+            "reverse": {
+              "gap": [
+                0,
+                2,
+                0
+              ],
+              "pairs": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                5498,
+                0,
+                0,
+                0
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                2,
+                0
+              ],
+              "pairs": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                5498,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "both_unique": {
+            "comparable_pairs": 2,
+            "cv": {
+              "gap": [
+                0,
+                2,
+                0
+              ],
+              "pairs": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                5498,
+                0,
+                0,
+                0
+              ]
+            },
+            "reverse": {
+              "gap": [
+                0,
+                2,
+                0
+              ],
+              "pairs": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                5498,
+                0,
+                0,
+                0
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                2,
+                0
+              ],
+              "pairs": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                5498,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "pairs": 2,
+          "points": 5597,
+          "tied": 0,
+          "unique": 5498,
+          "unsupported": 99
+        },
+        "shared": {
+          "both_known": {
+            "comparable_pairs": 0,
+            "cv": {
+              "gap": [
+                0,
+                2,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "reverse": {
+              "gap": [
+                0,
+                2,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                2,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "both_unique": {
+            "comparable_pairs": 0,
+            "cv": {
+              "gap": [
+                0,
+                2,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "reverse": {
+              "gap": [
+                0,
+                2,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                2,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "pairs": 0,
+          "points": 0,
+          "tied": 0,
+          "unique": 0,
+          "unsupported": 0
+        }
+      },
+      "starts": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "v3": [
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    "shared_terminal": {
+      "n": 86,
+      "old": [
+        21,
+        3,
+        1,
+        61
+      ],
+      "other_sources": [
+        10,
+        2,
+        3,
+        71
+      ],
+      "outside_common_unique": [
+        5,
+        0,
+        1,
+        80
+      ],
+      "raw": {
+        "cv": [
+          14,
+          12,
+          7,
+          53
+        ],
+        "enter": [
+          41,
+          13,
+          4,
+          28
+        ],
+        "enter_without_static": [
+          86,
+          0,
+          0,
+          0
+        ],
+        "insufficient_static": [
+          30,
+          7,
+          9,
+          40
+        ],
+        "static": [
+          0,
+          0,
+          0,
+          86
+        ],
+        "tied_static": [
+          86,
+          0,
+          0,
+          0
+        ],
+        "unique_static": [
+          0,
+          0,
+          0,
+          86
+        ]
+      },
+      "retained": {
+        "cv": [
+          19,
+          13,
+          6,
+          48
+        ],
+        "enter": [
+          43,
+          11,
+          4,
+          28
+        ],
+        "enter_without_static": [
+          86,
+          0,
+          0,
+          0
+        ],
+        "insufficient_static": [
+          36,
+          6,
+          10,
+          34
+        ],
+        "static": [
+          0,
+          0,
+          0,
+          86
+        ],
+        "tied_static": [
+          86,
+          0,
+          0,
+          0
+        ],
+        "unique_static": [
+          0,
+          2,
+          0,
+          84
+        ]
+      },
+      "same": {
+        "common_retained": {
+          "both_known": {
+            "comparable_pairs": 86,
+            "cv": {
+              "gap": [
+                25,
+                48,
+                13
+              ],
+              "pairs": [
+                19,
+                13,
+                7,
+                47
+              ],
+              "points": [
+                15367,
+                217,
+                92,
+                1027
+              ]
+            },
+            "reverse": {
+              "gap": [
+                10,
+                57,
+                19
+              ],
+              "pairs": [
+                16,
+                10,
+                10,
+                50
+              ],
+              "points": [
+                14609,
+                132,
+                425,
+                1537
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                86,
+                0
+              ],
+              "pairs": [
+                2,
+                0,
+                0,
+                84
+              ],
+              "points": [
+                14994,
+                0,
+                0,
+                1709
+              ]
+            }
+          },
+          "both_unique": {
+            "comparable_pairs": 86,
+            "cv": {
+              "gap": [
+                25,
+                48,
+                13
+              ],
+              "pairs": [
+                19,
+                13,
+                7,
+                47
+              ],
+              "points": [
+                15367,
+                217,
+                92,
+                1027
+              ]
+            },
+            "reverse": {
+              "gap": [
+                10,
+                57,
+                19
+              ],
+              "pairs": [
+                16,
+                10,
+                10,
+                50
+              ],
+              "points": [
+                14609,
+                132,
+                425,
+                1537
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                86,
+                0
+              ],
+              "pairs": [
+                2,
+                0,
+                0,
+                84
+              ],
+              "points": [
+                14994,
+                0,
+                0,
+                1709
+              ]
+            }
+          },
+          "pairs": 86,
+          "points": 18188,
+          "tied": 0,
+          "unique": 16703,
+          "unsupported": 1485
+        },
+        "raw": {
+          "both_known": {
+            "comparable_pairs": 86,
+            "cv": {
+              "gap": [
+                24,
+                43,
+                19
+              ],
+              "pairs": [
+                14,
+                12,
+                7,
+                53
+              ],
+              "points": [
+                209718,
+                1956,
+                1023,
+                16667
+              ]
+            },
+            "reverse": {
+              "gap": [
+                10,
+                56,
+                20
+              ],
+              "pairs": [
+                16,
+                8,
+                6,
+                56
+              ],
+              "points": [
+                189320,
+                1230,
+                5028,
+                33786
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                86,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                86
+              ],
+              "points": [
+                202374,
+                0,
+                0,
+                26990
+              ]
+            }
+          },
+          "both_unique": {
+            "comparable_pairs": 86,
+            "cv": {
+              "gap": [
+                24,
+                43,
+                19
+              ],
+              "pairs": [
+                14,
+                12,
+                7,
+                53
+              ],
+              "points": [
+                209710,
+                1956,
+                1023,
+                16667
+              ]
+            },
+            "reverse": {
+              "gap": [
+                10,
+                56,
+                20
+              ],
+              "pairs": [
+                16,
+                8,
+                6,
+                56
+              ],
+              "points": [
+                189312,
+                1230,
+                5028,
+                33786
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                86,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                86
+              ],
+              "points": [
+                202366,
+                0,
+                0,
+                26990
+              ]
+            }
+          },
+          "pairs": 86,
+          "points": 241813,
+          "tied": 8,
+          "unique": 229356,
+          "unsupported": 12449
+        },
+        "shared": {
+          "both_known": {
+            "comparable_pairs": 84,
+            "cv": {
+              "gap": [
+                15,
+                62,
+                9
+              ],
+              "pairs": [
+                26,
+                13,
+                7,
+                38
+              ],
+              "points": [
+                729,
+                83,
+                57,
+                840
+              ]
+            },
+            "reverse": {
+              "gap": [
+                8,
+                67,
+                11
+              ],
+              "pairs": [
+                24,
+                8,
+                9,
+                43
+              ],
+              "points": [
+                470,
+                42,
+                176,
+                1021
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                86,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                84
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                1709
+              ]
+            }
+          },
+          "both_unique": {
+            "comparable_pairs": 84,
+            "cv": {
+              "gap": [
+                15,
+                62,
+                9
+              ],
+              "pairs": [
+                26,
+                13,
+                7,
+                38
+              ],
+              "points": [
+                729,
+                83,
+                57,
+                840
+              ]
+            },
+            "reverse": {
+              "gap": [
+                8,
+                67,
+                11
+              ],
+              "pairs": [
+                24,
+                8,
+                9,
+                43
+              ],
+              "points": [
+                470,
+                42,
+                176,
+                1021
+              ]
+            },
+            "static": {
+              "gap": [
+                0,
+                86,
+                0
+              ],
+              "pairs": [
+                0,
+                0,
+                0,
+                84
+              ],
+              "points": [
+                0,
+                0,
+                0,
+                1709
+              ]
+            }
+          },
+          "pairs": 86,
+          "points": 1944,
+          "tied": 0,
+          "unique": 1709,
+          "unsupported": 235
+        }
+      },
+      "starts": [
+        86,
+        0,
+        0,
+        0
+      ],
+      "v3": [
+        0,
+        0,
+        0,
+        86
+      ]
+    }
+  },
+  "support": [
+    "both_known",
+    "both_unique"
+  ]
+}

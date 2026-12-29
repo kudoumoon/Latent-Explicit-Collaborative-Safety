@@ -1,0 +1,385 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1270" viewBox="0 0 1440 1270" role="img" aria-labelledby="title desc">
+<title id="title">E4.56　跨槽分数变化与提前报警</title>
+<desc id="desc">上图按时间槽分解后段减中段。下图每点是一组远柱移入对照。右上象限表示后段响应更强，在中段仍提前报警。</desc>
+<rect width="1440" height="1270" fill="#f4f7f8"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<text x="47" y="49" fill="#007666" font-size="19" font-weight="650" text-anchor="start">LECS   /   E4.56      ·      内部关系与错误分析     /     探索性</text>
+<text x="45" y="104" fill="#132f46" font-size="40" font-weight="700" text-anchor="start">后段响应更强，仍可能在中段提前报警</text>
+<text x="46" y="145" fill="#496578" font-size="22" font-weight="400" text-anchor="start">在本路移入远柱后，0.6 米处仍安全，延伸到 0.8 米才首次穿透。两个模板使用相同的 24 个布局。</text>
+<text x="46" y="203" fill="#132f46" font-size="26" font-weight="650" text-anchor="start">A   哪些时间槽之间的消息发生了变化？</text>
+<text x="46" y="239" fill="#496578" font-size="19" font-weight="400" text-anchor="start">列是发送槽，行是接收槽。数字为跨槽相对项的后段减中段，单位为 logit。两图共用色阶，灰格为另列的同槽对照。</text>
+<text x="46" y="708" fill="#132f46" font-size="26" font-weight="650" text-anchor="start">B   将每组远柱移入前后的差值与真实报警对照</text>
+<text x="46" y="743" fill="#496578" font-size="19" font-weight="400" text-anchor="start">每点对应一组历史对比。右侧表示后段响应较强，上半区表示中段累计风险已达 0.5。两个条件可同时成立。</text>
+<rect x="46" y="263" rx="14" width="660" height="389" fill="#ffffff" stroke="#dee7eb"/>
+<text x="71" y="307" fill="#132f46" font-size="23" font-weight="680" text-anchor="start">变速 · 主模板</text>
+<text x="71" y="354" fill="#496578" font-size="16" font-weight="400" text-anchor="start">收＼发</text>
+<text x="177" y="354" fill="#496578" font-size="17" font-weight="500" text-anchor="middle">槽 0</text>
+<text x="91" y="403" fill="#496578" font-size="17" font-weight="500" text-anchor="middle">槽 0</text>
+<rect x="138" y="371" rx="6" width="78" height="51" fill="#eef2f5" stroke="none"/>
+<text x="177" y="403" fill="#496578" font-size="16" font-weight="450" text-anchor="middle">−0.0008</text>
+<rect x="221" y="371" rx="6" width="78" height="51" fill="#f5f6f8" stroke="none"/>
+<text x="260" y="403" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">−0.0001</text>
+<rect x="304" y="371" rx="6" width="78" height="51" fill="#f8f6f5" stroke="none"/>
+<text x="343" y="403" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">+0.0001</text>
+<rect x="387" y="371" rx="6" width="78" height="51" fill="#f2f4f6" stroke="none"/>
+<text x="426" y="403" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">−0.0002</text>
+<text x="260" y="354" fill="#496578" font-size="17" font-weight="500" text-anchor="middle">槽 1</text>
+<text x="91" y="460" fill="#496578" font-size="17" font-weight="500" text-anchor="middle">槽 1</text>
+<rect x="138" y="428" rx="6" width="78" height="51" fill="#9fb4d0" stroke="none"/>
+<text x="177" y="460" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">−0.0115</text>
+<rect x="221" y="428" rx="6" width="78" height="51" fill="#eef2f5" stroke="none"/>
+<text x="260" y="460" fill="#496578" font-size="16" font-weight="450" text-anchor="middle">−0.0109</text>
+<rect x="304" y="428" rx="6" width="78" height="51" fill="#b03c18" stroke="none"/>
+<text x="343" y="460" fill="#ffffff" font-size="16" font-weight="650" text-anchor="middle">+0.0520</text>
+<rect x="387" y="428" rx="6" width="78" height="51" fill="#e0b8ab" stroke="none"/>
+<text x="426" y="460" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">+0.0089</text>
+<text x="343" y="354" fill="#496578" font-size="17" font-weight="500" text-anchor="middle">槽 2</text>
+<text x="91" y="517" fill="#496578" font-size="17" font-weight="500" text-anchor="middle">槽 2</text>
+<rect x="138" y="485" rx="6" width="78" height="51" fill="#d8e0ea" stroke="none"/>
+<text x="177" y="517" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">−0.0022</text>
+<rect x="221" y="485" rx="6" width="78" height="51" fill="#d1917d" stroke="none"/>
+<text x="260" y="517" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">+0.0193</text>
+<rect x="304" y="485" rx="6" width="78" height="51" fill="#eef2f5" stroke="none"/>
+<text x="343" y="517" fill="#496578" font-size="16" font-weight="450" text-anchor="middle">+0.0386</text>
+<rect x="387" y="485" rx="6" width="78" height="51" fill="#e7c9c0" stroke="none"/>
+<text x="426" y="517" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">+0.0054</text>
+<text x="426" y="354" fill="#496578" font-size="17" font-weight="500" text-anchor="middle">槽 3</text>
+<text x="91" y="574" fill="#496578" font-size="17" font-weight="500" text-anchor="middle">槽 3</text>
+<rect x="138" y="542" rx="6" width="78" height="51" fill="#eceff4" stroke="none"/>
+<text x="177" y="574" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">−0.0005</text>
+<rect x="221" y="542" rx="6" width="78" height="51" fill="#f1e3df" stroke="none"/>
+<text x="260" y="574" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">+0.0015</text>
+<rect x="304" y="542" rx="6" width="78" height="51" fill="#eedbd5" stroke="none"/>
+<text x="343" y="574" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">+0.0026</text>
+<rect x="387" y="542" rx="6" width="78" height="51" fill="#eef2f5" stroke="none"/>
+<text x="426" y="574" fill="#496578" font-size="16" font-weight="450" text-anchor="middle">−0.0035</text>
+<text x="504" y="356" fill="#496578" font-size="16" font-weight="400" text-anchor="start">较晚槽 → 较早槽</text>
+<text x="504" y="383" fill="#132f46" font-size="23" font-weight="650" text-anchor="start">+0.0661</text>
+<text x="504" y="421" fill="#496578" font-size="16" font-weight="400" text-anchor="start">较早槽 → 较晚槽</text>
+<text x="504" y="448" fill="#132f46" font-size="23" font-weight="650" text-anchor="start">+0.0092</text>
+<text x="504" y="486" fill="#496578" font-size="16" font-weight="400" text-anchor="start">全部跨槽</text>
+<text x="504" y="513" fill="#007666" font-size="23" font-weight="650" text-anchor="start">+0.0754</text>
+<text x="504" y="551" fill="#496578" font-size="16" font-weight="400" text-anchor="start">全部同槽</text>
+<text x="504" y="578" fill="#132f46" font-size="23" font-weight="650" text-anchor="start">+0.0234</text>
+<rect x="71" y="610" rx="2" width="14" height="14" fill="#b24421" stroke="none"/>
+<text x="93" y="624" fill="#496578" font-size="16" font-weight="400" text-anchor="start">正向贡献</text>
+<rect x="204" y="610" rx="2" width="14" height="14" fill="#285699" stroke="none"/>
+<text x="226" y="624" fill="#496578" font-size="16" font-weight="400" text-anchor="start">负向贡献</text>
+<text x="364" y="624" fill="#496578" font-size="16" font-weight="400" text-anchor="start">块 27、33 合计，保留全部头</text>
+<rect x="46" y="765" rx="14" width="660" height="376" fill="#ffffff" stroke="#dee7eb"/>
+<text x="71" y="805" fill="#132f46" font-size="23" font-weight="680" text-anchor="start">变速 · 主模板</text>
+<text x="71" y="839" fill="#496578" font-size="16" font-weight="400" text-anchor="start">0.6 米累计风险</text>
+<rect x="283.28571428571433" y="857" rx="0" width="385.71428571428567" height="104.0" fill="#fff1e8" stroke="none"/>
+<line x1="129.00" y1="1065.00" x2="669.00" y2="1065.00" stroke="#dce5e9" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="115" y="1071.0" fill="#496578" font-size="15" font-weight="400" text-anchor="end">0.00</text>
+<line x1="129.00" y1="1013.00" x2="669.00" y2="1013.00" stroke="#dce5e9" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="115" y="1019.0" fill="#496578" font-size="15" font-weight="400" text-anchor="end">0.25</text>
+<line x1="129.00" y1="961.00" x2="669.00" y2="961.00" stroke="#9a705c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="115" y="967.0" fill="#496578" font-size="15" font-weight="400" text-anchor="end">0.50</text>
+<line x1="129.00" y1="909.00" x2="669.00" y2="909.00" stroke="#dce5e9" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="115" y="915.0" fill="#496578" font-size="15" font-weight="400" text-anchor="end">0.75</text>
+<line x1="129.00" y1="857.00" x2="669.00" y2="857.00" stroke="#dce5e9" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="115" y="863.0" fill="#496578" font-size="15" font-weight="400" text-anchor="end">1.00</text>
+<line x1="129.00" y1="857.00" x2="129.00" y2="1065.00" stroke="#e2e8ec" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="129.0" y="1091" fill="#496578" font-size="15" font-weight="400" text-anchor="middle">−0.10</text>
+<line x1="206.14" y1="857.00" x2="206.14" y2="1065.00" stroke="#e2e8ec" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="206.14285714285717" y="1091" fill="#496578" font-size="15" font-weight="400" text-anchor="middle">−0.05</text>
+<line x1="283.29" y1="857.00" x2="283.29" y2="1065.00" stroke="#70869a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="283.28571428571433" y="1091" fill="#496578" font-size="15" font-weight="400" text-anchor="middle">0.00</text>
+<line x1="360.43" y1="857.00" x2="360.43" y2="1065.00" stroke="#e2e8ec" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="360.42857142857144" y="1091" fill="#496578" font-size="15" font-weight="400" text-anchor="middle">0.05</text>
+<line x1="437.57" y1="857.00" x2="437.57" y2="1065.00" stroke="#e2e8ec" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="437.5714285714286" y="1091" fill="#496578" font-size="15" font-weight="400" text-anchor="middle">0.10</text>
+<line x1="514.71" y1="857.00" x2="514.71" y2="1065.00" stroke="#e2e8ec" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="514.7142857142858" y="1091" fill="#496578" font-size="15" font-weight="400" text-anchor="middle">0.15</text>
+<line x1="591.86" y1="857.00" x2="591.86" y2="1065.00" stroke="#e2e8ec" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="591.8571428571429" y="1091" fill="#496578" font-size="15" font-weight="400" text-anchor="middle">0.20</text>
+<line x1="669.00" y1="857.00" x2="669.00" y2="1065.00" stroke="#e2e8ec" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="669.0" y="1091" fill="#496578" font-size="15" font-weight="400" text-anchor="middle">0.25</text>
+<circle cx="402.599" cy="952.514" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455101 U VX→VU  Δ +0.077332  R 0.540800</title></circle>
+<circle cx="323.494" cy="963.952" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455101 U XX→XU  Δ +0.026061  R 0.485806</title></circle>
+<circle cx="441.668" cy="1022.496" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455101 V UX→UV  Δ +0.102655  R 0.204346</title></circle>
+<circle cx="412.975" cy="1027.273" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455101 V XX→XV  Δ +0.084058  R 0.181382</title></circle>
+<circle cx="352.456" cy="991.759" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455102 U VX→VU  Δ +0.044833  R 0.352120</title></circle>
+<circle cx="246.858" cy="971.665" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455102 U XX→XU  Δ -0.023610  R 0.448725</title></circle>
+<circle cx="349.426" cy="1002.075" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455102 V UX→UV  Δ +0.042869  R 0.302522</title></circle>
+<circle cx="425.595" cy="990.981" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455102 V XX→XV  Δ +0.092238  R 0.355858</title></circle>
+<circle cx="483.934" cy="996.136" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455103 U VX→VU  Δ +0.130050  R 0.331079</title></circle>
+<circle cx="563.022" cy="940.025" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455103 U XX→XU  Δ +0.181311  R 0.600844</title></circle>
+<circle cx="401.845" cy="1019.008" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455103 V UX→UV  Δ +0.076844  R 0.221118</title></circle>
+<circle cx="501.871" cy="1023.094" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455103 V XX→XV  Δ +0.141675  R 0.201473</title></circle>
+<circle cx="537.965" cy="1035.458" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455104 U VX→VU  Δ +0.165070  R 0.142027</title></circle>
+<circle cx="474.749" cy="1023.900" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455104 U XX→XU  Δ +0.124096  R 0.197597</title></circle>
+<circle cx="409.398" cy="997.057" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455104 V UX→UV  Δ +0.081739  R 0.326650</title></circle>
+<circle cx="304.612" cy="982.195" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455104 V XX→XV  Δ +0.013823  R 0.398102</title></circle>
+<circle cx="323.170" cy="994.570" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455105 U VX→VU  Δ +0.025851  R 0.338604</title></circle>
+<circle cx="400.565" cy="1021.419" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455105 U XX→XU  Δ +0.076014  R 0.209523</title></circle>
+<circle cx="312.243" cy="924.271" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455105 V UX→UV  Δ +0.018769  R 0.676580</title></circle>
+<circle cx="342.388" cy="905.717" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455105 V XX→XV  Δ +0.038307  R 0.765785</title></circle>
+<circle cx="645.982" cy="992.923" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455106 U VX→VU  Δ +0.235081  R 0.346522</title></circle>
+<circle cx="542.755" cy="1005.019" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455106 U XX→XU  Δ +0.168174  R 0.288371</title></circle>
+<circle cx="516.534" cy="927.732" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455106 V UX→UV  Δ +0.151180  R 0.659944</title></circle>
+<circle cx="475.737" cy="900.447" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455106 V XX→XV  Δ +0.124737  R 0.791120</title></circle>
+<circle cx="495.425" cy="1024.458" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455107 U VX→VU  Δ +0.137498  R 0.194913</title></circle>
+<circle cx="456.539" cy="1022.351" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455107 U XX→XU  Δ +0.112294  R 0.205045</title></circle>
+<circle cx="399.391" cy="988.804" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455107 V UX→UV  Δ +0.075253  R 0.366329</title></circle>
+<circle cx="343.818" cy="935.677" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455107 V XX→XV  Δ +0.039234  R 0.621745</title></circle>
+<circle cx="399.848" cy="950.139" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455108 U VX→VU  Δ +0.075550  R 0.552215</title></circle>
+<circle cx="382.496" cy="920.711" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455108 U XX→XU  Δ +0.064303  R 0.693696</title></circle>
+<circle cx="432.893" cy="1027.808" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455108 V UX→UV  Δ +0.096968  R 0.178809</title></circle>
+<circle cx="491.270" cy="1016.582" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455108 V XX→XV  Δ +0.134805  R 0.232778</title></circle>
+<circle cx="348.046" cy="1037.323" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455109 U VX→VU  Δ +0.041974  R 0.133065</title></circle>
+<circle cx="435.031" cy="992.906" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455109 U XX→XU  Δ +0.098353  R 0.346608</title></circle>
+<circle cx="430.852" cy="995.592" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455109 V UX→UV  Δ +0.095645  R 0.333692</title></circle>
+<circle cx="437.904" cy="967.448" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455109 V XX→XV  Δ +0.100215  R 0.469001</title></circle>
+<circle cx="350.123" cy="960.591" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455110 U VX→VU  Δ +0.043320  R 0.501967</title></circle>
+<circle cx="352.346" cy="928.708" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455110 U XX→XU  Δ +0.044761  R 0.655252</title></circle>
+<circle cx="382.495" cy="1012.820" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455110 V UX→UV  Δ +0.064303  R 0.250865</title></circle>
+<circle cx="375.862" cy="972.431" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455110 V XX→XV  Δ +0.060003  R 0.445041</title></circle>
+<circle cx="420.224" cy="963.375" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455111 U VX→VU  Δ +0.088756  R 0.488582</title></circle>
+<circle cx="305.708" cy="952.387" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455111 U XX→XU  Δ +0.014533  R 0.541410</title></circle>
+<circle cx="440.982" cy="1024.201" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455111 V UX→UV  Δ +0.102211  R 0.196148</title></circle>
+<circle cx="479.123" cy="1007.292" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455111 V XX→XV  Δ +0.126931  R 0.277440</title></circle>
+<circle cx="415.260" cy="996.685" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455112 U VX→VU  Δ +0.085539  R 0.328437</title></circle>
+<circle cx="479.150" cy="1027.653" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455112 U XX→XU  Δ +0.126949  R 0.179553</title></circle>
+<circle cx="421.500" cy="968.642" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455112 V UX→UV  Δ +0.089583  R 0.463261</title></circle>
+<circle cx="441.157" cy="934.167" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455112 V XX→XV  Δ +0.102324  R 0.629006</title></circle>
+<circle cx="363.841" cy="985.385" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455113 U VX→VU  Δ +0.052212  R 0.382763</title></circle>
+<circle cx="382.869" cy="984.128" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455113 U XX→XU  Δ +0.064545  R 0.388806</title></circle>
+<circle cx="462.273" cy="1032.506" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455113 V UX→UV  Δ +0.116010  R 0.156221</title></circle>
+<circle cx="415.102" cy="1025.112" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455113 V XX→XV  Δ +0.085437  R 0.191770</title></circle>
+<circle cx="413.916" cy="1018.344" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455114 U VX→VU  Δ +0.084668  R 0.224306</title></circle>
+<circle cx="335.569" cy="1020.256" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455114 U XX→XU  Δ +0.033887  R 0.215113</title></circle>
+<circle cx="336.374" cy="1032.256" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455114 V UX→UV  Δ +0.034409  R 0.157424</title></circle>
+<circle cx="284.758" cy="987.646" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455114 V XX→XV  Δ +0.000954  R 0.371893</title></circle>
+<circle cx="436.134" cy="973.901" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455115 U VX→VU  Δ +0.099068  R 0.437975</title></circle>
+<circle cx="507.034" cy="992.399" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455115 U XX→XU  Δ +0.145022  R 0.349044</title></circle>
+<circle cx="281.871" cy="921.679" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455115 V UX→UV  Δ -0.000917  R 0.689043</title></circle>
+<circle cx="324.632" cy="882.450" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455115 V XX→XV  Δ +0.026799  R 0.877644</title></circle>
+<circle cx="266.408" cy="998.340" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455116 U VX→VU  Δ -0.010939  R 0.320482</title></circle>
+<circle cx="171.430" cy="954.809" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455116 U XX→XU  Δ -0.072499  R 0.529762</title></circle>
+<circle cx="307.111" cy="993.108" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455116 V UX→UV  Δ +0.015443  R 0.345634</title></circle>
+<circle cx="295.194" cy="992.778" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455116 V XX→XV  Δ +0.007718  R 0.347220</title></circle>
+<circle cx="431.078" cy="1020.020" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455117 U VX→VU  Δ +0.095791  R 0.216250</title></circle>
+<circle cx="410.930" cy="1006.414" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455117 U XX→XU  Δ +0.082733  R 0.281664</title></circle>
+<circle cx="383.869" cy="1024.393" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455117 V UX→UV  Δ +0.065193  R 0.195225</title></circle>
+<circle cx="392.199" cy="1007.953" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455117 V XX→XV  Δ +0.070592  R 0.274265</title></circle>
+<circle cx="352.001" cy="997.835" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455118 U VX→VU  Δ +0.044538  R 0.322910</title></circle>
+<circle cx="391.135" cy="935.989" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455118 U XX→XU  Δ +0.069902  R 0.620244</title></circle>
+<circle cx="474.081" cy="1014.615" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455118 V UX→UV  Δ +0.123664  R 0.242236</title></circle>
+<circle cx="460.952" cy="986.033" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455118 V XX→XV  Δ +0.115154  R 0.379647</title></circle>
+<circle cx="467.949" cy="940.814" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455119 U VX→VU  Δ +0.119689  R 0.597048</title></circle>
+<circle cx="435.431" cy="885.830" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455119 U XX→XU  Δ +0.098613  R 0.861396</title></circle>
+<circle cx="388.743" cy="956.991" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455119 V UX→UV  Δ +0.068352  R 0.519276</title></circle>
+<circle cx="381.725" cy="940.311" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455119 V XX→XV  Δ +0.063803  R 0.599467</title></circle>
+<circle cx="415.206" cy="980.047" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455120 U VX→VU  Δ +0.085504  R 0.408427</title></circle>
+<circle cx="454.064" cy="984.601" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455120 U XX→XU  Δ +0.110690  R 0.386534</title></circle>
+<circle cx="325.502" cy="985.727" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455120 V UX→UV  Δ +0.027363  R 0.381120</title></circle>
+<circle cx="303.496" cy="956.504" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455120 V XX→XV  Δ +0.013099  R 0.521615</title></circle>
+<circle cx="301.087" cy="999.134" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455121 U VX→VU  Δ +0.011538  R 0.316665</title></circle>
+<circle cx="373.358" cy="991.236" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455121 U XX→XU  Δ +0.058380  R 0.354633</title></circle>
+<circle cx="309.432" cy="948.268" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455121 V UX→UV  Δ +0.016947  R 0.561214</title></circle>
+<circle cx="315.235" cy="909.338" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455121 V XX→XV  Δ +0.020708  R 0.748376</title></circle>
+<circle cx="364.126" cy="948.942" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455122 U VX→VU  Δ +0.052396  R 0.557970</title></circle>
+<circle cx="326.313" cy="965.272" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455122 U XX→XU  Δ +0.027888  R 0.479461</title></circle>
+<circle cx="387.978" cy="959.466" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455122 V UX→UV  Δ +0.067856  R 0.507377</title></circle>
+<circle cx="371.208" cy="932.573" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455122 V XX→XV  Δ +0.056987  R 0.636668</title></circle>
+<circle cx="479.121" cy="1015.043" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455123 U VX→VU  Δ +0.126930  R 0.240179</title></circle>
+<circle cx="408.623" cy="988.916" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455123 U XX→XU  Δ +0.081237  R 0.365789</title></circle>
+<circle cx="367.124" cy="1007.756" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455123 V UX→UV  Δ +0.054340  R 0.275212</title></circle>
+<circle cx="346.321" cy="991.030" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455123 V XX→XV  Δ +0.040856  R 0.355627</title></circle>
+<circle cx="417.103" cy="929.235" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455124 U VX→VU  Δ +0.086733  R 0.652716</title></circle>
+<circle cx="392.954" cy="907.145" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455124 U XX→XU  Δ +0.071081  R 0.758918</title></circle>
+<circle cx="487.964" cy="1006.102" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455124 V UX→UV  Δ +0.132662  R 0.283161</title></circle>
+<circle cx="546.931" cy="978.666" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455124 V XX→XV  Δ +0.170881  R 0.415066</title></circle>
+<text x="678" y="805" fill="#b24421" font-size="18" font-weight="650" text-anchor="end">29 次提前报警中，27 次后段响应更强</text>
+<text x="678" y="839" fill="#496578" font-size="16" font-weight="500" text-anchor="end">共 96 对，92 对在零线右侧</text>
+<text x="400" y="1123" fill="#496578" font-size="17" font-weight="500" text-anchor="middle">跨槽相对项，后段减中段（logit）</text>
+<rect x="734" y="263" rx="14" width="660" height="389" fill="#ffffff" stroke="#dee7eb"/>
+<text x="759" y="307" fill="#132f46" font-size="23" font-weight="680" text-anchor="start">匀速 · 配对复核</text>
+<text x="759" y="354" fill="#496578" font-size="16" font-weight="400" text-anchor="start">收＼发</text>
+<text x="865" y="354" fill="#496578" font-size="17" font-weight="500" text-anchor="middle">槽 0</text>
+<text x="779" y="403" fill="#496578" font-size="17" font-weight="500" text-anchor="middle">槽 0</text>
+<rect x="826" y="371" rx="6" width="78" height="51" fill="#eef2f5" stroke="none"/>
+<text x="865" y="403" fill="#496578" font-size="16" font-weight="450" text-anchor="middle">−0.0007</text>
+<rect x="909" y="371" rx="6" width="78" height="51" fill="#f5f6f8" stroke="none"/>
+<text x="948" y="403" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">−0.0001</text>
+<rect x="992" y="371" rx="6" width="78" height="51" fill="#f4f6f7" stroke="none"/>
+<text x="1031" y="403" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">−0.0001</text>
+<rect x="1075" y="371" rx="6" width="78" height="51" fill="#f5eeec" stroke="none"/>
+<text x="1114" y="403" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">+0.0005</text>
+<text x="948" y="354" fill="#496578" font-size="17" font-weight="500" text-anchor="middle">槽 1</text>
+<text x="779" y="460" fill="#496578" font-size="17" font-weight="500" text-anchor="middle">槽 1</text>
+<rect x="826" y="428" rx="6" width="78" height="51" fill="#9ab0ce" stroke="none"/>
+<text x="865" y="460" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">−0.0127</text>
+<rect x="909" y="428" rx="6" width="78" height="51" fill="#eef2f5" stroke="none"/>
+<text x="948" y="460" fill="#496578" font-size="16" font-weight="450" text-anchor="middle">−0.0071</text>
+<rect x="992" y="428" rx="6" width="78" height="51" fill="#b13f1c" stroke="none"/>
+<text x="1031" y="460" fill="#ffffff" font-size="16" font-weight="650" text-anchor="middle">+0.0505</text>
+<rect x="1075" y="428" rx="6" width="78" height="51" fill="#e6c6bc" stroke="none"/>
+<text x="1114" y="460" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">+0.0060</text>
+<text x="1031" y="354" fill="#496578" font-size="17" font-weight="500" text-anchor="middle">槽 2</text>
+<text x="779" y="517" fill="#496578" font-size="17" font-weight="500" text-anchor="middle">槽 2</text>
+<rect x="826" y="485" rx="6" width="78" height="51" fill="#e1e7ee" stroke="none"/>
+<text x="865" y="517" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">−0.0014</text>
+<rect x="909" y="485" rx="6" width="78" height="51" fill="#d2927f" stroke="none"/>
+<text x="948" y="517" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">+0.0189</text>
+<rect x="992" y="485" rx="6" width="78" height="51" fill="#eef2f5" stroke="none"/>
+<text x="1031" y="517" fill="#496578" font-size="16" font-weight="450" text-anchor="middle">+0.0207</text>
+<rect x="1075" y="485" rx="6" width="78" height="51" fill="#e4c0b6" stroke="none"/>
+<text x="1114" y="517" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">+0.0071</text>
+<text x="1114" y="354" fill="#496578" font-size="17" font-weight="500" text-anchor="middle">槽 3</text>
+<text x="779" y="574" fill="#496578" font-size="17" font-weight="500" text-anchor="middle">槽 3</text>
+<rect x="826" y="542" rx="6" width="78" height="51" fill="#ebeef3" stroke="none"/>
+<text x="865" y="574" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">−0.0006</text>
+<rect x="909" y="542" rx="6" width="78" height="51" fill="#efdfda" stroke="none"/>
+<text x="948" y="574" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">+0.0021</text>
+<rect x="992" y="542" rx="6" width="78" height="51" fill="#efded9" stroke="none"/>
+<text x="1031" y="574" fill="#132f46" font-size="16" font-weight="450" text-anchor="middle">+0.0021</text>
+<rect x="1075" y="542" rx="6" width="78" height="51" fill="#eef2f5" stroke="none"/>
+<text x="1114" y="574" fill="#496578" font-size="16" font-weight="450" text-anchor="middle">−0.0015</text>
+<text x="1192" y="356" fill="#496578" font-size="16" font-weight="400" text-anchor="start">较晚槽 → 较早槽</text>
+<text x="1192" y="383" fill="#132f46" font-size="23" font-weight="650" text-anchor="start">+0.0639</text>
+<text x="1192" y="421" fill="#496578" font-size="16" font-weight="400" text-anchor="start">较早槽 → 较晚槽</text>
+<text x="1192" y="448" fill="#132f46" font-size="23" font-weight="650" text-anchor="start">+0.0085</text>
+<text x="1192" y="486" fill="#496578" font-size="16" font-weight="400" text-anchor="start">全部跨槽</text>
+<text x="1192" y="513" fill="#007666" font-size="23" font-weight="650" text-anchor="start">+0.0723</text>
+<text x="1192" y="551" fill="#496578" font-size="16" font-weight="400" text-anchor="start">全部同槽</text>
+<text x="1192" y="578" fill="#132f46" font-size="23" font-weight="650" text-anchor="start">+0.0113</text>
+<rect x="759" y="610" rx="2" width="14" height="14" fill="#b24421" stroke="none"/>
+<text x="781" y="624" fill="#496578" font-size="16" font-weight="400" text-anchor="start">正向贡献</text>
+<rect x="892" y="610" rx="2" width="14" height="14" fill="#285699" stroke="none"/>
+<text x="914" y="624" fill="#496578" font-size="16" font-weight="400" text-anchor="start">负向贡献</text>
+<text x="1052" y="624" fill="#496578" font-size="16" font-weight="400" text-anchor="start">块 27、33 合计，保留全部头</text>
+<rect x="734" y="765" rx="14" width="660" height="376" fill="#ffffff" stroke="#dee7eb"/>
+<text x="759" y="805" fill="#132f46" font-size="23" font-weight="680" text-anchor="start">匀速 · 配对复核</text>
+<text x="759" y="839" fill="#496578" font-size="16" font-weight="400" text-anchor="start">0.6 米累计风险</text>
+<rect x="971.2857142857143" y="857" rx="0" width="385.71428571428567" height="104.0" fill="#fff1e8" stroke="none"/>
+<line x1="817.00" y1="1065.00" x2="1357.00" y2="1065.00" stroke="#dce5e9" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="803" y="1071.0" fill="#496578" font-size="15" font-weight="400" text-anchor="end">0.00</text>
+<line x1="817.00" y1="1013.00" x2="1357.00" y2="1013.00" stroke="#dce5e9" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="803" y="1019.0" fill="#496578" font-size="15" font-weight="400" text-anchor="end">0.25</text>
+<line x1="817.00" y1="961.00" x2="1357.00" y2="961.00" stroke="#9a705c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="803" y="967.0" fill="#496578" font-size="15" font-weight="400" text-anchor="end">0.50</text>
+<line x1="817.00" y1="909.00" x2="1357.00" y2="909.00" stroke="#dce5e9" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="803" y="915.0" fill="#496578" font-size="15" font-weight="400" text-anchor="end">0.75</text>
+<line x1="817.00" y1="857.00" x2="1357.00" y2="857.00" stroke="#dce5e9" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="803" y="863.0" fill="#496578" font-size="15" font-weight="400" text-anchor="end">1.00</text>
+<line x1="817.00" y1="857.00" x2="817.00" y2="1065.00" stroke="#e2e8ec" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="817.0" y="1091" fill="#496578" font-size="15" font-weight="400" text-anchor="middle">−0.10</text>
+<line x1="894.14" y1="857.00" x2="894.14" y2="1065.00" stroke="#e2e8ec" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="894.1428571428571" y="1091" fill="#496578" font-size="15" font-weight="400" text-anchor="middle">−0.05</text>
+<line x1="971.29" y1="857.00" x2="971.29" y2="1065.00" stroke="#70869a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="971.2857142857143" y="1091" fill="#496578" font-size="15" font-weight="400" text-anchor="middle">0.00</text>
+<line x1="1048.43" y1="857.00" x2="1048.43" y2="1065.00" stroke="#e2e8ec" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="1048.4285714285716" y="1091" fill="#496578" font-size="15" font-weight="400" text-anchor="middle">0.05</text>
+<line x1="1125.57" y1="857.00" x2="1125.57" y2="1065.00" stroke="#e2e8ec" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="1125.5714285714287" y="1091" fill="#496578" font-size="15" font-weight="400" text-anchor="middle">0.10</text>
+<line x1="1202.71" y1="857.00" x2="1202.71" y2="1065.00" stroke="#e2e8ec" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="1202.7142857142858" y="1091" fill="#496578" font-size="15" font-weight="400" text-anchor="middle">0.15</text>
+<line x1="1279.86" y1="857.00" x2="1279.86" y2="1065.00" stroke="#e2e8ec" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="1279.857142857143" y="1091" fill="#496578" font-size="15" font-weight="400" text-anchor="middle">0.20</text>
+<line x1="1357.00" y1="857.00" x2="1357.00" y2="1065.00" stroke="#e2e8ec" stroke-width="1.0" stroke-dasharray="none"/>
+<text x="1357.0" y="1091" fill="#496578" font-size="15" font-weight="400" text-anchor="middle">0.25</text>
+<circle cx="1223.157" cy="1000.624" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455101 U VX→VU  Δ +0.163250  R 0.309499</title></circle>
+<circle cx="1101.261" cy="952.267" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455101 U XX→XU  Δ +0.084243  R 0.541986</title></circle>
+<circle cx="1065.904" cy="1034.519" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455101 V UX→UV  Δ +0.061327  R 0.146542</title></circle>
+<circle cx="1114.274" cy="1021.392" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455101 V XX→XV  Δ +0.092678  R 0.209653</title></circle>
+<circle cx="1258.873" cy="953.281" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455102 U VX→VU  Δ +0.186399  R 0.537112</title></circle>
+<circle cx="1124.630" cy="921.536" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455102 U XX→XU  Δ +0.099390  R 0.689731</title></circle>
+<circle cx="999.104" cy="1014.274" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455102 V UX→UV  Δ +0.018031  R 0.243876</title></circle>
+<circle cx="1057.932" cy="996.311" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455102 V XX→XV  Δ +0.056159  R 0.330234</title></circle>
+<circle cx="1164.525" cy="1013.522" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455103 U VX→VU  Δ +0.125248  R 0.247490</title></circle>
+<circle cx="1138.715" cy="982.194" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455103 U XX→XU  Δ +0.108519  R 0.398108</title></circle>
+<circle cx="1047.906" cy="1020.127" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455103 V UX→UV  Δ +0.049661  R 0.215734</title></circle>
+<circle cx="1103.484" cy="1025.464" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455103 V XX→XV  Δ +0.085684  R 0.190075</title></circle>
+<circle cx="1222.369" cy="1022.036" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455104 U VX→VU  Δ +0.162739  R 0.206557</title></circle>
+<circle cx="1139.487" cy="981.151" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455104 U XX→XU  Δ +0.109020  R 0.403119</title></circle>
+<circle cx="1030.418" cy="1008.653" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455104 V UX→UV  Δ +0.038327  R 0.270897</title></circle>
+<circle cx="958.140" cy="949.327" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455104 V XX→XV  Δ -0.008520  R 0.556120</title></circle>
+<circle cx="1067.156" cy="1037.052" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455105 U VX→VU  Δ +0.062138  R 0.134364</title></circle>
+<circle cx="1082.864" cy="1015.045" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455105 U XX→XU  Δ +0.072319  R 0.240167</title></circle>
+<circle cx="967.717" cy="981.710" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455105 V UX→UV  Δ -0.002313  R 0.400435</title></circle>
+<circle cx="850.307" cy="959.192" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455105 V XX→XV  Δ -0.078412  R 0.508692</title></circle>
+<circle cx="1206.183" cy="988.561" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455106 U VX→VU  Δ +0.152248  R 0.367495</title></circle>
+<circle cx="1155.277" cy="980.168" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455106 U XX→XU  Δ +0.119254  R 0.407848</title></circle>
+<circle cx="1014.154" cy="985.442" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455106 V UX→UV  Δ +0.027785  R 0.382493</title></circle>
+<circle cx="1122.984" cy="927.192" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455106 V XX→XV  Δ +0.098323  R 0.662539</title></circle>
+<circle cx="1024.915" cy="1014.477" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455107 U VX→VU  Δ +0.034760  R 0.242897</title></circle>
+<circle cx="1017.653" cy="995.477" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455107 U XX→XU  Δ +0.030053  R 0.334246</title></circle>
+<circle cx="1041.973" cy="988.417" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455107 V UX→UV  Δ +0.045816  R 0.368187</title></circle>
+<circle cx="1027.097" cy="898.361" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455107 V XX→XV  Δ +0.036174  R 0.801149</title></circle>
+<circle cx="1198.458" cy="1013.953" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455108 U VX→VU  Δ +0.147242  R 0.245418</title></circle>
+<circle cx="1079.365" cy="972.943" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455108 U XX→XU  Δ +0.070051  R 0.442583</title></circle>
+<circle cx="966.945" cy="1025.106" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455108 V UX→UV  Δ -0.002813  R 0.191797</title></circle>
+<circle cx="1057.919" cy="1011.670" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455108 V XX→XV  Δ +0.056151  R 0.256396</title></circle>
+<circle cx="1179.080" cy="1018.828" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455109 U VX→VU  Δ +0.134681  R 0.221981</title></circle>
+<circle cx="1197.666" cy="984.321" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455109 U XX→XU  Δ +0.146728  R 0.387882</title></circle>
+<circle cx="1065.899" cy="1007.385" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455109 V UX→UV  Δ +0.061324  R 0.276996</title></circle>
+<circle cx="1047.731" cy="970.729" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455109 V XX→XV  Δ +0.049548  R 0.453227</title></circle>
+<circle cx="1122.892" cy="1022.226" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455110 U VX→VU  Δ +0.098263  R 0.205646</title></circle>
+<circle cx="1030.404" cy="962.428" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455110 U XX→XU  Δ +0.038317  R 0.493136</title></circle>
+<circle cx="1035.810" cy="1020.556" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455110 V UX→UV  Δ +0.041822  R 0.213673</title></circle>
+<circle cx="1042.795" cy="998.457" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455110 V XX→XV  Δ +0.046348  R 0.319918</title></circle>
+<circle cx="1291.781" cy="1024.854" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455111 U VX→VU  Δ +0.207728  R 0.193011</title></circle>
+<circle cx="1147.930" cy="958.549" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455111 U XX→XU  Δ +0.114491  R 0.511783</title></circle>
+<circle cx="1040.144" cy="1037.138" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455111 V UX→UV  Δ +0.044630  R 0.133954</title></circle>
+<circle cx="1076.192" cy="1007.625" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455111 V XX→XV  Δ +0.067995  R 0.275842</title></circle>
+<circle cx="1224.293" cy="1035.691" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455112 U VX→VU  Δ +0.163986  R 0.140910</title></circle>
+<circle cx="1166.231" cy="1009.954" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455112 U XX→XU  Δ +0.126354  R 0.264643</title></circle>
+<circle cx="1097.149" cy="1017.356" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455112 V UX→UV  Δ +0.081578  R 0.229058</title></circle>
+<circle cx="1140.196" cy="970.325" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455112 V XX→XV  Δ +0.109479  R 0.455167</title></circle>
+<circle cx="1098.607" cy="980.425" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455113 U VX→VU  Δ +0.082523  R 0.406609</title></circle>
+<circle cx="998.124" cy="978.145" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455113 U XX→XU  Δ +0.017395  R 0.417574</title></circle>
+<circle cx="1147.631" cy="1036.809" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455113 V UX→UV  Δ +0.114298  R 0.135535</title></circle>
+<circle cx="1071.501" cy="1002.859" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455113 V XX→XV  Δ +0.064954  R 0.298755</title></circle>
+<circle cx="1033.038" cy="1007.382" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455114 U VX→VU  Δ +0.040025  R 0.277011</title></circle>
+<circle cx="1011.954" cy="1007.334" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455114 U XX→XU  Δ +0.026359  R 0.277241</title></circle>
+<circle cx="998.637" cy="1027.089" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455114 V UX→UV  Δ +0.017727  R 0.182265</title></circle>
+<circle cx="973.309" cy="965.963" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455114 V XX→XV  Δ +0.001311  R 0.476137</title></circle>
+<circle cx="1041.811" cy="953.150" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455115 U VX→VU  Δ +0.045711  R 0.537743</title></circle>
+<circle cx="1065.283" cy="966.562" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455115 U XX→XU  Δ +0.060924  R 0.473261</title></circle>
+<circle cx="980.881" cy="999.311" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455115 V UX→UV  Δ +0.006219  R 0.315811</title></circle>
+<circle cx="958.588" cy="931.723" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455115 V XX→XV  Δ -0.008230  R 0.640752</title></circle>
+<circle cx="1060.478" cy="965.014" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455116 U VX→VU  Δ +0.057810  R 0.480703</title></circle>
+<circle cx="1065.101" cy="915.784" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455116 U XX→XU  Δ +0.060806  R 0.717386</title></circle>
+<circle cx="970.754" cy="1001.440" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455116 V UX→UV  Δ -0.000345  R 0.305575</title></circle>
+<circle cx="935.211" cy="996.122" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455116 V XX→XV  Δ -0.023382  R 0.331144</title></circle>
+<circle cx="1295.702" cy="1035.787" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455117 U VX→VU  Δ +0.210270  R 0.140449</title></circle>
+<circle cx="1203.557" cy="979.299" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455117 U XX→XU  Δ +0.150546  R 0.412026</title></circle>
+<circle cx="1064.142" cy="1020.769" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455117 V UX→UV  Δ +0.060185  R 0.212647</title></circle>
+<circle cx="1124.498" cy="1011.809" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455117 V XX→XV  Δ +0.099304  R 0.255725</title></circle>
+<circle cx="1160.390" cy="1006.809" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455118 U VX→VU  Δ +0.122568  R 0.279763</title></circle>
+<circle cx="1167.808" cy="924.387" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455118 U XX→XU  Δ +0.127375  R 0.676023</title></circle>
+<circle cx="1105.294" cy="1013.441" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455118 V UX→UV  Δ +0.086857  R 0.247879</title></circle>
+<circle cx="1104.141" cy="995.399" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455118 V XX→XV  Δ +0.086110  R 0.334618</title></circle>
+<circle cx="1076.032" cy="963.527" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455119 U VX→VU  Δ +0.067891  R 0.487849</title></circle>
+<circle cx="1189.115" cy="912.486" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455119 U XX→XU  Δ +0.141186  R 0.733240</title></circle>
+<circle cx="1067.070" cy="994.942" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455119 V UX→UV  Δ +0.062082  R 0.336819</title></circle>
+<circle cx="999.831" cy="991.824" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455119 V XX→XV  Δ +0.018501  R 0.351808</title></circle>
+<circle cx="1067.594" cy="945.908" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455120 U VX→VU  Δ +0.062422  R 0.572558</title></circle>
+<circle cx="1047.744" cy="932.529" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455120 U XX→XU  Δ +0.049556  R 0.636880</title></circle>
+<circle cx="1073.633" cy="986.229" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455120 V UX→UV  Δ +0.066336  R 0.378709</title></circle>
+<circle cx="1037.828" cy="931.626" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455120 V XX→XV  Δ +0.043129  R 0.641219</title></circle>
+<circle cx="1070.606" cy="968.872" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455121 U VX→VU  Δ +0.064375  R 0.462154</title></circle>
+<circle cx="1133.644" cy="946.273" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455121 U XX→XU  Δ +0.105232  R 0.570802</title></circle>
+<circle cx="1022.744" cy="1001.198" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455121 V UX→UV  Δ +0.033352  R 0.306738</title></circle>
+<circle cx="911.800" cy="923.827" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455121 V XX→XV  Δ -0.038555  R 0.678717</title></circle>
+<circle cx="1044.447" cy="968.831" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455122 U VX→VU  Δ +0.047420  R 0.462349</title></circle>
+<circle cx="1078.227" cy="954.762" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455122 U XX→XU  Δ +0.069314  R 0.529993</title></circle>
+<circle cx="1062.212" cy="996.244" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455122 V UX→UV  Δ +0.058934  R 0.330560</title></circle>
+<circle cx="1108.304" cy="963.804" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455122 V XX→XV  Δ +0.088808  R 0.486521</title></circle>
+<circle cx="1165.893" cy="1009.082" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455123 U VX→VU  Δ +0.126134  R 0.268838</title></circle>
+<circle cx="1118.755" cy="999.465" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455123 U XX→XU  Δ +0.095582  R 0.315072</title></circle>
+<circle cx="952.894" cy="992.857" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455123 V UX→UV  Δ -0.011921  R 0.346842</title></circle>
+<circle cx="1003.190" cy="943.743" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455123 V XX→XV  Δ +0.020679  R 0.582968</title></circle>
+<circle cx="1216.537" cy="1004.980" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455124 U VX→VU  Δ +0.158959  R 0.288556</title></circle>
+<circle cx="1121.213" cy="949.884" r="4.9" fill="#b24421" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455124 U XX→XU  Δ +0.097175  R 0.553442</title></circle>
+<circle cx="1089.987" cy="1023.070" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455124 V UX→UV  Δ +0.076936  R 0.201587</title></circle>
+<circle cx="1126.158" cy="998.937" r="4.9" fill="#007666" stroke="#fff" stroke-width=".8" fill-opacity=".77"><title>455124 V XX→XV  Δ +0.100380  R 0.317612</title></circle>
+<text x="1366" y="805" fill="#b24421" font-size="18" font-weight="650" text-anchor="end">21 次提前报警中，17 次后段响应更强</text>
+<text x="1366" y="839" fill="#496578" font-size="16" font-weight="500" text-anchor="end">共 96 对，87 对在零线右侧</text>
+<text x="1088" y="1123" fill="#496578" font-size="17" font-weight="500" text-anchor="middle">跨槽相对项，后段减中段（logit）</text>
+<text x="47" y="1193" fill="#496578" font-size="19" font-weight="400" text-anchor="start">所有槽都来自决策前已观察的同一个 13 帧历史块。槽号表示计算位置，较大槽号发向较小槽号仍只使用过去观测。</text>
+<text x="47" y="1233" fill="#496578" font-size="19" font-weight="400" text-anchor="start">每个布局包含四组相互关联的对照。图中两轴的单位不同，跨槽贡献只是完整分段分数中的一部分。</text>
+</g></svg>

@@ -1,0 +1,295 @@
+{
+  "cells_including_stop": 3060,
+  "changed_cells": 884,
+  "changed_histories": 26,
+  "contrast_cells": 884,
+  "flip_cells": 20,
+  "multi_histories": 26,
+  "panels": {
+    "distinct": {
+      "methods": {
+        "B_H_local": {
+          "four_correct": 0.019047619047619046,
+          "primary": 0.4651944110977725,
+          "wins": 82
+        },
+        "H_global": {
+          "four_correct": 0.07191043083900227,
+          "primary": 0.5060440843003867,
+          "wins": 79
+        },
+        "H_local": {
+          "four_correct": 0.04810090702947846,
+          "primary": 0.3604941976790716,
+          "wins": 73
+        },
+        "H_local_replace": {
+          "four_correct": 0.024291383219954648,
+          "primary": 0.5387821795384821,
+          "wins": 85
+        },
+        "H_local_roll": {
+          "four_correct": 0.04892623716153128,
+          "primary": 0.3505735627584367,
+          "wins": 68
+        },
+        "H_shift": {
+          "four_correct": 0.024291383219954648,
+          "primary": 0.4110894357743097,
+          "wins": 73
+        },
+        "Z_local": {
+          "four_correct": 0.08778344671201813,
+          "primary": 0.4606926103774843,
+          "wins": 78
+        },
+        "address": {
+          "four_correct": 0.07191043083900227,
+          "primary": 0.40811324529811926,
+          "wins": 73
+        },
+        "constant": {
+          "four_correct": 0.024291383219954648,
+          "primary": 0.4636688008536748,
+          "wins": 79
+        },
+        "kinematics": {
+          "four_correct": 0.07191043083900227,
+          "primary": 0.500375150060024,
+          "wins": 79
+        },
+        "local": {
+          "four_correct": 0.024291383219954648,
+          "primary": 0.5000917033480058,
+          "wins": 83
+        },
+        "template_local": {
+          "four_correct": 0.06000566893424036,
+          "primary": 0.4616846738695478,
+          "wins": 78
+        }
+      },
+      "n": {
+        "groups": 8,
+        "pairs": 18,
+        "rectangles": 126,
+        "scenes": 7
+      },
+      "primary_delta": {
+        "B_H_local": -0.1047002134187009,
+        "H_global": -0.14554988662131513,
+        "H_local_replace": -0.17828798185941047,
+        "H_local_roll": 0.009920634920634885,
+        "H_shift": -0.05059523809523808,
+        "Z_local": -0.10019841269841273,
+        "address": -0.04761904761904767,
+        "constant": -0.1031746031746032,
+        "kinematics": -0.13988095238095238,
+        "local": -0.1395975056689342,
+        "template_local": -0.10119047619047622
+      },
+      "roll_alarm_flip": {
+        "groups": 3,
+        "pairs": 7,
+        "rectangles": 34,
+        "scenes": 3
+      },
+      "roll_changed": {
+        "groups": 8,
+        "pairs": 18,
+        "rectangles": 126,
+        "scenes": 7
+      }
+    },
+    "full": {
+      "methods": {
+        "B_H_local": {
+          "four_correct": 0.06541666666666666,
+          "primary": 0.2887831898493663,
+          "wins": 134
+        },
+        "H_global": {
+          "four_correct": 0.037668650793650796,
+          "primary": 0.3771256507653567,
+          "wins": 181
+        },
+        "H_local": {
+          "four_correct": 0.02516865079365079,
+          "primary": 0.3083789576436636,
+          "wins": 161
+        },
+        "H_local_replace": {
+          "four_correct": 0.021001984126984126,
+          "primary": 0.3434966177613237,
+          "wins": 168
+        },
+        "H_local_roll": {
+          "four_correct": 0.029624183006535947,
+          "primary": 0.3035178465325524,
+          "wins": 156
+        },
+        "H_shift": {
+          "four_correct": 0.021001984126984126,
+          "primary": 0.29680307981778575,
+          "wins": 151
+        },
+        "Z_local": {
+          "four_correct": 0.04044642857142857,
+          "primary": 0.33265294754265345,
+          "wins": 157
+        },
+        "address": {
+          "four_correct": 0.037668650793650796,
+          "primary": 0.3490025007672067,
+          "wins": 177
+        },
+        "constant": {
+          "four_correct": 0.021001984126984126,
+          "primary": 0.34218848145318737,
+          "wins": 166
+        },
+        "kinematics": {
+          "four_correct": 0.037668650793650796,
+          "primary": 0.35769984508955094,
+          "wins": 171
+        },
+        "local": {
+          "four_correct": 0.01683531746031746,
+          "primary": 0.37942427806398393,
+          "wins": 192
+        },
+        "template_local": {
+          "four_correct": 0.03350198412698412,
+          "primary": 0.3691329258976318,
+          "wins": 173
+        }
+      },
+      "n": {
+        "groups": 25,
+        "pairs": 59,
+        "rectangles": 415,
+        "scenes": 20
+      },
+      "primary_delta": {
+        "B_H_local": 0.01959576779429728,
+        "H_global": -0.06874669312169313,
+        "H_local_replace": -0.0351176601176601,
+        "H_local_roll": 0.004861111111111149,
+        "H_shift": 0.011575877825877823,
+        "Z_local": -0.02427398989898988,
+        "address": -0.040623543123543104,
+        "constant": -0.03380952380952379,
+        "kinematics": -0.04932088744588736,
+        "local": -0.07104532042032036,
+        "template_local": -0.06075396825396823
+      },
+      "roll_alarm_flip": {
+        "groups": 3,
+        "pairs": 7,
+        "rectangles": 34,
+        "scenes": 3
+      },
+      "roll_changed": {
+        "groups": 8,
+        "pairs": 18,
+        "rectangles": 126,
+        "scenes": 7
+      }
+    },
+    "multi": {
+      "methods": {
+        "B_H_local": {
+          "four_correct": 0.019047619047619046,
+          "primary": 0.4651944110977725,
+          "wins": 82
+        },
+        "H_global": {
+          "four_correct": 0.07191043083900227,
+          "primary": 0.5060440843003867,
+          "wins": 79
+        },
+        "H_local": {
+          "four_correct": 0.04810090702947846,
+          "primary": 0.3604941976790716,
+          "wins": 73
+        },
+        "H_local_replace": {
+          "four_correct": 0.024291383219954648,
+          "primary": 0.5387821795384821,
+          "wins": 85
+        },
+        "H_local_roll": {
+          "four_correct": 0.04892623716153128,
+          "primary": 0.3505735627584367,
+          "wins": 68
+        },
+        "H_shift": {
+          "four_correct": 0.024291383219954648,
+          "primary": 0.4110894357743097,
+          "wins": 73
+        },
+        "Z_local": {
+          "four_correct": 0.08778344671201813,
+          "primary": 0.4606926103774843,
+          "wins": 78
+        },
+        "address": {
+          "four_correct": 0.07191043083900227,
+          "primary": 0.40811324529811926,
+          "wins": 73
+        },
+        "constant": {
+          "four_correct": 0.024291383219954648,
+          "primary": 0.4636688008536748,
+          "wins": 79
+        },
+        "kinematics": {
+          "four_correct": 0.07191043083900227,
+          "primary": 0.500375150060024,
+          "wins": 79
+        },
+        "local": {
+          "four_correct": 0.024291383219954648,
+          "primary": 0.5000917033480058,
+          "wins": 83
+        },
+        "template_local": {
+          "four_correct": 0.06000566893424036,
+          "primary": 0.4616846738695478,
+          "wins": 78
+        }
+      },
+      "n": {
+        "groups": 8,
+        "pairs": 18,
+        "rectangles": 126,
+        "scenes": 7
+      },
+      "primary_delta": {
+        "B_H_local": -0.1047002134187009,
+        "H_global": -0.14554988662131513,
+        "H_local_replace": -0.17828798185941047,
+        "H_local_roll": 0.009920634920634885,
+        "H_shift": -0.05059523809523808,
+        "Z_local": -0.10019841269841273,
+        "address": -0.04761904761904767,
+        "constant": -0.1031746031746032,
+        "kinematics": -0.13988095238095238,
+        "local": -0.1395975056689342,
+        "template_local": -0.10119047619047622
+      },
+      "roll_alarm_flip": {
+        "groups": 3,
+        "pairs": 7,
+        "rectangles": 34,
+        "scenes": 3
+      },
+      "roll_changed": {
+        "groups": 8,
+        "pairs": 18,
+        "rectangles": 126,
+        "scenes": 7
+      }
+    }
+  }
+}

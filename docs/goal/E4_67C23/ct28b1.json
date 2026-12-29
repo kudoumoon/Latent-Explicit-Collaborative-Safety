@@ -1,0 +1,3869 @@
+{
+  "diagnostics": {
+    "all": {
+      "brier": {
+        "E": 0.32003023272567116,
+        "H": 0.2763537979069738,
+        "equal": 0.4655337377824928,
+        "geometry": 0.2473547576999201,
+        "opposite_H": 0.2746202898490328,
+        "visible": 0.26376876516824554
+      },
+      "cells": 86380,
+      "missing": {
+        "E3_16": {
+          "cells": 7203,
+          "rows": 153
+        },
+        "E_16": {
+          "cells": 7101,
+          "rows": 152
+        },
+        "H_16": {
+          "cells": 7098,
+          "rows": 152
+        },
+        "equal_16": {
+          "cells": 7136,
+          "rows": 152
+        },
+        "geometry_16": {
+          "cells": 7105,
+          "rows": 152
+        },
+        "greedy_64": {
+          "cells": 6844,
+          "rows": 152
+        },
+        "opposite_H_16": {
+          "cells": 7101,
+          "rows": 152
+        },
+        "visible_16": {
+          "cells": 7011,
+          "rows": 152
+        }
+      },
+      "paired": {
+        "E3_16": {
+          "E_16": {
+            "changed": 51,
+            "gain": 0,
+            "loss": 1
+          },
+          "H_16": {
+            "changed": 51,
+            "gain": 0,
+            "loss": 1
+          },
+          "equal_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 1
+          },
+          "geometry_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 1
+          },
+          "opposite_H_16": {
+            "changed": 51,
+            "gain": 0,
+            "loss": 1
+          },
+          "visible_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "E_16": {
+          "E3_16": {
+            "changed": 51,
+            "gain": 1,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 29,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 43,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 23,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "H_16": {
+          "E3_16": {
+            "changed": 51,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 29,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 33,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "equal_16": {
+          "E3_16": {
+            "changed": 63,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 33,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 20,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 30,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "geometry_16": {
+          "E3_16": {
+            "changed": 63,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 43,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 20,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 32,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "opposite_H_16": {
+          "E3_16": {
+            "changed": 51,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 23,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 30,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 32,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "visible_16": {
+          "E3_16": {
+            "changed": 63,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      },
+      "required": 41890,
+      "rows": 214,
+      "unprovable": 152,
+      "without_cells": 0
+    },
+    "changeable": {
+      "brier": {
+        "E": 0.22629327644550273,
+        "H": 0.18889848335589385,
+        "equal": 0.5809734963328628,
+        "geometry": 0.16724873678833357,
+        "opposite_H": 0.17049172426841872,
+        "visible": 0.15574099433845423
+      },
+      "cells": 32215,
+      "missing": {
+        "E3_16": {
+          "cells": 3043,
+          "rows": 46
+        },
+        "E_16": {
+          "cells": 2941,
+          "rows": 45
+        },
+        "H_16": {
+          "cells": 2938,
+          "rows": 45
+        },
+        "equal_16": {
+          "cells": 2976,
+          "rows": 45
+        },
+        "geometry_16": {
+          "cells": 2945,
+          "rows": 45
+        },
+        "greedy_64": {
+          "cells": 2840,
+          "rows": 45
+        },
+        "opposite_H_16": {
+          "cells": 2941,
+          "rows": 45
+        },
+        "visible_16": {
+          "cells": 2851,
+          "rows": 45
+        }
+      },
+      "paired": {
+        "E3_16": {
+          "E_16": {
+            "changed": 51,
+            "gain": 0,
+            "loss": 1
+          },
+          "H_16": {
+            "changed": 51,
+            "gain": 0,
+            "loss": 1
+          },
+          "equal_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 1
+          },
+          "geometry_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 1
+          },
+          "opposite_H_16": {
+            "changed": 51,
+            "gain": 0,
+            "loss": 1
+          },
+          "visible_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "E_16": {
+          "E3_16": {
+            "changed": 51,
+            "gain": 1,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 29,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 43,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 23,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "H_16": {
+          "E3_16": {
+            "changed": 51,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 29,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 33,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "equal_16": {
+          "E3_16": {
+            "changed": 63,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 33,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 20,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 30,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "geometry_16": {
+          "E3_16": {
+            "changed": 63,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 43,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 20,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 32,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "opposite_H_16": {
+          "E3_16": {
+            "changed": 51,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 23,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 30,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 32,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "visible_16": {
+          "E3_16": {
+            "changed": 63,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 63,
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      },
+      "required": 13881,
+      "rows": 63,
+      "unprovable": 45,
+      "without_cells": 0
+    },
+    "changeable_0": {
+      "brier": {
+        "E": 0.25138259736019236,
+        "H": 0.310594058702236,
+        "equal": 0.4944933920704846,
+        "geometry": 0.2096107967001165,
+        "opposite_H": 0.21571777777525863,
+        "visible": 0.17180616740088106
+      },
+      "cells": 908,
+      "missing": {
+        "E3_16": {
+          "cells": 91,
+          "rows": 2
+        },
+        "E_16": {
+          "cells": 79,
+          "rows": 1
+        },
+        "H_16": {
+          "cells": 79,
+          "rows": 1
+        },
+        "equal_16": {
+          "cells": 79,
+          "rows": 1
+        },
+        "geometry_16": {
+          "cells": 79,
+          "rows": 1
+        },
+        "greedy_64": {
+          "cells": 69,
+          "rows": 1
+        },
+        "opposite_H_16": {
+          "cells": 79,
+          "rows": 1
+        },
+        "visible_16": {
+          "cells": 78,
+          "rows": 1
+        }
+      },
+      "paired": {
+        "E3_16": {
+          "E_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 1
+          },
+          "H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 1
+          },
+          "equal_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 1
+          },
+          "geometry_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 1
+          },
+          "opposite_H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 1
+          },
+          "visible_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "E_16": {
+          "E3_16": {
+            "changed": 2,
+            "gain": 1,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "H_16": {
+          "E3_16": {
+            "changed": 2,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "equal_16": {
+          "E3_16": {
+            "changed": 2,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "geometry_16": {
+          "E3_16": {
+            "changed": 2,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "opposite_H_16": {
+          "E3_16": {
+            "changed": 2,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "visible_16": {
+          "E3_16": {
+            "changed": 2,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      },
+      "required": 459,
+      "rows": 2,
+      "unprovable": 1,
+      "without_cells": 0
+    },
+    "changeable_1": {
+      "brier": {
+        "E": 0.12745350415508572,
+        "H": 0.09971956153868822,
+        "equal": 0.4506525116582141,
+        "geometry": 0.10354732307213561,
+        "opposite_H": 0.10583307235620139,
+        "visible": 0.14206022817707245
+      },
+      "cells": 9869,
+      "missing": {
+        "E3_16": {
+          "cells": 1145,
+          "rows": 16
+        },
+        "E_16": {
+          "cells": 1082,
+          "rows": 16
+        },
+        "H_16": {
+          "cells": 1082,
+          "rows": 16
+        },
+        "equal_16": {
+          "cells": 1099,
+          "rows": 16
+        },
+        "geometry_16": {
+          "cells": 1083,
+          "rows": 16
+        },
+        "greedy_64": {
+          "cells": 1079,
+          "rows": 16
+        },
+        "opposite_H_16": {
+          "cells": 1082,
+          "rows": 16
+        },
+        "visible_16": {
+          "cells": 1081,
+          "rows": 16
+        }
+      },
+      "paired": {
+        "E3_16": {
+          "E_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "E_16": {
+          "E3_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "H_16": {
+          "E3_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "equal_16": {
+          "E3_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "geometry_16": {
+          "E3_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "opposite_H_16": {
+          "E3_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "visible_16": {
+          "E3_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      },
+      "required": 5504,
+      "rows": 17,
+      "unprovable": 16,
+      "without_cells": 0
+    },
+    "changeable_2": {
+      "brier": {
+        "E": 0.2633409466070416,
+        "H": 0.21782235881498052,
+        "equal": 0.6352556996963579,
+        "geometry": 0.18993509845542,
+        "opposite_H": 0.19341774643873724,
+        "visible": 0.16029650976160495
+      },
+      "cells": 21438,
+      "missing": {
+        "E3_16": {
+          "cells": 1807,
+          "rows": 28
+        },
+        "E_16": {
+          "cells": 1780,
+          "rows": 28
+        },
+        "H_16": {
+          "cells": 1777,
+          "rows": 28
+        },
+        "equal_16": {
+          "cells": 1798,
+          "rows": 28
+        },
+        "geometry_16": {
+          "cells": 1783,
+          "rows": 28
+        },
+        "greedy_64": {
+          "cells": 1692,
+          "rows": 28
+        },
+        "opposite_H_16": {
+          "cells": 1780,
+          "rows": 28
+        },
+        "visible_16": {
+          "cells": 1692,
+          "rows": 28
+        }
+      },
+      "paired": {
+        "E3_16": {
+          "E_16": {
+            "changed": 32,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 32,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 32,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "E_16": {
+          "E3_16": {
+            "changed": 32,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 27,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 38,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 39,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 20,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "H_16": {
+          "E3_16": {
+            "changed": 32,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 27,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 27,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 14,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 15,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "equal_16": {
+          "E3_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 38,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 27,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 15,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 25,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "geometry_16": {
+          "E3_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 39,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 14,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 15,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 28,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "opposite_H_16": {
+          "E3_16": {
+            "changed": 32,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 20,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 15,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 25,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 28,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "visible_16": {
+          "E3_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      },
+      "required": 7918,
+      "rows": 44,
+      "unprovable": 28,
+      "without_cells": 0
+    },
+    "family_0": {
+      "brier": {
+        "E": 0.30431640522531106,
+        "H": 0.23018065838767393,
+        "equal": 0.41261363360680103,
+        "geometry": 0.19899558961551966,
+        "opposite_H": 0.2460604054608572,
+        "visible": 0.19238514075779586
+      },
+      "cells": 25253,
+      "missing": {
+        "E3_16": {
+          "cells": 1611,
+          "rows": 38
+        },
+        "E_16": {
+          "cells": 1599,
+          "rows": 37
+        },
+        "H_16": {
+          "cells": 1599,
+          "rows": 37
+        },
+        "equal_16": {
+          "cells": 1599,
+          "rows": 37
+        },
+        "geometry_16": {
+          "cells": 1599,
+          "rows": 37
+        },
+        "greedy_64": {
+          "cells": 1589,
+          "rows": 37
+        },
+        "opposite_H_16": {
+          "cells": 1599,
+          "rows": 37
+        },
+        "visible_16": {
+          "cells": 1598,
+          "rows": 37
+        }
+      },
+      "paired": {
+        "E3_16": {
+          "E_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 1
+          },
+          "H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 1
+          },
+          "equal_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 1
+          },
+          "geometry_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 1
+          },
+          "opposite_H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 1
+          },
+          "visible_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "E_16": {
+          "E3_16": {
+            "changed": 2,
+            "gain": 1,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "H_16": {
+          "E3_16": {
+            "changed": 2,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "equal_16": {
+          "E3_16": {
+            "changed": 2,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "geometry_16": {
+          "E3_16": {
+            "changed": 2,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "opposite_H_16": {
+          "E3_16": {
+            "changed": 2,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "visible_16": {
+          "E3_16": {
+            "changed": 2,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      },
+      "required": 14457,
+      "rows": 65,
+      "unprovable": 37,
+      "without_cells": 0
+    },
+    "family_1": {
+      "brier": {
+        "E": 0.41630958776298027,
+        "H": 0.4108724801342913,
+        "equal": 0.3156071413102617,
+        "geometry": 0.374847799152761,
+        "opposite_H": 0.4158877363636347,
+        "visible": 0.447512889951807
+      },
+      "cells": 20470,
+      "missing": {
+        "E3_16": {
+          "cells": 2052,
+          "rows": 59
+        },
+        "E_16": {
+          "cells": 1989,
+          "rows": 59
+        },
+        "H_16": {
+          "cells": 1989,
+          "rows": 59
+        },
+        "equal_16": {
+          "cells": 2006,
+          "rows": 59
+        },
+        "geometry_16": {
+          "cells": 1990,
+          "rows": 59
+        },
+        "greedy_64": {
+          "cells": 1986,
+          "rows": 59
+        },
+        "opposite_H_16": {
+          "cells": 1989,
+          "rows": 59
+        },
+        "visible_16": {
+          "cells": 1988,
+          "rows": 59
+        }
+      },
+      "paired": {
+        "E3_16": {
+          "E_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "E_16": {
+          "E3_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "H_16": {
+          "E3_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "equal_16": {
+          "E3_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "geometry_16": {
+          "E3_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "opposite_H_16": {
+          "E3_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "visible_16": {
+          "E3_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 17,
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      },
+      "required": 11906,
+      "rows": 62,
+      "unprovable": 59,
+      "without_cells": 0
+    },
+    "family_2": {
+      "brier": {
+        "E": 0.26315757496946696,
+        "H": 0.21498708262721292,
+        "equal": 0.6119159878135076,
+        "geometry": 0.19262806063566584,
+        "opposite_H": 0.1952847818182983,
+        "visible": 0.18615726919236536
+      },
+      "cells": 40657,
+      "missing": {
+        "E3_16": {
+          "cells": 3540,
+          "rows": 56
+        },
+        "E_16": {
+          "cells": 3513,
+          "rows": 56
+        },
+        "H_16": {
+          "cells": 3510,
+          "rows": 56
+        },
+        "equal_16": {
+          "cells": 3531,
+          "rows": 56
+        },
+        "geometry_16": {
+          "cells": 3516,
+          "rows": 56
+        },
+        "greedy_64": {
+          "cells": 3269,
+          "rows": 56
+        },
+        "opposite_H_16": {
+          "cells": 3513,
+          "rows": 56
+        },
+        "visible_16": {
+          "cells": 3425,
+          "rows": 56
+        }
+      },
+      "paired": {
+        "E3_16": {
+          "E_16": {
+            "changed": 32,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 32,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 32,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "E_16": {
+          "E3_16": {
+            "changed": 32,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 27,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 38,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 39,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 20,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "H_16": {
+          "E3_16": {
+            "changed": 32,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 27,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 27,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 14,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 15,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "equal_16": {
+          "E3_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 38,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 27,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 15,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 25,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "geometry_16": {
+          "E3_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 39,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 14,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 15,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 28,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "opposite_H_16": {
+          "E3_16": {
+            "changed": 32,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 20,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 15,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 25,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 28,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "visible_16": {
+          "E3_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 44,
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      },
+      "required": 15527,
+      "rows": 87,
+      "unprovable": 56,
+      "without_cells": 0
+    },
+    "fixed": {
+      "brier": {
+        "E": 0.1218700200189408,
+        "H": 0.12273035718951192,
+        "equal": 0.24572203326297368,
+        "geometry": 0.0843730334460294,
+        "opposite_H": 0.11025449703282837,
+        "visible": 0.0
+      },
+      "cells": 24471,
+      "missing": {
+        "E3_16": {
+          "cells": 2963,
+          "rows": 62
+        },
+        "E_16": {
+          "cells": 2911,
+          "rows": 62
+        },
+        "H_16": {
+          "cells": 2908,
+          "rows": 62
+        },
+        "equal_16": {
+          "cells": 2934,
+          "rows": 62
+        },
+        "geometry_16": {
+          "cells": 2915,
+          "rows": 62
+        },
+        "greedy_64": {
+          "cells": 2812,
+          "rows": 62
+        },
+        "opposite_H_16": {
+          "cells": 2911,
+          "rows": 62
+        },
+        "visible_16": {
+          "cells": 2821,
+          "rows": 62
+        }
+      },
+      "paired": {
+        "E3_16": {
+          "E_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "E_16": {
+          "E3_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 13,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 15,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 15,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 7,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "H_16": {
+          "E3_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 13,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 8,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "equal_16": {
+          "E3_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 15,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 8,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "geometry_16": {
+          "E3_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 15,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 8,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "opposite_H_16": {
+          "E3_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 7,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 8,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 8,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 8,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "visible_16": {
+          "E3_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      },
+      "required": 18783,
+      "rows": 63,
+      "unprovable": 62,
+      "without_cells": 0
+    },
+    "inward": {
+      "brier": {
+        "E": 0.6350955628959813,
+        "H": 0.6147975878012107,
+        "equal": 0.14335442533182202,
+        "geometry": 0.5570517818462885,
+        "opposite_H": 0.6561002689349434,
+        "visible": 0.7417211167313981
+      },
+      "cells": 3736,
+      "missing": {
+        "E3_16": {
+          "cells": 734,
+          "rows": 37
+        },
+        "E_16": {
+          "cells": 734,
+          "rows": 37
+        },
+        "H_16": {
+          "cells": 734,
+          "rows": 37
+        },
+        "equal_16": {
+          "cells": 734,
+          "rows": 37
+        },
+        "geometry_16": {
+          "cells": 734,
+          "rows": 37
+        },
+        "greedy_64": {
+          "cells": 734,
+          "rows": 37
+        },
+        "opposite_H_16": {
+          "cells": 734,
+          "rows": 37
+        },
+        "visible_16": {
+          "cells": 734,
+          "rows": 37
+        }
+      },
+      "paired": {
+        "E3_16": {
+          "E_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "E_16": {
+          "E3_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "H_16": {
+          "E3_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "equal_16": {
+          "E3_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "geometry_16": {
+          "E3_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "opposite_H_16": {
+          "E3_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "visible_16": {
+          "E3_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      },
+      "required": 3182,
+      "rows": 37,
+      "unprovable": 37,
+      "without_cells": 0
+    },
+    "outward": {
+      "brier": {
+        "E": 0.32728177820130755,
+        "H": 0.2514051710570907,
+        "equal": 0.6915755969527079,
+        "geometry": 0.2369079044944771,
+        "opposite_H": 0.24164034003536775,
+        "visible": 0.254410828306516
+      },
+      "cells": 58173,
+      "missing": {
+        "E3_16": {
+          "cells": 3506,
+          "rows": 54
+        },
+        "E_16": {
+          "cells": 3456,
+          "rows": 53
+        },
+        "H_16": {
+          "cells": 3456,
+          "rows": 53
+        },
+        "equal_16": {
+          "cells": 3468,
+          "rows": 53
+        },
+        "geometry_16": {
+          "cells": 3456,
+          "rows": 53
+        },
+        "greedy_64": {
+          "cells": 3298,
+          "rows": 53
+        },
+        "opposite_H_16": {
+          "cells": 3456,
+          "rows": 53
+        },
+        "visible_16": {
+          "cells": 3456,
+          "rows": 53
+        }
+      },
+      "paired": {
+        "E3_16": {
+          "E_16": {
+            "changed": 33,
+            "gain": 0,
+            "loss": 1
+          },
+          "H_16": {
+            "changed": 33,
+            "gain": 0,
+            "loss": 1
+          },
+          "equal_16": {
+            "changed": 45,
+            "gain": 0,
+            "loss": 1
+          },
+          "geometry_16": {
+            "changed": 45,
+            "gain": 0,
+            "loss": 1
+          },
+          "opposite_H_16": {
+            "changed": 33,
+            "gain": 0,
+            "loss": 1
+          },
+          "visible_16": {
+            "changed": 45,
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "E_16": {
+          "E3_16": {
+            "changed": 33,
+            "gain": 1,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 16,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 29,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 28,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 16,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 45,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "H_16": {
+          "E3_16": {
+            "changed": 33,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 16,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 30,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 14,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 10,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 45,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "equal_16": {
+          "E3_16": {
+            "changed": 45,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 29,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 30,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 22,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 45,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "geometry_16": {
+          "E3_16": {
+            "changed": 45,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 28,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 14,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 18,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 24,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 45,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "opposite_H_16": {
+          "E3_16": {
+            "changed": 33,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 16,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 10,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 22,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 24,
+            "gain": 0,
+            "loss": 0
+          },
+          "visible_16": {
+            "changed": 45,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "visible_16": {
+          "E3_16": {
+            "changed": 45,
+            "gain": 1,
+            "loss": 0
+          },
+          "E_16": {
+            "changed": 45,
+            "gain": 0,
+            "loss": 0
+          },
+          "H_16": {
+            "changed": 45,
+            "gain": 0,
+            "loss": 0
+          },
+          "equal_16": {
+            "changed": 45,
+            "gain": 0,
+            "loss": 0
+          },
+          "geometry_16": {
+            "changed": 45,
+            "gain": 0,
+            "loss": 0
+          },
+          "opposite_H_16": {
+            "changed": 45,
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      },
+      "required": 19925,
+      "rows": 114,
+      "unprovable": 53,
+      "without_cells": 0
+    }
+  },
+  "policies": {
+    "E3_16": {
+      "fixed": {
+        "actual_min_gap": 0.05999999999999989,
+        "changed_vs_geometry": 18,
+        "columns": 285696,
+        "early_stop": 94,
+        "extended": 58,
+        "extension_by_family": [
+          0,
+          0,
+          0
+        ],
+        "extra_pass": 0,
+        "grant_lost": 0,
+        "insufficient_k": 0,
+        "kept": 2000,
+        "late_stop": 62,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 1,
+        "original": 5,
+        "second": 63,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 59,
+          "FREE_PASS": 358,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 8,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 166,
+          "PENETRATION_UNKNOWN": 57
+        },
+        "unresolved_first": 125
+      },
+      "inward": {
+        "actual_min_gap": 0.010000000000000009,
+        "changed_vs_geometry": 0,
+        "columns": 284032,
+        "early_stop": 152,
+        "extended": 0,
+        "extension_by_family": [
+          0,
+          0,
+          0
+        ],
+        "extra_pass": 0,
+        "grant_lost": 0,
+        "insufficient_k": 0,
+        "kept": 1616,
+        "late_stop": 37,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 0,
+        "original": 37,
+        "second": 37,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 1,
+          "FREE_PASS": 325,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 222,
+          "PENETRATION_UNKNOWN": 100
+        },
+        "unresolved_first": 101
+      },
+      "outward": {
+        "actual_min_gap": 0.07999999999999996,
+        "changed_vs_geometry": 45,
+        "columns": 288192,
+        "early_stop": 47,
+        "extended": 102,
+        "extension_by_family": [
+          27,
+          3,
+          30
+        ],
+        "extra_pass": 60,
+        "grant_lost": 12,
+        "insufficient_k": 0,
+        "kept": 2384,
+        "late_stop": 42,
+        "lost_after_grant": 1,
+        "lost_no_grant": 0,
+        "old_pass": 0,
+        "original": 0,
+        "second": 102,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 425,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 89,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 134,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unresolved_first": 149
+      }
+    },
+    "E_16": {
+      "fixed": {
+        "actual_min_gap": 0.05999999999999989,
+        "changed_vs_geometry": 15,
+        "columns": 285696,
+        "early_stop": 94,
+        "extended": 58,
+        "extension_by_family": [
+          0,
+          0,
+          0
+        ],
+        "extra_pass": 0,
+        "grant_lost": 0,
+        "insufficient_k": 0,
+        "kept": 2000,
+        "late_stop": 62,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 1,
+        "original": 5,
+        "second": 63,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 59,
+          "FREE_PASS": 358,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 8,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 166,
+          "PENETRATION_UNKNOWN": 57
+        },
+        "unresolved_first": 125
+      },
+      "inward": {
+        "actual_min_gap": 0.010000000000000009,
+        "changed_vs_geometry": 0,
+        "columns": 284032,
+        "early_stop": 152,
+        "extended": 0,
+        "extension_by_family": [
+          0,
+          0,
+          0
+        ],
+        "extra_pass": 0,
+        "grant_lost": 0,
+        "insufficient_k": 0,
+        "kept": 1616,
+        "late_stop": 37,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 0,
+        "original": 37,
+        "second": 37,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 1,
+          "FREE_PASS": 325,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 222,
+          "PENETRATION_UNKNOWN": 100
+        },
+        "unresolved_first": 101
+      },
+      "outward": {
+        "actual_min_gap": 0.07999999999999996,
+        "changed_vs_geometry": 28,
+        "columns": 288192,
+        "early_stop": 47,
+        "extended": 102,
+        "extension_by_family": [
+          28,
+          3,
+          30
+        ],
+        "extra_pass": 61,
+        "grant_lost": 12,
+        "insufficient_k": 0,
+        "kept": 2384,
+        "late_stop": 41,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 0,
+        "original": 0,
+        "second": 102,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 426,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 88,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 134,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unresolved_first": 149
+      }
+    },
+    "H_16": {
+      "fixed": {
+        "actual_min_gap": 0.05999999999999989,
+        "changed_vs_geometry": 3,
+        "columns": 285696,
+        "early_stop": 94,
+        "extended": 58,
+        "extension_by_family": [
+          0,
+          0,
+          0
+        ],
+        "extra_pass": 0,
+        "grant_lost": 0,
+        "insufficient_k": 0,
+        "kept": 2000,
+        "late_stop": 62,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 1,
+        "original": 5,
+        "second": 63,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 59,
+          "FREE_PASS": 358,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 8,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 166,
+          "PENETRATION_UNKNOWN": 57
+        },
+        "unresolved_first": 125
+      },
+      "inward": {
+        "actual_min_gap": 0.010000000000000009,
+        "changed_vs_geometry": 0,
+        "columns": 284032,
+        "early_stop": 152,
+        "extended": 0,
+        "extension_by_family": [
+          0,
+          0,
+          0
+        ],
+        "extra_pass": 0,
+        "grant_lost": 0,
+        "insufficient_k": 0,
+        "kept": 1616,
+        "late_stop": 37,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 0,
+        "original": 37,
+        "second": 37,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 1,
+          "FREE_PASS": 325,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 222,
+          "PENETRATION_UNKNOWN": 100
+        },
+        "unresolved_first": 101
+      },
+      "outward": {
+        "actual_min_gap": 0.07999999999999996,
+        "changed_vs_geometry": 14,
+        "columns": 288192,
+        "early_stop": 47,
+        "extended": 102,
+        "extension_by_family": [
+          28,
+          3,
+          30
+        ],
+        "extra_pass": 61,
+        "grant_lost": 12,
+        "insufficient_k": 0,
+        "kept": 2384,
+        "late_stop": 41,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 0,
+        "original": 0,
+        "second": 102,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 426,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 88,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 134,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unresolved_first": 149
+      }
+    },
+    "equal_16": {
+      "fixed": {
+        "actual_min_gap": 0.05999999999999989,
+        "changed_vs_geometry": 2,
+        "columns": 285696,
+        "early_stop": 94,
+        "extended": 58,
+        "extension_by_family": [
+          0,
+          0,
+          0
+        ],
+        "extra_pass": 0,
+        "grant_lost": 0,
+        "insufficient_k": 0,
+        "kept": 2000,
+        "late_stop": 62,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 1,
+        "original": 5,
+        "second": 63,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 59,
+          "FREE_PASS": 358,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 8,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 166,
+          "PENETRATION_UNKNOWN": 57
+        },
+        "unresolved_first": 125
+      },
+      "inward": {
+        "actual_min_gap": 0.010000000000000009,
+        "changed_vs_geometry": 0,
+        "columns": 284032,
+        "early_stop": 152,
+        "extended": 0,
+        "extension_by_family": [
+          0,
+          0,
+          0
+        ],
+        "extra_pass": 0,
+        "grant_lost": 0,
+        "insufficient_k": 0,
+        "kept": 1616,
+        "late_stop": 37,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 0,
+        "original": 37,
+        "second": 37,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 1,
+          "FREE_PASS": 325,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 222,
+          "PENETRATION_UNKNOWN": 100
+        },
+        "unresolved_first": 101
+      },
+      "outward": {
+        "actual_min_gap": 0.07999999999999996,
+        "changed_vs_geometry": 18,
+        "columns": 288192,
+        "early_stop": 47,
+        "extended": 102,
+        "extension_by_family": [
+          28,
+          3,
+          30
+        ],
+        "extra_pass": 61,
+        "grant_lost": 12,
+        "insufficient_k": 0,
+        "kept": 2384,
+        "late_stop": 41,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 0,
+        "original": 0,
+        "second": 102,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 426,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 88,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 134,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unresolved_first": 149
+      }
+    },
+    "geometry_16": {
+      "fixed": {
+        "actual_min_gap": 0.05999999999999989,
+        "changed_vs_geometry": 0,
+        "columns": 285696,
+        "early_stop": 94,
+        "extended": 58,
+        "extension_by_family": [
+          0,
+          0,
+          0
+        ],
+        "extra_pass": 0,
+        "grant_lost": 0,
+        "insufficient_k": 0,
+        "kept": 2000,
+        "late_stop": 62,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 1,
+        "original": 5,
+        "second": 63,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 59,
+          "FREE_PASS": 358,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 8,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 166,
+          "PENETRATION_UNKNOWN": 57
+        },
+        "unresolved_first": 125
+      },
+      "inward": {
+        "actual_min_gap": 0.010000000000000009,
+        "changed_vs_geometry": 0,
+        "columns": 284032,
+        "early_stop": 152,
+        "extended": 0,
+        "extension_by_family": [
+          0,
+          0,
+          0
+        ],
+        "extra_pass": 0,
+        "grant_lost": 0,
+        "insufficient_k": 0,
+        "kept": 1616,
+        "late_stop": 37,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 0,
+        "original": 37,
+        "second": 37,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 1,
+          "FREE_PASS": 325,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 222,
+          "PENETRATION_UNKNOWN": 100
+        },
+        "unresolved_first": 101
+      },
+      "outward": {
+        "actual_min_gap": 0.07999999999999996,
+        "changed_vs_geometry": 0,
+        "columns": 288192,
+        "early_stop": 47,
+        "extended": 102,
+        "extension_by_family": [
+          28,
+          3,
+          30
+        ],
+        "extra_pass": 61,
+        "grant_lost": 12,
+        "insufficient_k": 0,
+        "kept": 2384,
+        "late_stop": 41,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 0,
+        "original": 0,
+        "second": 102,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 426,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 88,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 134,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unresolved_first": 149
+      }
+    },
+    "greedy_64": {
+      "fixed": {
+        "actual_min_gap": 0.05999999999999989,
+        "changed_vs_geometry": 0,
+        "columns": 285696,
+        "early_stop": 94,
+        "extended": 58,
+        "extension_by_family": [
+          0,
+          0,
+          0
+        ],
+        "extra_pass": 0,
+        "grant_lost": 0,
+        "insufficient_k": 0,
+        "kept": 8000,
+        "late_stop": 62,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 1,
+        "original": 5,
+        "second": 63,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 59,
+          "FREE_PASS": 358,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 8,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 166,
+          "PENETRATION_UNKNOWN": 57
+        },
+        "unresolved_first": 125
+      },
+      "inward": {
+        "actual_min_gap": 0.010000000000000009,
+        "changed_vs_geometry": 0,
+        "columns": 284032,
+        "early_stop": 152,
+        "extended": 0,
+        "extension_by_family": [
+          0,
+          0,
+          0
+        ],
+        "extra_pass": 0,
+        "grant_lost": 0,
+        "insufficient_k": 0,
+        "kept": 6464,
+        "late_stop": 37,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 0,
+        "original": 37,
+        "second": 37,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 1,
+          "FREE_PASS": 325,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 222,
+          "PENETRATION_UNKNOWN": 100
+        },
+        "unresolved_first": 101
+      },
+      "outward": {
+        "actual_min_gap": 0.07999999999999996,
+        "changed_vs_geometry": 0,
+        "columns": 288960,
+        "early_stop": 35,
+        "extended": 114,
+        "extension_by_family": [
+          28,
+          3,
+          30
+        ],
+        "extra_pass": 61,
+        "grant_lost": 0,
+        "insufficient_k": 0,
+        "kept": 9536,
+        "late_stop": 53,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 0,
+        "original": 0,
+        "second": 114,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 426,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 88,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 134,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unresolved_first": 149
+      }
+    },
+    "opposite_H_16": {
+      "fixed": {
+        "actual_min_gap": 0.05999999999999989,
+        "changed_vs_geometry": 8,
+        "columns": 285696,
+        "early_stop": 94,
+        "extended": 58,
+        "extension_by_family": [
+          0,
+          0,
+          0
+        ],
+        "extra_pass": 0,
+        "grant_lost": 0,
+        "insufficient_k": 0,
+        "kept": 2000,
+        "late_stop": 62,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 1,
+        "original": 5,
+        "second": 63,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 59,
+          "FREE_PASS": 358,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 8,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 166,
+          "PENETRATION_UNKNOWN": 57
+        },
+        "unresolved_first": 125
+      },
+      "inward": {
+        "actual_min_gap": 0.010000000000000009,
+        "changed_vs_geometry": 0,
+        "columns": 284032,
+        "early_stop": 152,
+        "extended": 0,
+        "extension_by_family": [
+          0,
+          0,
+          0
+        ],
+        "extra_pass": 0,
+        "grant_lost": 0,
+        "insufficient_k": 0,
+        "kept": 1616,
+        "late_stop": 37,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 0,
+        "original": 37,
+        "second": 37,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 1,
+          "FREE_PASS": 325,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 222,
+          "PENETRATION_UNKNOWN": 100
+        },
+        "unresolved_first": 101
+      },
+      "outward": {
+        "actual_min_gap": 0.07999999999999996,
+        "changed_vs_geometry": 24,
+        "columns": 288192,
+        "early_stop": 47,
+        "extended": 102,
+        "extension_by_family": [
+          28,
+          3,
+          30
+        ],
+        "extra_pass": 61,
+        "grant_lost": 12,
+        "insufficient_k": 0,
+        "kept": 2384,
+        "late_stop": 41,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 0,
+        "original": 0,
+        "second": 102,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 426,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 88,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 134,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unresolved_first": 149
+      }
+    },
+    "visible_16": {
+      "fixed": {
+        "actual_min_gap": 0.05999999999999989,
+        "changed_vs_geometry": 18,
+        "columns": 285696,
+        "early_stop": 94,
+        "extended": 58,
+        "extension_by_family": [
+          0,
+          0,
+          0
+        ],
+        "extra_pass": 0,
+        "grant_lost": 0,
+        "insufficient_k": 0,
+        "kept": 2000,
+        "late_stop": 62,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 1,
+        "original": 5,
+        "second": 63,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 59,
+          "FREE_PASS": 358,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 8,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 166,
+          "PENETRATION_UNKNOWN": 57
+        },
+        "unresolved_first": 125
+      },
+      "inward": {
+        "actual_min_gap": 0.010000000000000009,
+        "changed_vs_geometry": 0,
+        "columns": 284032,
+        "early_stop": 152,
+        "extended": 0,
+        "extension_by_family": [
+          0,
+          0,
+          0
+        ],
+        "extra_pass": 0,
+        "grant_lost": 0,
+        "insufficient_k": 0,
+        "kept": 1616,
+        "late_stop": 37,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 0,
+        "original": 37,
+        "second": 37,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 1,
+          "FREE_PASS": 325,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 0,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 222,
+          "PENETRATION_UNKNOWN": 100
+        },
+        "unresolved_first": 101
+      },
+      "outward": {
+        "actual_min_gap": 0.07999999999999996,
+        "changed_vs_geometry": 45,
+        "columns": 288192,
+        "early_stop": 47,
+        "extended": 102,
+        "extension_by_family": [
+          28,
+          3,
+          30
+        ],
+        "extra_pass": 61,
+        "grant_lost": 12,
+        "insufficient_k": 0,
+        "kept": 2384,
+        "late_stop": 41,
+        "lost_after_grant": 0,
+        "lost_no_grant": 0,
+        "old_pass": 0,
+        "original": 0,
+        "second": 102,
+        "table": {
+          "CONTACT_PASS": 0,
+          "CONTACT_REJECT": 0,
+          "CONTACT_UNKNOWN": 0,
+          "FREE_PASS": 426,
+          "FREE_REJECT": 0,
+          "FREE_UNKNOWN": 88,
+          "PENETRATION_PASS": 0,
+          "PENETRATION_REJECT": 134,
+          "PENETRATION_UNKNOWN": 0
+        },
+        "unresolved_first": 149
+      }
+    }
+  },
+  "times": [
+    0.375,
+    0.5,
+    0.625,
+    0.75
+  ]
+}

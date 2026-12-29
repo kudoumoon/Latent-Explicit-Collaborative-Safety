@@ -1,0 +1,10 @@
+task	module	arguments
+c24a1	dynamic	OUT cuda C22/cs28a1 C14/cu27field1 C15/cv27tokens2 C11/cy27margin1 C17/ci28e2 C23/ct28a1
+c24export1	multi	OUT ROOT export
+c24c1	controlled	OUT ROOT/outputs C16/cw28bound1 C17/ci28a1
+c24d1	calibrate	OUT cuda C22/cs28a1 C14/cu27field1 C15/cv27tokens2 C11/cy27margin1 C17/ci28e2 c24a1
+c24test1	unittest	discover -s tests -v
+c24test2	unittest	discover -s tests -v
+c24b1	multi	OUT ROOT cuda c24export1 c9c0ee8753303cd3c38c120f16486372c70a8ca5c30280df14e5800dd45b7d62
+c24e1	share	OUT ROOT cuda c24export1 c9c0ee8753303cd3c38c120f16486372c70a8ca5c30280df14e5800dd45b7d62
+c24test3	unittest	discover -s tests -v

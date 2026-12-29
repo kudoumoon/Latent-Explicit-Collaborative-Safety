@@ -1,0 +1,120 @@
+{
+  "F1_pairs": {
+    "checked": 6,
+    "same": 6
+  },
+  "counterfactual_bank": {
+    "actions": 3060,
+    "bytes": 5001503040,
+    "calibration": {
+      "cv_registered": 90
+    },
+    "channels": {
+      "[360, 624]": 90
+    },
+    "frames": {
+      "49": 90
+    },
+    "groups": 30,
+    "hz_mismatch": 0,
+    "identical_observations": 0,
+    "identical_requests": 0,
+    "invalid_dz": 0,
+    "nonstraight": 0,
+    "requests": 90,
+    "scenes": 22
+  },
+  "diverse_bank": {
+    "actions": 2924,
+    "bytes": 4738883284,
+    "calibration": {
+      "plan_constrained": 86
+    },
+    "channels": {
+      "[360, 624]": 86
+    },
+    "frames": {
+      "49": 86
+    },
+    "groups": 27,
+    "hz_mismatch": 0,
+    "identical_observations": 0,
+    "identical_requests": 0,
+    "invalid_dz": 0,
+    "nonstraight": 0,
+    "requests": 86,
+    "scenes": 14
+  },
+  "f1_control_single": {
+    "actions": 30,
+    "bytes": 2072948244,
+    "calibration": {
+      "plan_constrained": 30
+    },
+    "channels": {
+      "[480, 832]": 30
+    },
+    "frames": {
+      "25": 18,
+      "49": 12
+    },
+    "groups": 6,
+    "hz_mismatch": 0,
+    "identical_observations": 6,
+    "identical_requests": 6,
+    "invalid_dz": 0,
+    "nonstraight": 18,
+    "requests": 30,
+    "scenes": 6
+  },
+  "main_bank": {
+    "actions": 2176,
+    "bytes": 2048691584,
+    "calibration": {
+      "plan_constrained": 64
+    },
+    "channels": {
+      "[480, 832]": 64
+    },
+    "frames": {
+      "13": 56,
+      "29": 4,
+      "45": 4
+    },
+    "groups": 32,
+    "hz_mismatch": 0,
+    "identical_observations": 0,
+    "identical_requests": 0,
+    "invalid_dz": 0,
+    "nonstraight": 0,
+    "requests": 64,
+    "scenes": 26
+  },
+  "main_single": {
+    "actions": 212,
+    "bytes": 13748503544,
+    "calibration": {
+      "cv_registered": 30,
+      "plan_constrained": 66,
+      "unidentified": 116
+    },
+    "channels": {
+      "[480, 832]": 182,
+      "[720, 1280]": 30
+    },
+    "frames": {
+      "13": 112,
+      "29": 34,
+      "45": 66
+    },
+    "groups": 106,
+    "hz_mismatch": 0,
+    "identical_observations": 0,
+    "identical_requests": 0,
+    "invalid_dz": 0,
+    "nonstraight": 0,
+    "requests": 212,
+    "scenes": 53
+  },
+  "reference_count": 18
+}

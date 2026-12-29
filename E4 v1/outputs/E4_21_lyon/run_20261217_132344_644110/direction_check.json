@@ -1,0 +1,150 @@
+{
+  "aligned": {
+    "sites": [
+      "Bellecour_trajs.txt",
+      "Centre_Depistage_trajs.txt",
+      "Croix_Rousse_March\u00e9_trajs.txt",
+      "Part_Dieu_Gare_trajs.txt",
+      "Passerelle_Bouchut_trajs.txt",
+      "Perrache_Gare_trajs.txt",
+      "Pont_Morand_trajs.txt",
+      "Saint_Jean_trajs.txt",
+      "Trottoir_Croix_Rousse_trajs.txt"
+    ],
+    "eligibility": {
+      "all": 47606,
+      "no_history": 8150,
+      "no_future": 3649,
+      "initial_overlap": 743,
+      "no_sighting": 22317
+    },
+    "people": 4939,
+    "strict_ids": {
+      "anchors": 49,
+      "observers": 47,
+      "targets": 41
+    },
+    "stats": {
+      "eligible": 12747,
+      "table": {
+        "FP": 317,
+        "FF": 11285,
+        "PP": 832,
+        "PF": 299,
+        "PC": 7,
+        "FC": 1,
+        "CC": 4,
+        "CF": 2
+      },
+      "mixed": 616,
+      "current": 66,
+      "endpoints": 61,
+      "to_contact": 58,
+      "strict": 52,
+      "strict_table": {
+        "PF": 26,
+        "FP": 26
+      },
+      "margin": [
+        0.00013738692289000376,
+        0.005727368531597679,
+        0.01808976533107043,
+        0.03817162187471407,
+        0.09629891212761749
+      ],
+      "angular_margin": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "margin_positive": 52,
+      "angular_positive": 0,
+      "labels_20cm": 0,
+      "labels_20cm_all": 50,
+      "static": {
+        "neither_pen": 18,
+        "exact": 32,
+        "both_pen": 2
+      },
+      "velocity": {
+        "unknown": 25,
+        "neither_pen": 12,
+        "exact": 15
+      },
+      "double_seen": 27,
+      "wrong_velocity": 12
+    }
+  },
+  "failed": {
+    "sites": [
+      "Terreaux_Terrasses_trajs.txt"
+    ],
+    "eligibility": {
+      "all": 70496,
+      "no_history": 438,
+      "no_future": 416,
+      "initial_overlap": 68,
+      "no_sighting": 43359
+    },
+    "people": 30,
+    "strict_ids": {
+      "anchors": 17,
+      "observers": 12,
+      "targets": 13
+    },
+    "stats": {
+      "eligible": 26215,
+      "table": {
+        "FF": 21700,
+        "PP": 3375,
+        "PF": 617,
+        "FP": 499,
+        "FC": 5,
+        "CF": 3,
+        "PC": 6,
+        "CP": 6,
+        "CC": 4
+      },
+      "mixed": 1116,
+      "current": 17,
+      "endpoints": 17,
+      "to_contact": 17,
+      "strict": 17,
+      "strict_table": {
+        "PF": 10,
+        "FP": 7
+      },
+      "margin": [
+        0.001691394808575164,
+        0.0074704660426671565,
+        0.022301231673615973,
+        0.027670970205776413,
+        0.04586426154647036
+      ],
+      "angular_margin": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "margin_positive": 17,
+      "angular_positive": 0,
+      "labels_20cm": 0,
+      "labels_20cm_all": 120,
+      "static": {
+        "exact": 16,
+        "neither_pen": 1
+      },
+      "velocity": {
+        "exact": 5,
+        "unknown": 11,
+        "neither_pen": 1
+      },
+      "double_seen": 6,
+      "wrong_velocity": 1
+    }
+  }
+}

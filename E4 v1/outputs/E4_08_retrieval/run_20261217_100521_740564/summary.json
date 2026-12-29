@@ -1,0 +1,213 @@
+{
+  "n": 480,
+  "unsafe_pass": {
+    "actions": 4,
+    "endpoints": 4,
+    "layouts": 4
+  },
+  "recoverable": {
+    "actions": 2,
+    "endpoints": 2,
+    "layouts": 2
+  },
+  "no_witness": {
+    "actions": 15,
+    "endpoints": 14,
+    "layouts": 8
+  },
+  "random_expected": 0.38461538461538464,
+  "arms": {
+    "baseline": {
+      "decisions": {
+        "FREE": {
+          "UNKNOWN": 104,
+          "PASS": 100
+        },
+        "CONTACT": {
+          "UNKNOWN": 51,
+          "PASS": 47
+        },
+        "PENETRATION": {
+          "REJECT": 159,
+          "UNKNOWN": 15,
+          "PASS": 4
+        }
+      },
+      "missed_recoverable": {
+        "actions": 2,
+        "endpoints": 2,
+        "layouts": 2
+      },
+      "missed": {
+        "actions": 4,
+        "endpoints": 4,
+        "layouts": 4
+      }
+    },
+    "last": {
+      "decisions": {
+        "FREE": {
+          "UNKNOWN": 104,
+          "PASS": 100
+        },
+        "CONTACT": {
+          "UNKNOWN": 51,
+          "PASS": 47
+        },
+        "PENETRATION": {
+          "REJECT": 159,
+          "UNKNOWN": 15,
+          "PASS": 4
+        }
+      },
+      "missed_recoverable": {
+        "actions": 2,
+        "endpoints": 2,
+        "layouts": 2
+      },
+      "missed": {
+        "actions": 4,
+        "endpoints": 4,
+        "layouts": 4
+      }
+    },
+    "source": {
+      "decisions": {
+        "FREE": {
+          "UNKNOWN": 104,
+          "PASS": 100
+        },
+        "CONTACT": {
+          "UNKNOWN": 51,
+          "PASS": 47
+        },
+        "PENETRATION": {
+          "REJECT": 162,
+          "UNKNOWN": 13,
+          "PASS": 3
+        }
+      },
+      "missed_recoverable": {
+        "actions": 1,
+        "endpoints": 1,
+        "layouts": 1
+      },
+      "missed": {
+        "actions": 3,
+        "endpoints": 3,
+        "layouts": 3
+      }
+    },
+    "projection": {
+      "decisions": {
+        "FREE": {
+          "UNKNOWN": 104,
+          "PASS": 100
+        },
+        "CONTACT": {
+          "UNKNOWN": 51,
+          "PASS": 47
+        },
+        "PENETRATION": {
+          "REJECT": 162,
+          "UNKNOWN": 13,
+          "PASS": 3
+        }
+      },
+      "missed_recoverable": {
+        "actions": 1,
+        "endpoints": 1,
+        "layouts": 1
+      },
+      "missed": {
+        "actions": 3,
+        "endpoints": 3,
+        "layouts": 3
+      }
+    },
+    "one": {
+      "decisions": {
+        "FREE": {
+          "UNKNOWN": 104,
+          "PASS": 100
+        },
+        "CONTACT": {
+          "UNKNOWN": 51,
+          "PASS": 47
+        },
+        "PENETRATION": {
+          "REJECT": 162,
+          "UNKNOWN": 13,
+          "PASS": 3
+        }
+      },
+      "missed_recoverable": {
+        "actions": 1,
+        "endpoints": 1,
+        "layouts": 1
+      },
+      "missed": {
+        "actions": 3,
+        "endpoints": 3,
+        "layouts": 3
+      },
+      "direct_hits": 0
+    },
+    "four": {
+      "decisions": {
+        "FREE": {
+          "UNKNOWN": 104,
+          "PASS": 100
+        },
+        "CONTACT": {
+          "UNKNOWN": 51,
+          "PASS": 47
+        },
+        "PENETRATION": {
+          "REJECT": 163,
+          "UNKNOWN": 13,
+          "PASS": 2
+        }
+      },
+      "missed_recoverable": {
+        "actions": 0,
+        "endpoints": 0,
+        "layouts": 0
+      },
+      "missed": {
+        "actions": 2,
+        "endpoints": 2,
+        "layouts": 2
+      },
+      "direct_hits": 2
+    },
+    "all": {
+      "decisions": {
+        "FREE": {
+          "UNKNOWN": 104,
+          "PASS": 100
+        },
+        "CONTACT": {
+          "UNKNOWN": 51,
+          "PASS": 47
+        },
+        "PENETRATION": {
+          "REJECT": 163,
+          "UNKNOWN": 13,
+          "PASS": 2
+        }
+      },
+      "missed_recoverable": {
+        "actions": 0,
+        "endpoints": 0,
+        "layouts": 0
+      },
+      "missed": {
+        "actions": 2,
+        "endpoints": 2,
+        "layouts": 2
+      }
+    }
+  },
+  "stop_gpu": true
+}

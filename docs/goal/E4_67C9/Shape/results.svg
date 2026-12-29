@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="480" viewBox="0 0 1120 480">
+<title>在不引入新错误的前提下，哪些漏报具有单独修复的可能？</title>
+<rect width="1120" height="480" rx="15" fill="#f5f8fa"/>
+<g font-family="Noto Sans CJK SC, system-ui, sans-serif">
+<text x="34" y="44" font-size="20" fill="#193952" font-weight="650" text-anchor="start">A    每条来源只能给出一个修正系数</text>
+<text x="34" y="78" font-size="16" fill="#536979" font-weight="400" text-anchor="start">181 次漏报    ·    仅用二次与匀速的重叠差值</text>
+<rect x="36" y="110" width="16" height="14" rx="3" fill="#07766a"/>
+<text x="60" y="123" font-size="15" fill="#193952" font-weight="400" text-anchor="start">分别有解</text>
+<rect x="188" y="110" width="16" height="14" rx="3" fill="#ae462b"/>
+<text x="212" y="123" font-size="15" fill="#193952" font-weight="400" text-anchor="start">无解</text>
+<text x="35" y="175" font-size="16" fill="#193952" font-weight="600" text-anchor="start">无轨迹   ·   43 次</text>
+<rect x="35.0" y="186" width="191.5" height="30" rx="3" fill="#ae462b"/>
+<text x="131.75" y="207" font-size="16" fill="#ffffff" font-weight="650" text-anchor="middle">43</text>
+<text x="35" y="259" font-size="16" fill="#193952" font-weight="600" text-anchor="start">单轨迹   ·   96 次</text>
+<rect x="35" y="270" width="137.5" height="30" rx="3" fill="#07766a"/>
+<text x="104.75" y="291" font-size="16" fill="#ffffff" font-weight="650" text-anchor="middle">31</text>
+<rect x="174.5" y="270" width="290.5" height="30" rx="3" fill="#ae462b"/>
+<text x="320.75" y="291" font-size="16" fill="#ffffff" font-weight="650" text-anchor="middle">65</text>
+<text x="35" y="343" font-size="16" fill="#193952" font-weight="600" text-anchor="start">多轨迹   ·   42 次</text>
+<rect x="35" y="354" width="151.0" height="30" rx="3" fill="#07766a"/>
+<text x="111.5" y="375" font-size="16" fill="#ffffff" font-weight="650" text-anchor="middle">34</text>
+<rect x="188.0" y="354" width="34.0" height="30" rx="3" fill="#ae462b"/>
+<text x="206.0" y="375" font-size="16" fill="#ffffff" font-weight="650" text-anchor="middle">8</text>
+<rect x="520" y="32" width="1" height="380" rx="3" fill="#cfdae3"/>
+<text x="563" y="44" font-size="20" fill="#193952" font-weight="650" text-anchor="start">B    改用匀速重叠，能修复的是同一批吗？</text>
+<text x="563" y="78" font-size="16" fill="#536979" font-weight="400" text-anchor="start">同一批 96 次单轨迹漏报，逐个交叉核对</text>
+<text x="887" y="123" font-size="16" fill="#193952" font-weight="650" text-anchor="middle">匀速重叠</text>
+<text x="566" y="155" font-size="16" fill="#193952" font-weight="650" text-anchor="start">外推分歧</text>
+<text x="796" y="155" font-size="16" fill="#193952" font-weight="600" text-anchor="middle">有解</text>
+<text x="632" y="224" font-size="16" fill="#193952" font-weight="600" text-anchor="middle">有解</text>
+<text x="980" y="155" font-size="16" fill="#193952" font-weight="600" text-anchor="middle">无解</text>
+<text x="632" y="332" font-size="16" fill="#193952" font-weight="600" text-anchor="middle">无解</text>
+<rect x="706" y="173" width="178" height="102" rx="3" fill="#c5e6df"/>
+<text x="795" y="234" font-size="31" fill="#193952" font-weight="650" text-anchor="middle">19</text>
+<rect x="890" y="173" width="178" height="102" rx="3" fill="#e6ecf1"/>
+<text x="979" y="234" font-size="31" fill="#193952" font-weight="650" text-anchor="middle">12</text>
+<rect x="706" y="281" width="178" height="102" rx="3" fill="#d5e6f8"/>
+<text x="795" y="342" font-size="31" fill="#193952" font-weight="650" text-anchor="middle">27</text>
+<rect x="890" y="281" width="178" height="102" rx="3" fill="#f2ded6"/>
+<text x="979" y="342" font-size="31" fill="#193952" font-weight="650" text-anchor="middle">38</text>
+<text x="35" y="445" font-size="16" fill="#536979" font-weight="400" text-anchor="start">系数可以任取，但要保住同一段历史里原本正确的所有动作。逐个有解的计数不能当成一次预测能修复的错误数。</text>
+</g>
+</svg>

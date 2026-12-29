@@ -1,0 +1,178 @@
+{
+  "dev": {
+    "all": {
+      "always_outside": 4,
+      "beyond_four": 0,
+      "blocks": 42120,
+      "ever": 3,
+      "final": 3,
+      "final_deeper": 2,
+      "final_occluded": 0,
+      "full": 7,
+      "latest": 3,
+      "no_witness": 13,
+      "points": 278437,
+      "requests": 20,
+      "sparse": 7,
+      "sparse_blocks": 347,
+      "strict_blocks": 472
+    },
+    "by_status": {
+      "BLOCK": {
+        "always_outside": 4,
+        "beyond_four": 0,
+        "blocks": 14430,
+        "ever": 3,
+        "final": 3,
+        "final_deeper": 2,
+        "final_occluded": 0,
+        "full": 7,
+        "latest": 3,
+        "no_witness": 0,
+        "points": 278437,
+        "requests": 7,
+        "sparse": 7,
+        "sparse_blocks": 347,
+        "strict_blocks": 472
+      },
+      "CONTACT": {
+        "always_outside": false,
+        "beyond_four": false,
+        "blocks": 1170,
+        "ever": false,
+        "final": false,
+        "final_deeper": false,
+        "final_occluded": false,
+        "full": false,
+        "latest": false,
+        "no_witness": true,
+        "points": 0,
+        "requests": 1,
+        "sparse": false,
+        "sparse_blocks": 0,
+        "strict_blocks": 0
+      },
+      "FREE": {
+        "always_outside": 0,
+        "beyond_four": 0,
+        "blocks": 26520,
+        "ever": 0,
+        "final": 0,
+        "final_deeper": 0,
+        "final_occluded": 0,
+        "full": 0,
+        "latest": 0,
+        "no_witness": 12,
+        "points": 0,
+        "requests": 12,
+        "sparse": 0,
+        "sparse_blocks": 0,
+        "strict_blocks": 0
+      }
+    },
+    "groups": 10,
+    "max_alignment_error": {
+      "camera_error": 2.220446049250313e-16,
+      "height_error": 9.623795907730266e-17,
+      "lateral_error": 1.2412670766236366e-16
+    },
+    "post_point_frames": {
+      "deeper": 5500,
+      "invalid": 0,
+      "lost_sweep": 6476,
+      "occluded": 1087,
+      "off_ray": 278,
+      "outside": 3805552,
+      "support": 636099
+    },
+    "scenes": 9
+  },
+  "train": {
+    "all": {
+      "always_outside": 4,
+      "beyond_four": 0,
+      "blocks": 52260,
+      "ever": 4,
+      "final": 3,
+      "final_deeper": 1,
+      "final_occluded": 0,
+      "full": 8,
+      "latest": 4,
+      "no_witness": 18,
+      "points": 269291,
+      "requests": 26,
+      "sparse": 8,
+      "sparse_blocks": 329,
+      "strict_blocks": 433
+    },
+    "by_status": {
+      "BLOCK": {
+        "always_outside": 4,
+        "beyond_four": 0,
+        "blocks": 17160,
+        "ever": 4,
+        "final": 3,
+        "final_deeper": 1,
+        "final_occluded": 0,
+        "full": 8,
+        "latest": 4,
+        "no_witness": 0,
+        "points": 269291,
+        "requests": 8,
+        "sparse": 8,
+        "sparse_blocks": 329,
+        "strict_blocks": 433
+      },
+      "CONTACT": {
+        "always_outside": 0,
+        "beyond_four": 0,
+        "blocks": 3900,
+        "ever": 0,
+        "final": 0,
+        "final_deeper": 0,
+        "final_occluded": 0,
+        "full": 0,
+        "latest": 0,
+        "no_witness": 2,
+        "points": 0,
+        "requests": 2,
+        "sparse": 0,
+        "sparse_blocks": 0,
+        "strict_blocks": 0
+      },
+      "FREE": {
+        "always_outside": 0,
+        "beyond_four": 0,
+        "blocks": 31200,
+        "ever": 0,
+        "final": 0,
+        "final_deeper": 0,
+        "final_occluded": 0,
+        "full": 0,
+        "latest": 0,
+        "no_witness": 16,
+        "points": 0,
+        "requests": 16,
+        "sparse": 0,
+        "sparse_blocks": 0,
+        "strict_blocks": 0
+      }
+    },
+    "groups": 13,
+    "max_alignment_error": {
+      "camera_error": 3.3306690738754696e-16,
+      "height_error": 1.2896143361078596e-16,
+      "lateral_error": 1.3877787807814457e-16
+    },
+    "post_point_frames": {
+      "deeper": 304,
+      "invalid": 0,
+      "lost_sweep": 3740,
+      "occluded": 0,
+      "off_ray": 0,
+      "outside": 4085547,
+      "support": 219065
+    },
+    "scenes": 13
+  }
+}

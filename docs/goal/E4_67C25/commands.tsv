@@ -1,0 +1,16 @@
+task	module	arguments
+c25bank1	bank	OUT ROOT/outputs C16/cw28bound1 C17/ci28a1
+c25a1	fit	OUT cf cuda C22/cs28a1 C14/cu27field1 C15/cv27tokens2 C11/cy27margin1
+c25c1	fit	OUT c5 cpu c25bank1 6437762ccf2167bedaf51410e2bb18514f2f004ada514e4dcc2b5247c64ce6c4
+c25chosen1	chosen	OUT ROOT/outputs C16/cw28bound1 C17/ci28a1 C24/c24c1 c25c1 f110fff1696d0774f2fec5c6d07457c16cc15a77297111194122c107e38fe3f1 c25bank1 6437762ccf2167bedaf51410e2bb18514f2f004ada514e4dcc2b5247c64ce6c4
+c25pairs1	pairs	OUT C24/c24a1 c25a1 3ac1ba96d793ad51a7415fef21fec569fa1fe4da53bdc10cb1d4f825dc19dd87
+c25rep3	repeat	OUT cuda 2403 C22/cs28a1 C14/cu27field1 C15/cv27tokens2 C11/cy27margin1
+c25ray1	rays	OUT ROOT/outputs c25chosen1 82d7adef13d8eb5103a5071d4446cc21a994e75d9db2553988b3ffb7cc17fe61
+c25rep2	repeat	OUT cuda 2402 C22/cs28a1 C14/cu27field1 C15/cv27tokens2 C11/cy27margin1
+c25test1	unittest	discover -s tests -v
+c25pairs2	pairs	OUT C24/c24a1 c25rep2 a972062048c7af134424a4f65e65e4078ee4e02d1a4e4a99614fc6f858e0ba3e
+c25test2	unittest	discover -s tests -v
+c25stop1	stopping	OUT c25c1 f110fff1696d0774f2fec5c6d07457c16cc15a77297111194122c107e38fe3f1 c25chosen1 82d7adef13d8eb5103a5071d4446cc21a994e75d9db2553988b3ffb7cc17fe61 c25ray1 cd885a5ec9b0ea850ad8bd8a9d8c43bf10060e94b2fae9b98ee66dd09ca2ff87
+c25pairs3	pairs	OUT C24/c24a1 c25rep3 e67e054b961edc85bb27ac1f3e14108e1994bb2696983f465ed56855633f376c
+c25test3	unittest	discover -s tests -v
+c25demo1	demo	--model c25c1 --cache c25bank1 --pin f110fff1696d0774f2fec5c6d07457c16cc15a77297111194122c107e38fe3f1 verify OUT c25chosen1 82d7adef13d8eb5103a5071d4446cc21a994e75d9db2553988b3ffb7cc17fe61 c25stop1 dec631d2b89fc3f5cfcadec980c6f7961754fbe022ee05e4ee0612e1f455cdc6

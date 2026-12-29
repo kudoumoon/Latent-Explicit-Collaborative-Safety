@@ -1,0 +1,449 @@
+{
+  "actionable_latency_s": null,
+  "assets": 1,
+  "candidate_label_disagreements": 0,
+  "candidates": 102,
+  "checked_files": 42,
+  "groups": 1,
+  "histories": 3,
+  "limitations": [
+    "One matched training group. No independent validation or execution.",
+    "Scoring only. No model worker. Native verifier checks process isolation and catalogue.",
+    "Fixed mesh bounds from export. Moving box checked on its original time grid.",
+    "Extension counts are pair-site incidences. Motion counts are action-site incidences.",
+    "Event localisation is a proxy. Local free rays cannot certify the whole path."
+  ],
+  "manifest_sha256": "56e799dca6b838e46fd41623f6bfdc012be650016f4dd4e2885f2775f6bafbf5",
+  "motions": {
+    "extend": {
+      "a0": {
+        "actionable_seconds": null,
+        "cells": 24,
+        "clear_nonterminal": 20,
+        "examples": [
+          {
+            "clear_nonterminal": true,
+            "k": 20,
+            "prefix": "FREE",
+            "slack_to_penetration_s": [
+              0.014062499999999978,
+              0.015104166666666585
+            ]
+          },
+          {
+            "clear_nonterminal": false,
+            "k": 21,
+            "prefix": "BLOCK",
+            "slack_to_penetration_s": null
+          }
+        ],
+        "last_k": 20,
+        "penetration_s": [
+          0.8473958333333333,
+          0.8484375
+        ],
+        "touch_s": [
+          0.8453125,
+          0.8463541666666666
+        ],
+        "visual_recheck": null
+      },
+      "actions": 34,
+      "event_links": 243,
+      "event_sites": 164,
+      "event_sites_reobserved": 14,
+      "event_states": {
+        "LOCATABLE_PROXY": 4,
+        "NOT_APPLICABLE": 23,
+        "UNDETERMINED": 7
+      },
+      "examples": {
+        "absence_probe": {
+          "evaluated": 49,
+          "event_count": 0,
+          "first_source": null,
+          "frames": 49,
+          "min_center_abs_dz_mm": 5.942528868556507,
+          "outside": 0,
+          "reason": "STATIC_CORRESPONDENCE_UNRESOLVED",
+          "state": "UNDETERMINED",
+          "strict_hits": 0,
+          "touch_s": [
+            0.8548469543457031,
+            0.8548507690429688
+          ]
+        },
+        "historical_pixel": {
+          "frame": 24,
+          "sites": 0,
+          "supported_next_frame": 0
+        },
+        "joint_pair": [
+          {
+            "event_count": 3,
+            "first_source": 33,
+            "reason": null,
+            "state": "LOCATABLE_PROXY",
+            "touch_s": [
+              0.7223958333333333,
+              0.7234375
+            ]
+          },
+          {
+            "event_count": 76,
+            "first_source": 33,
+            "reason": null,
+            "state": "LOCATABLE_PROXY",
+            "touch_s": [
+              0.6645833333333333,
+              0.6651041666666667
+            ]
+          }
+        ],
+        "original_revisit": {
+          "frame": 33,
+          "sites": 7,
+          "supported_next_frame": 7
+        },
+        "same_plan": {
+          "event_count": 76,
+          "first_source": 33,
+          "reason": null,
+          "state": "LOCATABLE_PROXY",
+          "touch_s": [
+            0.6880208333333333,
+            0.6885416666666667
+          ]
+        },
+        "shared_sites": 3
+      },
+      "fixed_probes": {
+        "evaluated": 98,
+        "frames": 343,
+        "outside": 245,
+        "strict_hits": 0
+      },
+      "frozen_to_scheduled": {
+        "BLOCK_to_BLOCK": 10,
+        "FREE_to_BLOCK": 1,
+        "FREE_to_FREE": 23
+      },
+      "label_disagreements": [],
+      "missing_by_status_and_reason": {
+        "BLOCK/STATIC_CORRESPONDENCE_UNRESOLVED": 7,
+        "FREE/NO_COLLISION_TARGET": 23
+      },
+      "shared_event_sites": 76,
+      "sites": {
+        "actions_with_local_refutation": 0,
+        "motion_gained_action_sites": 126,
+        "motion_lost_action_sites": 39,
+        "native_extension": {
+          "gained_due_to_observed_motion": 0,
+          "long_m": 1.0199999999999998,
+          "lost_due_to_observed_motion": 0,
+          "new_current_point_intersections": 0,
+          "new_old_site_intersections": 0,
+          "newly_refuted_old_sites": 0,
+          "short_m": 0.7649999999999999
+        },
+        "native_pair_site_counts": {
+          "gained_due_to_observed_motion": 0,
+          "lost_due_to_observed_motion": 0,
+          "native_pairs": 10,
+          "new_current_point_intersections": 0,
+          "new_old_site_intersections": 0,
+          "newly_refuted_old_sites": 0,
+          "pairs_with_new_refutation": 0
+        },
+        "observations": 240,
+        "with_later_support": 14
+      },
+      "statuses": {
+        "BLOCK": 11,
+        "FREE": 23
+      }
+    },
+    "hold": {
+      "a0": {
+        "actionable_seconds": null,
+        "cells": 24,
+        "clear_nonterminal": 23,
+        "examples": [
+          {
+            "clear_nonterminal": true,
+            "k": 20,
+            "prefix": "FREE",
+            "slack_to_penetration_s": null
+          },
+          {
+            "clear_nonterminal": true,
+            "k": 21,
+            "prefix": "FREE",
+            "slack_to_penetration_s": null
+          }
+        ],
+        "last_k": 23,
+        "penetration_s": null,
+        "touch_s": null,
+        "visual_recheck": null
+      },
+      "actions": 34,
+      "event_links": 833,
+      "event_sites": 546,
+      "event_sites_reobserved": 26,
+      "event_states": {
+        "LOCATABLE_PROXY": 3,
+        "NOT_APPLICABLE": 24,
+        "UNDETERMINED": 7
+      },
+      "examples": {
+        "absence_probe": {
+          "evaluated": 49,
+          "event_count": 0,
+          "first_source": null,
+          "frames": 49,
+          "min_center_abs_dz_mm": 5.942528868556507,
+          "outside": 0,
+          "reason": "STATIC_CORRESPONDENCE_UNRESOLVED",
+          "state": "UNDETERMINED",
+          "strict_hits": 0,
+          "touch_s": [
+            0.8548469543457031,
+            0.8548507690429688
+          ]
+        },
+        "historical_pixel": {
+          "frame": 24,
+          "sites": 5,
+          "supported_next_frame": 0
+        },
+        "joint_pair": [
+          {
+            "event_count": 287,
+            "first_source": 0,
+            "reason": null,
+            "state": "LOCATABLE_PROXY",
+            "touch_s": [
+              0.7755208333333333,
+              0.7760416666666666
+            ]
+          },
+          {
+            "event_count": 287,
+            "first_source": 0,
+            "reason": null,
+            "state": "LOCATABLE_PROXY",
+            "touch_s": [
+              0.7901041666666667,
+              0.790625
+            ]
+          }
+        ],
+        "original_revisit": {
+          "frame": 33,
+          "sites": 0,
+          "supported_next_frame": 0
+        },
+        "same_plan": {
+          "event_count": 259,
+          "first_source": 0,
+          "reason": null,
+          "state": "LOCATABLE_PROXY",
+          "touch_s": [
+            0.9604166666666667,
+            0.9614583333333333
+          ]
+        },
+        "shared_sites": 287
+      },
+      "fixed_probes": {
+        "evaluated": 98,
+        "frames": 343,
+        "outside": 245,
+        "strict_hits": 0
+      },
+      "frozen_to_scheduled": {
+        "BLOCK_to_BLOCK": 10,
+        "FREE_to_FREE": 24
+      },
+      "label_disagreements": [],
+      "missing_by_status_and_reason": {
+        "BLOCK/STATIC_CORRESPONDENCE_UNRESOLVED": 7,
+        "FREE/NO_COLLISION_TARGET": 24
+      },
+      "shared_event_sites": 287,
+      "sites": {
+        "actions_with_local_refutation": 0,
+        "motion_gained_action_sites": 0,
+        "motion_lost_action_sites": 0,
+        "native_extension": {
+          "gained_due_to_observed_motion": 0,
+          "long_m": 1.0199999999999998,
+          "lost_due_to_observed_motion": 0,
+          "new_current_point_intersections": 0,
+          "new_old_site_intersections": 0,
+          "newly_refuted_old_sites": 0,
+          "short_m": 0.7649999999999999
+        },
+        "native_pair_site_counts": {
+          "gained_due_to_observed_motion": 0,
+          "lost_due_to_observed_motion": 0,
+          "native_pairs": 10,
+          "new_current_point_intersections": 0,
+          "new_old_site_intersections": 0,
+          "newly_refuted_old_sites": 0,
+          "pairs_with_new_refutation": 0
+        },
+        "observations": 722,
+        "with_later_support": 43
+      },
+      "statuses": {
+        "BLOCK": 10,
+        "FREE": 24
+      }
+    },
+    "retract": {
+      "a0": {
+        "actionable_seconds": null,
+        "cells": 24,
+        "clear_nonterminal": 23,
+        "examples": [
+          {
+            "clear_nonterminal": true,
+            "k": 20,
+            "prefix": "FREE",
+            "slack_to_penetration_s": null
+          },
+          {
+            "clear_nonterminal": true,
+            "k": 21,
+            "prefix": "FREE",
+            "slack_to_penetration_s": null
+          }
+        ],
+        "last_k": 23,
+        "penetration_s": null,
+        "touch_s": null,
+        "visual_recheck": null
+      },
+      "actions": 34,
+      "event_links": 0,
+      "event_sites": 0,
+      "event_sites_reobserved": 0,
+      "event_states": {
+        "NOT_APPLICABLE": 25,
+        "UNDETERMINED": 9
+      },
+      "examples": {
+        "absence_probe": {
+          "evaluated": 49,
+          "event_count": 0,
+          "first_source": null,
+          "frames": 49,
+          "min_center_abs_dz_mm": 5.942528868556507,
+          "outside": 0,
+          "reason": "STATIC_CORRESPONDENCE_UNRESOLVED",
+          "state": "UNDETERMINED",
+          "strict_hits": 0,
+          "touch_s": [
+            0.8548469543457031,
+            0.8548507690429688
+          ]
+        },
+        "historical_pixel": {
+          "frame": 24,
+          "sites": 0,
+          "supported_next_frame": 0
+        },
+        "joint_pair": [
+          {
+            "event_count": 0,
+            "first_source": null,
+            "reason": "STATIC_CORRESPONDENCE_UNRESOLVED",
+            "state": "UNDETERMINED",
+            "touch_s": [
+              0.8358573913574219,
+              0.8358612060546875
+            ]
+          },
+          {
+            "event_count": 0,
+            "first_source": null,
+            "reason": "STATIC_CORRESPONDENCE_UNRESOLVED",
+            "state": "UNDETERMINED",
+            "touch_s": [
+              0.9378585815429688,
+              0.9378623962402344
+            ]
+          }
+        ],
+        "original_revisit": {
+          "frame": 33,
+          "sites": 0,
+          "supported_next_frame": 0
+        },
+        "same_plan": {
+          "event_count": 0,
+          "first_source": null,
+          "reason": "NO_COLLISION_TARGET",
+          "state": "NOT_APPLICABLE",
+          "touch_s": null
+        },
+        "shared_sites": 0
+      },
+      "fixed_probes": {
+        "evaluated": 196,
+        "frames": 441,
+        "outside": 245,
+        "strict_hits": 0
+      },
+      "frozen_to_scheduled": {
+        "BLOCK_to_BLOCK": 9,
+        "BLOCK_to_FREE": 1,
+        "FREE_to_FREE": 24
+      },
+      "label_disagreements": [],
+      "missing_by_status_and_reason": {
+        "BLOCK/STATIC_CORRESPONDENCE_UNRESOLVED": 9,
+        "FREE/NO_COLLISION_TARGET": 25
+      },
+      "shared_event_sites": 0,
+      "sites": {
+        "actions_with_local_refutation": 4,
+        "motion_gained_action_sites": 39,
+        "motion_lost_action_sites": 205,
+        "native_extension": {
+          "gained_due_to_observed_motion": 0,
+          "long_m": 1.0199999999999998,
+          "lost_due_to_observed_motion": 29,
+          "new_current_point_intersections": 0,
+          "new_old_site_intersections": 29,
+          "newly_refuted_old_sites": 29,
+          "short_m": 0.7649999999999999
+        },
+        "native_pair_site_counts": {
+          "gained_due_to_observed_motion": 0,
+          "lost_due_to_observed_motion": 116,
+          "native_pairs": 10,
+          "new_current_point_intersections": 0,
+          "new_old_site_intersections": 116,
+          "newly_refuted_old_sites": 116,
+          "pairs_with_new_refutation": 4
+        },
+        "observations": 281,
+        "with_later_support": 41
+      },
+      "statuses": {
+        "BLOCK": 9,
+        "FREE": 25
+      }
+    }
+  },
+  "observed_future_frames": 0,
+  "parent_scenes": 1,
+  "plans": 34,
+  "plans_with_label_change": 2,
+  "scope": "Diverse F3 train interface only",
+  "visual_rechecks": null
+}

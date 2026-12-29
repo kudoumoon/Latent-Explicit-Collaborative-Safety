@@ -1,0 +1,22 @@
+job	module	arguments
+cu27target1	targets	OUT DATA C9/prep1 C13/proof1
+cu27terms1	contribution	OUT C9/prep1 C9/pilot1 C9/full1 C11/foreground1 C13/fit1 C11/bridge1
+cu27intervene1	intervene	OUT C14/terms1 c0cb9061e35df656c582ea5dc8dfff4230239ab719756de0bd52c4ee650b1446 C13/proof1 C13/clock1 C11/valueaudit1
+cu27field1	affinity	OUT C9/prep1 C9/pilot1 C9/full1
+cu27move1	transport	OUT C14/field1 6d213d51e8e49fffd0b8b59fdf2af14745a19b1c019dfe9bfb9f0db19a9af2d0 C14/target1 C11/margin1
+cu27measure1	measure	OUT C14/move1 6559b4343c48996e48fbd397d687abf0b192b0173623f80625593ccf4bb4256b C14/field1 C14/target1 C11/bridge1
+cu27rank1	link	OUT C14/field1 C14/move1 6559b4343c48996e48fbd397d687abf0b192b0173623f80625593ccf4bb4256b C14/target1 C11/margin1 C13/bank1 C9/prep1 C11/ray2 C11/bridge1 C11/native0 C9/geo0a C9/geo1a C9/geo2a
+cu27outcomes1	outcomes	OUT C14/rank1 91be2ab8ef60468a3fe9b4628b1db44ed2de8b7ac3029bcded24faf7724c9a48 C14/target1 C13/clock1 C11/valueaudit1 C13/fit1 C13/old1 C11/bridge1
+cu27free1	free	OUT DATA C9/prep1 C11/input2 C11/geometry1 C11/source1 C13/clock1 C13/actor2
+cu27age1	surface_age	OUT DATA C9/prep1 C14/target1 C13/clock1 C11/valueaudit1
+cu27replay1	replay	OUT C14/rank1 91be2ab8ef60468a3fe9b4628b1db44ed2de8b7ac3029bcded24faf7724c9a48 C14/move1 C14/field1 C11/margin1 C13/bank1 C9/prep1 C11/ray2 C11/bridge1 C11/native0 C9/geo0a C9/geo1a C9/geo2a
+cu27swap1	substitute	OUT C14/replay1 35004eef8cd304b8923d3757fce40768ebe15fdb9bf9740e19b5d7825a4893b4 C14/target1 C13/clock1 C11/valueaudit1
+cu27bind1	binding	OUT C14/outcomes1 dd09e07a16b15a6c9cf1e316f7d7a1346a624882ed8ce08053bb84f9f614e52e C14/rank1 C14/replay1 35004eef8cd304b8923d3757fce40768ebe15fdb9bf9740e19b5d7825a4893b4 C14/move1 C14/field1 C11/margin1
+cu27join1	overlap	OUT C14/outcomes1 dd09e07a16b15a6c9cf1e316f7d7a1346a624882ed8ce08053bb84f9f614e52e C14/free1 681de84a874b6eca2571184b5ff9b61bdc6bd86176e43e74e3d16bfdf18b07b8 C14/rank1
+cu27slate1	slate	OUT C9/prep1 C13/old1
+cu27audit1	attrition	OUT C14/slate1 f15b42139c422a8641e5ea32225f521dba9801d5ec3c634abb5ab814d8b76fef C14/join1 8d515abd8b472f1e47d67589c4eecfc7f27f05699d1e54f3d9d263c82e8e6a4c C14/outcomes1 C14/target1
+cu27dense1	dense	OUT DATA C9/prep1 C14/target1 C14/join1 8d515abd8b472f1e47d67589c4eecfc7f27f05699d1e54f3d9d263c82e8e6a4c
+cu27bound1	bounds	OUT DATA C9/prep1 C14/target1 C14/join1 C14/dense1
+cu27joint1	pairing	blind OUT C14/field1 C14/move1 C14/replay1
+cu27joint2	pairing	blind OUT C14/field1 C14/move1 C14/replay1
+cu27cov1	pairing	score OUT C14/joint2 784806c72506002e426409893455f04f472abae8b8b23d5a3e3bfd4cf482c272 C14/outcomes1 C14/rank1 C11/valueaudit1 C13/clock1

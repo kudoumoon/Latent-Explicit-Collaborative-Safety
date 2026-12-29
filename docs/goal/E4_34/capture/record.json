@@ -1,0 +1,48 @@
+{
+  "start": "2026-12-20T11:59:47Z",
+  "end": "2026-12-20T12:37:53Z",
+  "commit": "3d7aa45b1a522a098aaeb29764bdb4710a2b6e90",
+  "timeout": "2400",
+  "branch": "research/e4-v2",
+  "exit": 0,
+  "run": "run_20261220_115947_885463",
+  "stage": "E4_34_prefix",
+  "track": "cross34_3d7aa45b1a",
+  "files": {
+    "capture.json": "1504bb1528be37e1ad977893deca3c8e278850a23f5b5cb4dd3c97e577ecb2a4",
+    "crossed.jsonl": "eb29482ff60737677cde949dce09218c439373230e53728d9d4b5634552953fe",
+    "events.jsonl": "f75d9b08e0737425849d07fae8ed78d983cf49df4ae830aad42601c7951a6ea8"
+  },
+  "log_sha256": "5f2841a1bfb5ab8ae77b9d6434d5de95f130e1d0f9ac106a44ff911a2b70894e",
+  "packages_sha256": "19e97fd5a8c385b961313b783133879fb2e1023f66f8d3e282da27dfd4e8c2bd",
+  "command_sha256": "5e9eddf5e57ae3ab7a3c403f79166ad4e60881d641ee3a058d0000f72b46700e",
+  "launch.sh_sha256": "89474513e6774c216a139c973b8573a6b1f9f113ddd8cfe7f9b4ddf718d93a28",
+  "devices_sha256": "81ad56fda9786568d4d593b3638ba41771e29efcdc3eddcf69921103338d0b80",
+  "status_sha256": "ba051334ebc33f3162a4fd5be48615e03c8dac8ec7977e7c2752dbc1cf981841",
+  "launch": {
+    "utc": "2026-12-20T12:18:38Z",
+    "event": "launch",
+    "shared": true,
+    "timeout": 2400,
+    "wait": 1129.9170866629574,
+    "args": [
+      "experiments.E4_34_prefix.run"
+    ],
+    "allocator_gib": 20
+  },
+  "capped": {
+    "utc": "2026-12-20T12:18:40Z",
+    "event": "capped",
+    "cap": 21474836480,
+    "total": 50876841984,
+    "torch": "2.8.0+cu128"
+  },
+  "child_exit": {
+    "utc": "2026-12-20T12:37:53Z",
+    "event": "child_exit",
+    "code": 0,
+    "seconds": 1154.8780208189273,
+    "peak": 21288189952,
+    "reserve": 11873419264
+  }
+}

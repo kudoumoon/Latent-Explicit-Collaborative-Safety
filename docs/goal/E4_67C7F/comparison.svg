@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="640" viewBox="0 0 1140 640" font-family="DejaVu Sans, sans-serif">
+<title>C7-F. Predicting danger and finding historical evidence</title>
+<rect x="0" y="0" width="1140.00" height="640" rx="3" fill="#fff"/>
+<text x="32" y="41" font-size="26" font-weight="700" fill="#15334a" text-anchor="start">Can the same representation support both safety queries?</text>
+<text x="33" y="70" font-size="16" font-weight="normal" fill="#476276" text-anchor="start">LECS   /   C7-F     •     SafeMoveBench V11     /     23 development histories     /     11 related groups</text>
+<rect x="32" y="92" width="1076.00" height="1" rx="3" fill="#dce6eb"/>
+<text x="32" y="124" font-size="18" font-weight="700" fill="#15334a" text-anchor="start">A    Shared response field</text>
+<text x="298" y="124" font-size="17" font-weight="600" fill="#476276" text-anchor="start">Risk Brier   ↓</text>
+<text x="584" y="124" font-size="17" font-weight="600" fill="#476276" text-anchor="start">Mirror rank   / 55</text>
+<text x="861" y="124" font-size="17" font-weight="600" fill="#476276" text-anchor="start">First hit   / 139</text>
+<text x="33" y="160" font-size="16" font-weight="600" fill="#007566" text-anchor="start">Response code</text>
+<rect x="298" y="150" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="298" y="150" width="105.96" height="9" rx="3" fill="#007566"/>
+<text x="476" y="160" font-size="15" font-weight="600" fill="#007566" text-anchor="start">0.1261</text>
+<rect x="584" y="150" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="584" y="150" width="79.42" height="9" rx="3" fill="#007566"/>
+<text x="762" y="160" font-size="15" font-weight="600" fill="#007566" text-anchor="start">26</text>
+<rect x="861" y="150" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="861" y="150" width="83.40" height="9" rx="3" fill="#007566"/>
+<text x="1039" y="160" font-size="15" font-weight="600" fill="#007566" text-anchor="start">69</text>
+<text x="33" y="192" font-size="16" font-weight="400" fill="#ad4e27" text-anchor="start">Direct supervision</text>
+<rect x="298" y="182" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="298" y="182" width="98.06" height="9" rx="3" fill="#ad4e27"/>
+<text x="476" y="192" font-size="15" font-weight="600" fill="#ad4e27" text-anchor="start">0.1167</text>
+<rect x="584" y="182" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="584" y="182" width="85.53" height="9" rx="3" fill="#ad4e27"/>
+<text x="762" y="192" font-size="15" font-weight="600" fill="#ad4e27" text-anchor="start">28</text>
+<rect x="861" y="182" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="861" y="182" width="82.19" height="9" rx="3" fill="#ad4e27"/>
+<text x="1039" y="192" font-size="15" font-weight="600" fill="#ad4e27" text-anchor="start">68</text>
+<text x="33" y="224" font-size="16" font-weight="400" fill="#476276" text-anchor="start">Shifted neighbor</text>
+<rect x="298" y="214" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="298" y="214" width="106.37" height="9" rx="3" fill="#476276"/>
+<text x="476" y="224" font-size="15" font-weight="600" fill="#476276" text-anchor="start">0.1266</text>
+<rect x="584" y="214" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="584" y="214" width="82.47" height="9" rx="3" fill="#476276"/>
+<text x="762" y="224" font-size="15" font-weight="600" fill="#476276" text-anchor="start">27</text>
+<rect x="861" y="214" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="861" y="214" width="80.98" height="9" rx="3" fill="#476276"/>
+<text x="1039" y="224" font-size="15" font-weight="600" fill="#476276" text-anchor="start">67</text>
+<text x="33" y="256" font-size="16" font-weight="400" fill="#476276" text-anchor="start">Shifted layer pair</text>
+<rect x="298" y="246" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="298" y="246" width="105.93" height="9" rx="3" fill="#476276"/>
+<text x="476" y="256" font-size="15" font-weight="600" fill="#476276" text-anchor="start">0.1261</text>
+<rect x="584" y="246" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="584" y="246" width="79.42" height="9" rx="3" fill="#476276"/>
+<text x="762" y="256" font-size="15" font-weight="600" fill="#476276" text-anchor="start">26</text>
+<rect x="861" y="246" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="861" y="246" width="79.77" height="9" rx="3" fill="#476276"/>
+<text x="1039" y="256" font-size="15" font-weight="600" fill="#476276" text-anchor="start">66</text>
+<text x="33" y="288" font-size="16" font-weight="400" fill="#476276" text-anchor="start">Concatenation</text>
+<rect x="298" y="278" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="298" y="278" width="105.14" height="9" rx="3" fill="#476276"/>
+<text x="476" y="288" font-size="15" font-weight="600" fill="#476276" text-anchor="start">0.1252</text>
+<rect x="584" y="278" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="584" y="278" width="79.42" height="9" rx="3" fill="#476276"/>
+<text x="762" y="288" font-size="15" font-weight="600" fill="#476276" text-anchor="start">26</text>
+<rect x="861" y="278" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="861" y="278" width="94.27" height="9" rx="3" fill="#476276"/>
+<text x="1039" y="288" font-size="15" font-weight="600" fill="#476276" text-anchor="start">78</text>
+<text x="33" y="320" font-size="16" font-weight="400" fill="#476276" text-anchor="start">Geometry</text>
+<rect x="298" y="310" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="298" y="310" width="111.58" height="9" rx="3" fill="#476276"/>
+<text x="476" y="320" font-size="15" font-weight="600" fill="#476276" text-anchor="start">0.1328</text>
+<rect x="584" y="310" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="584" y="310" width="88.58" height="9" rx="3" fill="#476276"/>
+<text x="762" y="320" font-size="15" font-weight="600" fill="#476276" text-anchor="start">29</text>
+<rect x="861" y="310" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="861" y="310" width="76.14" height="9" rx="3" fill="#476276"/>
+<text x="1039" y="320" font-size="15" font-weight="600" fill="#476276" text-anchor="start">63</text>
+<text x="33" y="352" font-size="16" font-weight="400" fill="#ad4e27" text-anchor="start">C4 joint</text>
+<rect x="298" y="342" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="298" y="342" width="108.75" height="9" rx="3" fill="#ad4e27"/>
+<text x="476" y="352" font-size="15" font-weight="600" fill="#ad4e27" text-anchor="start">0.1295</text>
+<rect x="584" y="342" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="584" y="342" width="85.53" height="9" rx="3" fill="#ad4e27"/>
+<text x="762" y="352" font-size="15" font-weight="600" fill="#ad4e27" text-anchor="start">28</text>
+<rect x="861" y="342" width="168.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="861" y="342" width="105.15" height="9" rx="3" fill="#ad4e27"/>
+<text x="1039" y="352" font-size="15" font-weight="600" fill="#ad4e27" text-anchor="start">87</text>
+<text x="33" y="383" font-size="15" font-weight="normal" fill="#476276" text-anchor="start">Brier averages group means. Mirror ties count as half. A hit requires a measured penetration point.</text>
+<rect x="32" y="402" width="1076.00" height="1" rx="3" fill="#dce6eb"/>
+<text x="33" y="434" font-size="18" font-weight="700" fill="#15334a" text-anchor="start">B    Query resolution     /     first hits</text>
+<text x="598" y="434" font-size="18" font-weight="700" fill="#15334a" text-anchor="start">C    Two reads     /     hits after C4</text>
+<text x="33" y="469" font-size="16" font-weight="normal" fill="#007566" text-anchor="start">CG · 80 bins</text>
+<rect x="226" y="459" width="214.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="226" y="459" width="133.94" height="9" rx="3" fill="#007566"/>
+<text x="450" y="469" font-size="15" font-weight="600" fill="#007566" text-anchor="start">87</text>
+<text x="33" y="500" font-size="16" font-weight="normal" fill="#476276" text-anchor="start">CG · 8 bins</text>
+<rect x="226" y="490" width="214.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="226" y="490" width="124.71" height="9" rx="3" fill="#476276"/>
+<text x="450" y="500" font-size="15" font-weight="600" fill="#476276" text-anchor="start">81</text>
+<text x="33" y="531" font-size="16" font-weight="normal" fill="#476276" text-anchor="start">C + G · 80 bins</text>
+<rect x="226" y="521" width="214.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="226" y="521" width="129.32" height="9" rx="3" fill="#476276"/>
+<text x="450" y="531" font-size="15" font-weight="600" fill="#476276" text-anchor="start">84</text>
+<text x="33" y="562" font-size="16" font-weight="normal" fill="#476276" text-anchor="start">C + G · 8 bins</text>
+<rect x="226" y="552" width="214.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="226" y="552" width="117.01" height="9" rx="3" fill="#476276"/>
+<text x="450" y="562" font-size="15" font-weight="600" fill="#476276" text-anchor="start">76</text>
+<text x="598" y="469" font-size="16" font-weight="normal" fill="#007566" text-anchor="start">CG</text>
+<rect x="791" y="459" width="214.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="791" y="459" width="146.26" height="9" rx="3" fill="#007566"/>
+<text x="1015" y="469" font-size="15" font-weight="600" fill="#007566" text-anchor="start">95</text>
+<text x="598" y="500" font-size="16" font-weight="normal" fill="#476276" text-anchor="start">CG + feedback</text>
+<rect x="791" y="490" width="214.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="791" y="490" width="146.26" height="9" rx="3" fill="#476276"/>
+<text x="1015" y="500" font-size="15" font-weight="600" fill="#476276" text-anchor="start">95</text>
+<text x="598" y="531" font-size="16" font-weight="normal" fill="#476276" text-anchor="start">Reversed depth</text>
+<rect x="791" y="521" width="214.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="791" y="521" width="146.26" height="9" rx="3" fill="#476276"/>
+<text x="1015" y="531" font-size="15" font-weight="600" fill="#476276" text-anchor="start">95</text>
+<text x="598" y="562" font-size="16" font-weight="normal" fill="#476276" text-anchor="start">Geometry + feedback</text>
+<rect x="791" y="552" width="214.00" height="9" rx="3" fill="#dce6eb"/>
+<rect x="791" y="552" width="135.48" height="9" rx="3" fill="#476276"/>
+<text x="1015" y="562" font-size="15" font-weight="600" fill="#476276" text-anchor="start">88</text>
+<rect x="32" y="587" width="1076.00" height="1" rx="3" fill="#dce6eb"/>
+<text x="33" y="617" font-size="15" font-weight="normal" fill="#476276" text-anchor="start">139 blocked candidates   •   105 with historical support   •   18 supported C4 misses   •   No actions executed</text>
+</svg>

@@ -1,0 +1,32 @@
+{
+  "manifest_checked": true,
+  "hy_checked": true,
+  "counts": {
+    "training": 44,
+    "validation": 8,
+    "benchmark": 33,
+    "decision": 100,
+    "obstacles": 100,
+    "open_paths": 50,
+    "obstacle_scenes": 32,
+    "open_scenes": 14,
+    "shared_scenes": 13,
+    "image_static": 81,
+    "image_dynamic": 50
+  },
+  "scenario": {
+    "hy_task2_scenario_only": true,
+    "systems": 4,
+    "seeds": 1,
+    "distinct_routes": 150,
+    "grouped_scenes": 33,
+    "rollouts": 600,
+    "generated_seconds": 3000,
+    "padded_blocks": 4800,
+    "ordinary_denoising_steps": 19200,
+    "kept_frames_per_video": 121,
+    "uncompressed_rgb8_gib": 81.00700378417969,
+    "assumed_gpu_seconds_per_video": null,
+    "gpu_hours": null
+  }
+}

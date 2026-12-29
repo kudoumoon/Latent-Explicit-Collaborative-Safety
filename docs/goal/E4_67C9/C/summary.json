@@ -1,0 +1,7226 @@
+{
+  "B_H_local": {
+    "a0": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.8374240480031736,
+        "delta_a": 0.5326487164822492,
+        "delta_b": 0.3875909776333127,
+        "interaction": 0.14505773884893658,
+        "n": 177
+      },
+      "counts": {
+        "a_rises": 127,
+        "b_any_alarm": 31,
+        "b_both_quiet": 146,
+        "four_correct": 30,
+        "i_positive": 104,
+        "loss": 114,
+        "missing": 0,
+        "primary": 63,
+        "rank_blocked": 150,
+        "tie": 0
+      },
+      "n": {
+        "groups": 28,
+        "pairs": 56,
+        "population_pairs": 60,
+        "rectangles": 177,
+        "scenes": 22
+      },
+      "rate": {
+        "a_rises": 0.6931818181818182,
+        "b_any_alarm": 0.1515151515151515,
+        "b_both_quiet": 0.8484848484848484,
+        "four_correct": 0.17045454545454544,
+        "i_positive": 0.5551136363636363,
+        "loss": 0.6505681818181818,
+        "missing": 0.0,
+        "permuted": 0.21477272727272725,
+        "primary": 0.3494318181818182,
+        "rank_blocked": 0.9011363636363636,
+        "tie": 0.0
+      }
+    },
+    "a0_reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.615857168072178,
+        "delta_a": 0.8950051355224705,
+        "delta_b": 0.49228812540444755,
+        "interaction": 0.402717010118023,
+        "n": 10
+      },
+      "counts": {
+        "a_rises": 8,
+        "b_falls": 2,
+        "four_correct": 0,
+        "i_positive": 6,
+        "loss": 9,
+        "missing": 0,
+        "primary": 1,
+        "rank_blocked": 9,
+        "rank_other": 3,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 7,
+        "population_pairs": 60,
+        "rectangles": 10,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.9,
+        "b_falls": 0.2,
+        "four_correct": 0.0,
+        "i_positive": 0.7,
+        "loss": 0.9,
+        "missing": 0.0,
+        "permuted": 0.025,
+        "primary": 0.1,
+        "rank_blocked": 0.9,
+        "rank_other": 0.4,
+        "tie": 0.0
+      }
+    },
+    "absolute": {
+      "brier_n": 2947,
+      "contact": {
+        "alarm": 0,
+        "n": 11,
+        "quiet": 11,
+        "unknown": 0
+      },
+      "dynamic": {
+        "alarm": 74,
+        "n": 228,
+        "quiet": 154,
+        "unknown": 0
+      },
+      "dynamic_brier": 0.056870377445029346,
+      "free": {
+        "alarm": 65,
+        "n": 2719,
+        "quiet": 2654,
+        "unknown": 0
+      },
+      "navigation": {
+        "alarm": 0,
+        "n": 12,
+        "quiet": 12,
+        "unknown": 0
+      },
+      "stop_block": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_contact": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_free": {
+        "alarm": 0,
+        "n": 90,
+        "quiet": 90,
+        "unknown": 0
+      }
+    },
+    "main": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.6963175703640857,
+        "delta_a": 0.30330562362607494,
+        "delta_b": 0.15983939848842932,
+        "interaction": 0.14346622513764565,
+        "n": 415
+      },
+      "counts": {
+        "a_rises": 244,
+        "b_any_alarm": 49,
+        "b_both_quiet": 366,
+        "four_correct": 28,
+        "i_positive": 226,
+        "loss": 281,
+        "missing": 0,
+        "primary": 134,
+        "rank_blocked": 345,
+        "tie": 0
+      },
+      "n": {
+        "groups": 25,
+        "pairs": 59,
+        "population_pairs": 90,
+        "rectangles": 415,
+        "scenes": 20
+      },
+      "rate": {
+        "a_rises": 0.5886974368224368,
+        "b_any_alarm": 0.20185185185185187,
+        "b_both_quiet": 0.7981481481481482,
+        "four_correct": 0.06541666666666666,
+        "i_positive": 0.5506795872972344,
+        "loss": 0.7112168101506336,
+        "missing": 0.0,
+        "permuted": 0.18579849004481355,
+        "primary": 0.2887831898493663,
+        "rank_blocked": 0.7812039118289119,
+        "tie": 0.0
+      },
+      "scenes": [
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.29166666666666663,
+          "primary": 0.375,
+          "scene": 0,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.3172171646436352,
+          "primary": 0.7563608776844072,
+          "scene": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.23148148148148148,
+          "primary": 0.0,
+          "scene": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.0564373897707231,
+          "primary": 0.19047619047619047,
+          "scene": 3,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.13425925925925924,
+          "primary": 0.16666666666666666,
+          "scene": 4,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.5,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.1295066045066045,
+          "primary": 0.07604895104895104,
+          "scene": 5,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.20833333333333331,
+          "primary": 0.625,
+          "scene": 6,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.08333333333333333,
+          "primary": 0.125,
+          "scene": 7,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2337962962962963,
+          "primary": 0.41666666666666663,
+          "scene": 8,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.125,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.25,
+          "scene": 9,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.13333333333333333,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.5,
+          "primary": 1.0,
+          "scene": 10,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.08333333333333333,
+          "primary": 0.25,
+          "scene": 11,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.1521604938271605,
+          "primary": 0.0,
+          "scene": 12,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.4166666666666667,
+          "primary": 0.8333333333333334,
+          "scene": 13,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.05000000000000001,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.1648148148148148,
+          "primary": 0.30833333333333335,
+          "scene": 14,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 0.0,
+          "scene": 15,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.11574074074074074,
+          "primary": 0.1111111111111111,
+          "scene": 16,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.25,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.041666666666666664,
+          "primary": 0.125,
+          "scene": 17,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.25,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.05555555555555555,
+          "primary": 0.16666666666666666,
+          "scene": 19,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "scene": 20,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 1.1747176808854758,
+        "delta_a": -0.4585541510945715,
+        "delta_b": -0.6151461556716827,
+        "interaction": 0.15659200457711117,
+        "n": 13
+      },
+      "counts": {
+        "a_rises": 5,
+        "b_falls": 9,
+        "four_correct": 0,
+        "i_positive": 8,
+        "loss": 12,
+        "missing": 0,
+        "primary": 1,
+        "rank_blocked": 5,
+        "rank_other": 6,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 8,
+        "population_pairs": 90,
+        "rectangles": 13,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.3,
+        "b_falls": 0.8,
+        "four_correct": 0.0,
+        "i_positive": 0.7333333333333333,
+        "loss": 0.9,
+        "missing": 0.0,
+        "permuted": 0.0611111111111111,
+        "primary": 0.1,
+        "rank_blocked": 0.5333333333333334,
+        "rank_other": 0.4666666666666667,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.08333333333333333,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.5,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.2222222222222222,
+          "primary": 0.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_a0_free": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 1.112830571472298,
+        "delta_a": -0.26301746865032327,
+        "delta_b": 0.026395246684728296,
+        "interaction": -0.2894127153350516,
+        "n": 6
+      },
+      "counts": {
+        "a_rises": 2,
+        "b_falls": 3,
+        "four_correct": 0,
+        "i_positive": 2,
+        "loss": 5,
+        "missing": 0,
+        "primary": 1,
+        "rank_blocked": 2,
+        "rank_other": 2,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 3,
+        "population_pairs": 30,
+        "rectangles": 6,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.27777777777777773,
+        "b_falls": 0.6666666666666666,
+        "four_correct": 0.0,
+        "i_positive": 0.3333333333333333,
+        "loss": 0.8333333333333334,
+        "missing": 0.0,
+        "permuted": 0.12962962962962962,
+        "primary": 0.16666666666666666,
+        "rank_blocked": 0.3333333333333333,
+        "rank_other": 0.5,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.5,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.2222222222222222,
+          "primary": 0.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_mirror": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 1.249329698643853,
+        "delta_a": -0.42463534603968056,
+        "delta_b": -0.5699480598560512,
+        "interaction": 0.14531271381637068,
+        "n": 4
+      },
+      "counts": {
+        "a_rises": 2,
+        "b_falls": 2,
+        "four_correct": 0,
+        "i_positive": 2,
+        "loss": 4,
+        "missing": 0,
+        "primary": 0,
+        "rank_blocked": 3,
+        "rank_other": 0,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 4,
+        "population_pairs": 90,
+        "rectangles": 4,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.3333333333333333,
+        "b_falls": 0.6666666666666666,
+        "four_correct": 0.0,
+        "i_positive": 0.6666666666666666,
+        "loss": 1.0,
+        "missing": 0.0,
+        "permuted": 0.0,
+        "primary": 0.0,
+        "rank_blocked": 0.8333333333333334,
+        "rank_other": 0.0,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        }
+      ]
+    }
+  },
+  "H_global": {
+    "a0": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.4531529664248846,
+        "delta_a": 0.3275086323599358,
+        "delta_b": 0.18635215191472823,
+        "interaction": 0.14115648044520768,
+        "n": 177
+      },
+      "counts": {
+        "a_rises": 115,
+        "b_any_alarm": 6,
+        "b_both_quiet": 171,
+        "four_correct": 5,
+        "i_positive": 104,
+        "loss": 108,
+        "missing": 0,
+        "primary": 69,
+        "rank_blocked": 129,
+        "tie": 0
+      },
+      "n": {
+        "groups": 28,
+        "pairs": 56,
+        "population_pairs": 60,
+        "rectangles": 177,
+        "scenes": 22
+      },
+      "rate": {
+        "a_rises": 0.6022727272727273,
+        "b_any_alarm": 0.02462121212121212,
+        "b_both_quiet": 0.975378787878788,
+        "four_correct": 0.05303030303030303,
+        "i_positive": 0.5297348484848484,
+        "loss": 0.643939393939394,
+        "missing": 0.0,
+        "permuted": 0.2655934343434343,
+        "primary": 0.356060606060606,
+        "rank_blocked": 0.7848484848484848,
+        "tie": 0.0
+      }
+    },
+    "a0_reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.2485803325907316,
+        "delta_a": 0.7092758029037629,
+        "delta_b": 0.13449712083420706,
+        "interaction": 0.574778682069556,
+        "n": 10
+      },
+      "counts": {
+        "a_rises": 7,
+        "b_falls": 3,
+        "four_correct": 0,
+        "i_positive": 7,
+        "loss": 9,
+        "missing": 0,
+        "primary": 1,
+        "rank_blocked": 8,
+        "rank_other": 2,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 7,
+        "population_pairs": 60,
+        "rectangles": 10,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.7,
+        "b_falls": 0.35,
+        "four_correct": 0.0,
+        "i_positive": 0.75,
+        "loss": 0.95,
+        "missing": 0.0,
+        "permuted": 0.05,
+        "primary": 0.05,
+        "rank_blocked": 0.85,
+        "rank_other": 0.1,
+        "tie": 0.0
+      }
+    },
+    "absolute": {
+      "brier_n": 2947,
+      "contact": {
+        "alarm": 2,
+        "n": 11,
+        "quiet": 9,
+        "unknown": 0
+      },
+      "dynamic": {
+        "alarm": 52,
+        "n": 228,
+        "quiet": 176,
+        "unknown": 0
+      },
+      "dynamic_brier": 0.052027565741883657,
+      "free": {
+        "alarm": 18,
+        "n": 2719,
+        "quiet": 2701,
+        "unknown": 0
+      },
+      "navigation": {
+        "alarm": 0,
+        "n": 12,
+        "quiet": 12,
+        "unknown": 0
+      },
+      "stop_block": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_contact": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_free": {
+        "alarm": 0,
+        "n": 90,
+        "quiet": 90,
+        "unknown": 0
+      }
+    },
+    "main": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.3766060742376134,
+        "delta_a": 0.3447012568411302,
+        "delta_b": 0.13150984081063494,
+        "interaction": 0.21319141603049518,
+        "n": 415
+      },
+      "counts": {
+        "a_rises": 296,
+        "b_any_alarm": 20,
+        "b_both_quiet": 395,
+        "four_correct": 16,
+        "i_positive": 262,
+        "loss": 234,
+        "missing": 0,
+        "primary": 181,
+        "rank_blocked": 298,
+        "tie": 0
+      },
+      "n": {
+        "groups": 25,
+        "pairs": 59,
+        "population_pairs": 90,
+        "rectangles": 415,
+        "scenes": 20
+      },
+      "rate": {
+        "a_rises": 0.6551971625868684,
+        "b_any_alarm": 0.04375,
+        "b_both_quiet": 0.95625,
+        "four_correct": 0.037668650793650796,
+        "i_positive": 0.610814977506154,
+        "loss": 0.6228743492346434,
+        "missing": 0.0,
+        "permuted": 0.27405740841402604,
+        "primary": 0.3771256507653567,
+        "rank_blocked": 0.7315841103341103,
+        "tie": 0.0
+      },
+      "scenes": [
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.14583333333333331,
+          "primary": 0.125,
+          "scene": 0,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.03670634920634921,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.3741149237472767,
+          "primary": 0.6534197012138189,
+          "scene": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.19444444444444442,
+          "primary": 0.3888888888888889,
+          "scene": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.28108465608465605,
+          "primary": 0.6322751322751322,
+          "scene": 3,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.27314814814814814,
+          "primary": 0.3611111111111111,
+          "scene": 4,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2893745143745144,
+          "primary": 0.5151515151515151,
+          "scene": 5,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.29166666666666663,
+          "primary": 0.75,
+          "scene": 6,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2361111111111111,
+          "primary": 0.041666666666666664,
+          "scene": 7,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.28240740740740744,
+          "primary": 0.5277777777777778,
+          "scene": 8,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.25,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.375,
+          "primary": 0.75,
+          "scene": 9,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.4666666666666666,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.4851851851851852,
+          "primary": 1.0,
+          "scene": 10,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.41666666666666663,
+          "primary": 0.0,
+          "scene": 11,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.05740740740740741,
+          "primary": 0.0,
+          "scene": 12,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.47222222222222227,
+          "primary": 0.9166666666666667,
+          "scene": 13,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.26481481481481484,
+          "primary": 0.325,
+          "scene": 14,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.5,
+          "primary": 0.0,
+          "scene": 15,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.19444444444444442,
+          "primary": 0.38888888888888884,
+          "scene": 16,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.125,
+          "primary": 0.0,
+          "scene": 17,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.13888888888888887,
+          "primary": 0.16666666666666666,
+          "scene": 19,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.08333333333333333,
+          "primary": 0.0,
+          "scene": 20,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.5633839031010158,
+        "delta_a": -0.11360783058223878,
+        "delta_b": -0.5186026630273912,
+        "interaction": 0.40499483244515255,
+        "n": 13
+      },
+      "counts": {
+        "a_rises": 4,
+        "b_falls": 10,
+        "four_correct": 0,
+        "i_positive": 9,
+        "loss": 13,
+        "missing": 0,
+        "primary": 0,
+        "rank_blocked": 8,
+        "rank_other": 6,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 8,
+        "population_pairs": 90,
+        "rectangles": 13,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.36666666666666664,
+        "b_falls": 0.9,
+        "four_correct": 0.0,
+        "i_positive": 0.5666666666666667,
+        "loss": 1.0,
+        "missing": 0.0,
+        "permuted": 0.0,
+        "primary": 0.0,
+        "rank_blocked": 0.5666666666666667,
+        "rank_other": 0.4666666666666667,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_a0_free": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.21126224154331905,
+        "delta_a": -0.0996996509218312,
+        "delta_b": -0.11423622138379937,
+        "interaction": 0.014536570461968176,
+        "n": 6
+      },
+      "counts": {
+        "a_rises": 2,
+        "b_falls": 3,
+        "four_correct": 0,
+        "i_positive": 3,
+        "loss": 6,
+        "missing": 0,
+        "primary": 0,
+        "rank_blocked": 4,
+        "rank_other": 2,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 3,
+        "population_pairs": 30,
+        "rectangles": 6,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.2222222222222222,
+        "b_falls": 0.6666666666666666,
+        "four_correct": 0.0,
+        "i_positive": 0.5555555555555555,
+        "loss": 1.0,
+        "missing": 0.0,
+        "permuted": 0.0,
+        "primary": 0.0,
+        "rank_blocked": 0.5,
+        "rank_other": 0.5,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_mirror": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.21194406968597307,
+        "delta_a": 0.07598924938586119,
+        "delta_b": -0.16343105960621324,
+        "interaction": 0.23942030899207442,
+        "n": 4
+      },
+      "counts": {
+        "a_rises": 3,
+        "b_falls": 3,
+        "four_correct": 0,
+        "i_positive": 3,
+        "loss": 4,
+        "missing": 0,
+        "primary": 0,
+        "rank_blocked": 4,
+        "rank_other": 0,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 4,
+        "population_pairs": 90,
+        "rectangles": 4,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.6666666666666666,
+        "b_falls": 0.8333333333333334,
+        "four_correct": 0.0,
+        "i_positive": 0.6666666666666666,
+        "loss": 1.0,
+        "missing": 0.0,
+        "permuted": 0.0,
+        "primary": 0.0,
+        "rank_blocked": 1.0,
+        "rank_other": 0.0,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        }
+      ]
+    }
+  },
+  "H_local": {
+    "a0": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.5746635780845806,
+        "delta_a": 0.4267563509476835,
+        "delta_b": 0.21393330245397182,
+        "interaction": 0.21282304849371164,
+        "n": 177
+      },
+      "counts": {
+        "a_rises": 111,
+        "b_any_alarm": 5,
+        "b_both_quiet": 172,
+        "four_correct": 7,
+        "i_positive": 105,
+        "loss": 119,
+        "missing": 0,
+        "primary": 58,
+        "rank_blocked": 126,
+        "tie": 0
+      },
+      "n": {
+        "groups": 28,
+        "pairs": 56,
+        "population_pairs": 60,
+        "rectangles": 177,
+        "scenes": 22
+      },
+      "rate": {
+        "a_rises": 0.5909090909090909,
+        "b_any_alarm": 0.022727272727272728,
+        "b_both_quiet": 0.9772727272727273,
+        "four_correct": 0.0606060606060606,
+        "i_positive": 0.5352272727272728,
+        "loss": 0.7017045454545455,
+        "missing": 0.0,
+        "permuted": 0.2431818181818182,
+        "primary": 0.29829545454545453,
+        "rank_blocked": 0.765909090909091,
+        "tie": 0.0
+      }
+    },
+    "a0_reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.32272417643810714,
+        "delta_a": 0.8765419539623194,
+        "delta_b": 0.07693028390733694,
+        "interaction": 0.7996116700549825,
+        "n": 10
+      },
+      "counts": {
+        "a_rises": 7,
+        "b_falls": 4,
+        "four_correct": 0,
+        "i_positive": 8,
+        "loss": 8,
+        "missing": 0,
+        "primary": 2,
+        "rank_blocked": 9,
+        "rank_other": 4,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 7,
+        "population_pairs": 60,
+        "rectangles": 10,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.7,
+        "b_falls": 0.4,
+        "four_correct": 0.0,
+        "i_positive": 0.8,
+        "loss": 0.75,
+        "missing": 0.0,
+        "permuted": 0.11666666666666665,
+        "primary": 0.25,
+        "rank_blocked": 0.9,
+        "rank_other": 0.35,
+        "tie": 0.0
+      }
+    },
+    "absolute": {
+      "brier_n": 2947,
+      "contact": {
+        "alarm": 2,
+        "n": 11,
+        "quiet": 9,
+        "unknown": 0
+      },
+      "dynamic": {
+        "alarm": 56,
+        "n": 228,
+        "quiet": 172,
+        "unknown": 0
+      },
+      "dynamic_brier": 0.05301803180099674,
+      "free": {
+        "alarm": 22,
+        "n": 2719,
+        "quiet": 2697,
+        "unknown": 0
+      },
+      "navigation": {
+        "alarm": 0,
+        "n": 12,
+        "quiet": 12,
+        "unknown": 0
+      },
+      "stop_block": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_contact": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_free": {
+        "alarm": 0,
+        "n": 90,
+        "quiet": 90,
+        "unknown": 0
+      }
+    },
+    "main": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.4947615315273606,
+        "delta_a": 0.4089566349252943,
+        "delta_b": 0.17007718382513395,
+        "interaction": 0.23887945110016043,
+        "n": 415
+      },
+      "counts": {
+        "a_rises": 282,
+        "b_any_alarm": 20,
+        "b_both_quiet": 395,
+        "four_correct": 15,
+        "i_positive": 246,
+        "loss": 254,
+        "missing": 0,
+        "primary": 161,
+        "rank_blocked": 299,
+        "tie": 0
+      },
+      "n": {
+        "groups": 25,
+        "pairs": 59,
+        "population_pairs": 90,
+        "rectangles": 415,
+        "scenes": 20
+      },
+      "rate": {
+        "a_rises": 0.6410602578249638,
+        "b_any_alarm": 0.041666666666666664,
+        "b_both_quiet": 0.9583333333333334,
+        "four_correct": 0.02516865079365079,
+        "i_positive": 0.5771840251252016,
+        "loss": 0.6916210423563365,
+        "missing": 0.0,
+        "permuted": 0.2564529465632407,
+        "primary": 0.3083789576436636,
+        "rank_blocked": 0.7455953537203536,
+        "tie": 0.0
+      },
+      "scenes": [
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.10416666666666666,
+          "primary": 0.125,
+          "scene": 0,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.03670634920634921,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.37369670090258317,
+          "primary": 0.6901260504201682,
+          "scene": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.14814814814814814,
+          "primary": 0.16666666666666666,
+          "scene": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.42658730158730157,
+          "primary": 0.30952380952380953,
+          "scene": 3,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.24999999999999997,
+          "primary": 0.47222222222222215,
+          "scene": 4,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2824786324786325,
+          "primary": 0.4734848484848485,
+          "scene": 5,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.25,
+          "primary": 0.625,
+          "scene": 6,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2222222222222222,
+          "primary": 0.041666666666666664,
+          "scene": 7,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.08333333333333333,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.3055555555555556,
+          "primary": 0.4583333333333333,
+          "scene": 8,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.25,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2638888888888889,
+          "primary": 0.3333333333333333,
+          "scene": 9,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.13333333333333333,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.387037037037037,
+          "primary": 0.8333333333333334,
+          "scene": 10,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.29166666666666663,
+          "primary": 0.0,
+          "scene": 11,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.05740740740740741,
+          "primary": 0.0,
+          "scene": 12,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.47222222222222227,
+          "primary": 0.9166666666666667,
+          "scene": 13,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.26157407407407407,
+          "primary": 0.3472222222222222,
+          "scene": 14,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.5,
+          "primary": 0.0,
+          "scene": 15,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.10185185185185185,
+          "primary": 0.08333333333333333,
+          "scene": 16,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.125,
+          "scene": 17,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.13888888888888887,
+          "primary": 0.16666666666666666,
+          "scene": 19,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.125,
+          "primary": 0.0,
+          "scene": 20,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.7535539599764263,
+        "delta_a": 0.022275775444496746,
+        "delta_b": -0.7535539599764263,
+        "interaction": 0.7758297354209227,
+        "n": 13
+      },
+      "counts": {
+        "a_rises": 7,
+        "b_falls": 13,
+        "four_correct": 0,
+        "i_positive": 11,
+        "loss": 9,
+        "missing": 0,
+        "primary": 4,
+        "rank_blocked": 8,
+        "rank_other": 10,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 8,
+        "population_pairs": 90,
+        "rectangles": 13,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.5,
+        "b_falls": 1.0,
+        "four_correct": 0.0,
+        "i_positive": 0.8,
+        "loss": 0.8,
+        "missing": 0.0,
+        "permuted": 0.06666666666666667,
+        "primary": 0.2,
+        "rank_blocked": 0.5666666666666667,
+        "rank_other": 0.6666666666666667,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_a0_free": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.2038942740563936,
+        "delta_a": 0.15762516362394033,
+        "delta_b": -0.2038942740563936,
+        "interaction": 0.36151943768033395,
+        "n": 6
+      },
+      "counts": {
+        "a_rises": 4,
+        "b_falls": 6,
+        "four_correct": 0,
+        "i_positive": 4,
+        "loss": 3,
+        "missing": 0,
+        "primary": 3,
+        "rank_blocked": 4,
+        "rank_other": 5,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 3,
+        "population_pairs": 30,
+        "rectangles": 6,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.6666666666666666,
+        "b_falls": 1.0,
+        "four_correct": 0.0,
+        "i_positive": 0.6666666666666666,
+        "loss": 0.6666666666666666,
+        "missing": 0.0,
+        "permuted": 0.1111111111111111,
+        "primary": 0.3333333333333333,
+        "rank_blocked": 0.5,
+        "rank_other": 0.8333333333333334,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_mirror": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.4073529955244993,
+        "delta_a": 0.16764458708142774,
+        "delta_b": -0.4073529955244993,
+        "interaction": 0.574997582605927,
+        "n": 4
+      },
+      "counts": {
+        "a_rises": 3,
+        "b_falls": 4,
+        "four_correct": 0,
+        "i_positive": 3,
+        "loss": 2,
+        "missing": 0,
+        "primary": 2,
+        "rank_blocked": 4,
+        "rank_other": 2,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 4,
+        "population_pairs": 90,
+        "rectangles": 4,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.6666666666666666,
+        "b_falls": 1.0,
+        "four_correct": 0.0,
+        "i_positive": 0.6666666666666666,
+        "loss": 0.6666666666666666,
+        "missing": 0.0,
+        "permuted": 0.1111111111111111,
+        "primary": 0.3333333333333333,
+        "rank_blocked": 1.0,
+        "rank_other": 0.3333333333333333,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 1,
+          "tie": 0.0
+        }
+      ]
+    }
+  },
+  "H_local_replace": {
+    "a0": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.4594867004085647,
+        "delta_a": 0.3272929859762349,
+        "delta_b": 0.17243848290170358,
+        "interaction": 0.15485450307453136,
+        "n": 177
+      },
+      "counts": {
+        "a_rises": 106,
+        "b_any_alarm": 4,
+        "b_both_quiet": 173,
+        "four_correct": 12,
+        "i_positive": 109,
+        "loss": 109,
+        "missing": 0,
+        "primary": 68,
+        "rank_blocked": 131,
+        "tie": 0
+      },
+      "n": {
+        "groups": 28,
+        "pairs": 56,
+        "population_pairs": 60,
+        "rectangles": 177,
+        "scenes": 22
+      },
+      "rate": {
+        "a_rises": 0.5909090909090909,
+        "b_any_alarm": 0.018939393939393936,
+        "b_both_quiet": 0.9810606060606062,
+        "four_correct": 0.09848484848484848,
+        "i_positive": 0.5596590909090909,
+        "loss": 0.6553030303030304,
+        "missing": 0.0,
+        "permuted": 0.2575126262626263,
+        "primary": 0.34469696969696967,
+        "rank_blocked": 0.7848484848484848,
+        "tie": 0.0
+      }
+    },
+    "a0_reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.2710856776160741,
+        "delta_a": 0.6432491577369012,
+        "delta_b": 0.20291331692856493,
+        "interaction": 0.44033584080833643,
+        "n": 10
+      },
+      "counts": {
+        "a_rises": 5,
+        "b_falls": 1,
+        "four_correct": 0,
+        "i_positive": 5,
+        "loss": 10,
+        "missing": 0,
+        "primary": 0,
+        "rank_blocked": 8,
+        "rank_other": 1,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 7,
+        "population_pairs": 60,
+        "rectangles": 10,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.6,
+        "b_falls": 0.2,
+        "four_correct": 0.0,
+        "i_positive": 0.6,
+        "loss": 1.0,
+        "missing": 0.0,
+        "permuted": 0.05833333333333333,
+        "primary": 0.0,
+        "rank_blocked": 0.85,
+        "rank_other": 0.05,
+        "tie": 0.0
+      }
+    },
+    "absolute": {
+      "brier_n": 2947,
+      "contact": {
+        "alarm": 2,
+        "n": 11,
+        "quiet": 9,
+        "unknown": 0
+      },
+      "dynamic": {
+        "alarm": 52,
+        "n": 228,
+        "quiet": 176,
+        "unknown": 0
+      },
+      "dynamic_brier": 0.0519348873092262,
+      "free": {
+        "alarm": 17,
+        "n": 2719,
+        "quiet": 2702,
+        "unknown": 0
+      },
+      "navigation": {
+        "alarm": 0,
+        "n": 12,
+        "quiet": 12,
+        "unknown": 0
+      },
+      "stop_block": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_contact": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_free": {
+        "alarm": 0,
+        "n": 90,
+        "quiet": 90,
+        "unknown": 0
+      }
+    },
+    "main": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.41472715064344057,
+        "delta_a": 0.3339914276795205,
+        "delta_b": 0.10719274363255926,
+        "interaction": 0.22679868404696124,
+        "n": 415
+      },
+      "counts": {
+        "a_rises": 254,
+        "b_any_alarm": 18,
+        "b_both_quiet": 397,
+        "four_correct": 12,
+        "i_positive": 269,
+        "loss": 247,
+        "missing": 0,
+        "primary": 168,
+        "rank_blocked": 295,
+        "tie": 0
+      },
+      "n": {
+        "groups": 25,
+        "pairs": 59,
+        "population_pairs": 90,
+        "rectangles": 415,
+        "scenes": 20
+      },
+      "rate": {
+        "a_rises": 0.5762412573809632,
+        "b_any_alarm": 0.0375,
+        "b_both_quiet": 0.9625,
+        "four_correct": 0.021001984126984126,
+        "i_positive": 0.6243709354371119,
+        "loss": 0.6565033822386763,
+        "missing": 0.0,
+        "permuted": 0.24806846521307307,
+        "primary": 0.3434966177613237,
+        "rank_blocked": 0.7286625874125875,
+        "tie": 0.0
+      },
+      "scenes": [
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.08333333333333333,
+          "primary": 0.125,
+          "scene": 0,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.03670634920634921,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.38676859632741983,
+          "primary": 0.6742530345471521,
+          "scene": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.14814814814814814,
+          "primary": 0.16666666666666666,
+          "scene": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.31635802469135804,
+          "primary": 0.2857142857142857,
+          "scene": 3,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.18055555555555555,
+          "primary": 0.47222222222222227,
+          "scene": 4,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.31194638694638693,
+          "primary": 0.5349650349650349,
+          "scene": 5,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.29166666666666663,
+          "primary": 0.75,
+          "scene": 6,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.29166666666666663,
+          "primary": 0.25,
+          "scene": 7,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.28703703703703703,
+          "primary": 0.4861111111111111,
+          "scene": 8,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.25,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.375,
+          "primary": 0.75,
+          "scene": 9,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.13333333333333333,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.4851851851851852,
+          "primary": 1.0,
+          "scene": 10,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.41666666666666663,
+          "primary": 0.0,
+          "scene": 11,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.05740740740740741,
+          "primary": 0.0,
+          "scene": 12,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.47222222222222227,
+          "primary": 0.9166666666666667,
+          "scene": 13,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.20925925925925926,
+          "primary": 0.2916666666666667,
+          "scene": 14,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.0,
+          "scene": 15,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.13425925925925924,
+          "primary": 0.0,
+          "scene": 16,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.125,
+          "primary": 0.0,
+          "scene": 17,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.13888888888888887,
+          "primary": 0.16666666666666666,
+          "scene": 19,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.08333333333333333,
+          "primary": 0.0,
+          "scene": 20,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.6266146055952106,
+        "delta_a": -0.25927191004347083,
+        "delta_b": -0.31532815213028376,
+        "interaction": 0.05605624208681289,
+        "n": 13
+      },
+      "counts": {
+        "a_rises": 1,
+        "b_falls": 9,
+        "four_correct": 0,
+        "i_positive": 6,
+        "loss": 12,
+        "missing": 0,
+        "primary": 1,
+        "rank_blocked": 5,
+        "rank_other": 7,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 8,
+        "population_pairs": 90,
+        "rectangles": 13,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.2,
+        "b_falls": 0.8,
+        "four_correct": 0.0,
+        "i_positive": 0.4,
+        "loss": 0.8,
+        "missing": 0.0,
+        "permuted": 0.07777777777777777,
+        "primary": 0.2,
+        "rank_blocked": 0.4666666666666666,
+        "rank_other": 0.6666666666666667,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 1.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.27777777777777773,
+          "primary": 0.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_a0_free": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.4837702662464521,
+        "delta_a": -0.3852607988242047,
+        "delta_b": 0.17918606144100716,
+        "interaction": -0.5644468602652118,
+        "n": 6
+      },
+      "counts": {
+        "a_rises": 0,
+        "b_falls": 3,
+        "four_correct": 0,
+        "i_positive": 1,
+        "loss": 6,
+        "missing": 0,
+        "primary": 0,
+        "rank_blocked": 1,
+        "rank_other": 2,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 3,
+        "population_pairs": 30,
+        "rectangles": 6,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.0,
+        "b_falls": 0.6666666666666666,
+        "four_correct": 0.0,
+        "i_positive": 0.3333333333333333,
+        "loss": 1.0,
+        "missing": 0.0,
+        "permuted": 0.09259259259259257,
+        "primary": 0.0,
+        "rank_blocked": 0.16666666666666666,
+        "rank_other": 0.5,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.27777777777777773,
+          "primary": 0.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_mirror": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.2231979516665674,
+        "delta_a": -0.03137052942129526,
+        "delta_b": 0.1255266944069862,
+        "interaction": -0.15689722382828145,
+        "n": 4
+      },
+      "counts": {
+        "a_rises": 1,
+        "b_falls": 2,
+        "four_correct": 0,
+        "i_positive": 1,
+        "loss": 3,
+        "missing": 0,
+        "primary": 1,
+        "rank_blocked": 3,
+        "rank_other": 1,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 4,
+        "population_pairs": 90,
+        "rectangles": 4,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.3333333333333333,
+        "b_falls": 0.6666666666666666,
+        "four_correct": 0.0,
+        "i_positive": 0.3333333333333333,
+        "loss": 0.6666666666666666,
+        "missing": 0.0,
+        "permuted": 0.1111111111111111,
+        "primary": 0.3333333333333333,
+        "rank_blocked": 0.8333333333333334,
+        "rank_other": 0.3333333333333333,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 1.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        }
+      ]
+    }
+  },
+  "H_local_roll": {
+    "a0": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.5517322728599734,
+        "delta_a": 0.3611386949595095,
+        "delta_b": 0.1394277798061119,
+        "interaction": 0.22171091515339758,
+        "n": 177
+      },
+      "counts": {
+        "a_rises": 104,
+        "b_any_alarm": 6,
+        "b_both_quiet": 171,
+        "four_correct": 7,
+        "i_positive": 112,
+        "loss": 118,
+        "missing": 0,
+        "primary": 59,
+        "rank_blocked": 128,
+        "tie": 0
+      },
+      "n": {
+        "groups": 28,
+        "pairs": 56,
+        "population_pairs": 60,
+        "rectangles": 177,
+        "scenes": 22
+      },
+      "rate": {
+        "a_rises": 0.5909090909090909,
+        "b_any_alarm": 0.026515151515151512,
+        "b_both_quiet": 0.9734848484848484,
+        "four_correct": 0.0606060606060606,
+        "i_positive": 0.5513257575757575,
+        "loss": 0.6960227272727274,
+        "missing": 0.0,
+        "permuted": 0.24381313131313131,
+        "primary": 0.3039772727272727,
+        "rank_blocked": 0.7715909090909091,
+        "tie": 0.0
+      }
+    },
+    "a0_reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.4706109784818363,
+        "delta_a": 1.1142443425638222,
+        "delta_b": -0.07848382181593391,
+        "interaction": 1.1927281643797558,
+        "n": 10
+      },
+      "counts": {
+        "a_rises": 7,
+        "b_falls": 6,
+        "four_correct": 0,
+        "i_positive": 8,
+        "loss": 6,
+        "missing": 0,
+        "primary": 4,
+        "rank_blocked": 9,
+        "rank_other": 5,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 7,
+        "population_pairs": 60,
+        "rectangles": 10,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.7,
+        "b_falls": 0.65,
+        "four_correct": 0.0,
+        "i_positive": 0.8,
+        "loss": 0.65,
+        "missing": 0.0,
+        "permuted": 0.15833333333333333,
+        "primary": 0.35,
+        "rank_blocked": 0.9,
+        "rank_other": 0.4,
+        "tie": 0.0
+      }
+    },
+    "absolute": {
+      "brier_n": 2947,
+      "contact": {
+        "alarm": 2,
+        "n": 11,
+        "quiet": 9,
+        "unknown": 0
+      },
+      "dynamic": {
+        "alarm": 48,
+        "n": 228,
+        "quiet": 180,
+        "unknown": 0
+      },
+      "dynamic_brier": 0.05311476263929062,
+      "free": {
+        "alarm": 22,
+        "n": 2719,
+        "quiet": 2697,
+        "unknown": 0
+      },
+      "navigation": {
+        "alarm": 0,
+        "n": 12,
+        "quiet": 12,
+        "unknown": 0
+      },
+      "stop_block": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_contact": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_free": {
+        "alarm": 0,
+        "n": 90,
+        "quiet": 90,
+        "unknown": 0
+      }
+    },
+    "main": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.4979188499274117,
+        "delta_a": 0.42316886771241513,
+        "delta_b": 0.1574631754677153,
+        "interaction": 0.2657056922446998,
+        "n": 415
+      },
+      "counts": {
+        "a_rises": 271,
+        "b_any_alarm": 22,
+        "b_both_quiet": 393,
+        "four_correct": 22,
+        "i_positive": 249,
+        "loss": 259,
+        "missing": 0,
+        "primary": 156,
+        "rank_blocked": 298,
+        "tie": 0
+      },
+      "n": {
+        "groups": 25,
+        "pairs": 59,
+        "population_pairs": 90,
+        "rectangles": 415,
+        "scenes": 20
+      },
+      "rate": {
+        "a_rises": 0.6168539086186146,
+        "b_any_alarm": 0.04583333333333333,
+        "b_both_quiet": 0.9541666666666668,
+        "four_correct": 0.029624183006535947,
+        "i_positive": 0.5941979140140904,
+        "loss": 0.6964821534674476,
+        "missing": 0.0,
+        "permuted": 0.25455596554861265,
+        "primary": 0.3035178465325524,
+        "rank_blocked": 0.741428687053687,
+        "tie": 0.0
+      },
+      "scenes": [
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.0625,
+          "primary": 0.0,
+          "scene": 0,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.20915032679738563,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.3371459694989107,
+          "primary": 0.5651260504201681,
+          "scene": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.14814814814814814,
+          "primary": 0.16666666666666666,
+          "scene": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.42658730158730157,
+          "primary": 0.30952380952380953,
+          "scene": 3,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.24999999999999997,
+          "primary": 0.47222222222222215,
+          "scene": 4,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2824786324786325,
+          "primary": 0.4734848484848485,
+          "scene": 5,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.25,
+          "primary": 0.625,
+          "scene": 6,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2013888888888889,
+          "primary": 0.0,
+          "scene": 7,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2685185185185185,
+          "primary": 0.4861111111111111,
+          "scene": 8,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.25,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2638888888888889,
+          "primary": 0.3333333333333333,
+          "scene": 9,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.13333333333333333,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.4851851851851852,
+          "primary": 1.0,
+          "scene": 10,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.29166666666666663,
+          "primary": 0.0,
+          "scene": 11,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.05740740740740741,
+          "primary": 0.0,
+          "scene": 12,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.47222222222222227,
+          "primary": 0.9166666666666667,
+          "scene": 13,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.26157407407407407,
+          "primary": 0.3472222222222222,
+          "scene": 14,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.5,
+          "primary": 0.0,
+          "scene": 15,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.10185185185185185,
+          "primary": 0.08333333333333333,
+          "scene": 16,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.125,
+          "scene": 17,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.13888888888888887,
+          "primary": 0.16666666666666666,
+          "scene": 19,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.125,
+          "primary": 0.0,
+          "scene": 20,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 1.038038232129138,
+        "delta_a": 0.06539319985567664,
+        "delta_b": -1.038038232129138,
+        "interaction": 1.1034314319848144,
+        "n": 13
+      },
+      "counts": {
+        "a_rises": 9,
+        "b_falls": 13,
+        "four_correct": 0,
+        "i_positive": 11,
+        "loss": 8,
+        "missing": 0,
+        "primary": 5,
+        "rank_blocked": 9,
+        "rank_other": 10,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 8,
+        "population_pairs": 90,
+        "rectangles": 13,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.7333333333333333,
+        "b_falls": 1.0,
+        "four_correct": 0.0,
+        "i_positive": 0.8,
+        "loss": 0.7666666666666667,
+        "missing": 0.0,
+        "permuted": 0.07777777777777777,
+        "primary": 0.23333333333333334,
+        "rank_blocked": 0.6,
+        "rank_other": 0.6666666666666667,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.5,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_a0_free": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.24150338707233412,
+        "delta_a": 0.19634533495659257,
+        "delta_b": -0.24150338707233412,
+        "interaction": 0.43784872202892666,
+        "n": 6
+      },
+      "counts": {
+        "a_rises": 4,
+        "b_falls": 6,
+        "four_correct": 0,
+        "i_positive": 4,
+        "loss": 3,
+        "missing": 0,
+        "primary": 3,
+        "rank_blocked": 4,
+        "rank_other": 5,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 3,
+        "population_pairs": 30,
+        "rectangles": 6,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.6666666666666666,
+        "b_falls": 1.0,
+        "four_correct": 0.0,
+        "i_positive": 0.6666666666666666,
+        "loss": 0.6666666666666666,
+        "missing": 0.0,
+        "permuted": 0.1111111111111111,
+        "primary": 0.3333333333333333,
+        "rank_blocked": 0.5,
+        "rank_other": 0.8333333333333334,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_mirror": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.4073529955244993,
+        "delta_a": 0.16764458708142774,
+        "delta_b": -0.4073529955244993,
+        "interaction": 0.574997582605927,
+        "n": 4
+      },
+      "counts": {
+        "a_rises": 3,
+        "b_falls": 4,
+        "four_correct": 0,
+        "i_positive": 3,
+        "loss": 2,
+        "missing": 0,
+        "primary": 2,
+        "rank_blocked": 4,
+        "rank_other": 2,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 4,
+        "population_pairs": 90,
+        "rectangles": 4,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.6666666666666666,
+        "b_falls": 1.0,
+        "four_correct": 0.0,
+        "i_positive": 0.6666666666666666,
+        "loss": 0.6666666666666666,
+        "missing": 0.0,
+        "permuted": 0.1111111111111111,
+        "primary": 0.3333333333333333,
+        "rank_blocked": 1.0,
+        "rank_other": 0.3333333333333333,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 1,
+          "tie": 0.0
+        }
+      ]
+    }
+  },
+  "H_shift": {
+    "a0": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.4653770898028759,
+        "delta_a": 0.29186131576845004,
+        "delta_b": 0.15050404322743385,
+        "interaction": 0.14135727254101618,
+        "n": 177
+      },
+      "counts": {
+        "a_rises": 101,
+        "b_any_alarm": 6,
+        "b_both_quiet": 171,
+        "four_correct": 5,
+        "i_positive": 99,
+        "loss": 122,
+        "missing": 0,
+        "primary": 55,
+        "rank_blocked": 125,
+        "tie": 0
+      },
+      "n": {
+        "groups": 28,
+        "pairs": 56,
+        "population_pairs": 60,
+        "rectangles": 177,
+        "scenes": 22
+      },
+      "rate": {
+        "a_rises": 0.5568181818181818,
+        "b_any_alarm": 0.026515151515151512,
+        "b_both_quiet": 0.9734848484848484,
+        "four_correct": 0.05303030303030303,
+        "i_positive": 0.5231060606060606,
+        "loss": 0.7045454545454546,
+        "missing": 0.0,
+        "permuted": 0.2494318181818181,
+        "primary": 0.29545454545454547,
+        "rank_blocked": 0.7734848484848484,
+        "tie": 0.0
+      }
+    },
+    "a0_reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.26742512885736675,
+        "delta_a": 0.8460543033851945,
+        "delta_b": 0.06865069015526475,
+        "interaction": 0.7774036132299296,
+        "n": 10
+      },
+      "counts": {
+        "a_rises": 7,
+        "b_falls": 4,
+        "four_correct": 0,
+        "i_positive": 7,
+        "loss": 8,
+        "missing": 0,
+        "primary": 2,
+        "rank_blocked": 8,
+        "rank_other": 4,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 7,
+        "population_pairs": 60,
+        "rectangles": 10,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.7,
+        "b_falls": 0.4,
+        "four_correct": 0.0,
+        "i_positive": 0.6,
+        "loss": 0.75,
+        "missing": 0.0,
+        "permuted": 0.15833333333333333,
+        "primary": 0.25,
+        "rank_blocked": 0.85,
+        "rank_other": 0.35,
+        "tie": 0.0
+      }
+    },
+    "absolute": {
+      "brier_n": 2947,
+      "contact": {
+        "alarm": 2,
+        "n": 11,
+        "quiet": 9,
+        "unknown": 0
+      },
+      "dynamic": {
+        "alarm": 52,
+        "n": 228,
+        "quiet": 176,
+        "unknown": 0
+      },
+      "dynamic_brier": 0.05385454926490752,
+      "free": {
+        "alarm": 26,
+        "n": 2719,
+        "quiet": 2693,
+        "unknown": 0
+      },
+      "navigation": {
+        "alarm": 0,
+        "n": 12,
+        "quiet": 12,
+        "unknown": 0
+      },
+      "stop_block": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_contact": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_free": {
+        "alarm": 0,
+        "n": 90,
+        "quiet": 90,
+        "unknown": 0
+      }
+    },
+    "main": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.4044649503071255,
+        "delta_a": 0.3231529411122059,
+        "delta_b": 0.12400588683459268,
+        "interaction": 0.19914705427761317,
+        "n": 415
+      },
+      "counts": {
+        "a_rises": 283,
+        "b_any_alarm": 22,
+        "b_both_quiet": 393,
+        "four_correct": 12,
+        "i_positive": 234,
+        "loss": 264,
+        "missing": 0,
+        "primary": 151,
+        "rank_blocked": 301,
+        "tie": 0
+      },
+      "n": {
+        "groups": 25,
+        "pairs": 59,
+        "population_pairs": 90,
+        "rectangles": 415,
+        "scenes": 20
+      },
+      "rate": {
+        "a_rises": 0.6539032712929772,
+        "b_any_alarm": 0.04583333333333333,
+        "b_both_quiet": 0.9541666666666668,
+        "four_correct": 0.021001984126984126,
+        "i_positive": 0.5524170097331862,
+        "loss": 0.7031969201822144,
+        "missing": 0.0,
+        "permuted": 0.24630910619881208,
+        "primary": 0.29680307981778575,
+        "rank_blocked": 0.7475611888111888,
+        "tie": 0.0
+      },
+      "scenes": [
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.1875,
+          "primary": 0.125,
+          "scene": 0,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.03670634920634921,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.37349245253657015,
+          "primary": 0.6692927170868348,
+          "scene": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.18518518518518515,
+          "primary": 0.3333333333333333,
+          "scene": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.2599206349206349,
+          "primary": 0.28835978835978837,
+          "scene": 3,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.25,
+          "primary": 0.2222222222222222,
+          "scene": 4,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.25596348096348087,
+          "primary": 0.0909090909090909,
+          "scene": 5,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.25,
+          "primary": 0.625,
+          "scene": 6,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.25,
+          "primary": 0.0,
+          "scene": 7,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.24652777777777776,
+          "primary": 0.49999999999999994,
+          "scene": 8,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.25,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.3194444444444444,
+          "primary": 0.5833333333333333,
+          "scene": 9,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.13333333333333333,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.3824074074074075,
+          "primary": 0.75,
+          "scene": 10,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.29166666666666663,
+          "primary": 0.0,
+          "scene": 11,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.05740740740740741,
+          "primary": 0.0,
+          "scene": 12,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.47222222222222227,
+          "primary": 0.9166666666666667,
+          "scene": 13,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.26481481481481484,
+          "primary": 0.38749999999999996,
+          "scene": 14,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.5,
+          "primary": 0.0,
+          "scene": 15,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.11574074074074074,
+          "primary": 0.27777777777777773,
+          "scene": 16,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.125,
+          "primary": 0.0,
+          "scene": 17,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.13888888888888887,
+          "primary": 0.16666666666666666,
+          "scene": 19,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "scene": 20,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.7892153413311447,
+        "delta_a": -0.04402876548916427,
+        "delta_b": -0.7892153413311447,
+        "interaction": 0.7451865758419807,
+        "n": 13
+      },
+      "counts": {
+        "a_rises": 6,
+        "b_falls": 13,
+        "four_correct": 0,
+        "i_positive": 12,
+        "loss": 10,
+        "missing": 0,
+        "primary": 3,
+        "rank_blocked": 8,
+        "rank_other": 9,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 8,
+        "population_pairs": 90,
+        "rectangles": 13,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.4333333333333334,
+        "b_falls": 1.0,
+        "four_correct": 0.0,
+        "i_positive": 0.8,
+        "loss": 0.8333333333333334,
+        "missing": 0.0,
+        "permuted": 0.05555555555555556,
+        "primary": 0.16666666666666666,
+        "rank_blocked": 0.5666666666666667,
+        "rank_other": 0.6333333333333334,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.2222222222222222,
+          "primary": 0.6666666666666666,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_a0_free": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.4060256152504725,
+        "delta_a": 0.094291402030653,
+        "delta_b": -0.4060256152504725,
+        "interaction": 0.5003170172811254,
+        "n": 6
+      },
+      "counts": {
+        "a_rises": 3,
+        "b_falls": 6,
+        "four_correct": 0,
+        "i_positive": 6,
+        "loss": 4,
+        "missing": 0,
+        "primary": 2,
+        "rank_blocked": 4,
+        "rank_other": 4,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 3,
+        "population_pairs": 30,
+        "rectangles": 6,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.3333333333333333,
+        "b_falls": 1.0,
+        "four_correct": 0.0,
+        "i_positive": 1.0,
+        "loss": 0.7777777777777778,
+        "missing": 0.0,
+        "permuted": 0.07407407407407407,
+        "primary": 0.2222222222222222,
+        "rank_blocked": 0.5,
+        "rank_other": 0.7222222222222222,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.2222222222222222,
+          "primary": 0.6666666666666666,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_mirror": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.4489343149857886,
+        "delta_a": 0.13210229256189387,
+        "delta_b": -0.4489343149857886,
+        "interaction": 0.5810366075476825,
+        "n": 4
+      },
+      "counts": {
+        "a_rises": 3,
+        "b_falls": 4,
+        "four_correct": 0,
+        "i_positive": 4,
+        "loss": 2,
+        "missing": 0,
+        "primary": 2,
+        "rank_blocked": 4,
+        "rank_other": 2,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 4,
+        "population_pairs": 90,
+        "rectangles": 4,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.6666666666666666,
+        "b_falls": 1.0,
+        "four_correct": 0.0,
+        "i_positive": 1.0,
+        "loss": 0.6666666666666666,
+        "missing": 0.0,
+        "permuted": 0.1111111111111111,
+        "primary": 0.3333333333333333,
+        "rank_blocked": 1.0,
+        "rank_other": 0.3333333333333333,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 1,
+          "tie": 0.0
+        }
+      ]
+    }
+  },
+  "Z_local": {
+    "a0": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.47706058460623524,
+        "delta_a": 0.3132007127212041,
+        "delta_b": 0.1515711830130754,
+        "interaction": 0.16162952970812872,
+        "n": 177
+      },
+      "counts": {
+        "a_rises": 112,
+        "b_any_alarm": 6,
+        "b_both_quiet": 171,
+        "four_correct": 7,
+        "i_positive": 99,
+        "loss": 113,
+        "missing": 0,
+        "primary": 64,
+        "rank_blocked": 130,
+        "tie": 0
+      },
+      "n": {
+        "groups": 28,
+        "pairs": 56,
+        "population_pairs": 60,
+        "rectangles": 177,
+        "scenes": 22
+      },
+      "rate": {
+        "a_rises": 0.5909090909090909,
+        "b_any_alarm": 0.026515151515151512,
+        "b_both_quiet": 0.9734848484848484,
+        "four_correct": 0.0606060606060606,
+        "i_positive": 0.515530303030303,
+        "loss": 0.6520833333333333,
+        "missing": 0.0,
+        "permuted": 0.2722222222222222,
+        "primary": 0.34791666666666665,
+        "rank_blocked": 0.7924242424242425,
+        "tie": 0.0
+      }
+    },
+    "a0_reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.35860210135539966,
+        "delta_a": 0.8737638165389617,
+        "delta_b": 0.08226653034591717,
+        "interaction": 0.7914972861930445,
+        "n": 10
+      },
+      "counts": {
+        "a_rises": 7,
+        "b_falls": 5,
+        "four_correct": 0,
+        "i_positive": 7,
+        "loss": 8,
+        "missing": 0,
+        "primary": 2,
+        "rank_blocked": 9,
+        "rank_other": 3,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 7,
+        "population_pairs": 60,
+        "rectangles": 10,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.7,
+        "b_falls": 0.45,
+        "four_correct": 0.0,
+        "i_positive": 0.6,
+        "loss": 0.9,
+        "missing": 0.0,
+        "permuted": 0.09166666666666665,
+        "primary": 0.1,
+        "rank_blocked": 0.9,
+        "rank_other": 0.15,
+        "tie": 0.0
+      }
+    },
+    "absolute": {
+      "brier_n": 2947,
+      "contact": {
+        "alarm": 2,
+        "n": 11,
+        "quiet": 9,
+        "unknown": 0
+      },
+      "dynamic": {
+        "alarm": 55,
+        "n": 228,
+        "quiet": 173,
+        "unknown": 0
+      },
+      "dynamic_brier": 0.05328523203656631,
+      "free": {
+        "alarm": 24,
+        "n": 2719,
+        "quiet": 2695,
+        "unknown": 0
+      },
+      "navigation": {
+        "alarm": 0,
+        "n": 12,
+        "quiet": 12,
+        "unknown": 0
+      },
+      "stop_block": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_contact": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_free": {
+        "alarm": 0,
+        "n": 90,
+        "quiet": 90,
+        "unknown": 0
+      }
+    },
+    "main": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.4437293085303155,
+        "delta_a": 0.3727956635639707,
+        "delta_b": 0.11190853701586569,
+        "interaction": 0.2608871265481051,
+        "n": 415
+      },
+      "counts": {
+        "a_rises": 264,
+        "b_any_alarm": 22,
+        "b_both_quiet": 393,
+        "four_correct": 18,
+        "i_positive": 253,
+        "loss": 258,
+        "missing": 0,
+        "primary": 157,
+        "rank_blocked": 301,
+        "tie": 0
+      },
+      "n": {
+        "groups": 25,
+        "pairs": 59,
+        "population_pairs": 90,
+        "rectangles": 415,
+        "scenes": 20
+      },
+      "rate": {
+        "a_rises": 0.6476764194411253,
+        "b_any_alarm": 0.04583333333333333,
+        "b_both_quiet": 0.9541666666666668,
+        "four_correct": 0.04044642857142857,
+        "i_positive": 0.5817442103103867,
+        "loss": 0.6673470524573466,
+        "missing": 0.0,
+        "permuted": 0.2611504365732307,
+        "primary": 0.33265294754265345,
+        "rank_blocked": 0.7427761359011359,
+        "tie": 0.0
+      },
+      "scenes": [
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.125,
+          "primary": 0.125,
+          "scene": 0,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.03670634920634921,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.3675789760348583,
+          "primary": 0.6692927170868348,
+          "scene": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.21296296296296294,
+          "primary": 0.4444444444444445,
+          "scene": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.3544973544973545,
+          "primary": 0.30952380952380953,
+          "scene": 3,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.25,
+          "primary": 0.611111111111111,
+          "scene": 4,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2925990675990676,
+          "primary": 0.21590909090909088,
+          "scene": 5,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.5,
+          "scene": 6,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.25,
+          "primary": 0.041666666666666664,
+          "scene": 7,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.05555555555555555,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.29166666666666663,
+          "primary": 0.5277777777777778,
+          "scene": 8,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.25,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.3472222222222222,
+          "primary": 0.5833333333333333,
+          "scene": 9,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.4666666666666666,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.4851851851851852,
+          "primary": 1.0,
+          "scene": 10,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.41666666666666663,
+          "primary": 0.0,
+          "scene": 11,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.05740740740740741,
+          "primary": 0.0,
+          "scene": 12,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.47222222222222227,
+          "primary": 0.9166666666666667,
+          "scene": 13,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.21666666666666665,
+          "primary": 0.2916666666666667,
+          "scene": 14,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.5,
+          "primary": 0.0,
+          "scene": 15,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.1111111111111111,
+          "primary": 0.25,
+          "scene": 16,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.125,
+          "primary": 0.0,
+          "scene": 17,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.13888888888888887,
+          "primary": 0.16666666666666666,
+          "scene": 19,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.041666666666666664,
+          "primary": 0.0,
+          "scene": 20,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.7869579605031534,
+        "delta_a": -0.037915703590892,
+        "delta_b": -0.7869579605031534,
+        "interaction": 0.7490422569122612,
+        "n": 13
+      },
+      "counts": {
+        "a_rises": 7,
+        "b_falls": 13,
+        "four_correct": 0,
+        "i_positive": 10,
+        "loss": 9,
+        "missing": 0,
+        "primary": 4,
+        "rank_blocked": 9,
+        "rank_other": 10,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 8,
+        "population_pairs": 90,
+        "rectangles": 13,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.5,
+        "b_falls": 1.0,
+        "four_correct": 0.0,
+        "i_positive": 0.6,
+        "loss": 0.8,
+        "missing": 0.0,
+        "permuted": 0.07222222222222222,
+        "primary": 0.2,
+        "rank_blocked": 0.6,
+        "rank_other": 0.6666666666666667,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.08333333333333333,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_a0_free": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.3360676664929661,
+        "delta_a": 0.10814924072601644,
+        "delta_b": -0.3360676664929661,
+        "interaction": 0.44421690721898255,
+        "n": 6
+      },
+      "counts": {
+        "a_rises": 4,
+        "b_falls": 6,
+        "four_correct": 0,
+        "i_positive": 4,
+        "loss": 3,
+        "missing": 0,
+        "primary": 3,
+        "rank_blocked": 4,
+        "rank_other": 5,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 3,
+        "population_pairs": 30,
+        "rectangles": 6,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.6666666666666666,
+        "b_falls": 1.0,
+        "four_correct": 0.0,
+        "i_positive": 0.6666666666666666,
+        "loss": 0.6666666666666666,
+        "missing": 0.0,
+        "permuted": 0.1111111111111111,
+        "primary": 0.3333333333333333,
+        "rank_blocked": 0.5,
+        "rank_other": 0.8333333333333334,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_mirror": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.3275823234073925,
+        "delta_a": 0.127863522796177,
+        "delta_b": -0.3275823234073925,
+        "interaction": 0.45544584620356954,
+        "n": 4
+      },
+      "counts": {
+        "a_rises": 3,
+        "b_falls": 4,
+        "four_correct": 0,
+        "i_positive": 3,
+        "loss": 2,
+        "missing": 0,
+        "primary": 2,
+        "rank_blocked": 4,
+        "rank_other": 2,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 4,
+        "population_pairs": 90,
+        "rectangles": 4,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.6666666666666666,
+        "b_falls": 1.0,
+        "four_correct": 0.0,
+        "i_positive": 0.6666666666666666,
+        "loss": 0.6666666666666666,
+        "missing": 0.0,
+        "permuted": 0.1111111111111111,
+        "primary": 0.3333333333333333,
+        "rank_blocked": 1.0,
+        "rank_other": 0.3333333333333333,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 1,
+          "tie": 0.0
+        }
+      ]
+    }
+  },
+  "address": {
+    "a0": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.5418437192848173,
+        "delta_a": 0.4603963405522919,
+        "delta_b": 0.22525290416536528,
+        "interaction": 0.2351434363869266,
+        "n": 177
+      },
+      "counts": {
+        "a_rises": 126,
+        "b_any_alarm": 4,
+        "b_both_quiet": 173,
+        "four_correct": 5,
+        "i_positive": 111,
+        "loss": 107,
+        "missing": 0,
+        "primary": 70,
+        "rank_blocked": 127,
+        "tie": 0
+      },
+      "n": {
+        "groups": 28,
+        "pairs": 56,
+        "population_pairs": 60,
+        "rectangles": 177,
+        "scenes": 22
+      },
+      "rate": {
+        "a_rises": 0.6818181818181818,
+        "b_any_alarm": 0.018939393939393936,
+        "b_both_quiet": 0.9810606060606062,
+        "four_correct": 0.05303030303030303,
+        "i_positive": 0.553219696969697,
+        "loss": 0.6607954545454546,
+        "missing": 0.0,
+        "permuted": 0.26161616161616164,
+        "primary": 0.3392045454545455,
+        "rank_blocked": 0.7791666666666667,
+        "tie": 0.0
+      }
+    },
+    "a0_reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.2397661825277325,
+        "delta_a": 0.937185121346246,
+        "delta_b": 0.03875825778914442,
+        "interaction": 0.8984268635571018,
+        "n": 10
+      },
+      "counts": {
+        "a_rises": 7,
+        "b_falls": 6,
+        "four_correct": 0,
+        "i_positive": 7,
+        "loss": 9,
+        "missing": 0,
+        "primary": 1,
+        "rank_blocked": 8,
+        "rank_other": 2,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 7,
+        "population_pairs": 60,
+        "rectangles": 10,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.8,
+        "b_falls": 0.7,
+        "four_correct": 0.0,
+        "i_positive": 0.8,
+        "loss": 0.8,
+        "missing": 0.0,
+        "permuted": 0.125,
+        "primary": 0.2,
+        "rank_blocked": 0.85,
+        "rank_other": 0.25,
+        "tie": 0.0
+      }
+    },
+    "absolute": {
+      "brier_n": 2947,
+      "contact": {
+        "alarm": 2,
+        "n": 11,
+        "quiet": 9,
+        "unknown": 0
+      },
+      "dynamic": {
+        "alarm": 52,
+        "n": 228,
+        "quiet": 176,
+        "unknown": 0
+      },
+      "dynamic_brier": 0.05187889277200103,
+      "free": {
+        "alarm": 17,
+        "n": 2719,
+        "quiet": 2702,
+        "unknown": 0
+      },
+      "navigation": {
+        "alarm": 0,
+        "n": 12,
+        "quiet": 12,
+        "unknown": 0
+      },
+      "stop_block": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_contact": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_free": {
+        "alarm": 0,
+        "n": 90,
+        "quiet": 90,
+        "unknown": 0
+      }
+    },
+    "main": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.478470905540887,
+        "delta_a": 0.41609577248772034,
+        "delta_b": 0.182979050875452,
+        "interaction": 0.23311672161226826,
+        "n": 415
+      },
+      "counts": {
+        "a_rises": 290,
+        "b_any_alarm": 18,
+        "b_both_quiet": 397,
+        "four_correct": 16,
+        "i_positive": 243,
+        "loss": 238,
+        "missing": 0,
+        "primary": 177,
+        "rank_blocked": 294,
+        "tie": 0
+      },
+      "n": {
+        "groups": 25,
+        "pairs": 59,
+        "population_pairs": 90,
+        "rectangles": 415,
+        "scenes": 20
+      },
+      "rate": {
+        "a_rises": 0.6709908133805194,
+        "b_any_alarm": 0.0375,
+        "b_both_quiet": 0.9625,
+        "four_correct": 0.037668650793650796,
+        "i_positive": 0.5647204470366235,
+        "loss": 0.6509974992327934,
+        "missing": 0.0,
+        "permuted": 0.26115612918308995,
+        "primary": 0.3490025007672067,
+        "rank_blocked": 0.7397719410219411,
+        "tie": 0.0
+      },
+      "scenes": [
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.08333333333333333,
+          "primary": 0.0,
+          "scene": 0,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.03670634920634921,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.37105119825708055,
+          "primary": 0.6901260504201682,
+          "scene": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.2222222222222222,
+          "primary": 0.5,
+          "scene": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.47178130511463845,
+          "primary": 0.30952380952380953,
+          "scene": 3,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.22685185185185186,
+          "primary": 0.38888888888888884,
+          "scene": 4,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.32843822843822845,
+          "primary": 0.585955710955711,
+          "scene": 5,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.29166666666666663,
+          "primary": 0.75,
+          "scene": 6,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2361111111111111,
+          "primary": 0.0,
+          "scene": 7,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2476851851851852,
+          "primary": 0.49999999999999994,
+          "scene": 8,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.25,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2638888888888889,
+          "primary": 0.5833333333333333,
+          "scene": 9,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.4666666666666666,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.36296296296296293,
+          "primary": 0.8333333333333334,
+          "scene": 10,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.375,
+          "primary": 0.0,
+          "scene": 11,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.05740740740740741,
+          "primary": 0.0,
+          "scene": 12,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.47222222222222227,
+          "primary": 0.9166666666666667,
+          "scene": 13,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.28194444444444444,
+          "primary": 0.4083333333333333,
+          "scene": 14,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 0.0,
+          "scene": 15,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.125,
+          "primary": 0.2222222222222222,
+          "scene": 16,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.125,
+          "scene": 17,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.13888888888888887,
+          "primary": 0.16666666666666666,
+          "scene": 19,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.0,
+          "scene": 20,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.9679386343269876,
+        "delta_a": -0.08924638441013585,
+        "delta_b": -0.835109935975617,
+        "interaction": 0.745863551565481,
+        "n": 13
+      },
+      "counts": {
+        "a_rises": 7,
+        "b_falls": 10,
+        "four_correct": 0,
+        "i_positive": 10,
+        "loss": 13,
+        "missing": 0,
+        "primary": 0,
+        "rank_blocked": 7,
+        "rank_other": 6,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 8,
+        "population_pairs": 90,
+        "rectangles": 13,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.7,
+        "b_falls": 0.9,
+        "four_correct": 0.0,
+        "i_positive": 0.9,
+        "loss": 1.0,
+        "missing": 0.0,
+        "permuted": 0.01111111111111111,
+        "primary": 0.0,
+        "rank_blocked": 0.5333333333333333,
+        "rank_other": 0.4666666666666667,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.1111111111111111,
+          "primary": 0.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_a0_free": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.5146450269361527,
+        "delta_a": 0.019616233616221335,
+        "delta_b": -0.22684951384151633,
+        "interaction": 0.24646574745773764,
+        "n": 6
+      },
+      "counts": {
+        "a_rises": 3,
+        "b_falls": 3,
+        "four_correct": 0,
+        "i_positive": 3,
+        "loss": 6,
+        "missing": 0,
+        "primary": 0,
+        "rank_blocked": 3,
+        "rank_other": 2,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 3,
+        "population_pairs": 30,
+        "rectangles": 6,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.38888888888888884,
+        "b_falls": 0.6666666666666666,
+        "four_correct": 0.0,
+        "i_positive": 0.6666666666666666,
+        "loss": 1.0,
+        "missing": 0.0,
+        "permuted": 0.037037037037037035,
+        "primary": 0.0,
+        "rank_blocked": 0.38888888888888884,
+        "rank_other": 0.5,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.1111111111111111,
+          "primary": 0.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_mirror": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.6895118961773752,
+        "delta_a": 0.12170618838662292,
+        "delta_b": -0.5456141396300569,
+        "interaction": 0.66732032801668,
+        "n": 4
+      },
+      "counts": {
+        "a_rises": 3,
+        "b_falls": 3,
+        "four_correct": 0,
+        "i_positive": 3,
+        "loss": 4,
+        "missing": 0,
+        "primary": 0,
+        "rank_blocked": 4,
+        "rank_other": 0,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 4,
+        "population_pairs": 90,
+        "rectangles": 4,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.6666666666666666,
+        "b_falls": 0.8333333333333334,
+        "four_correct": 0.0,
+        "i_positive": 0.8333333333333334,
+        "loss": 1.0,
+        "missing": 0.0,
+        "permuted": 0.0,
+        "primary": 0.0,
+        "rank_blocked": 1.0,
+        "rank_other": 0.0,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        }
+      ]
+    }
+  },
+  "constant": {
+    "a0": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.4061245290121493,
+        "delta_a": 0.29765636610314866,
+        "delta_b": 0.15172870536237443,
+        "interaction": 0.1459276607407742,
+        "n": 177
+      },
+      "counts": {
+        "a_rises": 109,
+        "b_any_alarm": 4,
+        "b_both_quiet": 173,
+        "four_correct": 5,
+        "i_positive": 106,
+        "loss": 113,
+        "missing": 0,
+        "primary": 64,
+        "rank_blocked": 131,
+        "tie": 0
+      },
+      "n": {
+        "groups": 28,
+        "pairs": 56,
+        "population_pairs": 60,
+        "rectangles": 177,
+        "scenes": 22
+      },
+      "rate": {
+        "a_rises": 0.5909090909090909,
+        "b_any_alarm": 0.018939393939393936,
+        "b_both_quiet": 0.9810606060606062,
+        "four_correct": 0.05303030303030303,
+        "i_positive": 0.5496212121212121,
+        "loss": 0.6714015151515151,
+        "missing": 0.0,
+        "permuted": 0.2516414141414141,
+        "primary": 0.3285984848484848,
+        "rank_blocked": 0.7924242424242425,
+        "tie": 0.0
+      }
+    },
+    "a0_reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.22190653703851687,
+        "delta_a": 0.7533089473291952,
+        "delta_b": 0.08562258267490268,
+        "interaction": 0.6676863646542925,
+        "n": 10
+      },
+      "counts": {
+        "a_rises": 7,
+        "b_falls": 4,
+        "four_correct": 0,
+        "i_positive": 7,
+        "loss": 9,
+        "missing": 0,
+        "primary": 1,
+        "rank_blocked": 8,
+        "rank_other": 2,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 7,
+        "population_pairs": 60,
+        "rectangles": 10,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.7,
+        "b_falls": 0.4,
+        "four_correct": 0.0,
+        "i_positive": 0.75,
+        "loss": 0.95,
+        "missing": 0.0,
+        "permuted": 0.07499999999999998,
+        "primary": 0.05,
+        "rank_blocked": 0.85,
+        "rank_other": 0.1,
+        "tie": 0.0
+      }
+    },
+    "absolute": {
+      "brier_n": 2947,
+      "contact": {
+        "alarm": 2,
+        "n": 11,
+        "quiet": 9,
+        "unknown": 0
+      },
+      "dynamic": {
+        "alarm": 50,
+        "n": 228,
+        "quiet": 178,
+        "unknown": 0
+      },
+      "dynamic_brier": 0.05183170085477628,
+      "free": {
+        "alarm": 17,
+        "n": 2719,
+        "quiet": 2702,
+        "unknown": 0
+      },
+      "navigation": {
+        "alarm": 0,
+        "n": 12,
+        "quiet": 12,
+        "unknown": 0
+      },
+      "stop_block": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_contact": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_free": {
+        "alarm": 0,
+        "n": 90,
+        "quiet": 90,
+        "unknown": 0
+      }
+    },
+    "main": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.37177556015049995,
+        "delta_a": 0.3384598112566404,
+        "delta_b": 0.11634073627340431,
+        "interaction": 0.22211907498323605,
+        "n": 415
+      },
+      "counts": {
+        "a_rises": 282,
+        "b_any_alarm": 18,
+        "b_both_quiet": 397,
+        "four_correct": 12,
+        "i_positive": 258,
+        "loss": 249,
+        "missing": 0,
+        "primary": 166,
+        "rank_blocked": 308,
+        "tie": 0
+      },
+      "n": {
+        "groups": 25,
+        "pairs": 59,
+        "population_pairs": 90,
+        "rectangles": 415,
+        "scenes": 20
+      },
+      "rate": {
+        "a_rises": 0.6476574800471859,
+        "b_any_alarm": 0.0375,
+        "b_both_quiet": 0.9625,
+        "four_correct": 0.021001984126984126,
+        "i_positive": 0.5898129933791699,
+        "loss": 0.6578115185468127,
+        "missing": 0.0,
+        "permuted": 0.2616053905698513,
+        "primary": 0.34218848145318737,
+        "rank_blocked": 0.7633945221445223,
+        "tie": 0.0
+      },
+      "scenes": [
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.125,
+          "scene": 0,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.03670634920634921,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.37105119825708055,
+          "primary": 0.6901260504201682,
+          "scene": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.21296296296296294,
+          "primary": 0.4444444444444445,
+          "scene": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.31635802469135804,
+          "primary": 0.2857142857142857,
+          "scene": 3,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.27314814814814814,
+          "primary": 0.5277777777777778,
+          "scene": 4,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2754856254856255,
+          "primary": 0.4734848484848485,
+          "scene": 5,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.25,
+          "primary": 0.625,
+          "scene": 6,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.18055555555555552,
+          "primary": 0.041666666666666664,
+          "scene": 7,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.23726851851851852,
+          "primary": 0.5277777777777778,
+          "scene": 8,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.25,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.3194444444444444,
+          "primary": 0.5833333333333333,
+          "scene": 9,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.13333333333333333,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.4851851851851852,
+          "primary": 1.0,
+          "scene": 10,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.41666666666666663,
+          "primary": 0.0,
+          "scene": 11,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.05740740740740741,
+          "primary": 0.0,
+          "scene": 12,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.47222222222222227,
+          "primary": 0.9166666666666667,
+          "scene": 13,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.24861111111111112,
+          "primary": 0.325,
+          "scene": 14,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.5,
+          "primary": 0.0,
+          "scene": 15,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.10185185185185185,
+          "primary": 0.1111111111111111,
+          "scene": 16,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.125,
+          "primary": 0.0,
+          "scene": 17,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.13888888888888887,
+          "primary": 0.16666666666666666,
+          "scene": 19,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.08333333333333333,
+          "primary": 0.0,
+          "scene": 20,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.6922981367102073,
+        "delta_a": -0.10327858165316445,
+        "delta_b": -0.5998060890107808,
+        "interaction": 0.49652750735761647,
+        "n": 13
+      },
+      "counts": {
+        "a_rises": 5,
+        "b_falls": 10,
+        "four_correct": 0,
+        "i_positive": 9,
+        "loss": 13,
+        "missing": 0,
+        "primary": 0,
+        "rank_blocked": 8,
+        "rank_other": 6,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 8,
+        "population_pairs": 90,
+        "rectangles": 13,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.4,
+        "b_falls": 0.9,
+        "four_correct": 0.0,
+        "i_positive": 0.7,
+        "loss": 1.0,
+        "missing": 0.0,
+        "permuted": 0.0,
+        "primary": 0.0,
+        "rank_blocked": 0.5666666666666667,
+        "rank_other": 0.4666666666666667,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_a0_free": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.4093580167561462,
+        "delta_a": -0.06431811096669977,
+        "delta_b": -0.20895858007405502,
+        "interaction": 0.14464046910735526,
+        "n": 6
+      },
+      "counts": {
+        "a_rises": 2,
+        "b_falls": 3,
+        "four_correct": 0,
+        "i_positive": 3,
+        "loss": 6,
+        "missing": 0,
+        "primary": 0,
+        "rank_blocked": 4,
+        "rank_other": 2,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 3,
+        "population_pairs": 30,
+        "rectangles": 6,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.2222222222222222,
+        "b_falls": 0.6666666666666666,
+        "four_correct": 0.0,
+        "i_positive": 0.6666666666666666,
+        "loss": 1.0,
+        "missing": 0.0,
+        "permuted": 0.0,
+        "primary": 0.0,
+        "rank_blocked": 0.5,
+        "rank_other": 0.5,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_mirror": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.3196102243124852,
+        "delta_a": 0.08456546702127449,
+        "delta_b": -0.21941050597143963,
+        "interaction": 0.3039759729927141,
+        "n": 4
+      },
+      "counts": {
+        "a_rises": 3,
+        "b_falls": 3,
+        "four_correct": 0,
+        "i_positive": 3,
+        "loss": 4,
+        "missing": 0,
+        "primary": 0,
+        "rank_blocked": 4,
+        "rank_other": 0,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 4,
+        "population_pairs": 90,
+        "rectangles": 4,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.6666666666666666,
+        "b_falls": 0.8333333333333334,
+        "four_correct": 0.0,
+        "i_positive": 0.8333333333333334,
+        "loss": 1.0,
+        "missing": 0.0,
+        "permuted": 0.0,
+        "primary": 0.0,
+        "rank_blocked": 1.0,
+        "rank_other": 0.0,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        }
+      ]
+    }
+  },
+  "kinematics": {
+    "a0": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.48155931718278727,
+        "delta_a": 0.37333902775547523,
+        "delta_b": 0.17581706038966252,
+        "interaction": 0.19752196736581265,
+        "n": 177
+      },
+      "counts": {
+        "a_rises": 111,
+        "b_any_alarm": 4,
+        "b_both_quiet": 173,
+        "four_correct": 5,
+        "i_positive": 109,
+        "loss": 110,
+        "missing": 0,
+        "primary": 67,
+        "rank_blocked": 129,
+        "tie": 0
+      },
+      "n": {
+        "groups": 28,
+        "pairs": 56,
+        "population_pairs": 60,
+        "rectangles": 177,
+        "scenes": 22
+      },
+      "rate": {
+        "a_rises": 0.5909090909090909,
+        "b_any_alarm": 0.018939393939393936,
+        "b_both_quiet": 0.9810606060606062,
+        "four_correct": 0.05303030303030303,
+        "i_positive": 0.5600378787878787,
+        "loss": 0.6638257575757577,
+        "missing": 0.0,
+        "permuted": 0.2617424242424243,
+        "primary": 0.33617424242424243,
+        "rank_blocked": 0.7867424242424242,
+        "tie": 0.0
+      }
+    },
+    "a0_reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.24768226273470204,
+        "delta_a": 0.8139376674092418,
+        "delta_b": 0.12659406053448938,
+        "interaction": 0.6873436068747523,
+        "n": 10
+      },
+      "counts": {
+        "a_rises": 5,
+        "b_falls": 4,
+        "four_correct": 0,
+        "i_positive": 6,
+        "loss": 9,
+        "missing": 0,
+        "primary": 1,
+        "rank_blocked": 8,
+        "rank_other": 2,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 7,
+        "population_pairs": 60,
+        "rectangles": 10,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.6,
+        "b_falls": 0.4,
+        "four_correct": 0.0,
+        "i_positive": 0.7,
+        "loss": 0.8,
+        "missing": 0.0,
+        "permuted": 0.08333333333333333,
+        "primary": 0.2,
+        "rank_blocked": 0.85,
+        "rank_other": 0.25,
+        "tie": 0.0
+      }
+    },
+    "absolute": {
+      "brier_n": 2947,
+      "contact": {
+        "alarm": 2,
+        "n": 11,
+        "quiet": 9,
+        "unknown": 0
+      },
+      "dynamic": {
+        "alarm": 49,
+        "n": 228,
+        "quiet": 179,
+        "unknown": 0
+      },
+      "dynamic_brier": 0.051898382304032736,
+      "free": {
+        "alarm": 16,
+        "n": 2719,
+        "quiet": 2703,
+        "unknown": 0
+      },
+      "navigation": {
+        "alarm": 0,
+        "n": 12,
+        "quiet": 12,
+        "unknown": 0
+      },
+      "stop_block": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_contact": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_free": {
+        "alarm": 0,
+        "n": 90,
+        "quiet": 90,
+        "unknown": 0
+      }
+    },
+    "main": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.41525222226476605,
+        "delta_a": 0.36206006255134754,
+        "delta_b": 0.1253610083072473,
+        "interaction": 0.23669905424410026,
+        "n": 415
+      },
+      "counts": {
+        "a_rises": 268,
+        "b_any_alarm": 12,
+        "b_both_quiet": 403,
+        "four_correct": 16,
+        "i_positive": 253,
+        "loss": 244,
+        "missing": 0,
+        "primary": 171,
+        "rank_blocked": 303,
+        "tie": 0
+      },
+      "n": {
+        "groups": 25,
+        "pairs": 59,
+        "population_pairs": 90,
+        "rectangles": 415,
+        "scenes": 20
+      },
+      "rate": {
+        "a_rises": 0.5934908133805192,
+        "b_any_alarm": 0.029166666666666664,
+        "b_both_quiet": 0.9708333333333334,
+        "four_correct": 0.037668650793650796,
+        "i_positive": 0.5962481785643551,
+        "loss": 0.642300154910449,
+        "missing": 0.0,
+        "permuted": 0.26071570382232145,
+        "primary": 0.35769984508955094,
+        "rank_blocked": 0.7599769674769675,
+        "tie": 0.0
+      },
+      "scenes": [
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.10416666666666666,
+          "primary": 0.125,
+          "scene": 0,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.03670634920634921,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.3767604263927793,
+          "primary": 0.6692927170868348,
+          "scene": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.2222222222222222,
+          "primary": 0.5,
+          "scene": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.4365079365079365,
+          "primary": 0.2857142857142857,
+          "scene": 3,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.27314814814814814,
+          "primary": 0.5833333333333334,
+          "scene": 4,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.3172494172494172,
+          "primary": 0.5795454545454546,
+          "scene": 5,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.25,
+          "primary": 0.625,
+          "scene": 6,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.18055555555555552,
+          "primary": 0.041666666666666664,
+          "scene": 7,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2013888888888889,
+          "primary": 0.49999999999999994,
+          "scene": 8,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.25,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.3194444444444444,
+          "primary": 0.75,
+          "scene": 9,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.4666666666666666,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.4851851851851852,
+          "primary": 1.0,
+          "scene": 10,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.375,
+          "primary": 0.0,
+          "scene": 11,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.05740740740740741,
+          "primary": 0.0,
+          "scene": 12,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.47222222222222227,
+          "primary": 0.9166666666666667,
+          "scene": 13,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.24953703703703703,
+          "primary": 0.3,
+          "scene": 14,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.5,
+          "primary": 0.0,
+          "scene": 15,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.12962962962962962,
+          "primary": 0.1111111111111111,
+          "scene": 16,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.041666666666666664,
+          "primary": 0.0,
+          "scene": 17,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.13888888888888887,
+          "primary": 0.16666666666666666,
+          "scene": 19,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.08333333333333333,
+          "primary": 0.0,
+          "scene": 20,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.8155775507441148,
+        "delta_a": -0.1444748732189223,
+        "delta_b": -0.6734549636463172,
+        "interaction": 0.5289800904273948,
+        "n": 13
+      },
+      "counts": {
+        "a_rises": 5,
+        "b_falls": 10,
+        "four_correct": 0,
+        "i_positive": 9,
+        "loss": 13,
+        "missing": 0,
+        "primary": 0,
+        "rank_blocked": 7,
+        "rank_other": 6,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 8,
+        "population_pairs": 90,
+        "rectangles": 13,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.4,
+        "b_falls": 0.9,
+        "four_correct": 0.0,
+        "i_positive": 0.7,
+        "loss": 1.0,
+        "missing": 0.0,
+        "permuted": 0.01111111111111111,
+        "primary": 0.0,
+        "rank_blocked": 0.5333333333333333,
+        "rank_other": 0.4666666666666667,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.1111111111111111,
+          "primary": 0.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_a0_free": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.4891779451033842,
+        "delta_a": -0.058770814654211266,
+        "delta_b": -0.18124567305815617,
+        "interaction": 0.1224748584039449,
+        "n": 6
+      },
+      "counts": {
+        "a_rises": 2,
+        "b_falls": 3,
+        "four_correct": 0,
+        "i_positive": 3,
+        "loss": 6,
+        "missing": 0,
+        "primary": 0,
+        "rank_blocked": 3,
+        "rank_other": 2,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 3,
+        "population_pairs": 30,
+        "rectangles": 6,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.2222222222222222,
+        "b_falls": 0.6666666666666666,
+        "four_correct": 0.0,
+        "i_positive": 0.6666666666666666,
+        "loss": 1.0,
+        "missing": 0.0,
+        "permuted": 0.037037037037037035,
+        "primary": 0.0,
+        "rank_blocked": 0.38888888888888884,
+        "rank_other": 0.5,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.1111111111111111,
+          "primary": 0.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_mirror": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.5182925230588871,
+        "delta_a": 0.09244502042831398,
+        "delta_b": -0.3643263870362731,
+        "interaction": 0.4567714074645871,
+        "n": 4
+      },
+      "counts": {
+        "a_rises": 3,
+        "b_falls": 3,
+        "four_correct": 0,
+        "i_positive": 3,
+        "loss": 4,
+        "missing": 0,
+        "primary": 0,
+        "rank_blocked": 4,
+        "rank_other": 0,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 4,
+        "population_pairs": 90,
+        "rectangles": 4,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.6666666666666666,
+        "b_falls": 0.8333333333333334,
+        "four_correct": 0.0,
+        "i_positive": 0.8333333333333334,
+        "loss": 1.0,
+        "missing": 0.0,
+        "permuted": 0.0,
+        "primary": 0.0,
+        "rank_blocked": 1.0,
+        "rank_other": 0.0,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        }
+      ]
+    }
+  },
+  "local": {
+    "a0": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.2598486843811617,
+        "delta_a": 0.22360011243769468,
+        "delta_b": 0.0873214350358039,
+        "interaction": 0.13627867740189079,
+        "n": 177
+      },
+      "counts": {
+        "a_rises": 126,
+        "b_any_alarm": 4,
+        "b_both_quiet": 173,
+        "four_correct": 5,
+        "i_positive": 113,
+        "loss": 103,
+        "missing": 0,
+        "primary": 74,
+        "rank_blocked": 131,
+        "tie": 0
+      },
+      "n": {
+        "groups": 28,
+        "pairs": 56,
+        "population_pairs": 60,
+        "rectangles": 177,
+        "scenes": 22
+      },
+      "rate": {
+        "a_rises": 0.7045454545454546,
+        "b_any_alarm": 0.018939393939393936,
+        "b_both_quiet": 0.9810606060606062,
+        "four_correct": 0.05303030303030303,
+        "i_positive": 0.5770833333333333,
+        "loss": 0.6236742424242423,
+        "missing": 0.0,
+        "permuted": 0.2647727272727272,
+        "primary": 0.3763257575757576,
+        "rank_blocked": 0.7848484848484848,
+        "tie": 0.0
+      }
+    },
+    "a0_reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.17501995905847015,
+        "delta_a": 0.6698836766910506,
+        "delta_b": 0.09321270211649182,
+        "interaction": 0.576670974574559,
+        "n": 10
+      },
+      "counts": {
+        "a_rises": 7,
+        "b_falls": 5,
+        "four_correct": 0,
+        "i_positive": 6,
+        "loss": 10,
+        "missing": 0,
+        "primary": 0,
+        "rank_blocked": 8,
+        "rank_other": 1,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 7,
+        "population_pairs": 60,
+        "rectangles": 10,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.8,
+        "b_falls": 0.55,
+        "four_correct": 0.0,
+        "i_positive": 0.7,
+        "loss": 1.0,
+        "missing": 0.0,
+        "permuted": 0.041666666666666664,
+        "primary": 0.0,
+        "rank_blocked": 0.85,
+        "rank_other": 0.05,
+        "tie": 0.0
+      }
+    },
+    "absolute": {
+      "brier_n": 2947,
+      "contact": {
+        "alarm": 2,
+        "n": 11,
+        "quiet": 9,
+        "unknown": 0
+      },
+      "dynamic": {
+        "alarm": 47,
+        "n": 228,
+        "quiet": 181,
+        "unknown": 0
+      },
+      "dynamic_brier": 0.05219736450799052,
+      "free": {
+        "alarm": 17,
+        "n": 2719,
+        "quiet": 2702,
+        "unknown": 0
+      },
+      "navigation": {
+        "alarm": 0,
+        "n": 12,
+        "quiet": 12,
+        "unknown": 0
+      },
+      "stop_block": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_contact": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_free": {
+        "alarm": 0,
+        "n": 90,
+        "quiet": 90,
+        "unknown": 0
+      }
+    },
+    "main": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.29420344824044825,
+        "delta_a": 0.2849517388611248,
+        "delta_b": 0.10074995812266851,
+        "interaction": 0.1842017807384563,
+        "n": 415
+      },
+      "counts": {
+        "a_rises": 293,
+        "b_any_alarm": 12,
+        "b_both_quiet": 403,
+        "four_correct": 10,
+        "i_positive": 262,
+        "loss": 223,
+        "missing": 0,
+        "primary": 192,
+        "rank_blocked": 302,
+        "tie": 0
+      },
+      "n": {
+        "groups": 25,
+        "pairs": 59,
+        "population_pairs": 90,
+        "rectangles": 415,
+        "scenes": 20
+      },
+      "rate": {
+        "a_rises": 0.637019058011705,
+        "b_any_alarm": 0.029166666666666664,
+        "b_both_quiet": 0.9708333333333334,
+        "four_correct": 0.01683531746031746,
+        "i_positive": 0.6017686602613074,
+        "loss": 0.6205757219360161,
+        "missing": 0.0,
+        "permuted": 0.26984844880065467,
+        "primary": 0.37942427806398393,
+        "rank_blocked": 0.7451952214452214,
+        "tie": 0.0
+      },
+      "scenes": [
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.14583333333333331,
+          "primary": 0.125,
+          "scene": 0,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.03670634920634921,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.37349245253657015,
+          "primary": 0.6742530345471521,
+          "scene": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.2222222222222222,
+          "scene": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.28108465608465605,
+          "primary": 0.6137566137566138,
+          "scene": 3,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.18055555555555555,
+          "primary": 0.5277777777777778,
+          "scene": 4,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.3794289044289044,
+          "primary": 0.38519813519813517,
+          "scene": 5,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.20833333333333331,
+          "primary": 0.625,
+          "scene": 6,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2986111111111111,
+          "primary": 0.3125,
+          "scene": 7,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2199074074074074,
+          "primary": 0.5277777777777778,
+          "scene": 8,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.16666666666666666,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.3472222222222222,
+          "primary": 0.5833333333333333,
+          "scene": 9,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.13333333333333333,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.4703703703703703,
+          "primary": 1.0,
+          "scene": 10,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.375,
+          "primary": 0.0,
+          "scene": 11,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.05740740740740741,
+          "primary": 0.0,
+          "scene": 12,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.3611111111111111,
+          "primary": 0.6666666666666667,
+          "scene": 13,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.3837962962962963,
+          "primary": 0.6583333333333333,
+          "scene": 14,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.5,
+          "primary": 0.0,
+          "scene": 15,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.13425925925925924,
+          "primary": 0.0,
+          "scene": 16,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.08333333333333333,
+          "primary": 0.125,
+          "scene": 17,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.13888888888888887,
+          "primary": 0.16666666666666666,
+          "scene": 19,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.2916666666666667,
+          "primary": 0.375,
+          "scene": 20,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.7100930617855876,
+        "delta_a": -0.14990984579814465,
+        "delta_b": -0.4475114026551067,
+        "interaction": 0.29760155685696194,
+        "n": 13
+      },
+      "counts": {
+        "a_rises": 3,
+        "b_falls": 10,
+        "four_correct": 0,
+        "i_positive": 9,
+        "loss": 12,
+        "missing": 0,
+        "primary": 1,
+        "rank_blocked": 6,
+        "rank_other": 6,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 8,
+        "population_pairs": 90,
+        "rectangles": 13,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.33333333333333337,
+        "b_falls": 0.9,
+        "four_correct": 0.0,
+        "i_positive": 0.7,
+        "loss": 0.9,
+        "missing": 0.0,
+        "permuted": 0.05,
+        "primary": 0.1,
+        "rank_blocked": 0.5666666666666667,
+        "rank_other": 0.4666666666666667,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.5,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_a0_free": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.6613851048539202,
+        "delta_a": -0.18805629683999495,
+        "delta_b": -0.09245817673787775,
+        "interaction": -0.09559812010211721,
+        "n": 6
+      },
+      "counts": {
+        "a_rises": 2,
+        "b_falls": 3,
+        "four_correct": 0,
+        "i_positive": 3,
+        "loss": 5,
+        "missing": 0,
+        "primary": 1,
+        "rank_blocked": 2,
+        "rank_other": 2,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 3,
+        "population_pairs": 30,
+        "rectangles": 6,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.27777777777777773,
+        "b_falls": 0.6666666666666666,
+        "four_correct": 0.0,
+        "i_positive": 0.6666666666666666,
+        "loss": 0.8333333333333334,
+        "missing": 0.0,
+        "permuted": 0.1111111111111111,
+        "primary": 0.16666666666666666,
+        "rank_blocked": 0.3333333333333333,
+        "rank_other": 0.5,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.5,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_mirror": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.3996666254608935,
+        "delta_a": 0.05395579721927701,
+        "delta_b": -0.11520316140287223,
+        "interaction": 0.16915895862214925,
+        "n": 4
+      },
+      "counts": {
+        "a_rises": 2,
+        "b_falls": 3,
+        "four_correct": 0,
+        "i_positive": 3,
+        "loss": 4,
+        "missing": 0,
+        "primary": 0,
+        "rank_blocked": 3,
+        "rank_other": 0,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 4,
+        "population_pairs": 90,
+        "rectangles": 4,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.5,
+        "b_falls": 0.8333333333333334,
+        "four_correct": 0.0,
+        "i_positive": 0.8333333333333334,
+        "loss": 1.0,
+        "missing": 0.0,
+        "permuted": 0.0,
+        "primary": 0.0,
+        "rank_blocked": 0.8333333333333334,
+        "rank_other": 0.0,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        }
+      ]
+    }
+  },
+  "template_local": {
+    "a0": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.5222520969035973,
+        "delta_a": 0.37343317167061785,
+        "delta_b": 0.18315973034827157,
+        "interaction": 0.19027344132234633,
+        "n": 177
+      },
+      "counts": {
+        "a_rises": 113,
+        "b_any_alarm": 4,
+        "b_both_quiet": 173,
+        "four_correct": 7,
+        "i_positive": 108,
+        "loss": 114,
+        "missing": 0,
+        "primary": 63,
+        "rank_blocked": 126,
+        "tie": 0
+      },
+      "n": {
+        "groups": 28,
+        "pairs": 56,
+        "population_pairs": 60,
+        "rectangles": 177,
+        "scenes": 22
+      },
+      "rate": {
+        "a_rises": 0.6136363636363636,
+        "b_any_alarm": 0.018939393939393936,
+        "b_both_quiet": 0.9810606060606062,
+        "four_correct": 0.0606060606060606,
+        "i_positive": 0.562121212121212,
+        "loss": 0.6600378787878788,
+        "missing": 0.0,
+        "permuted": 0.2542929292929293,
+        "primary": 0.3399621212121212,
+        "rank_blocked": 0.7715909090909091,
+        "tie": 0.0
+      }
+    },
+    "a0_reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.30796292212247955,
+        "delta_a": 0.9173726954046536,
+        "delta_b": 0.018846009296344102,
+        "interaction": 0.8985266861083094,
+        "n": 10
+      },
+      "counts": {
+        "a_rises": 9,
+        "b_falls": 6,
+        "four_correct": 0,
+        "i_positive": 9,
+        "loss": 7,
+        "missing": 0,
+        "primary": 3,
+        "rank_blocked": 9,
+        "rank_other": 4,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 7,
+        "population_pairs": 60,
+        "rectangles": 10,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.9,
+        "b_falls": 0.55,
+        "four_correct": 0.0,
+        "i_positive": 0.9,
+        "loss": 0.7,
+        "missing": 0.0,
+        "permuted": 0.08333333333333333,
+        "primary": 0.3,
+        "rank_blocked": 0.9,
+        "rank_other": 0.35,
+        "tie": 0.0
+      }
+    },
+    "absolute": {
+      "brier_n": 2947,
+      "contact": {
+        "alarm": 2,
+        "n": 11,
+        "quiet": 9,
+        "unknown": 0
+      },
+      "dynamic": {
+        "alarm": 48,
+        "n": 228,
+        "quiet": 180,
+        "unknown": 0
+      },
+      "dynamic_brier": 0.05181704861453155,
+      "free": {
+        "alarm": 15,
+        "n": 2719,
+        "quiet": 2704,
+        "unknown": 0
+      },
+      "navigation": {
+        "alarm": 0,
+        "n": 12,
+        "quiet": 12,
+        "unknown": 0
+      },
+      "stop_block": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_contact": {
+        "alarm": 0,
+        "n": 0,
+        "quiet": 0,
+        "unknown": 0
+      },
+      "stop_free": {
+        "alarm": 0,
+        "n": 90,
+        "quiet": 90,
+        "unknown": 0
+      }
+    },
+    "main": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.45638966565612704,
+        "delta_a": 0.41113155428357706,
+        "delta_b": 0.18576076697515106,
+        "interaction": 0.22537078730842605,
+        "n": 415
+      },
+      "counts": {
+        "a_rises": 305,
+        "b_any_alarm": 12,
+        "b_both_quiet": 403,
+        "four_correct": 18,
+        "i_positive": 240,
+        "loss": 242,
+        "missing": 0,
+        "primary": 173,
+        "rank_blocked": 308,
+        "tie": 0
+      },
+      "n": {
+        "groups": 25,
+        "pairs": 59,
+        "population_pairs": 90,
+        "rectangles": 415,
+        "scenes": 20
+      },
+      "rate": {
+        "a_rises": 0.687657480047186,
+        "b_any_alarm": 0.029166666666666664,
+        "b_both_quiet": 0.9708333333333334,
+        "four_correct": 0.03350198412698412,
+        "i_positive": 0.5750528923690688,
+        "loss": 0.6308670741023683,
+        "missing": 0.0,
+        "permuted": 0.2687622868689045,
+        "primary": 0.3691329258976318,
+        "rank_blocked": 0.7656167443667443,
+        "tie": 0.0
+      },
+      "scenes": [
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.14583333333333331,
+          "primary": 0.125,
+          "scene": 0,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.03670634920634921,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.37593370681605975,
+          "primary": 0.6484593837535014,
+          "scene": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.19444444444444442,
+          "primary": 0.3888888888888889,
+          "scene": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 0.2857142857142857,
+          "scene": 3,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.3194444444444444,
+          "primary": 0.7222222222222222,
+          "scene": 4,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.26482128982128983,
+          "primary": 0.4318181818181819,
+          "scene": 5,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.375,
+          "primary": 0.75,
+          "scene": 6,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.25,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.2222222222222222,
+          "primary": 0.125,
+          "scene": 7,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.21875,
+          "primary": 0.49999999999999994,
+          "scene": 8,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.25,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.29166666666666663,
+          "primary": 0.5833333333333333,
+          "scene": 9,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.13333333333333333,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.45555555555555555,
+          "primary": 1.0,
+          "scene": 10,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.375,
+          "primary": 0.0,
+          "scene": 11,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.05740740740740741,
+          "primary": 0.0,
+          "scene": 12,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.47222222222222227,
+          "primary": 0.9166666666666667,
+          "scene": 13,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 2,
+          "missing": 0.0,
+          "permuted": 0.18101851851851852,
+          "primary": 0.15555555555555556,
+          "scene": 14,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.5,
+          "primary": 0.0,
+          "scene": 15,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.0787037037037037,
+          "primary": 0.08333333333333333,
+          "scene": 16,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.08333333333333333,
+          "primary": 0.0,
+          "scene": 17,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.13888888888888887,
+          "primary": 0.16666666666666666,
+          "scene": 19,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "groups": 1,
+          "missing": 0.0,
+          "permuted": 0.29166666666666663,
+          "primary": 0.5,
+          "scene": 20,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.9922947502710975,
+        "delta_a": 0.10753084669980993,
+        "delta_b": -0.9922947502710975,
+        "interaction": 1.0998255969709072,
+        "n": 13
+      },
+      "counts": {
+        "a_rises": 7,
+        "b_falls": 13,
+        "four_correct": 0,
+        "i_positive": 12,
+        "loss": 8,
+        "missing": 0,
+        "primary": 5,
+        "rank_blocked": 9,
+        "rank_other": 10,
+        "tie": 0
+      },
+      "n": {
+        "groups": 5,
+        "pairs": 8,
+        "population_pairs": 90,
+        "rectangles": 13,
+        "scenes": 5
+      },
+      "rate": {
+        "a_rises": 0.5333333333333334,
+        "b_falls": 1.0,
+        "four_correct": 0.0,
+        "i_positive": 0.8,
+        "loss": 0.7,
+        "missing": 0.0,
+        "permuted": 0.1,
+        "primary": 0.3,
+        "rank_blocked": 0.6666666666666666,
+        "rank_other": 0.6666666666666667,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.5,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_a0_free": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.6663256810996877,
+        "delta_a": 0.4848054495949328,
+        "delta_b": -0.6663256810996877,
+        "interaction": 1.1511311306946206,
+        "n": 6
+      },
+      "counts": {
+        "a_rises": 4,
+        "b_falls": 6,
+        "four_correct": 0,
+        "i_positive": 6,
+        "loss": 2,
+        "missing": 0,
+        "primary": 4,
+        "rank_blocked": 5,
+        "rank_other": 5,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 3,
+        "population_pairs": 30,
+        "rectangles": 6,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.5,
+        "b_falls": 1.0,
+        "four_correct": 0.0,
+        "i_positive": 1.0,
+        "loss": 0.5,
+        "missing": 0.0,
+        "permuted": 0.16666666666666666,
+        "primary": 0.5,
+        "rank_blocked": 0.6666666666666666,
+        "rank_other": 0.8333333333333334,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.16666666666666666,
+          "primary": 0.5,
+          "rectangles": 2,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 3,
+          "tie": 0.0
+        }
+      ]
+    },
+    "reverse_mirror": {
+      "complete_rectangle_means": {
+        "abs_delta_b": 0.7405112871767696,
+        "delta_a": 0.32039037837254625,
+        "delta_b": -0.7405112871767696,
+        "interaction": 1.0609016655493158,
+        "n": 4
+      },
+      "counts": {
+        "a_rises": 3,
+        "b_falls": 4,
+        "four_correct": 0,
+        "i_positive": 4,
+        "loss": 2,
+        "missing": 0,
+        "primary": 2,
+        "rank_blocked": 4,
+        "rank_other": 2,
+        "tie": 0
+      },
+      "n": {
+        "groups": 3,
+        "pairs": 4,
+        "population_pairs": 90,
+        "rectangles": 4,
+        "scenes": 3
+      },
+      "rate": {
+        "a_rises": 0.6666666666666666,
+        "b_falls": 1.0,
+        "four_correct": 0.0,
+        "i_positive": 1.0,
+        "loss": 0.6666666666666666,
+        "missing": 0.0,
+        "permuted": 0.1111111111111111,
+        "primary": 0.3333333333333333,
+        "rank_blocked": 1.0,
+        "rank_other": 0.3333333333333333,
+        "tie": 0.0
+      },
+      "anonymous_pairs": [
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.0,
+          "primary": 0.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 1,
+          "tie": 0.0
+        },
+        {
+          "four_correct": 0.0,
+          "missing": 0.0,
+          "permuted": 0.3333333333333333,
+          "primary": 1.0,
+          "rectangles": 1,
+          "tie": 0.0
+        }
+      ]
+    }
+  }
+}

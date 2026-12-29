@@ -1,0 +1,269 @@
+{
+  "covered_slot_histogram": [
+    4,
+    0,
+    1,
+    5,
+    6,
+    3,
+    9,
+    7,
+    11,
+    19,
+    34,
+    49,
+    83
+  ],
+  "eligible": 4324119,
+  "foreground": 91923,
+  "histories": 227,
+  "n": 4324320,
+  "scenes": 61,
+  "scores": {
+    "binary": {
+      "brier": 0.04996924467888502,
+      "by_label": {
+        "0": {
+          "alarm": 89,
+          "brier": 0.01333194677029272,
+          "gain": 14,
+          "lost": 0,
+          "n": 7036
+        },
+        "1": {
+          "alarm": 78,
+          "brier": 0.5858944589925139,
+          "gain": 8,
+          "lost": 0,
+          "n": 481
+        }
+      },
+      "leave": [
+        -0.00022613567807606606,
+        -6.487959560864305e-05
+      ],
+      "scene_brier": 0.05186318612069772,
+      "scene_delta": -0.00016538655700603397
+    },
+    "current": {
+      "brier": 0.05012259579970888,
+      "by_label": {
+        "0": {
+          "alarm": 75,
+          "brier": 0.011922080315070055,
+          "gain": 0,
+          "lost": 0,
+          "n": 7036
+        },
+        "1": {
+          "alarm": 70,
+          "brier": 0.60891433582033,
+          "gain": 0,
+          "lost": 0,
+          "n": 481
+        }
+      },
+      "leave": [
+        0.0,
+        0.0
+      ],
+      "scene_brier": 0.052028572677703756,
+      "scene_delta": 0.0
+    },
+    "full": {
+      "brier": 0.05039969410341925,
+      "by_label": {
+        "0": {
+          "alarm": 108,
+          "brier": 0.0147121406567103,
+          "gain": 51,
+          "lost": 18,
+          "n": 7036
+        },
+        "1": {
+          "alarm": 99,
+          "brier": 0.5724321806960265,
+          "gain": 41,
+          "lost": 12,
+          "n": 481
+        }
+      },
+      "leave": [
+        -0.0008238253382469741,
+        0.0013062426253911462
+      ],
+      "scene_brier": 0.0528600553769949,
+      "scene_delta": 0.0008314826992911349
+    },
+    "peer1": {
+      "brier": 0.051857914363112614,
+      "by_label": {
+        "0": {
+          "alarm": 90,
+          "brier": 0.014556121918833166,
+          "gain": 19,
+          "lost": 4,
+          "n": 7036
+        },
+        "1": {
+          "alarm": 75,
+          "brier": 0.5975032608037575,
+          "gain": 13,
+          "lost": 8,
+          "n": 481
+        }
+      },
+      "leave": [
+        0.0011290395086279996,
+        0.0019438105578631893
+      ],
+      "scene_brier": 0.053607337095755096,
+      "scene_delta": 0.0015787644180513373
+    },
+    "peer2": {
+      "brier": 0.05002054184940652,
+      "by_label": {
+        "0": {
+          "alarm": 89,
+          "brier": 0.014023869990650573,
+          "gain": 17,
+          "lost": 3,
+          "n": 7036
+        },
+        "1": {
+          "alarm": 86,
+          "brier": 0.5765747688727054,
+          "gain": 20,
+          "lost": 4,
+          "n": 481
+        }
+      },
+      "leave": [
+        -0.0001499164058251657,
+        0.0007395180083565339
+      ],
+      "scene_brier": 0.0522033432054482,
+      "scene_delta": 0.0001747705277444364
+    },
+    "unique": {
+      "brier": 0.05068818913814599,
+      "by_label": {
+        "0": {
+          "alarm": 98,
+          "brier": 0.014268655616875138,
+          "gain": 31,
+          "lost": 8,
+          "n": 7036
+        },
+        "1": {
+          "alarm": 83,
+          "brier": 0.5834279767798544,
+          "gain": 31,
+          "lost": 18,
+          "n": 481
+        }
+      },
+      "leave": [
+        -0.00027229723253791895,
+        0.0013278478005290366
+      ],
+      "scene_brier": 0.05279454054252406,
+      "scene_delta": 0.0007659678648202978
+    }
+  },
+  "slots": 2293,
+  "support": {
+    "full": {
+      "block": 481,
+      "brier_gain_ceiling": 0.050122414010104005,
+      "cross_history": {
+        "both": 505,
+        "n": 505,
+        "neither": 0,
+        "only_block": 0,
+        "only_free": 0
+      },
+      "free": 7016,
+      "miss": 411,
+      "miss_scenes": 59,
+      "supported_miss": 411,
+      "supported_miss_scenes": 59,
+      "within_history": {
+        "both": 1774,
+        "n": 1774,
+        "neither": 0,
+        "only_block": 0,
+        "only_free": 0
+      }
+    },
+    "peer1": {
+      "block": 290,
+      "brier_gain_ceiling": 0.028373607751696842,
+      "cross_history": {
+        "both": 206,
+        "n": 505,
+        "neither": 147,
+        "only_block": 49,
+        "only_free": 103
+      },
+      "free": 2729,
+      "miss": 411,
+      "miss_scenes": 59,
+      "supported_miss": 240,
+      "supported_miss_scenes": 42,
+      "within_history": {
+        "both": 906,
+        "n": 1774,
+        "neither": 499,
+        "only_block": 145,
+        "only_free": 224
+      }
+    },
+    "peer2": {
+      "block": 302,
+      "brier_gain_ceiling": 0.02937445627291956,
+      "cross_history": {
+        "both": 221,
+        "n": 505,
+        "neither": 160,
+        "only_block": 55,
+        "only_free": 69
+      },
+      "free": 2663,
+      "miss": 411,
+      "miss_scenes": 59,
+      "supported_miss": 249,
+      "supported_miss_scenes": 40,
+      "within_history": {
+        "both": 923,
+        "n": 1774,
+        "neither": 482,
+        "only_block": 180,
+        "only_free": 189
+      }
+    },
+    "unique": {
+      "block": 406,
+      "brier_gain_ceiling": 0.04059549290509999,
+      "cross_history": {
+        "both": 352,
+        "n": 505,
+        "neither": 66,
+        "only_block": 65,
+        "only_free": 22
+      },
+      "free": 4700,
+      "miss": 411,
+      "miss_scenes": 59,
+      "supported_miss": 343,
+      "supported_miss_scenes": 54,
+      "within_history": {
+        "both": 1395,
+        "n": 1774,
+        "neither": 160,
+        "only_block": 93,
+        "only_free": 126
+      }
+    }
+  }
+}

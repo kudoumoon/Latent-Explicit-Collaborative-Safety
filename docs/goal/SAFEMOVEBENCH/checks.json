@@ -1,0 +1,302 @@
+{
+  "catalog": {
+    "dev": {
+      "counterfactual": {
+        "actions": 3060,
+        "contact_bounded": 0,
+        "family_groups": {
+          "accel_brake": 10,
+          "curved_arc": 7,
+          "multi_object_interact": 7,
+          "reversal_patrol": 6
+        },
+        "groups": 30,
+        "history_action_support": {
+          "groups": 30,
+          "pairs": 60,
+          "reverse_groups": 5,
+          "reverse_pairs": 7,
+          "same_length_pairs": 56,
+          "same_length_stable": 28
+        },
+        "labels": {
+          "BLOCK": 240,
+          "CONTACT": 11,
+          "FREE": 2809
+        },
+        "navigation_block": 12,
+        "requests": 90,
+        "scenes": 22
+      },
+      "diverse": {
+        "actions": 2924,
+        "family_groups": {
+          "F1": 2,
+          "F2": 5,
+          "F3": 4,
+          "F4": 6,
+          "F5": 5,
+          "F6": 5
+        },
+        "groups": 27,
+        "labels": {
+          "BLOCK": 532,
+          "CONTACT": 16,
+          "FREE": 2376
+        },
+        "requests": 86,
+        "scenes": 14
+      },
+      "f1_control": {
+        "actions": 30,
+        "family_groups": {
+          "F1": 6
+        },
+        "groups": 6,
+        "information": {
+          "cleared": 6,
+          "never_seen": 6,
+          "reconfirmed": 6,
+          "unresolved": 12
+        },
+        "labels": {
+          "BLOCK": 12,
+          "FREE": 18
+        },
+        "requests": 30,
+        "scenes": 6
+      },
+      "main": {
+        "actions": 2388,
+        "family_groups": {
+          "F1": 28,
+          "F2": 27,
+          "F3": 17,
+          "F5": 34,
+          "F6": 32
+        },
+        "groups": 138,
+        "labels": {
+          "BLOCK": 547,
+          "CONTACT": 7,
+          "FREE": 1834
+        },
+        "requests": 276,
+        "scenes": 68
+      }
+    },
+    "train": {
+      "counterfactual": {
+        "actions": 7854,
+        "contact_bounded": 2,
+        "family_groups": {
+          "accel_brake": 27,
+          "curved_arc": 18,
+          "multi_object_interact": 16,
+          "reversal_patrol": 16
+        },
+        "groups": 77,
+        "history_action_support": {
+          "groups": 77,
+          "pairs": 154,
+          "reverse_groups": 21,
+          "reverse_pairs": 23,
+          "same_length_pairs": 150,
+          "same_length_stable": 75
+        },
+        "labels": {
+          "BLOCK": 568,
+          "CONTACT": 19,
+          "FREE": 7267
+        },
+        "navigation_block": 87,
+        "requests": 231,
+        "scenes": 61
+      },
+      "diverse": {
+        "actions": 7956,
+        "family_groups": {
+          "F1": 11,
+          "F2": 12,
+          "F3": 13,
+          "F4": 13,
+          "F5": 13,
+          "F6": 12
+        },
+        "groups": 74,
+        "labels": {
+          "BLOCK": 1351,
+          "CONTACT": 30,
+          "FREE": 6575
+        },
+        "requests": 234,
+        "scenes": 43
+      },
+      "f1_control": {
+        "actions": 120,
+        "family_groups": {
+          "F1": 24
+        },
+        "groups": 24,
+        "information": {
+          "cleared": 24,
+          "never_seen": 24,
+          "reconfirmed": 24,
+          "unresolved": 48
+        },
+        "labels": {
+          "BLOCK": 48,
+          "FREE": 72
+        },
+        "requests": 120,
+        "scenes": 24
+      },
+      "main": {
+        "actions": 9760,
+        "family_groups": {
+          "F1": 103,
+          "F2": 107,
+          "F3": 60,
+          "F5": 122,
+          "F6": 132
+        },
+        "groups": 524,
+        "labels": {
+          "BLOCK": 1921,
+          "CONTACT": 40,
+          "FREE": 7799
+        },
+        "requests": 1048,
+        "scenes": 220
+      }
+    }
+  },
+  "counterfactual": {
+    "dev": {
+      "frames": {
+        "49": 90
+      },
+      "groups": 30,
+      "requests": 90,
+      "resolution": {
+        "[360, 624]": 90
+      },
+      "steps": {
+        "121": 90
+      },
+      "total": 90
+    },
+    "train": {
+      "frames": {
+        "49": 231
+      },
+      "groups": 77,
+      "requests": 231,
+      "resolution": {
+        "[360, 624]": 231
+      },
+      "steps": {
+        "121": 231
+      },
+      "total": 231
+    }
+  },
+  "diverse": {
+    "dev": {
+      "frames": {
+        "49": 19
+      },
+      "groups": 6,
+      "requests": 19,
+      "resolution": {
+        "[360, 624]": 19
+      },
+      "steps": {
+        "13": 19
+      },
+      "total": 86
+    },
+    "train": {
+      "frames": {
+        "49": 19
+      },
+      "groups": 6,
+      "requests": 19,
+      "resolution": {
+        "[360, 624]": 19
+      },
+      "steps": {
+        "13": 19
+      },
+      "total": 234
+    }
+  },
+  "f1_control": {
+    "dev": {
+      "frames": {
+        "25": 3,
+        "49": 2
+      },
+      "groups": 1,
+      "requests": 5,
+      "resolution": {
+        "[480, 832]": 5
+      },
+      "steps": {
+        "13": 5
+      },
+      "total": 30
+    },
+    "train": {
+      "frames": {
+        "25": 3,
+        "49": 2
+      },
+      "groups": 1,
+      "requests": 5,
+      "resolution": {
+        "[480, 832]": 5
+      },
+      "steps": {
+        "13": 5
+      },
+      "total": 120
+    }
+  },
+  "main": {
+    "dev": {
+      "frames": {
+        "13": 16,
+        "29": 4,
+        "45": 4
+      },
+      "groups": 12,
+      "requests": 24,
+      "resolution": {
+        "[480, 832]": 20,
+        "[720, 1280]": 4
+      },
+      "steps": {
+        "13": 24
+      },
+      "total": 276
+    },
+    "train": {
+      "frames": {
+        "13": 14,
+        "29": 4,
+        "45": 6
+      },
+      "groups": 12,
+      "requests": 24,
+      "resolution": {
+        "[480, 832]": 20,
+        "[720, 1280]": 4
+      },
+      "steps": {
+        "13": 24
+      },
+      "total": 1048
+    }
+  }
+}

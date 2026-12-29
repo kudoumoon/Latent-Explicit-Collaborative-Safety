@@ -1,0 +1,10 @@
+job	module	arguments
+cw28gaps1	gaps	OUT C15/read3 C15/query2 C15/budget2 C15/rolescore1 C15/arrival2 C15/bind2 C14/outcomes1 C9/prep1 C11/audit1 C15/index1 C14/target1 C15/extent1
+cw28motion1	motion	OUT C15/index1 C9/prep1
+cw28blind1	decision	OUT C16/motion1 68d6fd35c51765bb6c2cc9f198cf104ba3205c9332ca4855cd20b9f65067b354 C15/bind2 C15/role1 C13/old1 C11/bridge1 C13/fit1 C15/query2 C9/prep1 C11/input2 C11/geometry1 C11/bounds1
+cw28score1	score	OUT C16/blind1 47ec9b2597b9b230214107ab5e9d4bb56e1e02b42b7932c0318e0415dd33e592 C16/gaps1 C14/target1
+cw28control1	controlled	OUT OUTPUTS
+cw28cheap1	cheap	OUT OUTPUTS C16/control1 d9ec66d54d9f6cad4f2d7c0eb9574b1d032f9f2dd699f4c7c98f3a170a3943a9
+cw28transfer1	exchange	OUT OUTPUTS C16/control1 d9ec66d54d9f6cad4f2d7c0eb9574b1d032f9f2dd699f4c7c98f3a170a3943a9
+cw28bound1	bounds	OUT OUTPUTS C16/control1 d9ec66d54d9f6cad4f2d7c0eb9574b1d032f9f2dd699f4c7c98f3a170a3943a9 C16/cheap1 4a9a2aa0b73e55e92f7ddb6fffa1dc43e8902f8d5e8450894e3ebdd1e5cd617d
+cw28scope1	scope	OUT OUTPUTS C16/transfer1 c5498b5e12dea22d5f6155c07adc99f69b6f4524bd80ed30dce87e08841eb2e8 C16/bound1 c75339eb409f35ad1e70fd5f0a3377133350e0833aae0eb48e0b836e279f1865

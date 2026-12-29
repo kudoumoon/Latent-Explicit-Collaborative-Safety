@@ -1,0 +1,24 @@
+task	module	arguments
+c26a1	factor	OUT cuda 2401 C22/cs28a1 C14/cu27field1 C15/cv27tokens2 C11/cy27margin1
+c26a2	factor	OUT cuda 2402 C22/cs28a1 C14/cu27field1 C15/cv27tokens2 C11/cy27margin1
+c26a1b	factor	OUT cuda 2401 C22/cs28a1 C14/cu27field1 C15/cv27tokens2 C11/cy27margin1
+c26a2b	factor	OUT cuda 2402 C22/cs28a1 C14/cu27field1 C15/cv27tokens2 C11/cy27margin1
+c26raw1	raw	OUT ROOT
+c26a3	factor	OUT cuda 2403 C22/cs28a1 C14/cu27field1 C15/cv27tokens2 C11/cy27margin1
+c26score2	score	OUT c26a2b 80cf41af493967798c9c1d01516d0f0d4ad8e4d2a1e41beb29fe9174b93f2581 C25/c25pairs2
+c26mem1	memory	OUT ROOT/outputs C25/c25chosen1
+c26score1	score	OUT c26a1b 62a9052dab5045cf5e31347de2fa3f165fb980f6fa3a78799ab5f042e4e93c3c C25/c25pairs1
+c26pol1	policy	OUT C22/cs28d3 C18/cq28e3
+c26score3	score	OUT c26a3 fd5f1d01e97e01c59f7ef229ef6ec74f5b4ff0f3fe8a22006b496516070ae7e8 C25/c25pairs3
+c26dep1	depend	OUT C24/c24a1 C25/c25pairs1 C22/cs28a1 C14/cu27field1 C15/cv27tokens2 C11/cy27margin1 C9/c927prep1 C9/c927pilot1 C9/c927full1 C25/c25a1 c26a1b 62a9052dab5045cf5e31347de2fa3f165fb980f6fa3a78799ab5f042e4e93c3c C25/c25rep2 c26a2b 80cf41af493967798c9c1d01516d0f0d4ad8e4d2a1e41beb29fe9174b93f2581 C25/c25rep3 c26a3 fd5f1d01e97e01c59f7ef229ef6ec74f5b4ff0f3fe8a22006b496516070ae7e8
+c26bound1	policy_bound	OUT C22/cs28d3 C18/cq28e3
+c26seg1	segments	OUT ROOT/outputs C25/c25bank1 C25/c25c1
+c26reval1	rescore	OUT ROOT c26raw1 3b04549a2b00e5fb8a68e4428112770200a1d7aa294dc0e60f20722419e97ecd
+c26eval1	evaluate	OUT c26seg1 9f6b1228b34df1d46827c8fee4dc92e6621a2a65ded4b78244f7b3cecf13baba C25/c25bank1 C25/c25c1 C24/c24c1 C25/c25chosen1
+c26demo1	serve	verify OUT c26seg1 9f6b1228b34df1d46827c8fee4dc92e6621a2a65ded4b78244f7b3cecf13baba C25/c25bank1 C25/c25c1 c26eval1 26b0e25169deb73ba32bd879868db4d8e1891c73ff9015288b743e0b8aa58cca C25/c25chosen1
+c26credit1	credit	OUT C22/cs28d3 C18/cq28e3
+c26test1	test	discover
+c26cross1	cross	OUT c26seg1 9f6b1228b34df1d46827c8fee4dc92e6621a2a65ded4b78244f7b3cecf13baba C25/c25bank1 C25/c25c1 c26eval1 26b0e25169deb73ba32bd879868db4d8e1891c73ff9015288b743e0b8aa58cca C25/c25chosen1
+c26test2	test	discover
+c26transfer1	transfer	OUT c26seg1 9f6b1228b34df1d46827c8fee4dc92e6621a2a65ded4b78244f7b3cecf13baba C25/c25bank1 C25/c25c1 c26eval1 26b0e25169deb73ba32bd879868db4d8e1891c73ff9015288b743e0b8aa58cca
+c26test3	test	discover

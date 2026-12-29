@@ -1,0 +1,515 @@
+{
+  "protocol": {
+    "bank": {
+      "BLOCK": {
+        "applicable": 478,
+        "both_full": 0,
+        "causes": {
+          "age": 149,
+          "clearance": 2642,
+          "invalid": 13,
+          "management": 101,
+          "sampling": 88,
+          "unseen": 26925
+        },
+        "extra_gap": 478,
+        "extra_unseen": 478,
+        "missing_cells": 29918,
+        "n": 478,
+        "no_extra": 0,
+        "scenes": 26,
+        "start_gap": 478,
+        "start_unseen": 478
+      },
+      "FREE": {
+        "applicable": 1634,
+        "both_full": 0,
+        "causes": {
+          "age": 160,
+          "clearance": 0,
+          "invalid": 53,
+          "management": 0,
+          "sampling": 276,
+          "unseen": 91227
+        },
+        "extra_gap": 1606,
+        "extra_unseen": 1606,
+        "missing_cells": 91716,
+        "n": 1634,
+        "no_extra": 28,
+        "scenes": 26,
+        "start_gap": 1634,
+        "start_unseen": 1634
+      }
+    },
+    "bank_stop": {
+      "FREE": {
+        "applicable": 64,
+        "both_full": 0,
+        "causes": {
+          "age": 4,
+          "clearance": 0,
+          "invalid": 0,
+          "management": 0,
+          "sampling": 0,
+          "unseen": 1950
+        },
+        "extra_gap": 0,
+        "extra_unseen": 0,
+        "missing_cells": 1954,
+        "n": 64,
+        "no_extra": 64,
+        "scenes": 26,
+        "start_gap": 64,
+        "start_unseen": 64
+      }
+    },
+    "counterfactual": {
+      "BLOCK": {
+        "applicable": 228,
+        "both_full": 0,
+        "causes": {
+          "age": 6970,
+          "clearance": 791,
+          "invalid": 0,
+          "management": 169,
+          "sampling": 66,
+          "unseen": 2551
+        },
+        "extra_gap": 180,
+        "extra_unseen": 145,
+        "missing_cells": 10547,
+        "n": 228,
+        "no_extra": 0,
+        "scenes": 22,
+        "start_gap": 228,
+        "start_unseen": 228
+      },
+      "CONTACT": {
+        "applicable": 11,
+        "both_full": 0,
+        "causes": {
+          "age": 312,
+          "clearance": 234,
+          "invalid": 0,
+          "management": 2,
+          "sampling": 3,
+          "unseen": 116
+        },
+        "extra_gap": 8,
+        "extra_unseen": 5,
+        "missing_cells": 667,
+        "n": 11,
+        "no_extra": 0,
+        "scenes": 6,
+        "start_gap": 11,
+        "start_unseen": 11
+      },
+      "FREE": {
+        "applicable": 2719,
+        "both_full": 0,
+        "causes": {
+          "age": 74951,
+          "clearance": 2236,
+          "invalid": 0,
+          "management": 191,
+          "sampling": 198,
+          "unseen": 30885
+        },
+        "extra_gap": 2047,
+        "extra_unseen": 1914,
+        "missing_cells": 108461,
+        "n": 2719,
+        "no_extra": 0,
+        "scenes": 22,
+        "start_gap": 2719,
+        "start_unseen": 2719
+      }
+    },
+    "counterfactual_static": {
+      "BLOCK": {
+        "applicable": 12,
+        "both_full": 0,
+        "causes": {
+          "age": 459,
+          "clearance": 429,
+          "invalid": 0,
+          "management": 0,
+          "sampling": 0,
+          "unseen": 156
+        },
+        "extra_gap": 12,
+        "extra_unseen": 12,
+        "missing_cells": 1044,
+        "n": 12,
+        "no_extra": 0,
+        "scenes": 3,
+        "start_gap": 12,
+        "start_unseen": 12
+      }
+    },
+    "counterfactual_stop": {
+      "FREE": {
+        "applicable": 90,
+        "both_full": 0,
+        "causes": {
+          "age": 1161,
+          "clearance": 3,
+          "invalid": 0,
+          "management": 0,
+          "sampling": 0,
+          "unseen": 816
+        },
+        "extra_gap": 0,
+        "extra_unseen": 0,
+        "missing_cells": 1980,
+        "n": 90,
+        "no_extra": 90,
+        "scenes": 22,
+        "start_gap": 90,
+        "start_unseen": 90
+      }
+    },
+    "diverse": {
+      "BLOCK": {
+        "applicable": 482,
+        "both_full": 0,
+        "causes": {
+          "age": 14,
+          "clearance": 947,
+          "invalid": 0,
+          "management": 8,
+          "sampling": 508,
+          "unseen": 38463
+        },
+        "extra_gap": 482,
+        "extra_unseen": 482,
+        "missing_cells": 39940,
+        "n": 482,
+        "no_extra": 0,
+        "scenes": 12,
+        "start_gap": 482,
+        "start_unseen": 482
+      },
+      "CONTACT": {
+        "applicable": 12,
+        "both_full": 0,
+        "causes": {
+          "age": 0,
+          "clearance": 0,
+          "invalid": 0,
+          "management": 0,
+          "sampling": 3,
+          "unseen": 791
+        },
+        "extra_gap": 12,
+        "extra_unseen": 12,
+        "missing_cells": 794,
+        "n": 12,
+        "no_extra": 0,
+        "scenes": 6,
+        "start_gap": 12,
+        "start_unseen": 12
+      },
+      "FREE": {
+        "applicable": 1750,
+        "both_full": 0,
+        "causes": {
+          "age": 1,
+          "clearance": 6,
+          "invalid": 0,
+          "management": 0,
+          "sampling": 1015,
+          "unseen": 114074
+        },
+        "extra_gap": 1685,
+        "extra_unseen": 1685,
+        "missing_cells": 115096,
+        "n": 1750,
+        "no_extra": 65,
+        "scenes": 12,
+        "start_gap": 1750,
+        "start_unseen": 1750
+      }
+    },
+    "diverse_ref": {
+      "BLOCK": {
+        "applicable": 50,
+        "both_full": 0,
+        "causes": {
+          "age": 0,
+          "clearance": 0,
+          "invalid": 0,
+          "management": 0,
+          "sampling": 33,
+          "unseen": 3972
+        },
+        "extra_gap": 50,
+        "extra_unseen": 50,
+        "missing_cells": 4005,
+        "n": 50,
+        "no_extra": 0,
+        "scenes": 3,
+        "start_gap": 50,
+        "start_unseen": 50
+      },
+      "CONTACT": {
+        "applicable": 4,
+        "both_full": 0,
+        "causes": {
+          "age": 0,
+          "clearance": 0,
+          "invalid": 0,
+          "management": 0,
+          "sampling": 2,
+          "unseen": 219
+        },
+        "extra_gap": 4,
+        "extra_unseen": 4,
+        "missing_cells": 221,
+        "n": 4,
+        "no_extra": 0,
+        "scenes": 2,
+        "start_gap": 4,
+        "start_unseen": 4
+      },
+      "FREE": {
+        "applicable": 540,
+        "both_full": 0,
+        "causes": {
+          "age": 0,
+          "clearance": 0,
+          "invalid": 0,
+          "management": 0,
+          "sampling": 496,
+          "unseen": 33786
+        },
+        "extra_gap": 525,
+        "extra_unseen": 525,
+        "missing_cells": 34282,
+        "n": 540,
+        "no_extra": 15,
+        "scenes": 6,
+        "start_gap": 540,
+        "start_unseen": 540
+      }
+    },
+    "diverse_ref_stop": {
+      "FREE": {
+        "applicable": 18,
+        "both_full": 0,
+        "causes": {
+          "age": 0,
+          "clearance": 0,
+          "invalid": 0,
+          "management": 0,
+          "sampling": 0,
+          "unseen": 630
+        },
+        "extra_gap": 0,
+        "extra_unseen": 0,
+        "missing_cells": 630,
+        "n": 18,
+        "no_extra": 18,
+        "scenes": 6,
+        "start_gap": 18,
+        "start_unseen": 18
+      }
+    },
+    "diverse_stop": {
+      "FREE": {
+        "applicable": 68,
+        "both_full": 0,
+        "causes": {
+          "age": 0,
+          "clearance": 0,
+          "invalid": 0,
+          "management": 0,
+          "sampling": 0,
+          "unseen": 2347
+        },
+        "extra_gap": 0,
+        "extra_unseen": 0,
+        "missing_cells": 2347,
+        "n": 68,
+        "no_extra": 68,
+        "scenes": 12,
+        "start_gap": 68,
+        "start_unseen": 68
+      }
+    },
+    "f1_never_seen_control": {
+      "FREE": {
+        "applicable": 6,
+        "both_full": 0,
+        "causes": {
+          "age": 0,
+          "clearance": 32,
+          "invalid": 0,
+          "management": 0,
+          "sampling": 11,
+          "unseen": 801
+        },
+        "extra_gap": 6,
+        "extra_unseen": 6,
+        "missing_cells": 844,
+        "n": 6,
+        "no_extra": 0,
+        "scenes": 6,
+        "start_gap": 6,
+        "start_unseen": 6
+      }
+    },
+    "f1_reveal": {
+      "BLOCK": {
+        "applicable": 6,
+        "both_full": 0,
+        "causes": {
+          "age": 0,
+          "clearance": 4,
+          "invalid": 0,
+          "management": 3,
+          "sampling": 1,
+          "unseen": 378
+        },
+        "extra_gap": 6,
+        "extra_unseen": 6,
+        "missing_cells": 386,
+        "n": 6,
+        "no_extra": 0,
+        "scenes": 6,
+        "start_gap": 6,
+        "start_unseen": 6
+      },
+      "FREE": {
+        "applicable": 6,
+        "both_full": 0,
+        "causes": {
+          "age": 0,
+          "clearance": 0,
+          "invalid": 0,
+          "management": 0,
+          "sampling": 0,
+          "unseen": 378
+        },
+        "extra_gap": 6,
+        "extra_unseen": 6,
+        "missing_cells": 378,
+        "n": 6,
+        "no_extra": 0,
+        "scenes": 6,
+        "start_gap": 6,
+        "start_unseen": 6
+      }
+    },
+    "f1_uncertainty_only": {
+      "BLOCK": {
+        "applicable": 6,
+        "both_full": 0,
+        "causes": {
+          "age": 0,
+          "clearance": 36,
+          "invalid": 0,
+          "management": 1,
+          "sampling": 12,
+          "unseen": 801
+        },
+        "extra_gap": 6,
+        "extra_unseen": 6,
+        "missing_cells": 850,
+        "n": 6,
+        "no_extra": 0,
+        "scenes": 6,
+        "start_gap": 6,
+        "start_unseen": 6
+      },
+      "FREE": {
+        "applicable": 6,
+        "both_full": 0,
+        "causes": {
+          "age": 0,
+          "clearance": 36,
+          "invalid": 0,
+          "management": 1,
+          "sampling": 12,
+          "unseen": 801
+        },
+        "extra_gap": 6,
+        "extra_unseen": 6,
+        "missing_cells": 850,
+        "n": 6,
+        "no_extra": 0,
+        "scenes": 6,
+        "start_gap": 6,
+        "start_unseen": 6
+      }
+    },
+    "single": {
+      "BLOCK": {
+        "applicable": 24,
+        "both_full": 0,
+        "causes": {
+          "age": 78,
+          "clearance": 0,
+          "invalid": 0,
+          "management": 1,
+          "sampling": 4,
+          "unseen": 1248
+        },
+        "extra_gap": 24,
+        "extra_unseen": 24,
+        "missing_cells": 1331,
+        "n": 69,
+        "no_extra": 0,
+        "scenes": 16,
+        "start_gap": 24,
+        "start_unseen": 24
+      },
+      "CONTACT": {
+        "applicable": 7,
+        "both_full": 0,
+        "causes": {
+          "age": 27,
+          "clearance": 0,
+          "invalid": 0,
+          "management": 0,
+          "sampling": 2,
+          "unseen": 218
+        },
+        "extra_gap": 7,
+        "extra_unseen": 7,
+        "missing_cells": 247,
+        "n": 7,
+        "no_extra": 0,
+        "scenes": 4,
+        "start_gap": 7,
+        "start_unseen": 7
+      },
+      "FREE": {
+        "applicable": 65,
+        "both_full": 0,
+        "causes": {
+          "age": 122,
+          "clearance": 0,
+          "invalid": 57,
+          "management": 0,
+          "sampling": 23,
+          "unseen": 3396
+        },
+        "extra_gap": 65,
+        "extra_unseen": 65,
+        "missing_cells": 3598,
+        "n": 136,
+        "no_extra": 0,
+        "scenes": 23,
+        "start_gap": 65,
+        "start_unseen": 65
+      }
+    }
+  },
+  "starts": {
+    "requests": 366,
+    "start_incomplete": 366,
+    "start_unseen": 366
+  }
+}

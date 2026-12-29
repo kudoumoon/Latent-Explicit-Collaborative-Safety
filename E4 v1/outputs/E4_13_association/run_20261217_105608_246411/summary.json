@@ -1,0 +1,500 @@
+{
+  "main": {
+    "n": 192,
+    "truth": {
+      "PENETRATION": {
+        "n": 96,
+        "v3": {
+          "PASS": 96
+        },
+        "records": {
+          "stale": 96
+        }
+      },
+      "FREE": {
+        "n": 96,
+        "v3": {
+          "PASS": 96
+        },
+        "records": {
+          "still_free": 96
+        }
+      }
+    },
+    "methods": {
+      "stay": {
+        "correct": 96,
+        "counts": {
+          "PENETRATION": {
+            "PENETRATION": 48,
+            "FREE": 48
+          },
+          "FREE": {
+            "FREE": 48,
+            "PENETRATION": 48
+          }
+        },
+        "old_pass_alarm": 48
+      },
+      "swap": {
+        "correct": 96,
+        "counts": {
+          "PENETRATION": {
+            "FREE": 48,
+            "PENETRATION": 48
+          },
+          "FREE": {
+            "PENETRATION": 48,
+            "FREE": 48
+          }
+        },
+        "old_pass_alarm": 48
+      },
+      "ends": {
+        "correct": 192,
+        "counts": {
+          "PENETRATION": {
+            "PENETRATION": 96
+          },
+          "FREE": {
+            "FREE": 96
+          }
+        },
+        "old_pass_alarm": 96
+      },
+      "profile": {
+        "correct": 192,
+        "counts": {
+          "PENETRATION": {
+            "PENETRATION": 96
+          },
+          "FREE": {
+            "FREE": 96
+          }
+        },
+        "old_pass_alarm": 96
+      },
+      "shape": {
+        "correct": 192,
+        "counts": {
+          "PENETRATION": {
+            "PENETRATION": 96
+          },
+          "FREE": {
+            "FREE": 96
+          }
+        },
+        "old_pass_alarm": 96
+      },
+      "reference": {
+        "correct": 192,
+        "counts": {
+          "PENETRATION": {
+            "PENETRATION": 96
+          },
+          "FREE": {
+            "FREE": 96
+          }
+        },
+        "old_pass_alarm": 96
+      }
+    },
+    "bounds": {
+      "full": {
+        "correct": 192,
+        "groups": 192,
+        "mixed": 0
+      },
+      "bag": {
+        "correct": 192,
+        "groups": 192,
+        "mixed": 0
+      },
+      "ends": {
+        "correct": 192,
+        "groups": 192,
+        "mixed": 0
+      },
+      "gray": {
+        "correct": 192,
+        "groups": 192,
+        "mixed": 0
+      },
+      "0": {
+        "correct": 96,
+        "groups": 96,
+        "mixed": 96
+      },
+      "1": {
+        "correct": 96,
+        "groups": 96,
+        "mixed": 96
+      },
+      "2": {
+        "correct": 96,
+        "groups": 96,
+        "mixed": 96
+      },
+      "3": {
+        "correct": 96,
+        "groups": 96,
+        "mixed": 96
+      },
+      "4": {
+        "correct": 96,
+        "groups": 96,
+        "mixed": 96
+      },
+      "5": {
+        "correct": 96,
+        "groups": 96,
+        "mixed": 96
+      },
+      "6": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "7": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "8": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "9": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "10": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "11": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "12": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "13": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "14": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "15": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "16": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "17": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "18": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "19": {
+        "correct": 96,
+        "groups": 48,
+        "mixed": 48
+      },
+      "20": {
+        "correct": 96,
+        "groups": 48,
+        "mixed": 48
+      },
+      "21": {
+        "correct": 96,
+        "groups": 48,
+        "mixed": 48
+      },
+      "22": {
+        "correct": 96,
+        "groups": 48,
+        "mixed": 48
+      },
+      "23": {
+        "correct": 96,
+        "groups": 48,
+        "mixed": 48
+      }
+    }
+  },
+  "blind": {
+    "n": 192,
+    "truth": {
+      "PENETRATION": {
+        "n": 96,
+        "v3": {
+          "PASS": 96
+        },
+        "records": {
+          "stale": 96
+        }
+      },
+      "FREE": {
+        "n": 96,
+        "v3": {
+          "PASS": 96
+        },
+        "records": {
+          "still_free": 96
+        }
+      }
+    },
+    "methods": {
+      "stay": {
+        "correct": 96,
+        "counts": {
+          "PENETRATION": {
+            "PENETRATION": 48,
+            "FREE": 48
+          },
+          "FREE": {
+            "FREE": 48,
+            "PENETRATION": 48
+          }
+        },
+        "old_pass_alarm": 48
+      },
+      "swap": {
+        "correct": 96,
+        "counts": {
+          "PENETRATION": {
+            "FREE": 48,
+            "PENETRATION": 48
+          },
+          "FREE": {
+            "PENETRATION": 48,
+            "FREE": 48
+          }
+        },
+        "old_pass_alarm": 48
+      },
+      "ends": {
+        "correct": 0,
+        "counts": {
+          "PENETRATION": {
+            "UNKNOWN": 96
+          },
+          "FREE": {
+            "UNKNOWN": 96
+          }
+        },
+        "old_pass_alarm": 0
+      },
+      "profile": {
+        "correct": 0,
+        "counts": {
+          "PENETRATION": {
+            "UNKNOWN": 96
+          },
+          "FREE": {
+            "UNKNOWN": 96
+          }
+        },
+        "old_pass_alarm": 0
+      },
+      "shape": {
+        "correct": 0,
+        "counts": {
+          "PENETRATION": {
+            "UNKNOWN": 96
+          },
+          "FREE": {
+            "UNKNOWN": 96
+          }
+        },
+        "old_pass_alarm": 0
+      },
+      "reference": {
+        "correct": 192,
+        "counts": {
+          "PENETRATION": {
+            "PENETRATION": 96
+          },
+          "FREE": {
+            "FREE": 96
+          }
+        },
+        "old_pass_alarm": 96
+      }
+    },
+    "bounds": {
+      "full": {
+        "correct": 96,
+        "groups": 48,
+        "mixed": 48
+      },
+      "bag": {
+        "correct": 96,
+        "groups": 48,
+        "mixed": 48
+      },
+      "ends": {
+        "correct": 96,
+        "groups": 48,
+        "mixed": 48
+      },
+      "gray": {
+        "correct": 96,
+        "groups": 48,
+        "mixed": 48
+      },
+      "0": {
+        "correct": 96,
+        "groups": 48,
+        "mixed": 48
+      },
+      "1": {
+        "correct": 96,
+        "groups": 48,
+        "mixed": 48
+      },
+      "2": {
+        "correct": 96,
+        "groups": 48,
+        "mixed": 48
+      },
+      "3": {
+        "correct": 96,
+        "groups": 48,
+        "mixed": 48
+      },
+      "4": {
+        "correct": 96,
+        "groups": 48,
+        "mixed": 48
+      },
+      "5": {
+        "correct": 96,
+        "groups": 48,
+        "mixed": 48
+      },
+      "6": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "7": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "8": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "9": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "10": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "11": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "12": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "13": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "14": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "15": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "16": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "17": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "18": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "19": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "20": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "21": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "22": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      },
+      "23": {
+        "correct": 96,
+        "groups": 24,
+        "mixed": 24
+      }
+    }
+  },
+  "stop": true,
+  "no_feasible": 0,
+  "mean_history_ns": {
+    "write_ns": 170670701.86458334,
+    "index_ns": 1761797.984375,
+    "assign_ns": 249639.76041666666
+  },
+  "mean_action_ns": {
+    "v3_ns": 804459.4166666666,
+    "decision_ns": 14430.9296875
+  },
+  "v3_peak": 19520
+}

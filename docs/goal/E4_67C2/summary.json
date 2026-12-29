@@ -1,0 +1,2282 @@
+{
+  "train_cells": 56160,
+  "dev_cells": 47190,
+  "train_groups": 14,
+  "counts": {
+    "BLOCK": {
+      "n": 139,
+      "supported": 105,
+      "no_projection": 0,
+      "support_no_projection": 0,
+      "cp_no_address": 8
+    },
+    "STOP": {
+      "n": 23,
+      "supported": 0,
+      "no_projection": 23,
+      "support_no_projection": 0,
+      "cp_no_address": 23
+    },
+    "FREE": {
+      "n": 617,
+      "supported": 0,
+      "no_projection": 0,
+      "support_no_projection": 0,
+      "cp_no_address": 117
+    },
+    "mirror": {
+      "n": 55,
+      "exclusive_available": 35,
+      "block_first": 26
+    },
+    "CONTACT": {
+      "n": 3,
+      "supported": 0,
+      "no_projection": 0,
+      "support_no_projection": 0,
+      "cp_no_address": 0
+    }
+  },
+  "metrics": {
+    "hist_loss": {
+      "n": 23,
+      "groups": 11,
+      "by_method": {
+        "prior": {
+          "total": 11.790795770442598,
+          "macro": 0.5065896934127289,
+          "cp_delta": -0.020103061776580253,
+          "positive": 1,
+          "negative": 10,
+          "leave": [
+            -0.022142037216242787,
+            -0.013028576346341558
+          ]
+        },
+        "uniform": {
+          "total": 12.088018151820068,
+          "macro": 0.519253379049226,
+          "cp_delta": -0.032766747413077314,
+          "positive": 1,
+          "negative": 10,
+          "leave": [
+            -0.03609634046197079,
+            -0.02403091032381196
+          ]
+        },
+        "C": {
+          "total": 11.352438658329755,
+          "macro": 0.48706447685868715,
+          "cp_delta": -0.0005778452225386098,
+          "positive": 3,
+          "negative": 8,
+          "leave": [
+            -0.0014433664892161747,
+            -0.00021978929934555192
+          ]
+        },
+        "G": {
+          "total": 11.697243234403524,
+          "macro": 0.501803495211836,
+          "cp_delta": -0.015316863575687446,
+          "positive": 1,
+          "negative": 10,
+          "leave": [
+            -0.017138832759752837,
+            -0.010462238600801543
+          ]
+        },
+        "H": {
+          "total": 11.390459870899168,
+          "macro": 0.4886750619205457,
+          "cp_delta": -0.0021884302843970045,
+          "positive": 3,
+          "negative": 8,
+          "leave": [
+            -0.002609858849536123,
+            -0.0017388206770794612
+          ]
+        },
+        "P": {
+          "total": 11.470667057726118,
+          "macro": 0.4925773385343674,
+          "cp_delta": -0.006090706898218748,
+          "positive": 0,
+          "negative": 11,
+          "leave": [
+            -0.006587992360822015,
+            -0.00401018726416501
+          ]
+        },
+        "R": {
+          "total": 11.82040952061898,
+          "macro": 0.508053583446399,
+          "cp_delta": -0.021566951810250336,
+          "positive": 1,
+          "negative": 10,
+          "leave": [
+            -0.02395506092307122,
+            -0.014908323561728071
+          ]
+        },
+        "V": {
+          "total": 11.797867760132435,
+          "macro": 0.5065862232580627,
+          "cp_delta": -0.020099591621914138,
+          "positive": 1,
+          "negative": 10,
+          "leave": [
+            -0.02267743770490719,
+            -0.014815969147947684
+          ]
+        },
+        "CP": {
+          "total": 11.336086133659887,
+          "macro": 0.4864866316361486,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CG": {
+          "total": 11.566009246657458,
+          "macro": 0.4966994934475482,
+          "cp_delta": -0.010212861811399677,
+          "positive": 5,
+          "negative": 6,
+          "leave": [
+            -0.01185707597555194,
+            -0.001086789906177471
+          ]
+        },
+        "Cwrong": {
+          "total": 11.38630999942158,
+          "macro": 0.48853518687390574,
+          "cp_delta": -0.0020485552377571647,
+          "positive": 3,
+          "negative": 8,
+          "leave": [
+            -0.0026247682642249136,
+            -0.0011873175225166842
+          ]
+        },
+        "add": {
+          "total": 11.375391708124061,
+          "macro": 0.4881682005519536,
+          "cp_delta": -0.0016815689158049439,
+          "positive": 3,
+          "negative": 8,
+          "leave": [
+            -0.00216646385290335,
+            -0.0013858006061007566
+          ]
+        },
+        "shift": {
+          "total": 11.843082235743978,
+          "macro": 0.5080015505117085,
+          "cp_delta": -0.021514918875559893,
+          "positive": 2,
+          "negative": 9,
+          "leave": [
+            -0.023721589784777536,
+            -0.018505522969305337
+          ]
+        },
+        "measured": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.4864866316361486,
+          "positive": 11,
+          "negative": 0,
+          "leave": [
+            0.4516135386138885,
+            0.5021579000508847
+          ]
+        }
+      }
+    },
+    "BLOCK": {
+      "n": 139,
+      "groups": 9,
+      "by_method": {
+        "prior": {
+          "total": 64.0,
+          "macro": 0.33161702372228685,
+          "cp_delta": 0.15959524117418858,
+          "positive": 7,
+          "negative": 0,
+          "leave": [
+            0.11704464632096215,
+            0.17954464632096215
+          ]
+        },
+        "uniform": {
+          "total": 67.0,
+          "macro": 0.3549733944470786,
+          "cp_delta": 0.13623887044939678,
+          "positive": 6,
+          "negative": 0,
+          "leave": [
+            0.09076872925557139,
+            0.1532687292555714
+          ]
+        },
+        "C": {
+          "total": 83.0,
+          "macro": 0.51743058848322,
+          "cp_delta": -0.026218323586744648,
+          "positive": 2,
+          "negative": 2,
+          "leave": [
+            -0.03991228070175439,
+            0.012171052631578937
+          ]
+        },
+        "G": {
+          "total": 64.0,
+          "macro": 0.4106448553816975,
+          "cp_delta": 0.08056740951477794,
+          "positive": 5,
+          "negative": 1,
+          "leave": [
+            0.03800675675675676,
+            0.13230500237079185
+          ]
+        },
+        "H": {
+          "total": 86.0,
+          "macro": 0.5044676255202571,
+          "cp_delta": -0.01325536062378168,
+          "positive": 0,
+          "negative": 2,
+          "leave": [
+            -0.01491228070175439,
+            -0.006578947368421059
+          ]
+        },
+        "P": {
+          "total": 77.0,
+          "macro": 0.4509640022797918,
+          "cp_delta": 0.04024826261668367,
+          "positive": 5,
+          "negative": 0,
+          "leave": [
+            0.029654295443769133,
+            0.04527929544376913
+          ]
+        },
+        "R": {
+          "total": 64.0,
+          "macro": 0.38175807386333704,
+          "cp_delta": 0.1094541910331384,
+          "positive": 4,
+          "negative": 0,
+          "leave": [
+            0.07708333333333334,
+            0.1231359649122807
+          ]
+        },
+        "V": {
+          "total": 64.0,
+          "macro": 0.3494451389188231,
+          "cp_delta": 0.1417671259776523,
+          "positive": 7,
+          "negative": 0,
+          "leave": [
+            0.12001433251433251,
+            0.15948801672485882
+          ]
+        },
+        "CP": {
+          "total": 84.0,
+          "macro": 0.4912122648964754,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CG": {
+          "total": 87.0,
+          "macro": 0.5517807280965176,
+          "cp_delta": -0.06056846320004213,
+          "positive": 2,
+          "negative": 3,
+          "leave": [
+            -0.07647285443338073,
+            -0.02647285443338073
+          ]
+        },
+        "Cwrong": {
+          "total": 80.0,
+          "macro": 0.5233760075865338,
+          "cp_delta": -0.03216374269005848,
+          "positive": 2,
+          "negative": 2,
+          "leave": [
+            -0.06249999999999999,
+            0.00548245614035088
+          ]
+        },
+        "add": {
+          "total": 82.0,
+          "macro": 0.480393551446183,
+          "cp_delta": 0.010818713450292387,
+          "positive": 2,
+          "negative": 1,
+          "leave": [
+            0.0017543859649122723,
+            0.018749999999999996
+          ]
+        },
+        "shift": {
+          "total": 46.0,
+          "macro": 0.28196833196833193,
+          "cp_delta": 0.20924393292814347,
+          "positive": 6,
+          "negative": 0,
+          "leave": [
+            0.1696099508599509,
+            0.2353994245441614
+          ]
+        },
+        "measured": {
+          "total": 105.0,
+          "macro": 0.7289605394868552,
+          "cp_delta": -0.23774827459037987,
+          "positive": 0,
+          "negative": 5,
+          "leave": [
+            -0.26746680891417735,
+            -0.14246680891417735
+          ]
+        }
+      }
+    },
+    "BLOCK_supported": {
+      "n": 105,
+      "groups": 8,
+      "by_method": {
+        "prior": {
+          "total": 64.0,
+          "macro": 0.45595267188009125,
+          "cp_delta": 0.2508125610948192,
+          "positive": 7,
+          "negative": 0,
+          "leave": [
+            0.2152143555369362,
+            0.28664292696550764
+          ]
+        },
+        "uniform": {
+          "total": 67.0,
+          "macro": 0.4895385304659498,
+          "cp_delta": 0.2172267025089606,
+          "positive": 6,
+          "negative": 0,
+          "leave": [
+            0.1768305171530978,
+            0.24825908858166926
+          ]
+        },
+        "C": {
+          "total": 83.0,
+          "macro": 0.7116263440860214,
+          "cp_delta": -0.004861111111111101,
+          "positive": 2,
+          "negative": 2,
+          "leave": [
+            -0.041269841269841255,
+            0.042063492063492074
+          ]
+        },
+        "G": {
+          "total": 64.0,
+          "macro": 0.531339605734767,
+          "cp_delta": 0.17542562724014338,
+          "positive": 5,
+          "negative": 1,
+          "leave": [
+            0.12112135176651306,
+            0.24810547875064004
+          ]
+        },
+        "H": {
+          "total": 86.0,
+          "macro": 0.7289874551971326,
+          "cp_delta": -0.022222222222222213,
+          "positive": 0,
+          "negative": 2,
+          "leave": [
+            -0.025396825396825386,
+            -0.009523809523809521
+          ]
+        },
+        "P": {
+          "total": 77.0,
+          "macro": 0.6222721163245357,
+          "cp_delta": 0.08449311665037473,
+          "positive": 5,
+          "negative": 0,
+          "leave": [
+            0.04299213331471398,
+            0.09656356188614255
+          ]
+        },
+        "R": {
+          "total": 64.0,
+          "macro": 0.4921818996415771,
+          "cp_delta": 0.21458333333333335,
+          "positive": 4,
+          "negative": 0,
+          "leave": [
+            0.1380952380952381,
+            0.24523809523809526
+          ]
+        },
+        "V": {
+          "total": 64.0,
+          "macro": 0.4826653633105246,
+          "cp_delta": 0.22409986966438578,
+          "positive": 7,
+          "negative": 0,
+          "leave": [
+            0.1846855653307266,
+            0.256114136759298
+          ]
+        },
+        "CP": {
+          "total": 84.0,
+          "macro": 0.7067652329749103,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CG": {
+          "total": 87.0,
+          "macro": 0.7695564516129032,
+          "cp_delta": -0.06279121863799281,
+          "positive": 2,
+          "negative": 3,
+          "leave": [
+            -0.08763440860215052,
+            -0.024142345110087022
+          ]
+        },
+        "Cwrong": {
+          "total": 80.0,
+          "macro": 0.7150985663082436,
+          "cp_delta": -0.008333333333333331,
+          "positive": 2,
+          "negative": 2,
+          "leave": [
+            -0.04761904761904761,
+            0.03809523809523809
+          ]
+        },
+        "add": {
+          "total": 82.0,
+          "macro": 0.6699596774193548,
+          "cp_delta": 0.036805555555555564,
+          "positive": 2,
+          "negative": 1,
+          "leave": [
+            0.006349206349206359,
+            0.05158730158730159
+          ]
+        },
+        "shift": {
+          "total": 46.0,
+          "macro": 0.347242587161942,
+          "cp_delta": 0.3595226458129684,
+          "positive": 6,
+          "negative": 0,
+          "leave": [
+            0.2858830237862496,
+            0.4108830237862496
+          ]
+        },
+        "measured": {
+          "total": 105.0,
+          "macro": 1.0,
+          "cp_delta": -0.2932347670250896,
+          "positive": 0,
+          "negative": 5,
+          "leave": [
+            -0.33512544802867383,
+            -0.19226830517153098
+          ]
+        }
+      }
+    },
+    "STOP": {
+      "n": 23,
+      "groups": 11,
+      "by_method": {
+        "prior": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "uniform": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "C": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "G": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "H": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "P": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "R": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "V": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CP": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CG": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "Cwrong": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "add": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "shift": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "measured": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "FREE": {
+      "n": 617,
+      "groups": 11,
+      "by_method": {
+        "prior": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "uniform": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "C": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "G": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "H": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "P": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "R": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "V": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CP": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CG": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "Cwrong": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "add": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "shift": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "measured": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "mirror_rank": {
+      "n": 55,
+      "groups": 9,
+      "by_method": {
+        "prior": {
+          "total": 33.0,
+          "macro": 0.6601307189542484,
+          "cp_delta": 0.11764705882352941,
+          "positive": 2,
+          "negative": 0,
+          "leave": [
+            0.00735294117647059,
+            0.1323529411764706
+          ]
+        },
+        "uniform": {
+          "total": 32.5,
+          "macro": 0.6568627450980392,
+          "cp_delta": 0.12091503267973858,
+          "positive": 2,
+          "negative": 0,
+          "leave": [
+            0.011029411764705899,
+            0.1360294117647059
+          ]
+        },
+        "C": {
+          "total": 35.0,
+          "macro": 0.7777777777777778,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "G": {
+          "total": 32.0,
+          "macro": 0.6535947712418301,
+          "cp_delta": 0.12418300653594772,
+          "positive": 2,
+          "negative": 0,
+          "leave": [
+            0.01470588235294118,
+            0.13970588235294118
+          ]
+        },
+        "H": {
+          "total": 34.0,
+          "macro": 0.7712418300653595,
+          "cp_delta": 0.006535947712418302,
+          "positive": 1,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.00735294117647059
+          ]
+        },
+        "P": {
+          "total": 34.0,
+          "macro": 0.7712418300653595,
+          "cp_delta": 0.006535947712418302,
+          "positive": 1,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.00735294117647059
+          ]
+        },
+        "R": {
+          "total": 31.0,
+          "macro": 0.6333333333333333,
+          "cp_delta": 0.14444444444444446,
+          "positive": 2,
+          "negative": 0,
+          "leave": [
+            0.037500000000000006,
+            0.1625
+          ]
+        },
+        "V": {
+          "total": 29.0,
+          "macro": 0.615686274509804,
+          "cp_delta": 0.16209150326797384,
+          "positive": 3,
+          "negative": 0,
+          "leave": [
+            0.05735294117647058,
+            0.18235294117647058
+          ]
+        },
+        "CP": {
+          "total": 35.0,
+          "macro": 0.7777777777777778,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CG": {
+          "total": 35.0,
+          "macro": 0.7777777777777778,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "Cwrong": {
+          "total": 35.0,
+          "macro": 0.7777777777777778,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "add": {
+          "total": 35.0,
+          "macro": 0.7777777777777778,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "shift": {
+          "total": 27.0,
+          "macro": 0.5535947712418301,
+          "cp_delta": 0.2241830065359477,
+          "positive": 4,
+          "negative": 0,
+          "leave": [
+            0.12720588235294117,
+            0.25220588235294117
+          ]
+        },
+        "measured": {
+          "total": 48.0,
+          "macro": 0.8703703703703705,
+          "cp_delta": -0.0925925925925926,
+          "positive": 1,
+          "negative": 2,
+          "leave": [
+            -0.16666666666666669,
+            0.0
+          ]
+        }
+      }
+    },
+    "mirror_tie": {
+      "n": 55,
+      "groups": 9,
+      "by_method": {
+        "prior": {
+          "total": 2.0,
+          "macro": 0.013071895424836602,
+          "cp_delta": -0.013071895424836602,
+          "positive": 0,
+          "negative": 1,
+          "leave": [
+            -0.014705882352941176,
+            0.0
+          ]
+        },
+        "uniform": {
+          "total": 1.0,
+          "macro": 0.006535947712418301,
+          "cp_delta": -0.006535947712418301,
+          "positive": 0,
+          "negative": 1,
+          "leave": [
+            -0.007352941176470588,
+            0.0
+          ]
+        },
+        "C": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "G": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "H": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "P": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "R": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "V": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CP": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CG": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "Cwrong": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "add": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "shift": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "measured": {
+          "total": 14.0,
+          "macro": 0.25925925925925924,
+          "cp_delta": -0.25925925925925924,
+          "positive": 0,
+          "negative": 3,
+          "leave": [
+            -0.29166666666666663,
+            -0.16666666666666663
+          ]
+        }
+      }
+    },
+    "mirror_same": {
+      "n": 55,
+      "groups": 9,
+      "by_method": {
+        "prior": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "uniform": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "C": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "G": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "H": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "P": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "R": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "V": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CP": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CG": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "Cwrong": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "add": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "shift": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "measured": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "mirror_both": {
+      "n": 55,
+      "groups": 9,
+      "by_method": {
+        "prior": {
+          "total": 47.0,
+          "macro": 0.9035947712418301,
+          "cp_delta": -0.1388888888888889,
+          "positive": 0,
+          "negative": 2,
+          "leave": [
+            -0.15625,
+            -0.03125
+          ]
+        },
+        "uniform": {
+          "total": 55.0,
+          "macro": 1.0,
+          "cp_delta": -0.23529411764705882,
+          "positive": 0,
+          "negative": 3,
+          "leave": [
+            -0.2647058823529412,
+            -0.13970588235294118
+          ]
+        },
+        "C": {
+          "total": 43.0,
+          "macro": 0.7647058823529412,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "G": {
+          "total": 45.0,
+          "macro": 0.8758169934640523,
+          "cp_delta": -0.1111111111111111,
+          "positive": 0,
+          "negative": 1,
+          "leave": [
+            -0.125,
+            0.0
+          ]
+        },
+        "H": {
+          "total": 45.0,
+          "macro": 0.792483660130719,
+          "cp_delta": -0.027777777777777776,
+          "positive": 0,
+          "negative": 1,
+          "leave": [
+            -0.03125,
+            0.0
+          ]
+        },
+        "P": {
+          "total": 45.0,
+          "macro": 0.792483660130719,
+          "cp_delta": -0.027777777777777776,
+          "positive": 0,
+          "negative": 1,
+          "leave": [
+            -0.03125,
+            0.0
+          ]
+        },
+        "R": {
+          "total": 47.0,
+          "macro": 0.9035947712418301,
+          "cp_delta": -0.1388888888888889,
+          "positive": 0,
+          "negative": 2,
+          "leave": [
+            -0.15625,
+            -0.03125
+          ]
+        },
+        "V": {
+          "total": 47.0,
+          "macro": 0.9035947712418301,
+          "cp_delta": -0.1388888888888889,
+          "positive": 0,
+          "negative": 2,
+          "leave": [
+            -0.15625,
+            -0.03125
+          ]
+        },
+        "CP": {
+          "total": 43.0,
+          "macro": 0.7647058823529412,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CG": {
+          "total": 42.0,
+          "macro": 0.7091503267973857,
+          "cp_delta": 0.05555555555555555,
+          "positive": 1,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0625
+          ]
+        },
+        "Cwrong": {
+          "total": 44.0,
+          "macro": 0.8202614379084968,
+          "cp_delta": -0.05555555555555555,
+          "positive": 1,
+          "negative": 1,
+          "leave": [
+            -0.125,
+            0.0625
+          ]
+        },
+        "add": {
+          "total": 45.0,
+          "macro": 0.792483660130719,
+          "cp_delta": -0.027777777777777776,
+          "positive": 0,
+          "negative": 1,
+          "leave": [
+            -0.03125,
+            0.0
+          ]
+        },
+        "shift": {
+          "total": 47.0,
+          "macro": 0.9035947712418301,
+          "cp_delta": -0.1388888888888889,
+          "positive": 0,
+          "negative": 2,
+          "leave": [
+            -0.15625,
+            -0.03125
+          ]
+        },
+        "measured": {
+          "total": 2.0,
+          "macro": 0.12037037037037036,
+          "cp_delta": 0.6443355119825708,
+          "positive": 6,
+          "negative": 0,
+          "leave": [
+            0.5998774509803921,
+            0.7248774509803921
+          ]
+        }
+      }
+    },
+    "mirror_exclusive": {
+      "n": 55,
+      "groups": 9,
+      "by_method": {
+        "prior": {
+          "total": 13.0,
+          "macro": 0.13159041394335513,
+          "cp_delta": 0.18921568627450983,
+          "positive": 4,
+          "negative": 0,
+          "leave": [
+            0.08786764705882355,
+            0.21286764705882355
+          ]
+        },
+        "uniform": {
+          "total": 17.0,
+          "macro": 0.16775599128540306,
+          "cp_delta": 0.15305010893246188,
+          "positive": 3,
+          "negative": 0,
+          "leave": [
+            0.04718137254901961,
+            0.1721813725490196
+          ]
+        },
+        "C": {
+          "total": 24.0,
+          "macro": 0.31808278867102396,
+          "cp_delta": 0.0027233115468409614,
+          "positive": 1,
+          "negative": 1,
+          "leave": [
+            -0.00735294117647059,
+            0.010416666666666671
+          ]
+        },
+        "G": {
+          "total": 15.0,
+          "macro": 0.19825708061002179,
+          "cp_delta": 0.12254901960784315,
+          "positive": 3,
+          "negative": 1,
+          "leave": [
+            0.01286764705882354,
+            0.20036764705882354
+          ]
+        },
+        "H": {
+          "total": 26.0,
+          "macro": 0.33660130718954245,
+          "cp_delta": -0.01579520697167756,
+          "positive": 0,
+          "negative": 2,
+          "leave": [
+            -0.017769607843137254,
+            -0.00735294117647059
+          ]
+        },
+        "P": {
+          "total": 22.0,
+          "macro": 0.30043572984749456,
+          "cp_delta": 0.020370370370370372,
+          "positive": 2,
+          "negative": 0,
+          "leave": [
+            0.010416666666666671,
+            0.02291666666666667
+          ]
+        },
+        "R": {
+          "total": 14.0,
+          "macro": 0.1427015250544662,
+          "cp_delta": 0.1781045751633987,
+          "positive": 3,
+          "negative": 0,
+          "leave": [
+            0.07536764705882354,
+            0.20036764705882354
+          ]
+        },
+        "V": {
+          "total": 16.0,
+          "macro": 0.15206971677559913,
+          "cp_delta": 0.1687363834422658,
+          "positive": 4,
+          "negative": 0,
+          "leave": [
+            0.06482843137254901,
+            0.189828431372549
+          ]
+        },
+        "CP": {
+          "total": 24.0,
+          "macro": 0.32080610021786493,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CG": {
+          "total": 24.0,
+          "macro": 0.42265795206971674,
+          "cp_delta": -0.10185185185185185,
+          "positive": 1,
+          "negative": 1,
+          "leave": [
+            -0.125,
+            0.010416666666666671
+          ]
+        },
+        "Cwrong": {
+          "total": 21.0,
+          "macro": 0.40305010893246185,
+          "cp_delta": -0.08224400871459696,
+          "positive": 2,
+          "negative": 1,
+          "leave": [
+            -0.11458333333333334,
+            0.03247549019607843
+          ]
+        },
+        "add": {
+          "total": 24.0,
+          "macro": 0.31808278867102396,
+          "cp_delta": 0.0027233115468409614,
+          "positive": 1,
+          "negative": 1,
+          "leave": [
+            -0.00735294117647059,
+            0.010416666666666671
+          ]
+        },
+        "shift": {
+          "total": 9.0,
+          "macro": 0.09629629629629628,
+          "cp_delta": 0.2245098039215686,
+          "positive": 4,
+          "negative": 0,
+          "leave": [
+            0.1275735294117647,
+            0.2525735294117647
+          ]
+        },
+        "measured": {
+          "total": 35.0,
+          "macro": 0.696078431372549,
+          "cp_delta": -0.37527233115468406,
+          "positive": 0,
+          "negative": 5,
+          "leave": [
+            -0.42218137254901955,
+            -0.29718137254901955
+          ]
+        }
+      }
+    },
+    "mirror_strict": {
+      "n": 55,
+      "groups": 9,
+      "by_method": {
+        "prior": {
+          "total": 9.0,
+          "macro": 0.1,
+          "cp_delta": 0.17450980392156865,
+          "positive": 3,
+          "negative": 0,
+          "leave": [
+            0.07132352941176473,
+            0.19632352941176473
+          ]
+        },
+        "uniform": {
+          "total": 11.0,
+          "macro": 0.11764705882352941,
+          "cp_delta": 0.1568627450980392,
+          "positive": 2,
+          "negative": 0,
+          "leave": [
+            0.0514705882352941,
+            0.1764705882352941
+          ]
+        },
+        "C": {
+          "total": 20.0,
+          "macro": 0.28104575163398693,
+          "cp_delta": -0.006535947712418302,
+          "positive": 0,
+          "negative": 1,
+          "leave": [
+            -0.00735294117647059,
+            0.0
+          ]
+        },
+        "G": {
+          "total": 11.0,
+          "macro": 0.16666666666666666,
+          "cp_delta": 0.10784313725490197,
+          "positive": 2,
+          "negative": 1,
+          "leave": [
+            -0.003676470588235295,
+            0.18382352941176472
+          ]
+        },
+        "H": {
+          "total": 20.0,
+          "macro": 0.28104575163398693,
+          "cp_delta": -0.006535947712418302,
+          "positive": 0,
+          "negative": 1,
+          "leave": [
+            -0.00735294117647059,
+            0.0
+          ]
+        },
+        "P": {
+          "total": 17.0,
+          "macro": 0.2568627450980392,
+          "cp_delta": 0.01764705882352941,
+          "positive": 2,
+          "negative": 0,
+          "leave": [
+            0.00735294117647059,
+            0.019852941176470587
+          ]
+        },
+        "R": {
+          "total": 9.0,
+          "macro": 0.09084967320261438,
+          "cp_delta": 0.18366013071895423,
+          "positive": 3,
+          "negative": 0,
+          "leave": [
+            0.08161764705882352,
+            0.20661764705882352
+          ]
+        },
+        "V": {
+          "total": 9.0,
+          "macro": 0.08627450980392157,
+          "cp_delta": 0.18823529411764703,
+          "positive": 3,
+          "negative": 0,
+          "leave": [
+            0.08676470588235291,
+            0.2117647058823529
+          ]
+        },
+        "CP": {
+          "total": 19.0,
+          "macro": 0.27450980392156865,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CG": {
+          "total": 20.0,
+          "macro": 0.38562091503267976,
+          "cp_delta": -0.1111111111111111,
+          "positive": 0,
+          "negative": 1,
+          "leave": [
+            -0.125,
+            0.0
+          ]
+        },
+        "Cwrong": {
+          "total": 17.0,
+          "macro": 0.3660130718954248,
+          "cp_delta": -0.0915032679738562,
+          "positive": 1,
+          "negative": 1,
+          "leave": [
+            -0.125,
+            0.02205882352941177
+          ]
+        },
+        "add": {
+          "total": 20.0,
+          "macro": 0.28104575163398693,
+          "cp_delta": -0.006535947712418302,
+          "positive": 0,
+          "negative": 1,
+          "leave": [
+            -0.00735294117647059,
+            0.0
+          ]
+        },
+        "shift": {
+          "total": 4.0,
+          "macro": 0.044444444444444446,
+          "cp_delta": 0.2300653594771242,
+          "positive": 3,
+          "negative": 0,
+          "leave": [
+            0.13382352941176473,
+            0.25882352941176473
+          ]
+        },
+        "measured": {
+          "total": 1.0,
+          "macro": 0.1111111111111111,
+          "cp_delta": 0.16339869281045752,
+          "positive": 2,
+          "negative": 0,
+          "leave": [
+            0.05882352941176472,
+            0.18382352941176472
+          ]
+        }
+      }
+    },
+    "CONTACT": {
+      "n": 3,
+      "groups": 2,
+      "by_method": {
+        "prior": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "uniform": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "C": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "G": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "H": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "P": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "R": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "V": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CP": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CG": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "Cwrong": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "add": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "shift": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "measured": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "F1": {
+      "n": 4,
+      "groups": 4,
+      "by_method": {
+        "prior": {
+          "total": 2.0,
+          "macro": 0.5,
+          "cp_delta": 0.5,
+          "positive": 4,
+          "negative": 0,
+          "leave": [
+            0.5,
+            0.5
+          ]
+        },
+        "uniform": {
+          "total": 2.0,
+          "macro": 0.5,
+          "cp_delta": 0.5,
+          "positive": 4,
+          "negative": 0,
+          "leave": [
+            0.5,
+            0.5
+          ]
+        },
+        "C": {
+          "total": 4.0,
+          "macro": 1.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "G": {
+          "total": 2.0,
+          "macro": 0.5,
+          "cp_delta": 0.5,
+          "positive": 4,
+          "negative": 0,
+          "leave": [
+            0.5,
+            0.5
+          ]
+        },
+        "H": {
+          "total": 4.0,
+          "macro": 1.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "P": {
+          "total": 3.0,
+          "macro": 0.75,
+          "cp_delta": 0.25,
+          "positive": 1,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.3333333333333333
+          ]
+        },
+        "R": {
+          "total": 2.0,
+          "macro": 0.5,
+          "cp_delta": 0.5,
+          "positive": 2,
+          "negative": 0,
+          "leave": [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        },
+        "V": {
+          "total": 2.0,
+          "macro": 0.5,
+          "cp_delta": 0.5,
+          "positive": 2,
+          "negative": 0,
+          "leave": [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        },
+        "CP": {
+          "total": 4.0,
+          "macro": 1.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CG": {
+          "total": 4.0,
+          "macro": 1.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "Cwrong": {
+          "total": 3.0,
+          "macro": 0.75,
+          "cp_delta": 0.25,
+          "positive": 1,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.3333333333333333
+          ]
+        },
+        "add": {
+          "total": 4.0,
+          "macro": 1.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "shift": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 1.0,
+          "positive": 4,
+          "negative": 0,
+          "leave": [
+            1.0,
+            1.0
+          ]
+        },
+        "measured": {
+          "total": 4.0,
+          "macro": 1.0,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "F1_margin": {
+      "n": 4,
+      "groups": 4,
+      "by_method": {
+        "prior": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.1408479035785858,
+          "positive": 4,
+          "negative": 0,
+          "leave": [
+            0.08864313596170974,
+            0.18054189768347798
+          ]
+        },
+        "uniform": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.1408479035785858,
+          "positive": 4,
+          "negative": 0,
+          "leave": [
+            0.08864313596170974,
+            0.18054189768347798
+          ]
+        },
+        "C": {
+          "total": 0.642845614179641,
+          "macro": 0.16071140354491026,
+          "cp_delta": -0.0198634999663245,
+          "positive": 1,
+          "negative": 3,
+          "leave": [
+            -0.03448821333195429,
+            -0.011527923862763356
+          ]
+        },
+        "G": {
+          "total": 0.0,
+          "macro": 0.0,
+          "cp_delta": 0.1408479035785858,
+          "positive": 4,
+          "negative": 0,
+          "leave": [
+            0.08864313596170974,
+            0.18054189768347798
+          ]
+        },
+        "H": {
+          "total": 0.63901114872157,
+          "macro": 0.1597527871803925,
+          "cp_delta": -0.01890488360180674,
+          "positive": 1,
+          "negative": 3,
+          "leave": [
+            -0.028017745257506572,
+            -0.012914983813691605
+          ]
+        },
+        "P": {
+          "total": 0.37702133148803874,
+          "macro": 0.09425533287200968,
+          "cp_delta": 0.04659257070657609,
+          "positive": 3,
+          "negative": 1,
+          "leave": [
+            0.029802020585024735,
+            0.06612288335717563
+          ]
+        },
+        "R": {
+          "total": -0.22916915891518058,
+          "macro": -0.057292289728795145,
+          "cp_delta": 0.19814019330738092,
+          "positive": 4,
+          "negative": 0,
+          "leave": [
+            0.08005516988878092,
+            0.25788809007048313
+          ]
+        },
+        "V": {
+          "total": -0.20923024549847494,
+          "macro": -0.052307561374618734,
+          "cp_delta": 0.19315546495320451,
+          "positive": 4,
+          "negative": 0,
+          "leave": [
+            0.09840149086822049,
+            0.2563366877855962
+          ]
+        },
+        "CP": {
+          "total": 0.5633916143143431,
+          "macro": 0.1408479035785858,
+          "cp_delta": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "leave": [
+            0.0,
+            0.0
+          ]
+        },
+        "CG": {
+          "total": 0.5145562557314263,
+          "macro": 0.12863906393285657,
+          "cp_delta": 0.012208839645729191,
+          "positive": 3,
+          "negative": 1,
+          "leave": [
+            0.0035099788968689003,
+            0.020941499543841946
+          ]
+        },
+        "Cwrong": {
+          "total": 0.4879889466034026,
+          "macro": 0.12199723665085065,
+          "cp_delta": 0.018850666927735127,
+          "positive": 4,
+          "negative": 0,
+          "leave": [
+            0.010893119153882228,
+            0.02416095921424825
+          ]
+        },
+        "add": {
+          "total": 0.5405655306505811,
+          "macro": 0.13514138266264528,
+          "cp_delta": 0.005706520915940497,
+          "positive": 3,
+          "negative": 1,
+          "leave": [
+            0.00034722373206417617,
+            0.011630525776335629
+          ]
+        },
+        "shift": {
+          "total": -0.13677836950719185,
+          "macro": -0.034194592376797964,
+          "cp_delta": 0.17504249595538374,
+          "positive": 4,
+          "negative": 0,
+          "leave": [
+            0.12298733510778974,
+            0.21494368604030764
+          ]
+        },
+        "measured": {
+          "total": 3.560546875,
+          "macro": 0.89013671875,
+          "cp_delta": -0.7492888151714143,
+          "positive": 0,
+          "negative": 4,
+          "leave": [
+            -0.819458102316522,
+            -0.6925423644887193
+          ]
+        }
+      }
+    }
+  }
+}

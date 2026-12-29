@@ -1,0 +1,75 @@
+{
+  "actions": 34,
+  "addresses": 144,
+  "dev": 90,
+  "fits": {
+    "H": {
+      "moment_residual": 2.7755575615628914e-16,
+      "risk": {
+        "iterations": 60,
+        "loss": 0.35116126533209024,
+        "residual": 9.08135545756028e-09
+      },
+      "source_residual": 2.2551405187698492e-17,
+      "variance_fraction": 0.6213986383860742
+    },
+    "Z": {
+      "moment_residual": 2.7755575615628914e-16,
+      "risk": {
+        "iterations": 57,
+        "loss": 0.3817019509923565,
+        "residual": 3.079757467496294e-09
+      },
+      "source_residual": 1.734723475976807e-17,
+      "variance_fraction": 1.0
+    },
+    "ray": {
+      "moment_residual": 2.7755575615628914e-16,
+      "risk": {
+        "iterations": 51,
+        "loss": 0.39877189743766317,
+        "residual": 6.06264406190736e-09
+      },
+      "source_residual": 1.734723475976807e-18
+    },
+    "rgb": {
+      "moment_residual": 2.7755575615628914e-16,
+      "risk": {
+        "iterations": 56,
+        "loss": 0.38552068940736683,
+        "residual": 7.545417216939785e-09
+      },
+      "source_residual": 1.0408340855860843e-17,
+      "variance_fraction": 0.9204597540275407
+    },
+    "shift": {
+      "moment_residual": 2.7755575615628914e-16,
+      "risk": {
+        "iterations": 60,
+        "loss": 0.3767584451358428,
+        "residual": 9.116807419998034e-09
+      },
+      "source_residual": 1.0408340855860843e-17,
+      "variance_fraction": 0.642431514940138
+    },
+    "shuffle": {
+      "moment_residual": 2.7755575615628914e-16,
+      "risk": {
+        "iterations": 63,
+        "loss": 0.37339695640424286,
+        "residual": 8.685088288308551e-09
+      },
+      "source_residual": 2.7755575615628914e-17,
+      "variance_fraction": 0.6210548071237554
+    }
+  },
+  "ridge": 0.001,
+  "train": 231,
+  "train_events": {
+    "excluded": 337,
+    "pairs": 1082448,
+    "positive": 6232,
+    "valid": 7517
+  },
+  "width": 32
+}

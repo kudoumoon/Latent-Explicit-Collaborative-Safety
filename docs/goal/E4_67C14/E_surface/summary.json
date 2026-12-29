@@ -1,0 +1,8192 @@
+{
+  "modes": [
+    "hold",
+    "query",
+    "linear",
+    "scheduled"
+  ],
+  "pair_order": [
+    "neither",
+    "FREE",
+    "BLOCK",
+    "both"
+  ],
+  "roles": {
+    "all": {
+      "block_by_scene": {
+        "0": {
+          "address_hits": [
+            0,
+            0,
+            62,
+            43
+          ],
+          "addresses": 12358,
+          "any_hits": [
+            0,
+            0,
+            3,
+            2
+          ],
+          "candidates": 34,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                31,
+                3,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                12296,
+                62,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                34,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                12358,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                32,
+                2,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                12315,
+                43,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                31,
+                0,
+                1,
+                2
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                12296,
+                0,
+                19,
+                43
+              ],
+              "shared_candidates": 2
+            },
+            "query_to_linear": {
+              "any_address": [
+                31,
+                3,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                12296,
+                62,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                32,
+                2,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                12315,
+                43,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 7
+        },
+        "1": {
+          "address_hits": [
+            123,
+            846,
+            1498,
+            1835
+          ],
+          "addresses": 6847,
+          "any_hits": [
+            5,
+            5,
+            10,
+            14
+          ],
+          "candidates": 14,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                1,
+                8,
+                3,
+                2
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                5237,
+                1487,
+                112,
+                11
+              ],
+              "shared_candidates": 2
+            },
+            "hold_to_query": {
+              "any_address": [
+                9,
+                0,
+                0,
+                5
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6001,
+                723,
+                0,
+                123
+              ],
+              "shared_candidates": 5
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                0,
+                9,
+                0,
+                5
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                4976,
+                1748,
+                36,
+                87
+              ],
+              "shared_candidates": 5
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                0,
+                4,
+                0,
+                10
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                4582,
+                767,
+                430,
+                1068
+              ],
+              "shared_candidates": 10
+            },
+            "query_to_linear": {
+              "any_address": [
+                1,
+                8,
+                3,
+                2
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                4633,
+                1368,
+                716,
+                130
+              ],
+              "shared_candidates": 2
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                0,
+                9,
+                0,
+                5
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                4745,
+                1256,
+                267,
+                579
+              ],
+              "shared_candidates": 5
+            }
+          },
+          "unsupported": 0
+        },
+        "10": {
+          "address_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "addresses": 0,
+          "any_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "candidates": 4,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                4,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                4,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                4,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                4,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                4,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                4,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 4
+        },
+        "11": {
+          "address_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "addresses": 0,
+          "any_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "candidates": 2,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 2
+        },
+        "12": {
+          "address_hits": [
+            1676,
+            2821,
+            1474,
+            1545
+          ],
+          "addresses": 8242,
+          "any_hits": [
+            7,
+            13,
+            16,
+            18
+          ],
+          "candidates": 18,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                0,
+                11,
+                2,
+                5
+              ],
+              "disjoint_both": 5,
+              "same_address": [
+                5092,
+                1474,
+                1676,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                0,
+                11,
+                5,
+                2
+              ],
+              "disjoint_both": 1,
+              "same_address": [
+                3756,
+                2810,
+                1665,
+                11
+              ],
+              "shared_candidates": 1
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                0,
+                11,
+                0,
+                7
+              ],
+              "disjoint_both": 7,
+              "same_address": [
+                5021,
+                1545,
+                1676,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                0,
+                2,
+                0,
+                16
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6690,
+                78,
+                7,
+                1467
+              ],
+              "shared_candidates": 16
+            },
+            "query_to_linear": {
+              "any_address": [
+                1,
+                4,
+                1,
+                12
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                4139,
+                1282,
+                2629,
+                192
+              ],
+              "shared_candidates": 9
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                0,
+                5,
+                0,
+                13
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                4096,
+                1325,
+                2601,
+                220
+              ],
+              "shared_candidates": 10
+            }
+          },
+          "unsupported": 0
+        },
+        "13": {
+          "address_hits": [
+            0,
+            0,
+            0,
+            284
+          ],
+          "addresses": 435,
+          "any_hits": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "candidates": 3,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                3,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                435,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                3,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                435,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                0,
+                3,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                151,
+                284,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                0,
+                3,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                151,
+                284,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                3,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                435,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                0,
+                3,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                151,
+                284,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 0
+        },
+        "14": {
+          "address_hits": [
+            515,
+            1517,
+            2675,
+            2840
+          ],
+          "addresses": 6254,
+          "any_hits": [
+            6,
+            6,
+            13,
+            15
+          ],
+          "candidates": 15,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                2,
+                7,
+                0,
+                6
+              ],
+              "disjoint_both": 1,
+              "same_address": [
+                3249,
+                2490,
+                330,
+                185
+              ],
+              "shared_candidates": 5
+            },
+            "hold_to_query": {
+              "any_address": [
+                9,
+                0,
+                0,
+                6
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                4617,
+                1122,
+                120,
+                395
+              ],
+              "shared_candidates": 6
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                0,
+                9,
+                0,
+                6
+              ],
+              "disjoint_both": 1,
+              "same_address": [
+                3292,
+                2447,
+                122,
+                393
+              ],
+              "shared_candidates": 5
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                0,
+                2,
+                0,
+                13
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                2940,
+                639,
+                474,
+                2201
+              ],
+              "shared_candidates": 13
+            },
+            "query_to_linear": {
+              "any_address": [
+                2,
+                7,
+                0,
+                6
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                2524,
+                2213,
+                1055,
+                462
+              ],
+              "shared_candidates": 6
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                0,
+                9,
+                0,
+                6
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                2877,
+                1860,
+                537,
+                980
+              ],
+              "shared_candidates": 6
+            }
+          },
+          "unsupported": 0
+        },
+        "15": {
+          "address_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "addresses": 0,
+          "any_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "candidates": 18,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                18,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                18,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                18,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                18,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                18,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                18,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 18
+        },
+        "16": {
+          "address_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "addresses": 0,
+          "any_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "candidates": 6,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                6,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                6,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                6,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                6,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                6,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                6,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 6
+        },
+        "17": {
+          "address_hits": [
+            0,
+            0,
+            5,
+            5
+          ],
+          "addresses": 118,
+          "any_hits": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "candidates": 2,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                0,
+                2,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                113,
+                5,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                118,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                0,
+                2,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                113,
+                5,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                0,
+                0,
+                0,
+                2
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                113,
+                0,
+                0,
+                5
+              ],
+              "shared_candidates": 2
+            },
+            "query_to_linear": {
+              "any_address": [
+                0,
+                2,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                113,
+                5,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                0,
+                2,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                113,
+                5,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 0
+        },
+        "18": {
+          "address_hits": [
+            33,
+            39,
+            117,
+            117
+          ],
+          "addresses": 365,
+          "any_hits": [
+            3,
+            6,
+            15,
+            15
+          ],
+          "candidates": 19,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                1,
+                15,
+                3,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                215,
+                117,
+                33,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                10,
+                6,
+                3,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                293,
+                39,
+                33,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                1,
+                15,
+                3,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                215,
+                117,
+                33,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                4,
+                0,
+                0,
+                15
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                248,
+                0,
+                0,
+                117
+              ],
+              "shared_candidates": 15
+            },
+            "query_to_linear": {
+              "any_address": [
+                4,
+                9,
+                0,
+                6
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                248,
+                78,
+                0,
+                39
+              ],
+              "shared_candidates": 6
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                4,
+                9,
+                0,
+                6
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                248,
+                78,
+                0,
+                39
+              ],
+              "shared_candidates": 6
+            }
+          },
+          "unsupported": 0
+        },
+        "19": {
+          "address_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "addresses": 0,
+          "any_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "candidates": 3,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                3,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                3,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                3,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                3,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                3,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                3,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 3
+        },
+        "2": {
+          "address_hits": [
+            249,
+            671,
+            318,
+            579
+          ],
+          "addresses": 8702,
+          "any_hits": [
+            6,
+            6,
+            4,
+            6
+          ],
+          "candidates": 7,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                1,
+                0,
+                2,
+                4
+              ],
+              "disjoint_both": 4,
+              "same_address": [
+                8135,
+                318,
+                249,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                1,
+                0,
+                0,
+                6
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                7918,
+                535,
+                113,
+                136
+              ],
+              "shared_candidates": 6
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                1,
+                0,
+                0,
+                6
+              ],
+              "disjoint_both": 2,
+              "same_address": [
+                7908,
+                545,
+                215,
+                34
+              ],
+              "shared_candidates": 4
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                1,
+                2,
+                0,
+                4
+              ],
+              "disjoint_both": 1,
+              "same_address": [
+                7995,
+                389,
+                128,
+                190
+              ],
+              "shared_candidates": 3
+            },
+            "query_to_linear": {
+              "any_address": [
+                1,
+                0,
+                2,
+                4
+              ],
+              "disjoint_both": 4,
+              "same_address": [
+                7713,
+                318,
+                671,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                1,
+                0,
+                0,
+                6
+              ],
+              "disjoint_both": 2,
+              "same_address": [
+                7706,
+                325,
+                417,
+                254
+              ],
+              "shared_candidates": 4
+            }
+          },
+          "unsupported": 1
+        },
+        "20": {
+          "address_hits": [
+            0,
+            0,
+            23,
+            23
+          ],
+          "addresses": 78,
+          "any_hits": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "candidates": 2,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                0,
+                2,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                55,
+                23,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                2,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                78,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                0,
+                2,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                55,
+                23,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                0,
+                0,
+                0,
+                2
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                55,
+                0,
+                0,
+                23
+              ],
+              "shared_candidates": 2
+            },
+            "query_to_linear": {
+              "any_address": [
+                0,
+                2,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                55,
+                23,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                0,
+                2,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                55,
+                23,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 0
+        },
+        "21": {
+          "address_hits": [
+            0,
+            0,
+            27,
+            27
+          ],
+          "addresses": 1062,
+          "any_hits": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "candidates": 1,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                1035,
+                27,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                1062,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                1035,
+                27,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                1035,
+                0,
+                0,
+                27
+              ],
+              "shared_candidates": 1
+            },
+            "query_to_linear": {
+              "any_address": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                1035,
+                27,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                1035,
+                27,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 0
+        },
+        "3": {
+          "address_hits": [
+            0,
+            0,
+            57,
+            136
+          ],
+          "addresses": 277,
+          "any_hits": [
+            0,
+            0,
+            2,
+            4
+          ],
+          "candidates": 5,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                3,
+                2,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                220,
+                57,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                5,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                277,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                1,
+                4,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                141,
+                136,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                1,
+                2,
+                0,
+                2
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                141,
+                79,
+                0,
+                57
+              ],
+              "shared_candidates": 2
+            },
+            "query_to_linear": {
+              "any_address": [
+                3,
+                2,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                220,
+                57,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                1,
+                4,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                141,
+                136,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 0
+        },
+        "4": {
+          "address_hits": [
+            0,
+            11,
+            58,
+            99
+          ],
+          "addresses": 272,
+          "any_hits": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "candidates": 3,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                1,
+                2,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                214,
+                58,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                2,
+                1,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                261,
+                11,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                0,
+                3,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                173,
+                99,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                0,
+                1,
+                0,
+                2
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                173,
+                41,
+                0,
+                58
+              ],
+              "shared_candidates": 2
+            },
+            "query_to_linear": {
+              "any_address": [
+                0,
+                2,
+                1,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                203,
+                58,
+                11,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                0,
+                2,
+                0,
+                1
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                173,
+                88,
+                0,
+                11
+              ],
+              "shared_candidates": 1
+            }
+          },
+          "unsupported": 0
+        },
+        "5": {
+          "address_hits": [
+            8092,
+            7373,
+            789,
+            3654
+          ],
+          "addresses": 31113,
+          "any_hits": [
+            19,
+            19,
+            9,
+            21
+          ],
+          "candidates": 22,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                3,
+                0,
+                10,
+                9
+              ],
+              "disjoint_both": 4,
+              "same_address": [
+                22278,
+                743,
+                8046,
+                46
+              ],
+              "shared_candidates": 5
+            },
+            "hold_to_query": {
+              "any_address": [
+                3,
+                0,
+                0,
+                19
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                20248,
+                2773,
+                3492,
+                4600
+              ],
+              "shared_candidates": 19
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                0,
+                3,
+                1,
+                18
+              ],
+              "disjoint_both": 2,
+              "same_address": [
+                21176,
+                1845,
+                6283,
+                1809
+              ],
+              "shared_candidates": 16
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                1,
+                12,
+                0,
+                9
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                27229,
+                3095,
+                230,
+                559
+              ],
+              "shared_candidates": 9
+            },
+            "query_to_linear": {
+              "any_address": [
+                3,
+                0,
+                10,
+                9
+              ],
+              "disjoint_both": 6,
+              "same_address": [
+                23038,
+                702,
+                7286,
+                87
+              ],
+              "shared_candidates": 3
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                0,
+                3,
+                1,
+                18
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                22747,
+                993,
+                4712,
+                2661
+              ],
+              "shared_candidates": 18
+            }
+          },
+          "unsupported": 0
+        },
+        "6": {
+          "address_hits": [
+            0,
+            0,
+            0,
+            105
+          ],
+          "addresses": 243,
+          "any_hits": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "candidates": 3,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                3,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                243,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                3,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                243,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                0,
+                3,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                138,
+                105,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                0,
+                3,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                138,
+                105,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                3,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                243,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                0,
+                3,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                138,
+                105,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 0
+        },
+        "7": {
+          "address_hits": [
+            0,
+            0,
+            409,
+            313
+          ],
+          "addresses": 4147,
+          "any_hits": [
+            0,
+            0,
+            5,
+            7
+          ],
+          "candidates": 7,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                2,
+                5,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                3738,
+                409,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                7,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                4147,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                0,
+                7,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                3834,
+                313,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                0,
+                2,
+                0,
+                5
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                3627,
+                111,
+                207,
+                202
+              ],
+              "shared_candidates": 5
+            },
+            "query_to_linear": {
+              "any_address": [
+                2,
+                5,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                3738,
+                409,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                0,
+                7,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                3834,
+                313,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 0
+        },
+        "8": {
+          "address_hits": [
+            595,
+            300,
+            66,
+            599
+          ],
+          "addresses": 14108,
+          "any_hits": [
+            10,
+            5,
+            2,
+            9
+          ],
+          "candidates": 34,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                23,
+                1,
+                9,
+                1
+              ],
+              "disjoint_both": 1,
+              "same_address": [
+                13447,
+                66,
+                595,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                22,
+                2,
+                7,
+                3
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                13306,
+                207,
+                502,
+                93
+              ],
+              "shared_candidates": 3
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                18,
+                6,
+                7,
+                3
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                13012,
+                501,
+                497,
+                98
+              ],
+              "shared_candidates": 3
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                25,
+                7,
+                0,
+                2
+              ],
+              "disjoint_both": 1,
+              "same_address": [
+                13459,
+                583,
+                50,
+                16
+              ],
+              "shared_candidates": 1
+            },
+            "query_to_linear": {
+              "any_address": [
+                29,
+                0,
+                3,
+                2
+              ],
+              "disjoint_both": 2,
+              "same_address": [
+                13742,
+                66,
+                300,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                25,
+                4,
+                0,
+                5
+              ],
+              "disjoint_both": 1,
+              "same_address": [
+                13457,
+                351,
+                52,
+                248
+              ],
+              "shared_candidates": 4
+            }
+          },
+          "unsupported": 0
+        },
+        "9": {
+          "address_hits": [
+            55,
+            356,
+            37,
+            305
+          ],
+          "addresses": 1428,
+          "any_hits": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "candidates": 6,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                2,
+                3,
+                1,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                1336,
+                37,
+                55,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                4,
+                1,
+                0,
+                1
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                1072,
+                301,
+                0,
+                55
+              ],
+              "shared_candidates": 1
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                1,
+                4,
+                0,
+                1
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                1078,
+                295,
+                45,
+                10
+              ],
+              "shared_candidates": 1
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                0,
+                3,
+                1,
+                2
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                1115,
+                276,
+                8,
+                29
+              ],
+              "shared_candidates": 2
+            },
+            "query_to_linear": {
+              "any_address": [
+                1,
+                3,
+                2,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                1035,
+                37,
+                356,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                1,
+                3,
+                0,
+                2
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                917,
+                155,
+                206,
+                150
+              ],
+              "shared_candidates": 2
+            }
+          },
+          "unsupported": 0
+        }
+      },
+      "block_by_slot": {
+        "0": {
+          "address_hits": [
+            414,
+            695,
+            410,
+            574
+          ],
+          "addresses": 4851,
+          "any_hits": [
+            31,
+            45,
+            48,
+            74
+          ],
+          "candidates": 228,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                158,
+                39,
+                22,
+                9
+              ],
+              "disjoint_both": 5,
+              "same_address": [
+                4062,
+                375,
+                379,
+                35
+              ],
+              "shared_candidates": 4
+            },
+            "hold_to_query": {
+              "any_address": [
+                175,
+                22,
+                8,
+                23
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                3977,
+                460,
+                179,
+                235
+              ],
+              "shared_candidates": 20
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                145,
+                52,
+                9,
+                22
+              ],
+              "disjoint_both": 4,
+              "same_address": [
+                4061,
+                376,
+                216,
+                198
+              ],
+              "shared_candidates": 18
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                152,
+                28,
+                2,
+                46
+              ],
+              "disjoint_both": 2,
+              "same_address": [
+                4194,
+                247,
+                83,
+                327
+              ],
+              "shared_candidates": 44
+            },
+            "query_to_linear": {
+              "any_address": [
+                157,
+                26,
+                23,
+                22
+              ],
+              "disjoint_both": 8,
+              "same_address": [
+                3791,
+                365,
+                650,
+                45
+              ],
+              "shared_candidates": 14
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                146,
+                37,
+                8,
+                37
+              ],
+              "disjoint_both": 7,
+              "same_address": [
+                3787,
+                369,
+                490,
+                205
+              ],
+              "shared_candidates": 30
+            }
+          },
+          "unsupported": 66
+        },
+        "1": {
+          "address_hits": [
+            417,
+            641,
+            392,
+            580
+          ],
+          "addresses": 4961,
+          "any_hits": [
+            29,
+            45,
+            53,
+            79
+          ],
+          "candidates": 228,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                156,
+                43,
+                19,
+                10
+              ],
+              "disjoint_both": 5,
+              "same_address": [
+                4175,
+                369,
+                394,
+                23
+              ],
+              "shared_candidates": 5
+            },
+            "hold_to_query": {
+              "any_address": [
+                175,
+                24,
+                8,
+                21
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                4122,
+                422,
+                198,
+                219
+              ],
+              "shared_candidates": 18
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                140,
+                59,
+                9,
+                20
+              ],
+              "disjoint_both": 4,
+              "same_address": [
+                4106,
+                438,
+                275,
+                142
+              ],
+              "shared_candidates": 16
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                147,
+                28,
+                2,
+                51
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                4308,
+                261,
+                73,
+                319
+              ],
+              "shared_candidates": 48
+            },
+            "query_to_linear": {
+              "any_address": [
+                152,
+                31,
+                23,
+                22
+              ],
+              "disjoint_both": 9,
+              "same_address": [
+                3953,
+                367,
+                616,
+                25
+              ],
+              "shared_candidates": 13
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                141,
+                42,
+                8,
+                37
+              ],
+              "disjoint_both": 8,
+              "same_address": [
+                3932,
+                388,
+                449,
+                192
+              ],
+              "shared_candidates": 29
+            }
+          },
+          "unsupported": 66
+        },
+        "10": {
+          "address_hits": [
+            1392,
+            1502,
+            739,
+            1405
+          ],
+          "addresses": 10356,
+          "any_hits": [
+            29,
+            41,
+            55,
+            86
+          ],
+          "candidates": 228,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                158,
+                41,
+                15,
+                14
+              ],
+              "disjoint_both": 14,
+              "same_address": [
+                8225,
+                739,
+                1392,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                187,
+                12,
+                0,
+                29
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                8348,
+                616,
+                506,
+                886
+              ],
+              "shared_candidates": 29
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                140,
+                59,
+                2,
+                27
+              ],
+              "disjoint_both": 6,
+              "same_address": [
+                7842,
+                1122,
+                1109,
+                283
+              ],
+              "shared_candidates": 21
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                140,
+                33,
+                2,
+                53
+              ],
+              "disjoint_both": 4,
+              "same_address": [
+                8764,
+                853,
+                187,
+                552
+              ],
+              "shared_candidates": 49
+            },
+            "query_to_linear": {
+              "any_address": [
+                153,
+                34,
+                20,
+                21
+              ],
+              "disjoint_both": 10,
+              "same_address": [
+                8209,
+                645,
+                1408,
+                94
+              ],
+              "shared_candidates": 11
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                140,
+                47,
+                2,
+                39
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                8138,
+                716,
+                813,
+                689
+              ],
+              "shared_candidates": 36
+            }
+          },
+          "unsupported": 81
+        },
+        "11": {
+          "address_hits": [
+            1537,
+            1579,
+            711,
+            1525
+          ],
+          "addresses": 10686,
+          "any_hits": [
+            39,
+            43,
+            53,
+            85
+          ],
+          "candidates": 228,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                157,
+                32,
+                18,
+                21
+              ],
+              "disjoint_both": 13,
+              "same_address": [
+                8455,
+                694,
+                1520,
+                17
+              ],
+              "shared_candidates": 8
+            },
+            "hold_to_query": {
+              "any_address": [
+                185,
+                4,
+                0,
+                39
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                8823,
+                326,
+                284,
+                1253
+              ],
+              "shared_candidates": 39
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                142,
+                47,
+                1,
+                38
+              ],
+              "disjoint_both": 5,
+              "same_address": [
+                8114,
+                1035,
+                1047,
+                490
+              ],
+              "shared_candidates": 33
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                140,
+                35,
+                3,
+                50
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                8988,
+                987,
+                173,
+                538
+              ],
+              "shared_candidates": 47
+            },
+            "query_to_linear": {
+              "any_address": [
+                153,
+                32,
+                22,
+                21
+              ],
+              "disjoint_both": 10,
+              "same_address": [
+                8439,
+                668,
+                1536,
+                43
+              ],
+              "shared_candidates": 11
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                141,
+                44,
+                2,
+                41
+              ],
+              "disjoint_both": 4,
+              "same_address": [
+                8298,
+                809,
+                863,
+                716
+              ],
+              "shared_candidates": 37
+            }
+          },
+          "unsupported": 80
+        },
+        "2": {
+          "address_hits": [
+            481,
+            739,
+            435,
+            592
+          ],
+          "addresses": 5236,
+          "any_hits": [
+            30,
+            45,
+            55,
+            82
+          ],
+          "candidates": 228,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                155,
+                43,
+                18,
+                12
+              ],
+              "disjoint_both": 8,
+              "same_address": [
+                4355,
+                400,
+                446,
+                35
+              ],
+              "shared_candidates": 4
+            },
+            "hold_to_query": {
+              "any_address": [
+                172,
+                26,
+                11,
+                19
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                4219,
+                536,
+                278,
+                203
+              ],
+              "shared_candidates": 16
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                139,
+                59,
+                7,
+                23
+              ],
+              "disjoint_both": 7,
+              "same_address": [
+                4271,
+                484,
+                373,
+                108
+              ],
+              "shared_candidates": 16
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                145,
+                28,
+                1,
+                54
+              ],
+              "disjoint_both": 4,
+              "same_address": [
+                4562,
+                239,
+                82,
+                353
+              ],
+              "shared_candidates": 50
+            },
+            "query_to_linear": {
+              "any_address": [
+                151,
+                32,
+                22,
+                23
+              ],
+              "disjoint_both": 9,
+              "same_address": [
+                4109,
+                388,
+                692,
+                47
+              ],
+              "shared_candidates": 14
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                140,
+                43,
+                6,
+                39
+              ],
+              "disjoint_both": 9,
+              "same_address": [
+                4096,
+                401,
+                548,
+                191
+              ],
+              "shared_candidates": 30
+            }
+          },
+          "unsupported": 62
+        },
+        "3": {
+          "address_hits": [
+            518,
+            757,
+            443,
+            626
+          ],
+          "addresses": 5675,
+          "any_hits": [
+            28,
+            45,
+            51,
+            75
+          ],
+          "candidates": 228,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                159,
+                41,
+                18,
+                10
+              ],
+              "disjoint_both": 6,
+              "same_address": [
+                4751,
+                406,
+                481,
+                37
+              ],
+              "shared_candidates": 4
+            },
+            "hold_to_query": {
+              "any_address": [
+                173,
+                27,
+                10,
+                18
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                4608,
+                549,
+                310,
+                208
+              ],
+              "shared_candidates": 15
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                145,
+                55,
+                8,
+                20
+              ],
+              "disjoint_both": 7,
+              "same_address": [
+                4642,
+                515,
+                407,
+                111
+              ],
+              "shared_candidates": 13
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                150,
+                27,
+                3,
+                48
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                4964,
+                268,
+                85,
+                358
+              ],
+              "shared_candidates": 45
+            },
+            "query_to_linear": {
+              "any_address": [
+                155,
+                28,
+                22,
+                23
+              ],
+              "disjoint_both": 13,
+              "same_address": [
+                4514,
+                404,
+                718,
+                39
+              ],
+              "shared_candidates": 10
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                146,
+                37,
+                7,
+                38
+              ],
+              "disjoint_both": 12,
+              "same_address": [
+                4497,
+                421,
+                552,
+                205
+              ],
+              "shared_candidates": 26
+            }
+          },
+          "unsupported": 64
+        },
+        "4": {
+          "address_hits": [
+            753,
+            1037,
+            602,
+            844
+          ],
+          "addresses": 6892,
+          "any_hits": [
+            32,
+            58,
+            72,
+            100
+          ],
+          "candidates": 228,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                135,
+                61,
+                21,
+                11
+              ],
+              "disjoint_both": 7,
+              "same_address": [
+                5582,
+                557,
+                708,
+                45
+              ],
+              "shared_candidates": 4
+            },
+            "hold_to_query": {
+              "any_address": [
+                159,
+                37,
+                11,
+                21
+              ],
+              "disjoint_both": 4,
+              "same_address": [
+                5344,
+                795,
+                511,
+                242
+              ],
+              "shared_candidates": 17
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                118,
+                78,
+                10,
+                22
+              ],
+              "disjoint_both": 10,
+              "same_address": [
+                5439,
+                700,
+                609,
+                144
+              ],
+              "shared_candidates": 12
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                125,
+                31,
+                3,
+                69
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                5935,
+                355,
+                113,
+                489
+              ],
+              "shared_candidates": 66
+            },
+            "query_to_linear": {
+              "any_address": [
+                133,
+                37,
+                23,
+                35
+              ],
+              "disjoint_both": 11,
+              "same_address": [
+                5343,
+                512,
+                947,
+                90
+              ],
+              "shared_candidates": 24
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                122,
+                48,
+                6,
+                52
+              ],
+              "disjoint_both": 8,
+              "same_address": [
+                5322,
+                533,
+                726,
+                311
+              ],
+              "shared_candidates": 44
+            }
+          },
+          "unsupported": 51
+        },
+        "5": {
+          "address_hits": [
+            845,
+            1189,
+            661,
+            1033
+          ],
+          "addresses": 7797,
+          "any_hits": [
+            33,
+            59,
+            72,
+            108
+          ],
+          "candidates": 228,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                134,
+                61,
+                22,
+                11
+              ],
+              "disjoint_both": 8,
+              "same_address": [
+                6326,
+                626,
+                810,
+                35
+              ],
+              "shared_candidates": 3
+            },
+            "hold_to_query": {
+              "any_address": [
+                158,
+                37,
+                11,
+                22
+              ],
+              "disjoint_both": 4,
+              "same_address": [
+                6056,
+                896,
+                552,
+                293
+              ],
+              "shared_candidates": 18
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                111,
+                84,
+                9,
+                24
+              ],
+              "disjoint_both": 12,
+              "same_address": [
+                6114,
+                838,
+                650,
+                195
+              ],
+              "shared_candidates": 12
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                117,
+                39,
+                3,
+                69
+              ],
+              "disjoint_both": 4,
+              "same_address": [
+                6648,
+                488,
+                116,
+                545
+              ],
+              "shared_candidates": 65
+            },
+            "query_to_linear": {
+              "any_address": [
+                130,
+                39,
+                26,
+                33
+              ],
+              "disjoint_both": 12,
+              "same_address": [
+                6056,
+                552,
+                1080,
+                109
+              ],
+              "shared_candidates": 21
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                115,
+                54,
+                5,
+                54
+              ],
+              "disjoint_both": 7,
+              "same_address": [
+                5999,
+                609,
+                765,
+                424
+              ],
+              "shared_candidates": 47
+            }
+          },
+          "unsupported": 48
+        },
+        "6": {
+          "address_hits": [
+            1213,
+            1503,
+            821,
+            1297
+          ],
+          "addresses": 9322,
+          "any_hits": [
+            33,
+            58,
+            72,
+            112
+          ],
+          "candidates": 228,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                131,
+                64,
+                25,
+                8
+              ],
+              "disjoint_both": 6,
+              "same_address": [
+                7302,
+                807,
+                1199,
+                14
+              ],
+              "shared_candidates": 2
+            },
+            "hold_to_query": {
+              "any_address": [
+                159,
+                36,
+                11,
+                22
+              ],
+              "disjoint_both": 1,
+              "same_address": [
+                6998,
+                1111,
+                821,
+                392
+              ],
+              "shared_candidates": 21
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                103,
+                92,
+                13,
+                20
+              ],
+              "disjoint_both": 7,
+              "same_address": [
+                7034,
+                1075,
+                991,
+                222
+              ],
+              "shared_candidates": 13
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                113,
+                43,
+                3,
+                69
+              ],
+              "disjoint_both": 5,
+              "same_address": [
+                7878,
+                623,
+                147,
+                674
+              ],
+              "shared_candidates": 64
+            },
+            "query_to_linear": {
+              "any_address": [
+                133,
+                37,
+                23,
+                35
+              ],
+              "disjoint_both": 13,
+              "same_address": [
+                7108,
+                711,
+                1393,
+                110
+              ],
+              "shared_candidates": 22
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                114,
+                56,
+                2,
+                56
+              ],
+              "disjoint_both": 8,
+              "same_address": [
+                7019,
+                800,
+                1006,
+                497
+              ],
+              "shared_candidates": 48
+            }
+          },
+          "unsupported": 43
+        },
+        "7": {
+          "address_hits": [
+            1292,
+            1550,
+            886,
+            1387
+          ],
+          "addresses": 10077,
+          "any_hits": [
+            34,
+            59,
+            71,
+            113
+          ],
+          "candidates": 228,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                133,
+                61,
+                24,
+                10
+              ],
+              "disjoint_both": 9,
+              "same_address": [
+                7900,
+                885,
+                1291,
+                1
+              ],
+              "shared_candidates": 1
+            },
+            "hold_to_query": {
+              "any_address": [
+                158,
+                36,
+                11,
+                23
+              ],
+              "disjoint_both": 1,
+              "same_address": [
+                7631,
+                1154,
+                896,
+                396
+              ],
+              "shared_candidates": 22
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                101,
+                93,
+                14,
+                20
+              ],
+              "disjoint_both": 8,
+              "same_address": [
+                7573,
+                1212,
+                1117,
+                175
+              ],
+              "shared_candidates": 12
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                113,
+                44,
+                2,
+                69
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                8529,
+                662,
+                161,
+                725
+              ],
+              "shared_candidates": 66
+            },
+            "query_to_linear": {
+              "any_address": [
+                131,
+                38,
+                26,
+                33
+              ],
+              "disjoint_both": 14,
+              "same_address": [
+                7752,
+                775,
+                1439,
+                111
+              ],
+              "shared_candidates": 19
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                112,
+                57,
+                3,
+                56
+              ],
+              "disjoint_both": 8,
+              "same_address": [
+                7671,
+                856,
+                1019,
+                531
+              ],
+              "shared_candidates": 48
+            }
+          },
+          "unsupported": 41
+        },
+        "8": {
+          "address_hits": [
+            1230,
+            1432,
+            814,
+            1341
+          ],
+          "addresses": 10196,
+          "any_hits": [
+            34,
+            55,
+            77,
+            115
+          ],
+          "candidates": 228,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                125,
+                69,
+                26,
+                8
+              ],
+              "disjoint_both": 8,
+              "same_address": [
+                8152,
+                814,
+                1230,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                163,
+                31,
+                10,
+                24
+              ],
+              "disjoint_both": 2,
+              "same_address": [
+                8016,
+                950,
+                748,
+                482
+              ],
+              "shared_candidates": 22
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                101,
+                93,
+                12,
+                22
+              ],
+              "disjoint_both": 11,
+              "same_address": [
+                7801,
+                1165,
+                1054,
+                176
+              ],
+              "shared_candidates": 11
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                110,
+                41,
+                3,
+                74
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                8696,
+                686,
+                159,
+                655
+              ],
+              "shared_candidates": 71
+            },
+            "query_to_linear": {
+              "any_address": [
+                125,
+                48,
+                26,
+                29
+              ],
+              "disjoint_both": 9,
+              "same_address": [
+                8069,
+                695,
+                1313,
+                119
+              ],
+              "shared_candidates": 20
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                111,
+                62,
+                2,
+                53
+              ],
+              "disjoint_both": 5,
+              "same_address": [
+                7992,
+                772,
+                863,
+                569
+              ],
+              "shared_candidates": 48
+            }
+          },
+          "unsupported": 43
+        },
+        "9": {
+          "address_hits": [
+            1246,
+            1310,
+            701,
+            1305
+          ],
+          "addresses": 10000,
+          "any_hits": [
+            36,
+            52,
+            74,
+            111
+          ],
+          "candidates": 228,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                127,
+                65,
+                27,
+                9
+              ],
+              "disjoint_both": 9,
+              "same_address": [
+                8053,
+                701,
+                1246,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                166,
+                26,
+                10,
+                26
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                8048,
+                706,
+                642,
+                604
+              ],
+              "shared_candidates": 26
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                105,
+                87,
+                12,
+                24
+              ],
+              "disjoint_both": 12,
+              "same_address": [
+                7636,
+                1118,
+                1059,
+                187
+              ],
+              "shared_candidates": 12
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                115,
+                39,
+                2,
+                72
+              ],
+              "disjoint_both": 4,
+              "same_address": [
+                8521,
+                778,
+                174,
+                527
+              ],
+              "shared_candidates": 68
+            },
+            "query_to_linear": {
+              "any_address": [
+                127,
+                49,
+                27,
+                25
+              ],
+              "disjoint_both": 8,
+              "same_address": [
+                8067,
+                623,
+                1232,
+                78
+              ],
+              "shared_candidates": 17
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                115,
+                61,
+                2,
+                50
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                7997,
+                693,
+                698,
+                612
+              ],
+              "shared_candidates": 47
+            }
+          },
+          "unsupported": 43
+        }
+      },
+      "by_label": {
+        "BLOCK": {
+          "address_hits": [
+            11338,
+            13934,
+            7615,
+            12509
+          ],
+          "addresses": 96049,
+          "any_hits": [
+            57,
+            63,
+            89,
+            130
+          ],
+          "candidates": 228,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                109,
+                62,
+                30,
+                27
+              ],
+              "disjoint_both": 15,
+              "same_address": [
+                77338,
+                7373,
+                11096,
+                242
+              ],
+              "shared_candidates": 12
+            },
+            "hold_to_query": {
+              "any_address": [
+                150,
+                21,
+                15,
+                42
+              ],
+              "disjoint_both": 1,
+              "same_address": [
+                76190,
+                8521,
+                5925,
+                5413
+              ],
+              "shared_candidates": 41
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                87,
+                84,
+                11,
+                46
+              ],
+              "disjoint_both": 12,
+              "same_address": [
+                74633,
+                10078,
+                8907,
+                2431
+              ],
+              "shared_candidates": 34
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                96,
+                43,
+                2,
+                87
+              ],
+              "disjoint_both": 2,
+              "same_address": [
+                81987,
+                6447,
+                1553,
+                6062
+              ],
+              "shared_candidates": 85
+            },
+            "query_to_linear": {
+              "any_address": [
+                117,
+                48,
+                22,
+                41
+              ],
+              "disjoint_both": 15,
+              "same_address": [
+                75410,
+                6705,
+                13024,
+                910
+              ],
+              "shared_candidates": 26
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                97,
+                68,
+                1,
+                62
+              ],
+              "disjoint_both": 6,
+              "same_address": [
+                74748,
+                7367,
+                8792,
+                5142
+              ],
+              "shared_candidates": 56
+            }
+          },
+          "unsupported": 41
+        },
+        "CONTACT": {
+          "address_hits": [
+            237,
+            994,
+            0,
+            0
+          ],
+          "addresses": 1711,
+          "any_hits": [
+            3,
+            3,
+            0,
+            0
+          ],
+          "candidates": 11,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                8,
+                0,
+                3,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                1474,
+                0,
+                237,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                8,
+                0,
+                0,
+                3
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                666,
+                808,
+                51,
+                186
+              ],
+              "shared_candidates": 3
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                8,
+                0,
+                3,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                1474,
+                0,
+                237,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                11,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                1711,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                8,
+                0,
+                3,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                717,
+                0,
+                994,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                8,
+                0,
+                3,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                717,
+                0,
+                994,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 4
+        },
+        "FREE": {
+          "address_hits": [
+            16621,
+            10172,
+            3189,
+            0
+          ],
+          "addresses": 843893,
+          "any_hits": [
+            121,
+            72,
+            41,
+            0
+          ],
+          "candidates": 2719,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                2562,
+                36,
+                116,
+                5
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                824103,
+                3169,
+                16601,
+                20
+              ],
+              "shared_candidates": 2
+            },
+            "hold_to_query": {
+              "any_address": [
+                2585,
+                13,
+                62,
+                59
+              ],
+              "disjoint_both": 1,
+              "same_address": [
+                820080,
+                7192,
+                13641,
+                2980
+              ],
+              "shared_candidates": 58
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                2598,
+                0,
+                121,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                827272,
+                0,
+                16621,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                2678,
+                0,
+                41,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                840704,
+                0,
+                3189,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                2610,
+                37,
+                68,
+                4
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                830610,
+                3111,
+                10094,
+                78
+              ],
+              "shared_candidates": 1
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                2647,
+                0,
+                72,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                833721,
+                0,
+                10172,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 681
+        },
+        "STOP": {
+          "address_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "addresses": 28728,
+          "any_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "candidates": 90,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                90,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                28728,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                90,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                28728,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                90,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                28728,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                90,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                28728,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                90,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                28728,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                90,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                28728,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 22
+        },
+        "absent": {
+          "address_hits": [
+            33,
+            6,
+            2467,
+            2529
+          ],
+          "addresses": 22591,
+          "any_hits": [
+            3,
+            3,
+            33,
+            46
+          ],
+          "candidates": 86,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                50,
+                33,
+                3,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                20091,
+                2467,
+                33,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                80,
+                3,
+                3,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                22552,
+                6,
+                33,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                37,
+                46,
+                3,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                20029,
+                2529,
+                33,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                40,
+                13,
+                0,
+                33
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                19512,
+                612,
+                550,
+                1917
+              ],
+              "shared_candidates": 33
+            },
+            "query_to_linear": {
+              "any_address": [
+                53,
+                30,
+                0,
+                3
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                20124,
+                2461,
+                0,
+                6
+              ],
+              "shared_candidates": 3
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                40,
+                43,
+                0,
+                3
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                20062,
+                2523,
+                0,
+                6
+              ],
+              "shared_candidates": 3
+            }
+          },
+          "unsupported": 12
+        },
+        "all": {
+          "address_hits": [
+            28196,
+            25100,
+            10804,
+            12509
+          ],
+          "addresses": 976752,
+          "any_hits": [
+            181,
+            138,
+            130,
+            130
+          ],
+          "candidates": 3060,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                2781,
+                98,
+                149,
+                32
+              ],
+              "disjoint_both": 18,
+              "same_address": [
+                938014,
+                10542,
+                27934,
+                262
+              ],
+              "shared_candidates": 14
+            },
+            "hold_to_query": {
+              "any_address": [
+                2845,
+                34,
+                77,
+                104
+              ],
+              "disjoint_both": 2,
+              "same_address": [
+                932035,
+                16521,
+                19617,
+                8579
+              ],
+              "shared_candidates": 102
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                2795,
+                84,
+                135,
+                46
+              ],
+              "disjoint_both": 12,
+              "same_address": [
+                938478,
+                10078,
+                25765,
+                2431
+              ],
+              "shared_candidates": 34
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                2887,
+                43,
+                43,
+                87
+              ],
+              "disjoint_both": 2,
+              "same_address": [
+                959501,
+                6447,
+                4742,
+                6062
+              ],
+              "shared_candidates": 85
+            },
+            "query_to_linear": {
+              "any_address": [
+                2837,
+                85,
+                93,
+                45
+              ],
+              "disjoint_both": 18,
+              "same_address": [
+                941836,
+                9816,
+                24112,
+                988
+              ],
+              "shared_candidates": 27
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                2854,
+                68,
+                76,
+                62
+              ],
+              "disjoint_both": 6,
+              "same_address": [
+                944285,
+                7367,
+                19958,
+                5142
+              ],
+              "shared_candidates": 56
+            }
+          },
+          "unsupported": 748
+        },
+        "matched": {
+          "address_hits": [
+            3799,
+            3158,
+            3552,
+            5870
+          ],
+          "addresses": 44879,
+          "any_hits": [
+            28,
+            27,
+            44,
+            83
+          ],
+          "candidates": 111,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                50,
+                33,
+                17,
+                11
+              ],
+              "disjoint_both": 9,
+              "same_address": [
+                37539,
+                3541,
+                3788,
+                11
+              ],
+              "shared_candidates": 2
+            },
+            "hold_to_query": {
+              "any_address": [
+                79,
+                4,
+                5,
+                23
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                39074,
+                2006,
+                2647,
+                1152
+              ],
+              "shared_candidates": 23
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                28,
+                55,
+                0,
+                28
+              ],
+              "disjoint_both": 8,
+              "same_address": [
+                35767,
+                5313,
+                3242,
+                557
+              ],
+              "shared_candidates": 20
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                26,
+                41,
+                2,
+                42
+              ],
+              "disjoint_both": 2,
+              "same_address": [
+                38147,
+                3180,
+                862,
+                2690
+              ],
+              "shared_candidates": 40
+            },
+            "query_to_linear": {
+              "any_address": [
+                48,
+                36,
+                19,
+                8
+              ],
+              "disjoint_both": 6,
+              "same_address": [
+                38299,
+                3422,
+                3028,
+                130
+              ],
+              "shared_candidates": 2
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                28,
+                56,
+                0,
+                27
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                37523,
+                4198,
+                1486,
+                1672
+              ],
+              "shared_candidates": 24
+            }
+          },
+          "unsupported": 23
+        },
+        "matched_absent": {
+          "address_hits": [
+            0,
+            0,
+            2416,
+            2478
+          ],
+          "addresses": 11171,
+          "any_hits": [
+            0,
+            0,
+            24,
+            37
+          ],
+          "candidates": 50,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                26,
+                24,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                8755,
+                2416,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                50,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                11171,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                13,
+                37,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                8693,
+                2478,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                13,
+                13,
+                0,
+                24
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                8143,
+                612,
+                550,
+                1866
+              ],
+              "shared_candidates": 24
+            },
+            "query_to_linear": {
+              "any_address": [
+                26,
+                24,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                8755,
+                2416,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                13,
+                37,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                8693,
+                2478,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 12
+        },
+        "navigation": {
+          "address_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "addresses": 6371,
+          "any_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "candidates": 12,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6371,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6371,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6371,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6371,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6371,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6371,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 0
+        }
+      },
+      "paired": {
+        "changes": {
+          "hold_to_linear": [
+            [
+              87,
+              1,
+              1,
+              42
+            ],
+            [
+              2,
+              0,
+              0,
+              4
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              31,
+              0,
+              4,
+              6
+            ]
+          ],
+          "hold_to_query": [
+            [
+              125,
+              0,
+              0,
+              6
+            ],
+            [
+              5,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              6,
+              0,
+              0,
+              35
+            ]
+          ],
+          "hold_to_scheduled": [
+            [
+              45,
+              0,
+              86,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              41,
+              0
+            ]
+          ],
+          "linear_to_scheduled": [
+            [
+              42,
+              0,
+              79,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              5,
+              0
+            ],
+            [
+              2,
+              0,
+              51,
+              0
+            ]
+          ],
+          "query_to_linear": [
+            [
+              85,
+              1,
+              5,
+              45
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              36,
+              0,
+              0,
+              8
+            ]
+          ],
+          "query_to_scheduled": [
+            [
+              45,
+              0,
+              91,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              44,
+              0
+            ]
+          ]
+        },
+        "n": 180,
+        "states": [
+          [
+            131,
+            6,
+            2,
+            41
+          ],
+          [
+            136,
+            0,
+            0,
+            44
+          ],
+          [
+            121,
+            1,
+            5,
+            53
+          ],
+          [
+            45,
+            0,
+            135,
+            0
+          ]
+        ]
+      },
+      "paired_absent": {
+        "changes": {
+          "hold_to_linear": [
+            [
+              48,
+              0,
+              1,
+              31
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "hold_to_query": [
+            [
+              80,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "hold_to_scheduled": [
+            [
+              22,
+              0,
+              58,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "linear_to_scheduled": [
+            [
+              22,
+              0,
+              26,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              35,
+              0
+            ]
+          ],
+          "query_to_linear": [
+            [
+              48,
+              0,
+              1,
+              35
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "query_to_scheduled": [
+            [
+              22,
+              0,
+              62,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "n": 84,
+        "states": [
+          [
+            80,
+            4,
+            0,
+            0
+          ],
+          [
+            84,
+            0,
+            0,
+            0
+          ],
+          [
+            48,
+            0,
+            1,
+            35
+          ],
+          [
+            22,
+            0,
+            62,
+            0
+          ]
+        ]
+      },
+      "proxies": 28728
+    },
+    "primary": {
+      "by_label": {
+        "BLOCK": {
+          "address_hits": [
+            9651,
+            11075,
+            6082,
+            10940
+          ],
+          "addresses": 82314,
+          "any_hits": [
+            48,
+            45,
+            62,
+            103
+          ],
+          "candidates": 228,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                140,
+                40,
+                26,
+                22
+              ],
+              "disjoint_both": 10,
+              "same_address": [
+                66823,
+                5840,
+                9409,
+                242
+              ],
+              "shared_candidates": 12
+            },
+            "hold_to_query": {
+              "any_address": [
+                175,
+                5,
+                8,
+                40
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                66990,
+                5673,
+                4249,
+                5402
+              ],
+              "shared_candidates": 40
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                116,
+                64,
+                9,
+                39
+              ],
+              "disjoint_both": 5,
+              "same_address": [
+                64154,
+                8509,
+                7220,
+                2431
+              ],
+              "shared_candidates": 34
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                123,
+                43,
+                2,
+                60
+              ],
+              "disjoint_both": 2,
+              "same_address": [
+                69824,
+                6408,
+                1550,
+                4532
+              ],
+              "shared_candidates": 58
+            },
+            "query_to_linear": {
+              "any_address": [
+                144,
+                39,
+                22,
+                23
+              ],
+              "disjoint_both": 12,
+              "same_address": [
+                65836,
+                5403,
+                10396,
+                679
+              ],
+              "shared_candidates": 11
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                124,
+                59,
+                1,
+                44
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                65183,
+                6056,
+                6191,
+                4884
+              ],
+              "shared_candidates": 41
+            }
+          },
+          "unsupported": 52
+        },
+        "CONTACT": {
+          "address_hits": [
+            0,
+            46,
+            0,
+            0
+          ],
+          "addresses": 364,
+          "any_hits": [
+            0,
+            2,
+            0,
+            0
+          ],
+          "candidates": 11,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                11,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                364,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                9,
+                2,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                318,
+                46,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                11,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                364,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                11,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                364,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                9,
+                0,
+                2,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                318,
+                0,
+                46,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                9,
+                0,
+                2,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                318,
+                0,
+                46,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 6
+        },
+        "FREE": {
+          "address_hits": [
+            8513,
+            5630,
+            3189,
+            0
+          ],
+          "addresses": 687375,
+          "any_hits": [
+            76,
+            53,
+            41,
+            0
+          ],
+          "candidates": 2719,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                2607,
+                36,
+                71,
+                5
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                675693,
+                3169,
+                8493,
+                20
+              ],
+              "shared_candidates": 2
+            },
+            "hold_to_query": {
+              "any_address": [
+                2635,
+                8,
+                31,
+                45
+              ],
+              "disjoint_both": 1,
+              "same_address": [
+                675752,
+                3110,
+                5993,
+                2520
+              ],
+              "shared_candidates": 44
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                2643,
+                0,
+                76,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                678862,
+                0,
+                8513,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                2678,
+                0,
+                41,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                684186,
+                0,
+                3189,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                2629,
+                37,
+                49,
+                4
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                678634,
+                3111,
+                5552,
+                78
+              ],
+              "shared_candidates": 1
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                2666,
+                0,
+                53,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                681745,
+                0,
+                5630,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 734
+        },
+        "STOP": {
+          "address_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "addresses": 23528,
+          "any_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "candidates": 90,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                90,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                23528,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                90,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                23528,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                90,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                23528,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                90,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                23528,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                90,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                23528,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                90,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                23528,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 24
+        },
+        "absent": {
+          "address_hits": [
+            0,
+            0,
+            2416,
+            2478
+          ],
+          "addresses": 20399,
+          "any_hits": [
+            0,
+            0,
+            24,
+            37
+          ],
+          "candidates": 86,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                62,
+                24,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                17983,
+                2416,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                86,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                20399,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                49,
+                37,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                17921,
+                2478,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                49,
+                13,
+                0,
+                24
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                17371,
+                612,
+                550,
+                1866
+              ],
+              "shared_candidates": 24
+            },
+            "query_to_linear": {
+              "any_address": [
+                62,
+                24,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                17983,
+                2416,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                49,
+                37,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                17921,
+                2478,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 16
+        },
+        "all": {
+          "address_hits": [
+            18164,
+            16751,
+            9271,
+            10940
+          ],
+          "addresses": 799952,
+          "any_hits": [
+            124,
+            100,
+            103,
+            103
+          ],
+          "candidates": 3060,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                2860,
+                76,
+                97,
+                27
+              ],
+              "disjoint_both": 13,
+              "same_address": [
+                772779,
+                9009,
+                17902,
+                262
+              ],
+              "shared_candidates": 14
+            },
+            "hold_to_query": {
+              "any_address": [
+                2921,
+                15,
+                39,
+                85
+              ],
+              "disjoint_both": 1,
+              "same_address": [
+                772959,
+                8829,
+                10242,
+                7922
+              ],
+              "shared_candidates": 84
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                2872,
+                64,
+                85,
+                39
+              ],
+              "disjoint_both": 5,
+              "same_address": [
+                773279,
+                8509,
+                15733,
+                2431
+              ],
+              "shared_candidates": 34
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                2914,
+                43,
+                43,
+                60
+              ],
+              "disjoint_both": 2,
+              "same_address": [
+                784273,
+                6408,
+                4739,
+                4532
+              ],
+              "shared_candidates": 58
+            },
+            "query_to_linear": {
+              "any_address": [
+                2884,
+                76,
+                73,
+                27
+              ],
+              "disjoint_both": 15,
+              "same_address": [
+                774687,
+                8514,
+                15994,
+                757
+              ],
+              "shared_candidates": 12
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                2901,
+                59,
+                56,
+                44
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                777145,
+                6056,
+                11867,
+                4884
+              ],
+              "shared_candidates": 41
+            }
+          },
+          "unsupported": 816
+        },
+        "matched": {
+          "address_hits": [
+            2145,
+            3122,
+            3552,
+            5870
+          ],
+          "addresses": 37370,
+          "any_hits": [
+            22,
+            27,
+            44,
+            83
+          ],
+          "candidates": 111,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                52,
+                37,
+                15,
+                7
+              ],
+              "disjoint_both": 5,
+              "same_address": [
+                31684,
+                3541,
+                2134,
+                11
+              ],
+              "shared_candidates": 2
+            },
+            "hold_to_query": {
+              "any_address": [
+                84,
+                5,
+                0,
+                22
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                33244,
+                1981,
+                1004,
+                1141
+              ],
+              "shared_candidates": 22
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                28,
+                61,
+                0,
+                22
+              ],
+              "disjoint_both": 2,
+              "same_address": [
+                29912,
+                5313,
+                1588,
+                557
+              ],
+              "shared_candidates": 20
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                26,
+                41,
+                2,
+                42
+              ],
+              "disjoint_both": 2,
+              "same_address": [
+                30638,
+                3180,
+                862,
+                2690
+              ],
+              "shared_candidates": 40
+            },
+            "query_to_linear": {
+              "any_address": [
+                48,
+                36,
+                19,
+                8
+              ],
+              "disjoint_both": 6,
+              "same_address": [
+                30826,
+                3422,
+                2992,
+                130
+              ],
+              "shared_candidates": 2
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                28,
+                56,
+                0,
+                27
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                30050,
+                4198,
+                1450,
+                1672
+              ],
+              "shared_candidates": 24
+            }
+          },
+          "unsupported": 24
+        },
+        "matched_absent": {
+          "address_hits": [
+            0,
+            0,
+            2416,
+            2478
+          ],
+          "addresses": 9111,
+          "any_hits": [
+            0,
+            0,
+            24,
+            37
+          ],
+          "candidates": 50,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                26,
+                24,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6695,
+                2416,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                50,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                9111,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                13,
+                37,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6633,
+                2478,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                13,
+                13,
+                0,
+                24
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6083,
+                612,
+                550,
+                1866
+              ],
+              "shared_candidates": 24
+            },
+            "query_to_linear": {
+              "any_address": [
+                26,
+                24,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6695,
+                2416,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                13,
+                37,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6633,
+                2478,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 12
+        },
+        "navigation": {
+          "address_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "addresses": 6371,
+          "any_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "candidates": 12,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6371,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6371,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6371,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6371,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6371,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                6371,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 0
+        }
+      },
+      "paired": {
+        "changes": {
+          "hold_to_linear": [
+            [
+              91,
+              1,
+              5,
+              42
+            ],
+            [
+              2,
+              0,
+              0,
+              4
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              27,
+              0,
+              0,
+              6
+            ]
+          ],
+          "hold_to_query": [
+            [
+              131,
+              0,
+              1,
+              7
+            ],
+            [
+              5,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              33
+            ]
+          ],
+          "hold_to_scheduled": [
+            [
+              45,
+              0,
+              94,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              33,
+              0
+            ]
+          ],
+          "linear_to_scheduled": [
+            [
+              42,
+              0,
+              79,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              5,
+              0
+            ],
+            [
+              2,
+              0,
+              51,
+              0
+            ]
+          ],
+          "query_to_linear": [
+            [
+              85,
+              1,
+              5,
+              45
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              35,
+              0,
+              0,
+              8
+            ]
+          ],
+          "query_to_scheduled": [
+            [
+              45,
+              0,
+              91,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              43,
+              0
+            ]
+          ]
+        },
+        "n": 180,
+        "states": [
+          [
+            139,
+            6,
+            2,
+            33
+          ],
+          [
+            136,
+            0,
+            1,
+            43
+          ],
+          [
+            121,
+            1,
+            5,
+            53
+          ],
+          [
+            45,
+            0,
+            135,
+            0
+          ]
+        ]
+      },
+      "paired_absent": {
+        "changes": {
+          "hold_to_linear": [
+            [
+              48,
+              0,
+              1,
+              31
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "hold_to_query": [
+            [
+              80,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "hold_to_scheduled": [
+            [
+              22,
+              0,
+              58,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "linear_to_scheduled": [
+            [
+              22,
+              0,
+              26,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              35,
+              0
+            ]
+          ],
+          "query_to_linear": [
+            [
+              48,
+              0,
+              1,
+              35
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "query_to_scheduled": [
+            [
+              22,
+              0,
+              62,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "n": 84,
+        "states": [
+          [
+            80,
+            4,
+            0,
+            0
+          ],
+          [
+            84,
+            0,
+            0,
+            0
+          ],
+          [
+            48,
+            0,
+            1,
+            35
+          ],
+          [
+            22,
+            0,
+            62,
+            0
+          ]
+        ]
+      },
+      "proxies": 23528
+    },
+    "secondary": {
+      "by_label": {
+        "BLOCK": {
+          "address_hits": [
+            1687,
+            2859,
+            1533,
+            1569
+          ],
+          "addresses": 13735,
+          "any_hits": [
+            9,
+            19,
+            27,
+            27
+          ],
+          "candidates": 228,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                192,
+                27,
+                9,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                10515,
+                1533,
+                1687,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                201,
+                18,
+                8,
+                1
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                9200,
+                2848,
+                1676,
+                11
+              ],
+              "shared_candidates": 1
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                192,
+                27,
+                9,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                10479,
+                1569,
+                1687,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                201,
+                0,
+                0,
+                27
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                12163,
+                39,
+                3,
+                1530
+              ],
+              "shared_candidates": 27
+            },
+            "query_to_linear": {
+              "any_address": [
+                200,
+                9,
+                1,
+                18
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                9574,
+                1302,
+                2628,
+                231
+              ],
+              "shared_candidates": 15
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                200,
+                9,
+                1,
+                18
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                9565,
+                1311,
+                2601,
+                258
+              ],
+              "shared_candidates": 15
+            }
+          },
+          "unsupported": 175
+        },
+        "CONTACT": {
+          "address_hits": [
+            237,
+            948,
+            0,
+            0
+          ],
+          "addresses": 1347,
+          "any_hits": [
+            3,
+            3,
+            0,
+            0
+          ],
+          "candidates": 11,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                8,
+                0,
+                3,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                1110,
+                0,
+                237,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                8,
+                0,
+                0,
+                3
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                348,
+                762,
+                51,
+                186
+              ],
+              "shared_candidates": 3
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                8,
+                0,
+                3,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                1110,
+                0,
+                237,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                11,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                1347,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                8,
+                0,
+                3,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                399,
+                0,
+                948,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                8,
+                0,
+                3,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                399,
+                0,
+                948,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 5
+        },
+        "FREE": {
+          "address_hits": [
+            8108,
+            4542,
+            0,
+            0
+          ],
+          "addresses": 156518,
+          "any_hits": [
+            45,
+            20,
+            0,
+            0
+          ],
+          "candidates": 2719,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                2674,
+                0,
+                45,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                148410,
+                0,
+                8108,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                2668,
+                6,
+                31,
+                14
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                144328,
+                4082,
+                7648,
+                460
+              ],
+              "shared_candidates": 14
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                2674,
+                0,
+                45,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                148410,
+                0,
+                8108,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                2719,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                156518,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                2699,
+                0,
+                20,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                151976,
+                0,
+                4542,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                2699,
+                0,
+                20,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                151976,
+                0,
+                4542,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 2382
+        },
+        "STOP": {
+          "address_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "addresses": 5200,
+          "any_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "candidates": 90,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                90,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                5200,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                90,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                5200,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                90,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                5200,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                90,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                5200,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                90,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                5200,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                90,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                5200,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 78
+        },
+        "absent": {
+          "address_hits": [
+            33,
+            6,
+            51,
+            51
+          ],
+          "addresses": 2192,
+          "any_hits": [
+            3,
+            3,
+            9,
+            9
+          ],
+          "candidates": 86,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                74,
+                9,
+                3,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                2108,
+                51,
+                33,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                80,
+                3,
+                3,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                2153,
+                6,
+                33,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                74,
+                9,
+                3,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                2108,
+                51,
+                33,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                77,
+                0,
+                0,
+                9
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                2141,
+                0,
+                0,
+                51
+              ],
+              "shared_candidates": 9
+            },
+            "query_to_linear": {
+              "any_address": [
+                77,
+                6,
+                0,
+                3
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                2141,
+                45,
+                0,
+                6
+              ],
+              "shared_candidates": 3
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                77,
+                6,
+                0,
+                3
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                2141,
+                45,
+                0,
+                6
+              ],
+              "shared_candidates": 3
+            }
+          },
+          "unsupported": 69
+        },
+        "all": {
+          "address_hits": [
+            10032,
+            8349,
+            1533,
+            1569
+          ],
+          "addresses": 176800,
+          "any_hits": [
+            57,
+            42,
+            27,
+            27
+          ],
+          "candidates": 3060,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                2976,
+                27,
+                57,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                165235,
+                1533,
+                10032,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                2979,
+                24,
+                39,
+                18
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                159076,
+                7692,
+                9375,
+                657
+              ],
+              "shared_candidates": 18
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                2976,
+                27,
+                57,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                165199,
+                1569,
+                10032,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                3033,
+                0,
+                0,
+                27
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                175228,
+                39,
+                3,
+                1530
+              ],
+              "shared_candidates": 27
+            },
+            "query_to_linear": {
+              "any_address": [
+                3009,
+                9,
+                24,
+                18
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                167149,
+                1302,
+                8118,
+                231
+              ],
+              "shared_candidates": 15
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                3009,
+                9,
+                24,
+                18
+              ],
+              "disjoint_both": 3,
+              "same_address": [
+                167140,
+                1311,
+                8091,
+                258
+              ],
+              "shared_candidates": 15
+            }
+          },
+          "unsupported": 2652
+        },
+        "matched": {
+          "address_hits": [
+            1654,
+            36,
+            0,
+            0
+          ],
+          "addresses": 7509,
+          "any_hits": [
+            6,
+            1,
+            0,
+            0
+          ],
+          "candidates": 111,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                105,
+                0,
+                6,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                5855,
+                0,
+                1654,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                105,
+                0,
+                5,
+                1
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                5830,
+                25,
+                1643,
+                11
+              ],
+              "shared_candidates": 1
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                105,
+                0,
+                6,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                5855,
+                0,
+                1654,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                111,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                7509,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                110,
+                0,
+                1,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                7473,
+                0,
+                36,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                110,
+                0,
+                1,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                7473,
+                0,
+                36,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 91
+        },
+        "matched_absent": {
+          "address_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "addresses": 2060,
+          "any_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "candidates": 50,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                50,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                2060,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                50,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                2060,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                50,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                2060,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                50,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                2060,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                50,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                2060,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                50,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                2060,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 45
+        },
+        "navigation": {
+          "address_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "addresses": 0,
+          "any_hits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "candidates": 12,
+          "changes": {
+            "hold_to_linear": {
+              "any_address": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_query": {
+              "any_address": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "hold_to_scheduled": {
+              "any_address": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "linear_to_scheduled": {
+              "any_address": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_linear": {
+              "any_address": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            },
+            "query_to_scheduled": {
+              "any_address": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "disjoint_both": 0,
+              "same_address": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "shared_candidates": 0
+            }
+          },
+          "unsupported": 12
+        }
+      },
+      "paired": {
+        "changes": {
+          "hold_to_linear": [
+            [
+              172,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              0,
+              0
+            ]
+          ],
+          "hold_to_query": [
+            [
+              172,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              0,
+              2
+            ]
+          ],
+          "hold_to_scheduled": [
+            [
+              172,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              0,
+              0
+            ]
+          ],
+          "linear_to_scheduled": [
+            [
+              180,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "query_to_linear": [
+            [
+              178,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0
+            ]
+          ],
+          "query_to_scheduled": [
+            [
+              178,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "n": 180,
+        "states": [
+          [
+            172,
+            0,
+            0,
+            8
+          ],
+          [
+            178,
+            0,
+            0,
+            2
+          ],
+          [
+            180,
+            0,
+            0,
+            0
+          ],
+          [
+            180,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "paired_absent": {
+        "changes": {
+          "hold_to_linear": [
+            [
+              84,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "hold_to_query": [
+            [
+              84,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "hold_to_scheduled": [
+            [
+              84,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "linear_to_scheduled": [
+            [
+              84,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "query_to_linear": [
+            [
+              84,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "query_to_scheduled": [
+            [
+              84,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "n": 84,
+        "states": [
+          [
+            84,
+            0,
+            0,
+            0
+          ],
+          [
+            84,
+            0,
+            0,
+            0
+          ],
+          [
+            84,
+            0,
+            0,
+            0
+          ],
+          [
+            84,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "proxies": 5200
+    }
+  },
+  "slot_age_seconds": [
+    2.0,
+    1.8333333333333333,
+    1.6666666666666667,
+    1.5,
+    1.3333333333333333,
+    1.1666666666666667,
+    1.0,
+    0.8333333333333334,
+    0.6666666666666666,
+    0.5,
+    0.3333333333333333,
+    0.16666666666666666
+  ],
+  "transition_order": [
+    "neither",
+    "entered",
+    "lost",
+    "both"
+  ]
+}

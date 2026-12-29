@@ -1,0 +1,390 @@
+{
+  "current": {
+    "block_brier": 0.60891433582033,
+    "brier": 0.05012259579970888,
+    "final": {
+      "fit": {
+        "evaluations": 43,
+        "grad_inf": 7.626126112547649e-09,
+        "iterations": 37,
+        "objective": 0.16918100925772286,
+        "termination": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "n": 7517,
+      "positive": 481,
+      "scaling": {
+        "constant": 5,
+        "frozen": 5,
+        "frozen_indices": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "gamma": 1.6691092952242462e-12,
+        "min_active_std": 0.10640114681324891,
+        "near_constant": 0
+      }
+    },
+    "folds": [
+      {
+        "fit": {
+          "evaluations": 42,
+          "grad_inf": 7.72439178700797e-09,
+          "iterations": 37,
+          "objective": 0.16835397319475634,
+          "termination": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        "n": 5745,
+        "positive": 358,
+        "scaling": {
+          "constant": 5,
+          "frozen": 5,
+          "frozen_indices": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "gamma": 1.2756462552959322e-12,
+          "min_active_std": 0.10641691342677265,
+          "near_constant": 0
+        }
+      },
+      {
+        "fit": {
+          "evaluations": 44,
+          "grad_inf": 7.750407286875177e-09,
+          "iterations": 40,
+          "objective": 0.17255610135118812,
+          "termination": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        "n": 6138,
+        "positive": 406,
+        "scaling": {
+          "constant": 5,
+          "frozen": 5,
+          "frozen_indices": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "gamma": 1.3629097850316997e-12,
+          "min_active_std": 0.10638038061813845,
+          "near_constant": 0
+        }
+      },
+      {
+        "fit": {
+          "evaluations": 40,
+          "grad_inf": 7.025906084354161e-09,
+          "iterations": 36,
+          "objective": 0.16809108244673404,
+          "termination": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        "n": 6285,
+        "positive": 404,
+        "scaling": {
+          "constant": 6,
+          "frozen": 6,
+          "frozen_indices": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            14
+          ],
+          "gamma": 1.3955503419557694e-12,
+          "min_active_std": 0.10631505338067473,
+          "near_constant": 0
+        }
+      },
+      {
+        "fit": {
+          "evaluations": 44,
+          "grad_inf": 7.79340636946832e-09,
+          "iterations": 38,
+          "objective": 0.15857186259665915,
+          "termination": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        "n": 6134,
+        "positive": 376,
+        "scaling": {
+          "constant": 5,
+          "frozen": 5,
+          "frozen_indices": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "gamma": 1.3620216066119971e-12,
+          "min_active_std": 0.10639433862748252,
+          "near_constant": 0
+        }
+      },
+      {
+        "fit": {
+          "evaluations": 44,
+          "grad_inf": 9.59553598644386e-09,
+          "iterations": 39,
+          "objective": 0.1744273778247936,
+          "termination": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        "n": 5766,
+        "positive": 380,
+        "scaling": {
+          "constant": 5,
+          "frozen": 5,
+          "frozen_indices": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "gamma": 1.2803091919993697e-12,
+          "min_active_std": 0.10650828023969228,
+          "near_constant": 0
+        }
+      }
+    ],
+    "free_brier": 0.011922080315070055
+  },
+  "groups": 77,
+  "histories": 231,
+  "marginal": {
+    "brier": {
+      "histories_above_1e_12": 224,
+      "mean": -4.989829744659098e-05,
+      "n": 4293828,
+      "negative": 909970,
+      "positive": 1054983,
+      "rms": 0.0013624043590471568,
+      "scenes_above_1e_12": 61,
+      "slot_best_quantiles": [
+        0.0,
+        0.0006071129168651057,
+        0.007184713909392482,
+        0.019890124762824066,
+        0.08890667934133302
+      ],
+      "slots_with_gain": 2363,
+      "zero": 2328875
+    },
+    "interaction": {
+      "histories_above_1e_12": 228,
+      "mean": -8.828155508957864e-06,
+      "n": 4293828,
+      "negative": 1079986,
+      "positive": 884300,
+      "rms": 0.00032912858275498954,
+      "scenes_above_1e_12": 60,
+      "slot_best_quantiles": [
+        0.0,
+        0.00019433328716734327,
+        0.0019349348369097623,
+        0.005434201723767018,
+        0.02835517098083916
+      ],
+      "slots_with_gain": 2669,
+      "zero": 2329542
+    },
+    "sum": {
+      "histories_above_1e_12": 228,
+      "mean": -5.8726452955548855e-05,
+      "n": 4293828,
+      "negative": 934733,
+      "positive": 1030220,
+      "rms": 0.001568773494451164,
+      "scenes_above_1e_12": 61,
+      "slot_best_quantiles": [
+        0.0,
+        0.000756250547363168,
+        0.00921337501081492,
+        0.0222758676614668,
+        0.11726185032217218
+      ],
+      "slots_with_gain": 2525,
+      "zero": 2328875
+    }
+  },
+  "penalty": 0.01,
+  "physical": {
+    "block_brier": 0.5802545707404753,
+    "brier": 0.04882565128371044,
+    "final": {
+      "fit": {
+        "evaluations": 57,
+        "grad_inf": 4.926485420319758e-09,
+        "iterations": 49,
+        "objective": 0.1591904474486191,
+        "termination": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "n": 7517,
+      "positive": 481,
+      "scaling": {
+        "constant": 5,
+        "frozen": 5,
+        "frozen_indices": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "gamma": 1.6691092952242462e-12,
+        "min_active_std": 0.015376595950213252,
+        "near_constant": 0
+      }
+    },
+    "folds": [
+      {
+        "fit": {
+          "evaluations": 51,
+          "grad_inf": 8.279009522209335e-09,
+          "iterations": 45,
+          "objective": 0.15831103160589474,
+          "termination": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        "n": 5745,
+        "positive": 358,
+        "scaling": {
+          "constant": 5,
+          "frozen": 5,
+          "frozen_indices": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "gamma": 1.2756462552959322e-12,
+          "min_active_std": 0.008227880940465384,
+          "near_constant": 0
+        }
+      },
+      {
+        "fit": {
+          "evaluations": 55,
+          "grad_inf": 9.965998993340542e-09,
+          "iterations": 50,
+          "objective": 0.1644318642297417,
+          "termination": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        "n": 6138,
+        "positive": 406,
+        "scaling": {
+          "constant": 5,
+          "frozen": 5,
+          "frozen_indices": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "gamma": 1.3629097850316997e-12,
+          "min_active_std": 0.016995405457325818,
+          "near_constant": 0
+        }
+      },
+      {
+        "fit": {
+          "evaluations": 53,
+          "grad_inf": 9.657088636085605e-09,
+          "iterations": 47,
+          "objective": 0.1556631741805172,
+          "termination": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        "n": 6285,
+        "positive": 404,
+        "scaling": {
+          "constant": 6,
+          "frozen": 6,
+          "frozen_indices": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            14
+          ],
+          "gamma": 1.3955503419557694e-12,
+          "min_active_std": 0.01679812985595229,
+          "near_constant": 0
+        }
+      },
+      {
+        "fit": {
+          "evaluations": 50,
+          "grad_inf": 7.80410359165623e-09,
+          "iterations": 46,
+          "objective": 0.14556898253371492,
+          "termination": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        "n": 6134,
+        "positive": 376,
+        "scaling": {
+          "constant": 5,
+          "frozen": 5,
+          "frozen_indices": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "gamma": 1.3620216066119971e-12,
+          "min_active_std": 0.01700087104486175,
+          "near_constant": 0
+        }
+      },
+      {
+        "fit": {
+          "evaluations": 54,
+          "grad_inf": 6.185124946933573e-09,
+          "iterations": 47,
+          "objective": 0.16471587747273383,
+          "termination": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        "n": 5766,
+        "positive": 380,
+        "scaling": {
+          "constant": 5,
+          "frozen": 5,
+          "frozen_indices": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "gamma": 1.2803091919993697e-12,
+          "min_active_std": 0.013395906412990034,
+          "near_constant": 0
+        }
+      }
+    ],
+    "free_brier": 0.012495732258880435
+  },
+  "scenes": 61,
+  "sweep": {
+    "no_sweep": {
+      "gain_scenes": 59,
+      "n": 3302810,
+      "positive": 599301
+    },
+    "some_sweep": {
+      "gain_scenes": 61,
+      "n": 991018,
+      "positive": 430919
+    }
+  }
+}

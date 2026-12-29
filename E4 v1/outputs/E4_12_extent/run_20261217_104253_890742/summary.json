@@ -1,0 +1,203 @@
+{
+  "n": 408,
+  "table": {
+    "PENETRATION": {
+      "n": 96,
+      "v3": {
+        "PASS": 96
+      },
+      "source": {
+        "stale": 96
+      },
+      "continuous": {
+        "PENETRATION": 96
+      },
+      "calibrated": {
+        "PENETRATION": 96
+      }
+    },
+    "FREE": {
+      "n": 288,
+      "v3": {
+        "PASS": 288
+      },
+      "source": {
+        "still_free": 288
+      },
+      "continuous": {
+        "FREE": 288
+      },
+      "calibrated": {
+        "FREE": 288
+      }
+    },
+    "CONTACT": {
+      "n": 24,
+      "v3": {
+        "PASS": 24
+      },
+      "source": {
+        "still_free": 24
+      },
+      "continuous": {
+        "FREE": 12,
+        "PENETRATION": 11,
+        "CONTACT": 1
+      },
+      "calibrated": {
+        "CONTACT": 24
+      }
+    }
+  },
+  "bounds": {
+    "f0": {
+      "correct": 288,
+      "groups": 96,
+      "ambiguous": 48
+    },
+    "f1": {
+      "correct": 288,
+      "groups": 96,
+      "ambiguous": 48
+    },
+    "f2": {
+      "correct": 288,
+      "groups": 96,
+      "ambiguous": 48
+    },
+    "f3": {
+      "correct": 288,
+      "groups": 96,
+      "ambiguous": 48
+    },
+    "f4": {
+      "correct": 288,
+      "groups": 96,
+      "ambiguous": 48
+    },
+    "f5": {
+      "correct": 288,
+      "groups": 96,
+      "ambiguous": 48
+    },
+    "f6": {
+      "correct": 288,
+      "groups": 24,
+      "ambiguous": 24
+    },
+    "f7": {
+      "correct": 288,
+      "groups": 24,
+      "ambiguous": 24
+    },
+    "f8": {
+      "correct": 288,
+      "groups": 24,
+      "ambiguous": 24
+    },
+    "f9": {
+      "correct": 288,
+      "groups": 24,
+      "ambiguous": 24
+    },
+    "f10": {
+      "correct": 288,
+      "groups": 96,
+      "ambiguous": 48
+    },
+    "f11": {
+      "correct": 288,
+      "groups": 96,
+      "ambiguous": 48
+    },
+    "f12": {
+      "correct": 288,
+      "groups": 96,
+      "ambiguous": 48
+    },
+    "pair0": {
+      "correct": 288,
+      "groups": 96,
+      "ambiguous": 48
+    },
+    "pair1": {
+      "correct": 288,
+      "groups": 96,
+      "ambiguous": 48
+    },
+    "pair2": {
+      "correct": 288,
+      "groups": 96,
+      "ambiguous": 48
+    },
+    "pair3": {
+      "correct": 288,
+      "groups": 96,
+      "ambiguous": 48
+    },
+    "pair4": {
+      "correct": 288,
+      "groups": 96,
+      "ambiguous": 48
+    },
+    "pair5": {
+      "correct": 288,
+      "groups": 96,
+      "ambiguous": 48
+    },
+    "pair6": {
+      "correct": 288,
+      "groups": 24,
+      "ambiguous": 24
+    },
+    "pair7": {
+      "correct": 288,
+      "groups": 24,
+      "ambiguous": 24
+    },
+    "pair8": {
+      "correct": 288,
+      "groups": 24,
+      "ambiguous": 24
+    },
+    "pair9": {
+      "correct": 288,
+      "groups": 96,
+      "ambiguous": 48
+    },
+    "pair10": {
+      "correct": 288,
+      "groups": 96,
+      "ambiguous": 48
+    },
+    "pair11": {
+      "correct": 288,
+      "groups": 96,
+      "ambiguous": 48
+    },
+    "ends": {
+      "correct": 384,
+      "groups": 384,
+      "ambiguous": 0
+    },
+    "full": {
+      "correct": 384,
+      "groups": 384,
+      "ambiguous": 0
+    }
+  },
+  "correct": {
+    "continuous": 384,
+    "calibrated": 384
+  },
+  "saturated": true,
+  "mean_history_ns": {
+    "write_ns": 149352345.32843137,
+    "index_ns": 950266.4803921569
+  },
+  "mean_action_ns": {
+    "v3_ns": 794073.931372549,
+    "estimates_ns": 19799.98774509804
+  },
+  "v3_peak": 19520
+}

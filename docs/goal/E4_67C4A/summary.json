@@ -1,0 +1,646 @@
+{
+  "train": {
+    "FREE": {
+      "n": 759,
+      "groups": 14,
+      "histories": 28,
+      "supported": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      }
+    },
+    "BLOCK": {
+      "n": 163,
+      "groups": 12,
+      "histories": 23,
+      "supported": {
+        "n": 111,
+        "groups": 12,
+        "histories": 21
+      }
+    },
+    "CONTACT": {
+      "n": 2,
+      "groups": 2,
+      "histories": 2,
+      "supported": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      }
+    },
+    "STOP": {
+      "n": 28,
+      "groups": 14,
+      "histories": 28,
+      "supported": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      }
+    },
+    "FREE_FREE": {
+      "n": 260,
+      "groups": 14,
+      "histories": 28,
+      "both": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "any_support": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "competing": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      }
+    },
+    "BLOCK_FREE": {
+      "n": 112,
+      "groups": 11,
+      "histories": 21,
+      "both": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "any_support": {
+        "n": 70,
+        "groups": 10,
+        "histories": 18
+      },
+      "competing": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      }
+    },
+    "BLOCK_BLOCK": {
+      "n": 20,
+      "groups": 8,
+      "histories": 10,
+      "both": {
+        "n": 12,
+        "groups": 6,
+        "histories": 7
+      },
+      "own_pixel": {
+        "n": 12,
+        "groups": 6,
+        "histories": 7
+      },
+      "own_block": {
+        "n": 11,
+        "groups": 5,
+        "histories": 6
+      },
+      "common_block": {
+        "n": 7,
+        "groups": 5,
+        "histories": 6
+      },
+      "common_pixel": {
+        "n": 6,
+        "groups": 5,
+        "histories": 5
+      },
+      "any_support": {
+        "n": 18,
+        "groups": 8,
+        "histories": 10
+      },
+      "competing": {
+        "n": 6,
+        "groups": 4,
+        "histories": 5
+      }
+    },
+    "BLOCK_CONTACT": {
+      "n": 0,
+      "groups": 0,
+      "histories": 0,
+      "both": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "any_support": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "competing": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      }
+    },
+    "CONTACT_FREE": {
+      "n": 0,
+      "groups": 0,
+      "histories": 0,
+      "both": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "any_support": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "competing": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      }
+    },
+    "CONTACT_CONTACT": {
+      "n": 0,
+      "groups": 0,
+      "histories": 0,
+      "both": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "any_support": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "competing": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      }
+    },
+    "F1_mirror": {
+      "n": 56,
+      "groups": 4,
+      "eligible": {
+        "n": 2,
+        "groups": 2,
+        "history_pairs": 2
+      },
+      "supported": {
+        "n": 1,
+        "groups": 1,
+        "history_pairs": 1
+      },
+      "localized": {
+        "n": 1,
+        "groups": 1,
+        "history_pairs": 1
+      },
+      "history_pairs": 4
+    },
+    "F1_original": {
+      "n": 8,
+      "groups": 4,
+      "eligible": {
+        "n": 4,
+        "groups": 3,
+        "history_pairs": 3
+      },
+      "supported": {
+        "n": 4,
+        "groups": 3,
+        "history_pairs": 3
+      },
+      "localized": {
+        "n": 4,
+        "groups": 3,
+        "history_pairs": 3
+      },
+      "history_pairs": 4
+    }
+  },
+  "dev": {
+    "FREE": {
+      "n": 617,
+      "groups": 11,
+      "histories": 23,
+      "supported": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      }
+    },
+    "BLOCK": {
+      "n": 139,
+      "groups": 9,
+      "histories": 18,
+      "supported": {
+        "n": 105,
+        "groups": 8,
+        "histories": 16
+      }
+    },
+    "CONTACT": {
+      "n": 3,
+      "groups": 2,
+      "histories": 3,
+      "supported": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      }
+    },
+    "STOP": {
+      "n": 23,
+      "groups": 11,
+      "histories": 23,
+      "supported": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      }
+    },
+    "FREE_FREE": {
+      "n": 228,
+      "groups": 11,
+      "histories": 23,
+      "both": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "any_support": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "competing": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      }
+    },
+    "BLOCK_FREE": {
+      "n": 55,
+      "groups": 9,
+      "histories": 17,
+      "both": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "any_support": {
+        "n": 35,
+        "groups": 7,
+        "histories": 13
+      },
+      "competing": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      }
+    },
+    "BLOCK_BLOCK": {
+      "n": 37,
+      "groups": 5,
+      "histories": 8,
+      "both": {
+        "n": 23,
+        "groups": 4,
+        "histories": 6
+      },
+      "own_pixel": {
+        "n": 23,
+        "groups": 4,
+        "histories": 6
+      },
+      "own_block": {
+        "n": 23,
+        "groups": 4,
+        "histories": 6
+      },
+      "common_block": {
+        "n": 5,
+        "groups": 4,
+        "histories": 4
+      },
+      "common_pixel": {
+        "n": 5,
+        "groups": 4,
+        "histories": 4
+      },
+      "any_support": {
+        "n": 37,
+        "groups": 5,
+        "histories": 8
+      },
+      "competing": {
+        "n": 5,
+        "groups": 4,
+        "histories": 4
+      }
+    },
+    "BLOCK_CONTACT": {
+      "n": 0,
+      "groups": 0,
+      "histories": 0,
+      "both": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "any_support": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "competing": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      }
+    },
+    "CONTACT_FREE": {
+      "n": 2,
+      "groups": 1,
+      "histories": 2,
+      "both": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "any_support": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "competing": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      }
+    },
+    "CONTACT_CONTACT": {
+      "n": 0,
+      "groups": 0,
+      "histories": 0,
+      "both": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "own_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_block": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "common_pixel": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "any_support": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      },
+      "competing": {
+        "n": 0,
+        "groups": 0,
+        "histories": 0
+      }
+    },
+    "F1_mirror": {
+      "n": 56,
+      "groups": 4,
+      "eligible": {
+        "n": 3,
+        "groups": 2,
+        "history_pairs": 2
+      },
+      "supported": {
+        "n": 3,
+        "groups": 2,
+        "history_pairs": 2
+      },
+      "localized": {
+        "n": 3,
+        "groups": 2,
+        "history_pairs": 2
+      },
+      "history_pairs": 4
+    },
+    "F1_original": {
+      "n": 8,
+      "groups": 4,
+      "eligible": {
+        "n": 5,
+        "groups": 3,
+        "history_pairs": 3
+      },
+      "supported": {
+        "n": 5,
+        "groups": 3,
+        "history_pairs": 3
+      },
+      "localized": {
+        "n": 5,
+        "groups": 3,
+        "history_pairs": 3
+      },
+      "history_pairs": 4
+    }
+  }
+}

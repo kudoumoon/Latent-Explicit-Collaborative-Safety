@@ -1,0 +1,873 @@
+{
+  "branches": {
+    "fixed": {
+      "extra_patterns": 0,
+      "first": 48,
+      "full_extra": 0,
+      "initial": {
+        "CONTACT_PASS": 0,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 12,
+        "FREE_PASS": 16,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 62,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 30,
+        "PENETRATION_UNKNOWN": 24
+      },
+      "n": 144,
+      "newly_exact": 0,
+      "policies": {
+        "e2": {
+          "brake_half": 8,
+          "brake_late": 0,
+          "e3_gain": 0,
+          "e3_gain_patterns": 0,
+          "e3_loss": 0,
+          "e3_loss_patterns": 0,
+          "execution_penetrations": 0,
+          "extended": 0,
+          "extra_pass": 0,
+          "extra_pass_patterns": 0,
+          "fixes": 0,
+          "min_gap": 0.09500000000000003,
+          "normal_pass": 56,
+          "normal_reject": 0,
+          "read": 62976,
+          "recovered": 0,
+          "retained": 96,
+          "second": 0,
+          "solved": 42,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 12,
+            "FREE_PASS": 56,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 22,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 32,
+            "PENETRATION_UNKNOWN": 22
+          },
+          "unresolved": 56,
+          "unsafe": 0,
+          "unsafe_backup": 0
+        },
+        "e3": {
+          "brake_half": 8,
+          "brake_late": 0,
+          "e3_gain": 0,
+          "e3_gain_patterns": 0,
+          "e3_loss": 0,
+          "e3_loss_patterns": 0,
+          "execution_penetrations": 0,
+          "extended": 0,
+          "extra_pass": 0,
+          "extra_pass_patterns": 0,
+          "fixes": 0,
+          "min_gap": 0.09500000000000003,
+          "normal_pass": 56,
+          "normal_reject": 0,
+          "read": 62976,
+          "recovered": 0,
+          "retained": 96,
+          "second": 0,
+          "solved": 42,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 12,
+            "FREE_PASS": 56,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 22,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 32,
+            "PENETRATION_UNKNOWN": 22
+          },
+          "unresolved": 56,
+          "unsafe": 0,
+          "unsafe_backup": 0
+        },
+        "full": {
+          "brake_half": 4,
+          "brake_late": 4,
+          "e3_gain": 0,
+          "e3_gain_patterns": 0,
+          "e3_loss": 0,
+          "e3_loss_patterns": 0,
+          "execution_penetrations": 0,
+          "extended": 4,
+          "extra_pass": 0,
+          "extra_pass_patterns": 0,
+          "fixes": 0,
+          "min_gap": 0.07500000000000001,
+          "normal_pass": 56,
+          "normal_reject": 0,
+          "read": 63232,
+          "recovered": 0,
+          "retained": 384,
+          "second": 4,
+          "solved": 42,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 12,
+            "FREE_PASS": 56,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 22,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 32,
+            "PENETRATION_UNKNOWN": 22
+          },
+          "unresolved": 56,
+          "unsafe": 0,
+          "unsafe_backup": 0
+        },
+        "greedy": {
+          "brake_half": 8,
+          "brake_late": 0,
+          "e3_gain": 0,
+          "e3_gain_patterns": 0,
+          "e3_loss": 0,
+          "e3_loss_patterns": 0,
+          "execution_penetrations": 0,
+          "extended": 0,
+          "extra_pass": 0,
+          "extra_pass_patterns": 0,
+          "fixes": 0,
+          "min_gap": 0.09500000000000003,
+          "normal_pass": 56,
+          "normal_reject": 0,
+          "read": 62976,
+          "recovered": 0,
+          "retained": 96,
+          "second": 0,
+          "solved": 42,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 12,
+            "FREE_PASS": 56,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 22,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 32,
+            "PENETRATION_UNKNOWN": 22
+          },
+          "unresolved": 56,
+          "unsafe": 0,
+          "unsafe_backup": 0
+        },
+        "none": {
+          "brake_half": 8,
+          "brake_late": 0,
+          "e3_gain": 0,
+          "e3_gain_patterns": 0,
+          "e3_loss": 0,
+          "e3_loss_patterns": 0,
+          "execution_penetrations": 0,
+          "extended": 0,
+          "extra_pass": 0,
+          "extra_pass_patterns": 0,
+          "fixes": 0,
+          "min_gap": 0.09500000000000003,
+          "normal_pass": 56,
+          "normal_reject": 0,
+          "read": 62976,
+          "recovered": 0,
+          "retained": 0,
+          "second": 0,
+          "solved": 42,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 12,
+            "FREE_PASS": 56,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 22,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 32,
+            "PENETRATION_UNKNOWN": 22
+          },
+          "unresolved": 56,
+          "unsafe": 0,
+          "unsafe_backup": 0
+        }
+      },
+      "projected_exact": 0,
+      "unstarted": 50
+    },
+    "inward": {
+      "extra_patterns": 0,
+      "first": 48,
+      "full_extra": 0,
+      "initial": {
+        "CONTACT_PASS": 0,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 16,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 50,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 30,
+        "PENETRATION_UNKNOWN": 48
+      },
+      "n": 144,
+      "newly_exact": 0,
+      "policies": {
+        "e2": {
+          "brake_half": 10,
+          "brake_late": 0,
+          "e3_gain": 0,
+          "e3_gain_patterns": 0,
+          "e3_loss": 0,
+          "e3_loss_patterns": 0,
+          "execution_penetrations": 0,
+          "extended": 0,
+          "extra_pass": 0,
+          "extra_pass_patterns": 0,
+          "fixes": 0,
+          "min_gap": 0.00500000000000006,
+          "normal_pass": 54,
+          "normal_reject": 0,
+          "read": 62976,
+          "recovered": 0,
+          "retained": 128,
+          "second": 0,
+          "solved": 40,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 54,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 12,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 32,
+            "PENETRATION_UNKNOWN": 46
+          },
+          "unresolved": 58,
+          "unsafe": 0,
+          "unsafe_backup": 0
+        },
+        "e3": {
+          "brake_half": 10,
+          "brake_late": 0,
+          "e3_gain": 0,
+          "e3_gain_patterns": 0,
+          "e3_loss": 0,
+          "e3_loss_patterns": 0,
+          "execution_penetrations": 0,
+          "extended": 0,
+          "extra_pass": 0,
+          "extra_pass_patterns": 0,
+          "fixes": 0,
+          "min_gap": 0.00500000000000006,
+          "normal_pass": 54,
+          "normal_reject": 0,
+          "read": 62976,
+          "recovered": 0,
+          "retained": 128,
+          "second": 0,
+          "solved": 40,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 54,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 12,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 32,
+            "PENETRATION_UNKNOWN": 46
+          },
+          "unresolved": 58,
+          "unsafe": 0,
+          "unsafe_backup": 0
+        },
+        "full": {
+          "brake_half": 8,
+          "brake_late": 2,
+          "e3_gain": 0,
+          "e3_gain_patterns": 0,
+          "e3_loss": 0,
+          "e3_loss_patterns": 0,
+          "execution_penetrations": 0,
+          "extended": 2,
+          "extra_pass": 0,
+          "extra_pass_patterns": 0,
+          "fixes": 0,
+          "min_gap": 0.00500000000000006,
+          "normal_pass": 54,
+          "normal_reject": 0,
+          "read": 63104,
+          "recovered": 0,
+          "retained": 512,
+          "second": 2,
+          "solved": 40,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 54,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 12,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 32,
+            "PENETRATION_UNKNOWN": 46
+          },
+          "unresolved": 58,
+          "unsafe": 0,
+          "unsafe_backup": 0
+        },
+        "greedy": {
+          "brake_half": 10,
+          "brake_late": 0,
+          "e3_gain": 0,
+          "e3_gain_patterns": 0,
+          "e3_loss": 0,
+          "e3_loss_patterns": 0,
+          "execution_penetrations": 0,
+          "extended": 0,
+          "extra_pass": 0,
+          "extra_pass_patterns": 0,
+          "fixes": 0,
+          "min_gap": 0.00500000000000006,
+          "normal_pass": 54,
+          "normal_reject": 0,
+          "read": 62976,
+          "recovered": 0,
+          "retained": 128,
+          "second": 0,
+          "solved": 40,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 54,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 12,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 32,
+            "PENETRATION_UNKNOWN": 46
+          },
+          "unresolved": 58,
+          "unsafe": 0,
+          "unsafe_backup": 0
+        },
+        "none": {
+          "brake_half": 10,
+          "brake_late": 0,
+          "e3_gain": 0,
+          "e3_gain_patterns": 0,
+          "e3_loss": 0,
+          "e3_loss_patterns": 0,
+          "execution_penetrations": 0,
+          "extended": 0,
+          "extra_pass": 0,
+          "extra_pass_patterns": 0,
+          "fixes": 0,
+          "min_gap": 0.00500000000000006,
+          "normal_pass": 54,
+          "normal_reject": 0,
+          "read": 62976,
+          "recovered": 0,
+          "retained": 0,
+          "second": 0,
+          "solved": 40,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 54,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 12,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 32,
+            "PENETRATION_UNKNOWN": 46
+          },
+          "unresolved": 58,
+          "unsafe": 0,
+          "unsafe_backup": 0
+        }
+      },
+      "projected_exact": 0,
+      "unstarted": 50
+    },
+    "outward": {
+      "extra_patterns": 4,
+      "first": 48,
+      "full_extra": 4,
+      "initial": {
+        "CONTACT_PASS": 0,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 16,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 98,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 30,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "n": 144,
+      "newly_exact": 0,
+      "policies": {
+        "e2": {
+          "brake_half": 8,
+          "brake_late": 0,
+          "e3_gain": 0,
+          "e3_gain_patterns": 0,
+          "e3_loss": 0,
+          "e3_loss_patterns": 0,
+          "execution_penetrations": 0,
+          "extended": 0,
+          "extra_pass": 0,
+          "extra_pass_patterns": 0,
+          "fixes": 0,
+          "min_gap": 0.195,
+          "normal_pass": 56,
+          "normal_reject": 0,
+          "read": 62976,
+          "recovered": 0,
+          "retained": 128,
+          "second": 0,
+          "solved": 40,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 56,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 58,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 30,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "unresolved": 58,
+          "unsafe": 0,
+          "unsafe_backup": 0
+        },
+        "e3": {
+          "brake_half": 8,
+          "brake_late": 0,
+          "e3_gain": 0,
+          "e3_gain_patterns": 0,
+          "e3_loss": 0,
+          "e3_loss_patterns": 0,
+          "execution_penetrations": 0,
+          "extended": 0,
+          "extra_pass": 0,
+          "extra_pass_patterns": 0,
+          "fixes": 0,
+          "min_gap": 0.195,
+          "normal_pass": 56,
+          "normal_reject": 0,
+          "read": 62976,
+          "recovered": 0,
+          "retained": 128,
+          "second": 0,
+          "solved": 40,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 56,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 58,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 30,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "unresolved": 58,
+          "unsafe": 0,
+          "unsafe_backup": 0
+        },
+        "full": {
+          "brake_half": 2,
+          "brake_late": 2,
+          "e3_gain": 0,
+          "e3_gain_patterns": 0,
+          "e3_loss": 4,
+          "e3_loss_patterns": 4,
+          "execution_penetrations": 0,
+          "extended": 6,
+          "extra_pass": 4,
+          "extra_pass_patterns": 4,
+          "fixes": 0,
+          "min_gap": 0.09999999999999998,
+          "normal_pass": 60,
+          "normal_reject": 0,
+          "read": 63360,
+          "recovered": 0,
+          "retained": 512,
+          "second": 6,
+          "solved": 44,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 60,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 54,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 30,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "unresolved": 54,
+          "unsafe": 0,
+          "unsafe_backup": 0
+        },
+        "greedy": {
+          "brake_half": 8,
+          "brake_late": 0,
+          "e3_gain": 0,
+          "e3_gain_patterns": 0,
+          "e3_loss": 0,
+          "e3_loss_patterns": 0,
+          "execution_penetrations": 0,
+          "extended": 0,
+          "extra_pass": 0,
+          "extra_pass_patterns": 0,
+          "fixes": 0,
+          "min_gap": 0.195,
+          "normal_pass": 56,
+          "normal_reject": 0,
+          "read": 62976,
+          "recovered": 0,
+          "retained": 128,
+          "second": 0,
+          "solved": 40,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 56,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 58,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 30,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "unresolved": 58,
+          "unsafe": 0,
+          "unsafe_backup": 0
+        },
+        "none": {
+          "brake_half": 8,
+          "brake_late": 0,
+          "e3_gain": 0,
+          "e3_gain_patterns": 0,
+          "e3_loss": 0,
+          "e3_loss_patterns": 0,
+          "execution_penetrations": 0,
+          "extended": 0,
+          "extra_pass": 0,
+          "extra_pass_patterns": 0,
+          "fixes": 0,
+          "min_gap": 0.195,
+          "normal_pass": 56,
+          "normal_reject": 0,
+          "read": 62976,
+          "recovered": 0,
+          "retained": 0,
+          "second": 0,
+          "solved": 40,
+          "table": {
+            "CONTACT_PASS": 0,
+            "CONTACT_REJECT": 0,
+            "CONTACT_UNKNOWN": 0,
+            "FREE_PASS": 56,
+            "FREE_REJECT": 0,
+            "FREE_UNKNOWN": 58,
+            "PENETRATION_PASS": 0,
+            "PENETRATION_REJECT": 30,
+            "PENETRATION_UNKNOWN": 0
+          },
+          "unresolved": 58,
+          "unsafe": 0,
+          "unsafe_backup": 0
+        }
+      },
+      "projected_exact": 0,
+      "unstarted": 50
+    }
+  },
+  "budgets": {
+    "e2": 16,
+    "e3": 16,
+    "full": 64,
+    "greedy": 16,
+    "none": 0
+  },
+  "layouts": [
+    [
+      27.125,
+      [
+        0.525,
+        0.695
+      ],
+      [
+        0.01,
+        0.014
+      ]
+    ],
+    [
+      27.125,
+      [
+        0.525,
+        0.695
+      ],
+      [
+        0.014,
+        0.01
+      ]
+    ],
+    [
+      27.125,
+      [
+        0.6,
+        0.755
+      ],
+      [
+        0.01,
+        0.014
+      ]
+    ],
+    [
+      27.125,
+      [
+        0.6,
+        0.755
+      ],
+      [
+        0.014,
+        0.01
+      ]
+    ],
+    [
+      27.125,
+      [
+        0.625,
+        0.8
+      ],
+      [
+        0.01,
+        0.014
+      ]
+    ],
+    [
+      27.125,
+      [
+        0.625,
+        0.8
+      ],
+      [
+        0.014,
+        0.01
+      ]
+    ],
+    [
+      27.125,
+      [
+        0.705,
+        0.575
+      ],
+      [
+        0.01,
+        0.014
+      ]
+    ],
+    [
+      27.125,
+      [
+        0.705,
+        0.575
+      ],
+      [
+        0.014,
+        0.01
+      ]
+    ],
+    [
+      29.625,
+      [
+        0.525,
+        0.695
+      ],
+      [
+        0.01,
+        0.014
+      ]
+    ],
+    [
+      29.625,
+      [
+        0.525,
+        0.695
+      ],
+      [
+        0.014,
+        0.01
+      ]
+    ],
+    [
+      29.625,
+      [
+        0.6,
+        0.755
+      ],
+      [
+        0.01,
+        0.014
+      ]
+    ],
+    [
+      29.625,
+      [
+        0.6,
+        0.755
+      ],
+      [
+        0.014,
+        0.01
+      ]
+    ],
+    [
+      29.625,
+      [
+        0.625,
+        0.8
+      ],
+      [
+        0.01,
+        0.014
+      ]
+    ],
+    [
+      29.625,
+      [
+        0.625,
+        0.8
+      ],
+      [
+        0.014,
+        0.01
+      ]
+    ],
+    [
+      29.625,
+      [
+        0.705,
+        0.575
+      ],
+      [
+        0.01,
+        0.014
+      ]
+    ],
+    [
+      29.625,
+      [
+        0.705,
+        0.575
+      ],
+      [
+        0.014,
+        0.01
+      ]
+    ],
+    [
+      32.875,
+      [
+        0.525,
+        0.695
+      ],
+      [
+        0.01,
+        0.014
+      ]
+    ],
+    [
+      32.875,
+      [
+        0.525,
+        0.695
+      ],
+      [
+        0.014,
+        0.01
+      ]
+    ],
+    [
+      32.875,
+      [
+        0.6,
+        0.755
+      ],
+      [
+        0.01,
+        0.014
+      ]
+    ],
+    [
+      32.875,
+      [
+        0.6,
+        0.755
+      ],
+      [
+        0.014,
+        0.01
+      ]
+    ],
+    [
+      32.875,
+      [
+        0.625,
+        0.8
+      ],
+      [
+        0.01,
+        0.014
+      ]
+    ],
+    [
+      32.875,
+      [
+        0.625,
+        0.8
+      ],
+      [
+        0.014,
+        0.01
+      ]
+    ],
+    [
+      32.875,
+      [
+        0.705,
+        0.575
+      ],
+      [
+        0.01,
+        0.014
+      ]
+    ],
+    [
+      32.875,
+      [
+        0.705,
+        0.575
+      ],
+      [
+        0.014,
+        0.01
+      ]
+    ]
+  ],
+  "speeds": {
+    "fixed": 0.0,
+    "inward": -0.1,
+    "outward": 0.1
+  }
+}

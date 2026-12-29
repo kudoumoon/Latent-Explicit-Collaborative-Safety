@@ -1,0 +1,8006 @@
+{
+  "legend": "Intervals [lower, upper]. Full counts and scene rates exclude empty regions and NA. Last and actual use shared recent upper bounds. The pooled tables are accounting checks across protocols.",
+  "life": {
+    "frames": 4410,
+    "legend": "start/extra once per request within stratum, action_* repeated per action. all includes present (0), last loss mask (TTL 1, outside 2, conflict 4), never written (8). age and management are A2 subsets. Source masks use s_8 voxel replacement, s_9 slot loss, f_10+mask refresh.",
+    "protocol": {
+      "all": {
+        "all": {
+          "action_extra": {
+            "age": [
+              0,
+              44345,
+              0,
+              0,
+              34,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              147265,
+              44345,
+              0,
+              0,
+              396,
+              0,
+              0,
+              0,
+              10638
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              362,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "action_start": {
+            "age": [
+              0,
+              39474,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              40494,
+              39474,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              27846
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "actions": 3060,
+          "extra": {
+            "age": [
+              0,
+              8435,
+              0,
+              0,
+              10,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              26025,
+              8435,
+              0,
+              0,
+              73,
+              0,
+              0,
+              0,
+              2142
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              63,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "requests": 90,
+          "start": {
+            "age": [
+              0,
+              1161,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              1191,
+              1161,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              819
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "counterfactual": {
+        "BLOCK": {
+          "action_extra": {
+            "age": [
+              0,
+              3947,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              19130,
+              3947,
+              0,
+              0,
+              169,
+              0,
+              0,
+              0,
+              1338
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              169,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "action_start": {
+            "age": [
+              0,
+              3023,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              3183,
+              3023,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2070
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "actions": 228,
+          "extra": {
+            "age": [
+              0,
+              1761,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              8987,
+              1761,
+              0,
+              0,
+              56,
+              0,
+              0,
+              0,
+              751
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              56,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "requests": 58,
+          "start": {
+            "age": [
+              0,
+              758,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              785,
+              758,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              530
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "CONTACT": {
+          "action_extra": {
+            "age": [
+              0,
+              159,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              728,
+              159,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              259
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "action_start": {
+            "age": [
+              0,
+              153,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              153,
+              153,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              94
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "actions": 11,
+          "extra": {
+            "age": [
+              0,
+              151,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              695,
+              151,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              259
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "requests": 10,
+          "start": {
+            "age": [
+              0,
+              137,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              137,
+              137,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              87
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "FREE": {
+          "action_extra": {
+            "age": [
+              0,
+              39936,
+              0,
+              0,
+              34,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              126990,
+              39936,
+              0,
+              0,
+              225,
+              0,
+              0,
+              0,
+              8573
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              191,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "action_start": {
+            "age": [
+              0,
+              34981,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              35796,
+              34981,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              24746
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "actions": 2719,
+          "extra": {
+            "age": [
+              0,
+              7880,
+              0,
+              0,
+              10,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              23582,
+              7880,
+              0,
+              0,
+              59,
+              0,
+              0,
+              0,
+              1644
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              49,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "requests": 90,
+          "start": {
+            "age": [
+              0,
+              1161,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              1191,
+              1161,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              819
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "counterfactual_static": {
+        "BLOCK": {
+          "action_extra": {
+            "age": [
+              0,
+              303,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              417,
+              303,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              468
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "action_start": {
+            "age": [
+              0,
+              156,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              171,
+              156,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              117
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "actions": 12,
+          "extra": {
+            "age": [
+              0,
+              249,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              360,
+              249,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              300
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "requests": 9,
+          "start": {
+            "age": [
+              0,
+              114,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              126,
+              114,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              87
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "counterfactual_stop": {
+        "FREE": {
+          "action_extra": {
+            "age": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "action_start": {
+            "age": [
+              0,
+              1161,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              1191,
+              1161,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              819
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "actions": 90,
+          "extra": {
+            "age": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "requests": 90,
+          "start": {
+            "age": [
+              0,
+              1161,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all": [
+              1191,
+              1161,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              819
+            ],
+            "management": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "sources": {
+      "f_0": 1212461,
+      "f_1": 29430,
+      "f_10": 4920567,
+      "f_11": 88,
+      "f_12": 0,
+      "f_13": 0,
+      "f_14": 0,
+      "f_15": 0,
+      "f_16": 0,
+      "f_17": 0,
+      "f_2": 0,
+      "f_3": 0,
+      "f_4": 4721,
+      "f_5": 1,
+      "f_6": 0,
+      "f_7": 0,
+      "f_8": 0,
+      "f_9": 0,
+      "f_added": 163687,
+      "f_nearer_retained": 189408,
+      "f_not_seen_retained": 1023014,
+      "f_old": 6167268,
+      "f_refresh": 4920655,
+      "f_refresh_expired": 88,
+      "s_0": 549120,
+      "s_1": 5979,
+      "s_10": 0,
+      "s_11": 0,
+      "s_12": 0,
+      "s_13": 0,
+      "s_14": 0,
+      "s_15": 0,
+      "s_16": 0,
+      "s_17": 0,
+      "s_2": 0,
+      "s_3": 0,
+      "s_4": 130762,
+      "s_5": 48,
+      "s_6": 0,
+      "s_7": 0,
+      "s_8": 869687,
+      "s_9": 47017,
+      "s_cap_total": 2181772,
+      "s_nearer_retained": 220680,
+      "s_new_kept": 1087004,
+      "s_not_seen_retained": 187911,
+      "s_old": 1602613
+    }
+  },
+  "protocol": {
+    "bank": {
+      "BLOCK": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            22660,
+            22660
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 478,
+        "cells": 37934,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            17798,
+            17798
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 478,
+        "no_extra": {},
+        "nonempty": 478,
+        "nonempty_v3": {
+          "REJECT": 408,
+          "UNKNOWN": 70
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            22761,
+            22761
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            22865,
+            22865
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 26,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            22953,
+            22953
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 478,
+        "unsupported": {},
+        "v3": {
+          "REJECT": 408,
+          "UNKNOWN": 70
+        }
+      },
+      "FREE": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            37686,
+            37686
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 1634,
+        "cells": 79564,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            25228,
+            25228
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 1634,
+        "no_extra": {
+          "UNKNOWN": 28
+        },
+        "nonempty": 1606,
+        "nonempty_v3": {
+          "UNKNOWN": 1606
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            37686,
+            37686
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            37759,
+            37759
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 26,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            38035,
+            38035
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 1606,
+        "unsupported": {},
+        "v3": {
+          "UNKNOWN": 1634
+        }
+      }
+    },
+    "bank_stop": {
+      "FREE": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "applicable": 64,
+        "cells": 0,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "n": 64,
+        "no_extra": {
+          "UNKNOWN": 64
+        },
+        "nonempty": 0,
+        "nonempty_v3": {},
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "scenes": 0,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "unseen_gap": 0,
+        "unsupported": {},
+        "v3": {
+          "UNKNOWN": 64
+        }
+      }
+    },
+    "counterfactual": {
+      "BLOCK": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            19130,
+            19130
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 228,
+        "cells": 24584,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            10547,
+            10547
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 228,
+        "no_extra": {},
+        "nonempty": 228,
+        "nonempty_v3": {
+          "REJECT": 142,
+          "UNKNOWN": 86
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            19299,
+            19299
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            23246,
+            23246
+          ],
+          "full": [
+            48,
+            48
+          ],
+          "full_rate": [
+            0.21052631578947367,
+            0.21052631578947367
+          ],
+          "full_scenes": [
+            8,
+            8
+          ],
+          "full_v3": [
+            {
+              "REJECT": 34,
+              "UNKNOWN": 14
+            },
+            {
+              "REJECT": 34,
+              "UNKNOWN": 14
+            }
+          ],
+          "full_v3_scenes": [
+            {
+              "REJECT": 6,
+              "UNKNOWN": 4
+            },
+            {
+              "REJECT": 6,
+              "UNKNOWN": 4
+            }
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.19219324093273674,
+                0.19219324093273674
+              ],
+              [
+                0.22790752664702246,
+                0.22790752664702246
+              ]
+            ],
+            "mean": [
+              0.21754809361761235,
+              0.21754809361761235
+            ]
+          }
+        },
+        "scenes": 22,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            23312,
+            23312
+          ],
+          "full": [
+            48,
+            48
+          ],
+          "full_rate": [
+            0.21052631578947367,
+            0.21052631578947367
+          ],
+          "full_scenes": [
+            8,
+            8
+          ],
+          "full_v3": [
+            {
+              "REJECT": 34,
+              "UNKNOWN": 14
+            },
+            {
+              "REJECT": 34,
+              "UNKNOWN": 14
+            }
+          ],
+          "full_v3_scenes": [
+            {
+              "REJECT": 6,
+              "UNKNOWN": 4
+            },
+            {
+              "REJECT": 6,
+              "UNKNOWN": 4
+            }
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.19219324093273674,
+                0.19219324093273674
+              ],
+              [
+                0.22790752664702246,
+                0.22790752664702246
+              ]
+            ],
+            "mean": [
+              0.21754809361761235,
+              0.21754809361761235
+            ]
+          }
+        },
+        "unseen_gap": 145,
+        "unsupported": {},
+        "v3": {
+          "REJECT": 142,
+          "UNKNOWN": 86
+        }
+      },
+      "CONTACT": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            728,
+            728
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 11,
+        "cells": 1148,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            465,
+            465
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 11,
+        "no_extra": {},
+        "nonempty": 11,
+        "nonempty_v3": {
+          "REJECT": 10,
+          "UNKNOWN": 1
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            730,
+            730
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            889,
+            889
+          ],
+          "full": [
+            3,
+            3
+          ],
+          "full_rate": [
+            0.2727272727272727,
+            0.2727272727272727
+          ],
+          "full_scenes": [
+            2,
+            2
+          ],
+          "full_v3": [
+            {
+              "REJECT": 2,
+              "UNKNOWN": 1
+            },
+            {
+              "REJECT": 2,
+              "UNKNOWN": 1
+            }
+          ],
+          "full_v3_scenes": [
+            {
+              "REJECT": 1,
+              "UNKNOWN": 1
+            },
+            {
+              "REJECT": 1,
+              "UNKNOWN": 1
+            }
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.2,
+                0.2
+              ],
+              [
+                0.4,
+                0.4
+              ]
+            ],
+            "mean": [
+              0.3333333333333333,
+              0.3333333333333333
+            ]
+          }
+        },
+        "scenes": 6,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            892,
+            892
+          ],
+          "full": [
+            3,
+            3
+          ],
+          "full_rate": [
+            0.2727272727272727,
+            0.2727272727272727
+          ],
+          "full_scenes": [
+            2,
+            2
+          ],
+          "full_v3": [
+            {
+              "REJECT": 2,
+              "UNKNOWN": 1
+            },
+            {
+              "REJECT": 2,
+              "UNKNOWN": 1
+            }
+          ],
+          "full_v3_scenes": [
+            {
+              "REJECT": 1,
+              "UNKNOWN": 1
+            },
+            {
+              "REJECT": 1,
+              "UNKNOWN": 1
+            }
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.2,
+                0.2
+              ],
+              [
+                0.4,
+                0.4
+              ]
+            ],
+            "mean": [
+              0.3333333333333333,
+              0.3333333333333333
+            ]
+          }
+        },
+        "unseen_gap": 5,
+        "unsupported": {},
+        "v3": {
+          "REJECT": 10,
+          "UNKNOWN": 1
+        }
+      },
+      "FREE": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            126990,
+            126990
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 2719,
+        "cells": 175724,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            60130,
+            60130
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 2719,
+        "no_extra": {},
+        "nonempty": 2719,
+        "nonempty_v3": {
+          "REJECT": 459,
+          "UNKNOWN": 2260
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            127181,
+            127181
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            167151,
+            167151
+          ],
+          "full": [
+            660,
+            660
+          ],
+          "full_rate": [
+            0.24273630011033467,
+            0.24273630011033467
+          ],
+          "full_scenes": [
+            8,
+            8
+          ],
+          "full_v3": [
+            {
+              "REJECT": 58,
+              "UNKNOWN": 602
+            },
+            {
+              "REJECT": 58,
+              "UNKNOWN": 602
+            }
+          ],
+          "full_v3_scenes": [
+            {
+              "REJECT": 5,
+              "UNKNOWN": 8
+            },
+            {
+              "REJECT": 5,
+              "UNKNOWN": 8
+            }
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.18649127655898656,
+                0.18649127655898656
+              ],
+              [
+                0.228653974971685,
+                0.228653974971685
+              ]
+            ],
+            "mean": [
+              0.21826061247297204,
+              0.21826061247297204
+            ]
+          }
+        },
+        "scenes": 22,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            167349,
+            167349
+          ],
+          "full": [
+            672,
+            672
+          ],
+          "full_rate": [
+            0.24714968738506804,
+            0.24714968738506804
+          ],
+          "full_scenes": [
+            9,
+            9
+          ],
+          "full_v3": [
+            {
+              "REJECT": 58,
+              "UNKNOWN": 614
+            },
+            {
+              "REJECT": 58,
+              "UNKNOWN": 614
+            }
+          ],
+          "full_v3_scenes": [
+            {
+              "REJECT": 5,
+              "UNKNOWN": 9
+            },
+            {
+              "REJECT": 5,
+              "UNKNOWN": 9
+            }
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.19381728388499392,
+                0.19381728388499392
+              ],
+              [
+                0.23597998229769232,
+                0.23597998229769232
+              ]
+            ],
+            "mean": [
+              0.22525361946597905,
+              0.22525361946597905
+            ]
+          }
+        },
+        "unseen_gap": 1914,
+        "unsupported": {},
+        "v3": {
+          "REJECT": 459,
+          "UNKNOWN": 2260
+        }
+      }
+    },
+    "counterfactual_static": {
+      "BLOCK": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            417,
+            417
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 12,
+        "cells": 1188,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            66,
+            66
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 12,
+        "no_extra": {},
+        "nonempty": 12,
+        "nonempty_v3": {
+          "REJECT": 11,
+          "UNKNOWN": 1
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            417,
+            417
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            720,
+            720
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 3,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            720,
+            720
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 12,
+        "unsupported": {},
+        "v3": {
+          "REJECT": 11,
+          "UNKNOWN": 1
+        }
+      }
+    },
+    "counterfactual_stop": {
+      "FREE": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "applicable": 90,
+        "cells": 0,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "n": 90,
+        "no_extra": {
+          "REJECT": 1,
+          "UNKNOWN": 89
+        },
+        "nonempty": 0,
+        "nonempty_v3": {},
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "scenes": 0,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "unseen_gap": 0,
+        "unsupported": {},
+        "v3": {
+          "REJECT": 1,
+          "UNKNOWN": 89
+        }
+      }
+    },
+    "diverse": {
+      "BLOCK": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            13540,
+            13540
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 482,
+        "cells": 37065,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            11347,
+            11347
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 482,
+        "no_extra": {},
+        "nonempty": 482,
+        "nonempty_v3": {
+          "REJECT": 164,
+          "UNKNOWN": 318
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            13548,
+            13548
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            13562,
+            13562
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 12,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            14070,
+            14070
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 482,
+        "unsupported": {},
+        "v3": {
+          "REJECT": 164,
+          "UNKNOWN": 318
+        }
+      },
+      "CONTACT": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            548,
+            548
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 12,
+        "cells": 931,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            463,
+            463
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 12,
+        "no_extra": {},
+        "nonempty": 12,
+        "nonempty_v3": {
+          "UNKNOWN": 12
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            548,
+            548
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            548,
+            548
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 6,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            551,
+            551
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 12,
+        "unsupported": {},
+        "v3": {
+          "UNKNOWN": 12
+        }
+      },
+      "FREE": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            34981,
+            34981
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 1750,
+        "cells": 89452,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            30757,
+            30757
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 1750,
+        "no_extra": {
+          "UNKNOWN": 65
+        },
+        "nonempty": 1685,
+        "nonempty_v3": {
+          "REJECT": 22,
+          "UNKNOWN": 1663
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            34981,
+            34981
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            34982,
+            34982
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 12,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            35997,
+            35997
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 1685,
+        "unsupported": {},
+        "v3": {
+          "REJECT": 22,
+          "UNKNOWN": 1728
+        }
+      }
+    },
+    "diverse_ref": {
+      "BLOCK": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            443,
+            443
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 50,
+        "cells": 2697,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            443,
+            443
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 50,
+        "no_extra": {},
+        "nonempty": 50,
+        "nonempty_v3": {
+          "UNKNOWN": 50
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            443,
+            443
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            443,
+            443
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 3,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            476,
+            476
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 50,
+        "unsupported": {},
+        "v3": {
+          "UNKNOWN": 50
+        }
+      },
+      "CONTACT": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            22,
+            22
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 4,
+        "cells": 96,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            22,
+            22
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 4,
+        "no_extra": {},
+        "nonempty": 4,
+        "nonempty_v3": {
+          "UNKNOWN": 4
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            22,
+            22
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            22,
+            22
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 2,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            24,
+            24
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 4,
+        "unsupported": {},
+        "v3": {
+          "UNKNOWN": 4
+        }
+      },
+      "FREE": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            8376,
+            8376
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 540,
+        "cells": 23766,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            8376,
+            8376
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 540,
+        "no_extra": {
+          "UNKNOWN": 15
+        },
+        "nonempty": 525,
+        "nonempty_v3": {
+          "UNKNOWN": 525
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            8376,
+            8376
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            8376,
+            8376
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 6,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            8872,
+            8872
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 525,
+        "unsupported": {},
+        "v3": {
+          "UNKNOWN": 540
+        }
+      }
+    },
+    "diverse_ref_stop": {
+      "FREE": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "applicable": 18,
+        "cells": 0,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "n": 18,
+        "no_extra": {
+          "UNKNOWN": 18
+        },
+        "nonempty": 0,
+        "nonempty_v3": {},
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "scenes": 0,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "unseen_gap": 0,
+        "unsupported": {},
+        "v3": {
+          "UNKNOWN": 18
+        }
+      }
+    },
+    "diverse_stop": {
+      "FREE": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "applicable": 68,
+        "cells": 0,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "n": 68,
+        "no_extra": {
+          "UNKNOWN": 68
+        },
+        "nonempty": 0,
+        "nonempty_v3": {},
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "scenes": 0,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            0,
+            0
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": null,
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": null
+        },
+        "unseen_gap": 0,
+        "unsupported": {},
+        "v3": {
+          "UNKNOWN": 68
+        }
+      }
+    },
+    "f1_never_seen_control": {
+      "FREE": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            449,
+            449
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 6,
+        "cells": 1118,
+        "last": {
+          "ambiguous": 6,
+          "covered": [
+            132,
+            143
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 6,
+        "no_extra": {},
+        "nonempty": 6,
+        "nonempty_v3": {
+          "UNKNOWN": 6
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            449,
+            449
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            449,
+            449
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 6,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            460,
+            460
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 6,
+        "unsupported": {},
+        "v3": {
+          "UNKNOWN": 6
+        }
+      }
+    },
+    "f1_reveal": {
+      "BLOCK": {
+        "actual": {
+          "ambiguous": 1,
+          "covered": [
+            518,
+            520
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 6,
+        "cells": 729,
+        "last": {
+          "ambiguous": 6,
+          "covered": [
+            461,
+            472
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 6,
+        "no_extra": {},
+        "nonempty": 6,
+        "nonempty_v3": {
+          "REJECT": 6
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            521,
+            521
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            521,
+            521
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 6,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            522,
+            522
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 6,
+        "unsupported": {},
+        "v3": {
+          "REJECT": 6
+        }
+      },
+      "FREE": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            526,
+            526
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 6,
+        "cells": 729,
+        "last": {
+          "ambiguous": 6,
+          "covered": [
+            470,
+            481
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 6,
+        "no_extra": {},
+        "nonempty": 6,
+        "nonempty_v3": {
+          "UNKNOWN": 6
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            526,
+            526
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            526,
+            526
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 6,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            526,
+            526
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 6,
+        "unsupported": {},
+        "v3": {
+          "UNKNOWN": 6
+        }
+      }
+    },
+    "f1_uncertainty_only": {
+      "BLOCK": {
+        "actual": {
+          "ambiguous": 1,
+          "covered": [
+            443,
+            444
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 6,
+        "cells": 1118,
+        "last": {
+          "ambiguous": 6,
+          "covered": [
+            132,
+            143
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 6,
+        "no_extra": {},
+        "nonempty": 6,
+        "nonempty_v3": {
+          "REJECT": 6
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            444,
+            444
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            444,
+            444
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 6,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            456,
+            456
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 6,
+        "unsupported": {},
+        "v3": {
+          "REJECT": 6
+        }
+      },
+      "FREE": {
+        "actual": {
+          "ambiguous": 1,
+          "covered": [
+            443,
+            444
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 6,
+        "cells": 1118,
+        "last": {
+          "ambiguous": 6,
+          "covered": [
+            132,
+            143
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 6,
+        "no_extra": {},
+        "nonempty": 6,
+        "nonempty_v3": {
+          "REJECT": 6
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            444,
+            444
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            444,
+            444
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 6,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            456,
+            456
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 6,
+        "unsupported": {},
+        "v3": {
+          "REJECT": 6
+        }
+      }
+    },
+    "single": {
+      "BLOCK": {
+        "actual": {
+          "ambiguous": 1,
+          "covered": [
+            1398,
+            1399
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 24,
+        "cells": 2067,
+        "last": {
+          "ambiguous": 24,
+          "covered": [
+            648,
+            732
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 69,
+        "no_extra": {},
+        "nonempty": 24,
+        "nonempty_v3": {
+          "REJECT": 17,
+          "UNKNOWN": 7
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            1399,
+            1399
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            1466,
+            1466
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 16,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            1468,
+            1468
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 24,
+        "unsupported": {
+          "missing_gravity": 45
+        },
+        "v3": {
+          "NA": 45,
+          "REJECT": 17,
+          "UNKNOWN": 7
+        }
+      },
+      "CONTACT": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            534,
+            534
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 7,
+        "cells": 626,
+        "last": {
+          "ambiguous": 7,
+          "covered": [
+            220,
+            271
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 7,
+        "no_extra": {},
+        "nonempty": 7,
+        "nonempty_v3": {
+          "UNKNOWN": 7
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            534,
+            534
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            546,
+            546
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 4,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            546,
+            546
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 7,
+        "unsupported": {},
+        "v3": {
+          "UNKNOWN": 7
+        }
+      },
+      "FREE": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            3200,
+            3200
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "applicable": 65,
+        "cells": 4983,
+        "last": {
+          "ambiguous": 65,
+          "covered": [
+            1724,
+            1955
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 136,
+        "no_extra": {},
+        "nonempty": 65,
+        "nonempty_v3": {
+          "UNKNOWN": 65
+        },
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            3200,
+            3200
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            3288,
+            3288
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 23,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            3307,
+            3307
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "full_scenes": [
+            0,
+            0
+          ],
+          "full_v3": [
+            {},
+            {}
+          ],
+          "full_v3_scenes": [
+            {},
+            {}
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 65,
+        "unsupported": {
+          "missing_gravity": 71
+        },
+        "v3": {
+          "NA": 71,
+          "UNKNOWN": 65
+        }
+      }
+    }
+  },
+  "requests": {
+    "all": {
+      "actual": {
+        "ambiguous": 4,
+        "covered": [
+          2002,
+          2007
+        ],
+        "full": [
+          0,
+          0
+        ],
+        "full_rate": [
+          0.0,
+          0.0
+        ],
+        "scene_full_rate": {
+          "leave": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "mean": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "anchor": {
+        "shared": 126,
+        "stop": 240
+      },
+      "applicable": 366,
+      "cells": 12425,
+      "last": {
+        "ambiguous": 126,
+        "covered": [
+          166,
+          587
+        ],
+        "full": [
+          0,
+          0
+        ],
+        "full_rate": [
+          0.0,
+          0.0
+        ],
+        "scene_full_rate": {
+          "leave": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "mean": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "n": 482,
+      "nonempty": 366,
+      "recent": {
+        "ambiguous": 0,
+        "covered": [
+          2007,
+          2007
+        ],
+        "full": [
+          0,
+          0
+        ],
+        "full_rate": [
+          0.0,
+          0.0
+        ],
+        "scene_full_rate": {
+          "leave": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "mean": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "sampled": {
+        "ambiguous": 0,
+        "covered": [
+          3232,
+          3232
+        ],
+        "full": [
+          0,
+          0
+        ],
+        "full_rate": [
+          0.0,
+          0.0
+        ],
+        "scene_full_rate": {
+          "leave": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "mean": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "scenes": 44,
+      "union": {
+        "ambiguous": 0,
+        "covered": [
+          3240,
+          3240
+        ],
+        "full": [
+          0,
+          0
+        ],
+        "full_rate": [
+          0.0,
+          0.0
+        ],
+        "scene_full_rate": {
+          "leave": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "mean": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "unseen_gap": 366
+    },
+    "protocol": {
+      "bank": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            314,
+            314
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "anchor": {
+          "stop": 64
+        },
+        "applicable": 64,
+        "cells": 2268,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            64,
+            64
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 64,
+        "nonempty": 64,
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            314,
+            314
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            318,
+            318
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 26,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            318,
+            318
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 64
+      },
+      "counterfactual": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            1191,
+            1191
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "anchor": {
+          "stop": 90
+        },
+        "applicable": 90,
+        "cells": 3171,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            51,
+            51
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 90,
+        "nonempty": 90,
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            1191,
+            1191
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            2352,
+            2352
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 22,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            2352,
+            2352
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 90
+      },
+      "diverse": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            37,
+            37
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "anchor": {
+          "stop": 68
+        },
+        "applicable": 68,
+        "cells": 2384,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            25,
+            25
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 68,
+        "nonempty": 68,
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            37,
+            37
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            37,
+            37
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 12,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            37,
+            37
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 68
+      },
+      "diverse_ref": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            12,
+            12
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "anchor": {
+          "stop": 18
+        },
+        "applicable": 18,
+        "cells": 642,
+        "last": {
+          "ambiguous": 0,
+          "covered": [
+            12,
+            12
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 18,
+        "nonempty": 18,
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            12,
+            12
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            12,
+            12
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 6,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            12,
+            12
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 18
+      },
+      "f1_never_seen_control": {
+        "actual": {
+          "ambiguous": 0,
+          "covered": [
+            11,
+            11
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "anchor": {
+          "shared": 6
+        },
+        "applicable": 6,
+        "cells": 186,
+        "last": {
+          "ambiguous": 6,
+          "covered": [
+            0,
+            11
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 6,
+        "nonempty": 6,
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            11,
+            11
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            11,
+            11
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 6,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            11,
+            11
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 6
+      },
+      "f1_reveal": {
+        "actual": {
+          "ambiguous": 1,
+          "covered": [
+            20,
+            22
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "anchor": {
+          "shared": 12
+        },
+        "applicable": 12,
+        "cells": 372,
+        "last": {
+          "ambiguous": 12,
+          "covered": [
+            0,
+            22
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 12,
+        "nonempty": 12,
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            22,
+            22
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            22,
+            22
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 6,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            22,
+            22
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 12
+      },
+      "f1_uncertainty_only": {
+        "actual": {
+          "ambiguous": 2,
+          "covered": [
+            20,
+            22
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "anchor": {
+          "shared": 12
+        },
+        "applicable": 12,
+        "cells": 372,
+        "last": {
+          "ambiguous": 12,
+          "covered": [
+            0,
+            22
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 12,
+        "nonempty": 12,
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            22,
+            22
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            22,
+            22
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 6,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            22,
+            22
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 12
+      },
+      "single": {
+        "actual": {
+          "ambiguous": 1,
+          "covered": [
+            397,
+            398
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "anchor": {
+          "shared": 96
+        },
+        "applicable": 96,
+        "cells": 3030,
+        "last": {
+          "ambiguous": 96,
+          "covered": [
+            14,
+            380
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "n": 212,
+        "nonempty": 96,
+        "recent": {
+          "ambiguous": 0,
+          "covered": [
+            398,
+            398
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "sampled": {
+          "ambiguous": 0,
+          "covered": [
+            458,
+            458
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "scenes": 23,
+        "union": {
+          "ambiguous": 0,
+          "covered": [
+            466,
+            466
+          ],
+          "full": [
+            0,
+            0
+          ],
+          "full_rate": [
+            0.0,
+            0.0
+          ],
+          "scene_full_rate": {
+            "leave": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "mean": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "unseen_gap": 96
+      }
+    }
+  },
+  "totals": {
+    "actual": {
+      "ambiguous": 4,
+      "covered": [
+        273032,
+        273037
+      ],
+      "full": [
+        0,
+        0
+      ],
+      "full_rate": [
+        0.0,
+        0.0
+      ],
+      "full_scenes": [
+        0,
+        0
+      ],
+      "full_v3": [
+        {},
+        {}
+      ],
+      "full_v3_scenes": [
+        {},
+        {}
+      ],
+      "scene_full_rate": {
+        "leave": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "mean": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "applicable": 8286,
+    "cells": 486637,
+    "last": {
+      "ambiguous": 126,
+      "covered": [
+        169561,
+        169982
+      ],
+      "full": [
+        0,
+        0
+      ],
+      "full_rate": [
+        0.0,
+        0.0
+      ],
+      "full_scenes": [
+        0,
+        0
+      ],
+      "full_v3": [
+        {},
+        {}
+      ],
+      "full_v3_scenes": [
+        {},
+        {}
+      ],
+      "scene_full_rate": {
+        "leave": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "mean": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "n": 8402,
+    "no_extra": {
+      "REJECT": 1,
+      "UNKNOWN": 347
+    },
+    "nonempty": 7938,
+    "nonempty_v3": {
+      "REJECT": 1251,
+      "UNKNOWN": 6687
+    },
+    "recent": {
+      "ambiguous": 0,
+      "covered": [
+        273509,
+        273509
+      ],
+      "full": [
+        0,
+        0
+      ],
+      "full_rate": [
+        0.0,
+        0.0
+      ],
+      "full_scenes": [
+        0,
+        0
+      ],
+      "full_v3": [
+        {},
+        {}
+      ],
+      "full_v3_scenes": [
+        {},
+        {}
+      ],
+      "scene_full_rate": {
+        "leave": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "mean": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "sampled": {
+      "ambiguous": 0,
+      "covered": [
+        318247,
+        318247
+      ],
+      "full": [
+        711,
+        711
+      ],
+      "full_rate": [
+        0.08956916099773243,
+        0.08956916099773243
+      ],
+      "full_scenes": [
+        8,
+        8
+      ],
+      "full_v3": [
+        {
+          "REJECT": 94,
+          "UNKNOWN": 617
+        },
+        {
+          "REJECT": 94,
+          "UNKNOWN": 617
+        }
+      ],
+      "full_v3_scenes": [
+        {
+          "REJECT": 6,
+          "UNKNOWN": 8
+        },
+        {
+          "REJECT": 6,
+          "UNKNOWN": 8
+        }
+      ],
+      "scene_full_rate": {
+        "leave": [
+          [
+            0.059391332809690264,
+            0.059391332809690264
+          ],
+          [
+            0.0769191137697086,
+            0.0769191137697086
+          ]
+        ],
+        "mean": [
+          0.07517095209312431,
+          0.07517095209312431
+        ]
+      }
+    },
+    "scenes": 44,
+    "union": {
+      "ambiguous": 0,
+      "covered": [
+        320992,
+        320992
+      ],
+      "full": [
+        723,
+        723
+      ],
+      "full_rate": [
+        0.09108087679516251,
+        0.09108087679516251
+      ],
+      "full_scenes": [
+        9,
+        9
+      ],
+      "full_v3": [
+        {
+          "REJECT": 94,
+          "UNKNOWN": 629
+        },
+        {
+          "REJECT": 94,
+          "UNKNOWN": 629
+        }
+      ],
+      "full_v3_scenes": [
+        {
+          "REJECT": 6,
+          "UNKNOWN": 9
+        },
+        {
+          "REJECT": 6,
+          "UNKNOWN": 9
+        }
+      ],
+      "scene_full_rate": {
+        "leave": [
+          [
+            0.060807930613963675,
+            0.060807930613963675
+          ],
+          [
+            0.078335711573982,
+            0.078335711573982
+          ]
+        ],
+        "mean": [
+          0.07655535449275513,
+          0.07655535449275513
+        ]
+      }
+    },
+    "unseen_gap": 7044,
+    "unsupported": {
+      "missing_gravity": 116
+    },
+    "v3": {
+      "NA": 116,
+      "REJECT": 1252,
+      "UNKNOWN": 7034
+    }
+  }
+}
