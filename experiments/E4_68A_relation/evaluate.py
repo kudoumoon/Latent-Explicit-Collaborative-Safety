@@ -37,6 +37,11 @@ def decode(pred, center_refuted, update='actual', future=True):
 
 def read(path, pin):
     record = train.s.chosen.old.check(path, pin)
+    if record['mode'] in ('delta', 'marginal'):
+        from . import paired
+        require(digest(paired.__file__) == record['objective'], 'paired objective hash')
+    else:
+        require(record['mode'] in train.ARMS, 'unregistered arm')
     require(record['cache'] == train.s.CACHE and record['seg'] == train.SEG and
             digest(path/'predictions.npz') == record['predictions'] and
             digest(train.net.__file__) == record['module'] and
