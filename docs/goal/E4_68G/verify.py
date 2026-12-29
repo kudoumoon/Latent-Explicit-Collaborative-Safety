@@ -90,7 +90,16 @@ def check(root):
             d = result['update_vs']['fixed'][flag]
             assert d['gain']-d['loss'] == sum(d['by_parent'])
             assert v['update']['BLOCK'][flag]-v['fixed']['BLOCK'][flag] == sum(d['by_parent'])
-    assert load('g68control1')['same_address']['hit']['different'] == 0
+    # With three binary histories, each nonconstant group contributes
+    # exactly two ordered BLOCK versus legal comparisons.
+    same = load('g68control1')['same_address']
+    assert all(v['triplets'] == 13*34*1560 for v in same.values())
+    assert same['hit']['different'] == 0
+    assert same['refute']['different'] == 4680 and same['refute']['parent_actions'] == 55
+    swaps = [v['swap']['n'] for v in methods['early']['parents'].values()]
+    assert len(swaps) == 13 and all(0 < n <= 68 and n % 2 == 0 for n in swaps)
+    changed = sum(n//2 for n in swaps)
+    assert changed == 45 and changed*3 == 135
     assert math.isclose(load('g68motion1')['seeds']['mean']['scores']['raw']['brier'],
                         methods['early']['all']['risk']['brier'], abs_tol=1.e-7)
     assert 'Ran 2134 tests' in (root/'g68test2.txt').read_text()
