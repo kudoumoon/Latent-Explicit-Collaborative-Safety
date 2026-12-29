@@ -22,7 +22,7 @@ def tiles(h, index):
 @torch.no_grad()
 def main(out, outputs, cache, bank, failed):
     from experiments.E4_66C_hy.capture import (
-        read, encode, load, telemetry, restore, sha, check, NPW, tensor_sha, clock_row)
+        read, encode, load, restore, sha, check, NPW, tensor_sha, clock_row)
     from experiments.E4_67A_paths.exchange import capture
     from experiments.E4_67C11_value.intake import dump
     from experiments.E4_67C26_update import segments as s
@@ -102,6 +102,7 @@ def main(out, outputs, cache, bank, failed):
 
 if __name__ == '__main__':
     folder, outputs, cache, bank = map(Path, sys.argv[1:])
+    from experiments.E4_66C_hy.capture import telemetry
     with telemetry(folder) as failed:
         receipt = main(folder, outputs, cache, bank, failed)
     if failed:
