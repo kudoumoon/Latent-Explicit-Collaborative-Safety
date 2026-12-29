@@ -102,7 +102,7 @@ def paired(h, index=None, weight=None):
 
 
 # Everything below this line is offline scoring, with no path back to build_transport.
-def _project(slot, index, weight, k, camera, link, active, depth, valid):
+def _project(slot, index, weight, k, camera, link, active, depth, valid, answer=None):
     """Reproject visible active centre samples and count independently verified target blocks."""
     src, dst = TAPS[slot], TAPS[REF[slot]]
     cy, cx = np.nonzero((active[src] & valid[src])[6::12, 6::12])
@@ -125,6 +125,8 @@ def _project(slot, index, weight, k, camera, link, active, depth, valid):
     verified = np.zeros(len(x), bool)
     verified[j] = (active[dst, v[j], u[j]] & (np.abs(z - p[j, 2]) <= .005)
                    & (np.linalg.norm(obs - p[j], axis=1) <= .010))
+    if answer is not None:
+        answer[source[verified]] = v[verified] // 12 * 52 + u[verified] // 12
     same = (u // 12 == cx) & (v // 12 == cy)
     local = np.maximum(np.abs(u // 12 - cx), np.abs(v // 12 - cy)) <= RADIUS
     strata = dict(outside=~inside, missing=inside & ~measured, unverified=measured & ~verified,
@@ -143,7 +145,7 @@ def _project(slot, index, weight, k, camera, link, active, depth, valid):
     return counts
 
 
-def _score_file(root, transport, out):
+def _score_file(root, transport, out, *, collect=False):
     from experiments.E4_68F_relations.targets import Pack
     from experiments.E4_68F_relations.learn import sha
     from hashlib import sha256
@@ -178,6 +180,7 @@ def _score_file(root, transport, out):
     keys = [r['history_key'] for _, r in roster]
     _require(len(roster) == 39 and sha256('\n'.join(keys).encode()).hexdigest() == order, 'history order')
     rows, sums = [], {}
+    targets = np.full((39, 5, N), -1, np.int32) if collect else None
     for h, (base, r) in enumerate(roster):
         _require(r['split'] == 'train' and r['family'] == 'F3' and r['query_frame'] == 48, 'scope')
         directory = base + r['observation_path'].rstrip('/') + '/'
@@ -193,7 +196,8 @@ def _score_file(root, transport, out):
                  and valid.dtype == bool and np.isfinite(depth[valid]).all()
                  and (depth[valid] > 0).all(), 'observed depth')
         for slot, frame in enumerate(TAPS):
-            counts = _project(slot, index[h, slot], weight[h, slot], k, camera, link, active, depth, valid)
+            counts = _project(slot, index[h, slot], weight[h, slot], k, camera, link, active, depth, valid,
+                              None if not collect else targets[h, slot])
             rows.append(dict(history=h, frame=frame, reference=TAPS[REF[slot]], strata=counts))
             for name, stats in counts.items():
                 total = sums.setdefault(name, {})
@@ -203,9 +207,17 @@ def _score_file(root, transport, out):
         json.dump(rows, stream, allow_nan=False)
     result = dict(rows=sha(out / 'rows.json'), transport=sha(transport), histories=39, strata=sums,
                   decisions=int(index[..., 0].size), rejected=int((index[..., 0] == -1).sum()))
+    if collect:
+        _require((targets >= 0).sum() == 19230, 'G1 verified support')
+        with (out / 'truth.npz').open('xb') as fp:
+            np.savez(fp, labels=targets)
+        result['labels'] = sha(out / 'truth.npz')
     with (out / 'done.json').open('x') as stream:
         json.dump(result, stream, allow_nan=False, indent=2)
 
 
 if __name__ == '__main__':
-    _score_file(*map(Path, sys.argv[1:]))
+    if len(sys.argv) == 5 and sys.argv[4] == 'collect':
+        _score_file(*map(Path, sys.argv[1:4]), collect=True)
+    else:
+        _score_file(*map(Path, sys.argv[1:]))
