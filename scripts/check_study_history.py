@@ -66,8 +66,12 @@ def bundle(sid, names):
         not n.startswith("docs/goal/"), "/outputs/" not in n and not n.startswith("outputs/"),
         n.count("/"), priority.index(Path(n).name) if Path(n).name in priority else 100,
         n))
-    if sid == "E4.01" or sid.startswith("E4.") and sid[3:5].isdigit() and int(sid[3:5]) <= 26:
+    if sid.startswith("E4.") and sid[3:5].isdigit() and int(sid[3:5]) <= 26:
         main = "E4 v1/README.md"
+    if sid.startswith("E1."):
+        main = "docs/EVIDENCE.md"
+    if sid.startswith("E2."):
+        main = "docs/experiments.md"
     if sid == "E4.67-data":
         main = "docs/goal/SAFEMOVEBENCH/README.md"
     if not (ROOT / main).is_file():
@@ -103,8 +107,8 @@ def main():
         raw = subprocess.check_output(["git", "ls-tree", "-rz", "--name-only", BASE], cwd=ROOT)
         names = raw.decode().strip("\0").split("\0")
         # A new run cannot silently bless changed files in the original tree.
-        if subprocess.run(["git", "diff", "--quiet", BASE, "--", "E4 v1", "experiments",
-                           "outputs", "docs/goal"], cwd=ROOT).returncode:
+        if subprocess.run(["git", "diff", "--quiet", "--no-renames", "--diff-filter=DMRT",
+                           BASE, "--", "E4 v1", "experiments", "outputs", "docs/goal"], cwd=ROOT).returncode:
             raise SystemExit("snapshot requires clean historical bundles")
         print(render(names), end="")
         return
