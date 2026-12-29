@@ -1,0 +1,96 @@
+{
+  "app": {
+    "bytes": 286896,
+    "example_decisions": 456,
+    "example_history": 34,
+    "example_requests": 6,
+    "independent_files_rebuilt": {
+      "counts.csv": "87a15fc2072e4d4eaaaccb2becc73d7829fffd01cd8ccb378cd05a6c89da9cea",
+      "inputs.json": "e00f276b2d93e31fabdf9e88fbccdfe2a27c88fc9e74312ac8a9a0488ff140ba",
+      "paired.csv": "5e9e087bcbc67f5fbe594c95a0f7323328899cbc86bb3a5e4213425c5fa1569b",
+      "report.json": "6228027316346c9d2b4b0c3124261221ca54cf91c52208cf4d5b0f72317817e2"
+    },
+    "policies": 76,
+    "python_versions_scored": [
+      "3.10.12",
+      "3.11.15",
+      "3.12.13"
+    ],
+    "requests": 1008,
+    "scoring_rows": {
+      "corrected_repeated_decisions": 1924,
+      "historical_overlap_positive_read": 1924,
+      "queries_in_original_ledger": 28288,
+      "reconstruction_only_queries": 13539,
+      "strategy_rows": 76608
+    },
+    "sha256": "a2d8ec8234c9c1802a43569cc92acb6bc2e590737855507b6b32c56b82a01fff"
+  },
+  "app_commit": "13eb580c23b467a58188efc72595bd64ef2cf86a",
+  "base": "cd185c6c70aa8dbcbd448e7ab6b8bf16c91e7dec",
+  "package_commit": "32b55c46b7da7c225c7a56aba36e9f876f50c275",
+  "regression": {
+    "pins": {
+      "hy-source.sha256": "1a277d3d0a4d746b9a05fc053da449240dde6661ff62b7bfc8622c0a5077f518",
+      "nopeworld.sha256": "7f6532ef255224a0cb51cb416197bd13b205ce9b400ac06fd79dc18a42426428",
+      "regression-cpu-py310.txt": "21877c89b22eb527ecae81c490e11faa11714a50e8b8a3db1a1e7b2c7de7f554"
+    },
+    "platform": "Linux x86_64",
+    "python": "3.10.12",
+    "runs": {
+      "clean_clone_separate_venv": {
+        "log_sha256": "74414e915b24e00c4b0a769c14033da9bab606fa8f0eff5f522c21b75e5ab604",
+        "report": "OK",
+        "seconds": 66.581,
+        "tests": 2213
+      },
+      "cpu_study_subset": {
+        "log_sha256": "677a4a0f355f67bf1a534e0c2e766e79b723b0a99196a710f09c531f4e507f61",
+        "report": "OK",
+        "seconds": 0.632,
+        "tests": 52
+      },
+      "discovery_before_environment_setup": {
+        "log_sha256": "f152754325d1f88d0839b99c1240d161d299c7a7aad799abf9269b527a7fc729",
+        "report": "errors=168, skipped=3",
+        "seconds": 50.038,
+        "tests": 1812
+      },
+      "missing_source_root_A": {
+        "log_sha256": "7e579880a6c8b2bf9b4bcdf20717eee99b10cf97b59651ddcb1e84e1043c48cf",
+        "report": "errors=2",
+        "seconds": 71.776,
+        "tests": 2212
+      },
+      "partial_dependency_repair": {
+        "log_sha256": "0f6b2d146f1f4e9f9291836df4779274cf5f37bd6ff2939987035b5e49664df6",
+        "report": "errors=4, skipped=3",
+        "seconds": 66.577,
+        "tests": 2161
+      },
+      "research_tree": {
+        "log_sha256": "01f90907ce9ce5e135a30dc046aedd643b42c4c562404da18a66fc9c8f58045c",
+        "report": "OK",
+        "seconds": 64.307,
+        "tests": 2213
+      },
+      "standard_library_subset": {
+        "log_sha256": "962399f7ecf98ee2288cd7356755a2e254a8656e5e243fe083d90aed83394b66",
+        "report": "OK",
+        "seconds": 0.587,
+        "tests": 42
+      }
+    },
+    "torch": "2.8.0+cpu",
+    "unit_command": "PYTHONPATH=src python -m unittest discover -s tests -v"
+  },
+  "scope": "Local CPU software verification and development replay. Strategy rows reuse requests. No GPU, training, new live observations or held-out evaluation.",
+  "wheel": {
+    "direct_matches_sdist_build": true,
+    "example_sha256": "f15267de0e24247406a49e556b1df423c483bfcb66d88ac5ee65a1988580473d",
+    "name": "lecs_safety_study-0.1.0.dev0-py3-none-any.whl",
+    "sha256": "32df579c8542263c5de52898aa9331d4f34351f32b1d56d3f819a1e9e8524d51",
+    "source_date_epoch": 1798578711,
+    "source_files_checked_with_installation": 48
+  }
+}
