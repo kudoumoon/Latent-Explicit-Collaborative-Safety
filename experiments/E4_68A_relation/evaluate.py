@@ -9,7 +9,7 @@ from scipy.special import expit
 
 from experiments.E4_67C11_value.intake import digest, dump
 from wms.safemove import require
-from . import contrast, replay, train
+from . import contrast, placebo, priority, replay, train
 
 
 def decode(pred, center_refuted, update='actual', future=True):
@@ -118,9 +118,12 @@ def main(out, root, cache, seg, labels, *args):
     old = {k:v for k,v in controls.items() if k in ('C24_H', 'C25', 'C26')}
     table, trace = contrast.run(out, dict(old, **models), panel['ids'], bank['counts'], truth)
     files.update(trace)
+    placebos, tests = placebo.run(out, dict(old, **models), panel['ids'], bank['counts'], truth)
+    files.update(tests)
+    files['queues.json'] = dump(out/'queues.json', priority.compare(out, dict(old, **models)))
     files['decisions.csv'] = ledger(out, models, panel['ids'], truth, bank)
     files['summary.json'] = dump(out/'summary.json', dict(
-        contrast=table, decisions=decisions,
+        contrast=table, placebo=placebos, decisions=decisions,
         limits='Only center misses use the conditional head. no_future repeats site for memory. '
                'Prior/post contrasts include hypothetical offline requests. Queues are offline.'))
     print('sealed', dump(out/'done.json', dict(script=digest(__file__), models=receipts,
