@@ -48,4 +48,4 @@ python3 scripts/check_public.py
 - **论文复核**　先看[主张、反例与主实验设计表](PAPER.md)。锁定母场景划分、输入可见时间、控制组、内存与复核成本、未决处理，再区分离线候选和实际执行。
 - **版本选择**　`main` 汇总可阅读的归档，`research/e4-v2` 保留本轮研究现场。V3 与 C17 冻结。V4 和第二代隐式读出仍为开发版本。引用结果时固定提交和相应运行号，见[分支表](BRANCHES.md)。
 - **历史记录**　[按阶段](HISTORY.md)或[按编号](experiments.md)查找实验，再读对应审查。根目录的 [早期方向决议](../DIRECTION_DECISION.md)、[阶段进度](../GOAL_STATUS.md)与[早期证据矩阵](../EVIDENCE_MATRIX.md)保留形成时的判断。
-- **图形**　[开场演示与两张矢量图](figures/overview/README.md)可独立查看与再生成。概念演示不参与指标统计。
+- **图形**　[抽屉动画、深度复核图与两张矢量图](figures/overview/README.md)可独立查看与再生成。开场动画根据 F3 关节记录重绘。深度复核图来自独立的 C5 回放。

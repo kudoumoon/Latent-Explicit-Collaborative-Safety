@@ -2,13 +2,16 @@
 
 # LECS · Latent-Explicit Collaborative Safety
 
-**Can an interactive world model remember an obstacle out of view and let the user through once it moves?**
+**Same view, same step. Why does only one path lead to a collision?**
 
 [中文](README.md) · [Getting started](docs/START_HERE.md) · [Evidence for the paper](docs/PAPER.md) · [Experiments](docs/HISTORY.md) · [Branches](docs/BRANCHES.md)
 
-<img src="docs/figures/overview/contact.gif" width="100%" alt="The same movement stops at contact on the left and proceeds after the wall slides away on the right."/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/figures/overview/drawer.png">
+  <img src="docs/figures/overview/drawer.webp" width="100%" alt="A closing, stationary and opening drawer share a view at 23.5 cm. Only the opening drawer intersects the proposed 1.02 m movement."/>
+</picture>
 
-<sub>Scripted illustration of the intended behavior. End-to-end generation and execution remain unverified. <a href="docs/figures/overview/contact.png">Still</a> · <a href="docs/figures/overview/render.py">Animation source</a></sub>
+<sub>SafeMoveBench F3 · Scene 07　Recorded drawer motion in an illustrated kitchen. Solid lines show history, dashed lines show simulator scoring. <a href="docs/figures/overview/drawer.png">Still</a> · <a href="docs/figures/overview/README.md">Sources and rendering</a></sub>
 
 </div>
 
@@ -19,6 +22,8 @@ A kitchen drawer extends 23.5 cm from its cabinet. The user asks to move forward
 These are simulator outcomes from [SafeMoveBench F3, scene 07](docs/goal/E4_68E_data/README.md). Our E4.68-G primary reader missed all four dangerous candidates among the 102 proposals in this scene. Which changes in the past should affect the risk of this particular movement?
 
 ## Two paths to a physical decision
+
+LECS studies how an interactive world model can check a proposed movement before execution. When an obstacle leaves the camera’s view, the DiT can nominate a region in a past frame. Explicit spatial memory checks whether the obstacle still lies in the path. A coordinator makes the final decision.
 
 <img src="docs/figures/overview/system.svg" width="100%" alt="A candidate queries explicit geometry and DiT history. Both inform a coordinator that allocates physical checks and decides whether to allow, block or defer."/>
 
@@ -35,6 +40,14 @@ These are simulator outcomes from [SafeMoveBench F3, scene 07](docs/goal/E4_68E_
 
 The early reader combines blocks 9, 21 and 33 of frozen HY. Movement selects a mixture of three 12-channel projection bases before the first nonlinearity. The risk score reads the weighted mean and variance of local votes. A linear bottleneck remains. [Protocol](docs/goal/E4_68G/protocol.md) · [Model and loss](experiments/E4_68G_relations/model.py) · [Review](docs/goal/E4_68G/audit.md)
 </details>
+
+## Which check changes the decision?
+
+In a separate [controlled replay](docs/goal/E4_68C/README.md), a thin post moved 14 cm closer. V3 allowed a 0.60 m movement. The risk score was only 0.232, yet the independent evidence reader nominated tile 86 of frame 8.
+
+![One check per branch. Tile 59 misses the post. Tile 86 yields 224 penetrating samples and corrects the false permission.](docs/figures/overview/evidence.png)
+
+Each branch checked **one tile**. Checking the old location in tile 59 left the false permission in place. Checking tile 86 yielded 224 depth samples inside the swept body. The coordinator rejected the candidate on that physical evidence. The grids reconstruct the scene geometry. The [recorded decisions](docs/goal/E4_68C/c68dispatch1.dispatch_requests.csv) were evaluated offline without executing the movement.
 
 ## What the evidence supports
 

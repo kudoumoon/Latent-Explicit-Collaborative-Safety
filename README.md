@@ -2,19 +2,22 @@
 
 # LECS · Latent-Explicit Collaborative Safety
 
-**交互式世界模型如何记住视野之外的障碍，又在障碍移开后恢复通行？**
+**画面相同，前进的距离也相同，为什么只有一次会撞上？**
 
 [English](README.en.md)　·　[快速上手](docs/START_HERE.md)　·　[论文证据地图](docs/PAPER.md)　·　[实验历程](docs/HISTORY.md)　·　[分支与快照](docs/BRANCHES.md)
 
-<img src="docs/figures/overview/contact.gif" width="100%" alt="同一条前进指令下，左侧墙未移开，人物在墙前接触停止。右侧墙移开并重新核验后，人物沿原方向通过。"/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/figures/overview/drawer.png">
+  <img src="docs/figures/overview/drawer.webp" width="100%" alt="同一抽屉回缩、静止或伸出。决策时都伸出 23.5 厘米，同向前进约 1.02 米，只有继续伸出时会穿透。"/>
+</picture>
 
-<sub>设计目标示意，程序绘制。尚未验证完整的生成与执行闭环。　<a href="docs/figures/overview/contact.png">静态图</a> · <a href="docs/figures/overview/render.py">动画源码</a></sub>
+<sub>SafeMoveBench F3 · 第 7 组　按抽屉运动记录重绘，厨房外观为示意。实线为历史，虚线为模拟器评分。　<a href="docs/figures/overview/drawer.png">结果静帧</a> · <a href="docs/figures/overview/README.md">动画与数据来源</a></sub>
 
 </div>
 
 ## 同一帧画面，三种运动后果
 
-厨房的抽屉伸出 23.5 厘米，用户想前进约 1.02 米。相机最后看到的画面和深度完全相同。抽屉正在回缩时，最近仍有约 32 厘米间隙。它保持静止时，间隙约 17 厘米。它继续伸出时，约 **0.93 秒**后就会穿透。
+动画停在 **0 秒**时，三个抽屉都伸出 23.5 厘米。实验中，三段历史的末帧 RGB 和深度完全相同。用户想前进约 1.02 米。抽屉正在回缩时，最近仍有约 32 厘米间隙。它保持静止时，间隙约 17 厘米。它继续伸出时，约 **0.93 秒**后就会穿透。
 
 这是 [SafeMoveBench F3 第 7 组](docs/goal/E4_68E_data/README.md)的模拟器真值。在这组的 102 个候选中，E4.68-G 的主模型漏警了全部 4 个危险动作。**如何让过去发生的变化真正影响这一步的风险判断？** 这是我们正在研究的问题。
 
@@ -27,6 +30,8 @@
 </details>
 
 ## 显式记忆与隐式表征如何配合
+
+LECS 研究交互式世界模型如何在用户移动前核验一条轨迹。即使障碍已经离开视野，DiT 仍可提名值得回看的历史区域。显式记忆负责核验障碍是否仍在路径上，协同决策器再判断能否通行。
 
 <img src="docs/figures/overview/system.svg" width="100%" alt="用户动作并行查询显式空间记忆与 DiT 历史。物理覆盖引导隐式读取，风险和物证位置引导复核，统一决策器综合两侧信息。"/>
 
@@ -43,6 +48,14 @@
 
 E4.68-G 的 early 读出联合使用冻结 HY 的第 9、21、33 块。运动在第一次非线性变换前混合投影基。局部意见的加权均值和方差参与风险计算。三组各 12 维的线性瓶颈仍然存在。[训练约定](docs/goal/E4_68G/protocol.md) · [损失与模型](experiments/E4_68G_relations/model.py) · [独立审查](docs/goal/E4_68G/audit.md)
 </details>
+
+## 一次复核，查哪里会改变判决？
+
+在另一组[受控回放](docs/goal/E4_68C/README.md)中，一根细柱向用户移近了 14 厘米。V3 允许前进 0.60 米，风险读出也只有 0.232。此时，独立的物证定位仍然提名了第 8 帧的第 86 块。
+
+![同一条候选轨迹，查第 59 块漏放，查第 86 块发现 224 个严格穿透点，纠正误放](docs/figures/overview/evidence.png)
+
+两种方法**各查一块**。查旧位置的第 59 块没有命中，误放仍然存在。查第 86 块时，显式核验找到 224 个穿透点，协同决策器据此拒绝了这条候选。图中采样位置由场景几何重建，两次判决来自[逐例记录](docs/goal/E4_68C/c68dispatch1.dispatch_requests.csv)。候选动作均未执行。
 
 ## 目前能证明什么
 
