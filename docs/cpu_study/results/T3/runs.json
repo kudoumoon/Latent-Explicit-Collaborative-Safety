@@ -1,0 +1,102 @@
+[
+  {
+    "receipt": {
+      "end": "2026-12-29T20:23:38.147195+00:00",
+      "exit": 0,
+      "files": {
+        "cases.csv": "96439f37a764a59817b49a488b27edb751cdb358b809ac259fea7491e4c9f997",
+        "console.log": "cd753de977f20a0f5dc66796fc9077e9d1ccc5e9a7781e1bb8068eb0be2ad84e",
+        "inputs.json": "f15ba4803c5fce862e36c4d4bad877b4bfa169d8e89465532c6bd316df0f284b",
+        "packages.json": "ace92771676e298b1396b4e99dc6a3714d1ae109d3e727621f2f1b269e7d7c65",
+        "plan.json": "ff4512c2fcd05628c053ac24e2cd4434024e2e64c36c49697fff6930196d8750",
+        "start.json": "bf3d41ae58cfaa4cedfa9bcaf0ae95658910c7f6af2ac9ca3e686a57fc3e299e",
+        "summary.json": "f383521dc3e42f79e2f660ae4fad391a8b5efa0f0964c3dfbf4347233056236b"
+      },
+      "seconds": 0.23858339400021578
+    },
+    "receipt_sha256": "884dab9b03f476d9010b116daa9f5e56f2537880e162585796a97261ab8b874f",
+    "start": {
+      "arch": "x86_64",
+      "backend": "CPU",
+      "branch": "research/lecs-cpu-study",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "experiments.E2_16_validity.run",
+        "outputs/E2_16_validity/run_20261229_202337_907968"
+      ],
+      "cpus": 24,
+      "dirty": false,
+      "head": "c4ef5f4d9038ff904f79f5a180a0157b59de0890",
+      "locked": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "PYTHONHASHSEED": "0",
+        "PYTHONNOUSERSITE": "1",
+        "PYTHONPATH": "src:."
+      },
+      "purpose": "development",
+      "python": "3.10.12",
+      "run": "run_20261229_202337_907968",
+      "seed": null,
+      "stage": "E2_16_validity",
+      "start": "2026-12-29T20:23:37.907968+00:00",
+      "system": "Linux",
+      "weighting": "No fitted weights. Complete finite grid. No random numbers."
+    }
+  },
+  {
+    "receipt": {
+      "end": "2026-12-29T20:23:38.428719+00:00",
+      "exit": 0,
+      "files": {
+        "cases.csv": "96439f37a764a59817b49a488b27edb751cdb358b809ac259fea7491e4c9f997",
+        "console.log": "cd753de977f20a0f5dc66796fc9077e9d1ccc5e9a7781e1bb8068eb0be2ad84e",
+        "inputs.json": "f15ba4803c5fce862e36c4d4bad877b4bfa169d8e89465532c6bd316df0f284b",
+        "packages.json": "ace92771676e298b1396b4e99dc6a3714d1ae109d3e727621f2f1b269e7d7c65",
+        "plan.json": "ff4512c2fcd05628c053ac24e2cd4434024e2e64c36c49697fff6930196d8750",
+        "start.json": "069286e2a5f8aed86393aecd00e6b9b71b5c1431f8ae5ef7f51e3fbdf848fb0d",
+        "summary.json": "f383521dc3e42f79e2f660ae4fad391a8b5efa0f0964c3dfbf4347233056236b"
+      },
+      "seconds": 0.21094616499999574
+    },
+    "receipt_sha256": "852506066bc6515376b0c94a6679e0a18de81899ff3e9954f68a337a00593756",
+    "start": {
+      "arch": "x86_64",
+      "backend": "CPU",
+      "branch": "research/lecs-cpu-study",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "experiments.E2_16_validity.run",
+        "outputs/E2_16_validity/run_20261229_202338_217568"
+      ],
+      "cpus": 24,
+      "dirty": false,
+      "head": "c4ef5f4d9038ff904f79f5a180a0157b59de0890",
+      "locked": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "PYTHONHASHSEED": "0",
+        "PYTHONNOUSERSITE": "1",
+        "PYTHONPATH": "src:."
+      },
+      "purpose": "reproduction",
+      "python": "3.10.12",
+      "run": "run_20261229_202338_217568",
+      "seed": null,
+      "stage": "E2_16_validity",
+      "start": "2026-12-29T20:23:38.217568+00:00",
+      "system": "Linux",
+      "weighting": "No fitted weights. Complete finite grid. No random numbers."
+    }
+  }
+]

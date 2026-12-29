@@ -1,5 +1,7 @@
 # 实验档案
 
+[E2.16-D01 · 连续物证时效核验](cpu_study/T3.md) · [CPU 审查台账](cpu_study/README.md)
+
 > 按科研问题查阅[论文证据地图](PAPER.md)，按阶段查阅[研究历程](HISTORY.md)，按代码版本查阅[分支与快照](BRANCHES.md)。
 
 [**E4.68-G · 历史物证怎样参与动作风险判断**](goal/E4_68G/README.md)　[本轮 Goal](goal/E4_68G/GOAL.md)　动作条件选择、跨时对应、集合风险读出与真实深度复核。首轮开发结果及未核验事项。

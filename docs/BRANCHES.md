@@ -1,5 +1,7 @@
 # 分支与历史快照
 
+[research/lecs-cpu-study](cpu_study/README.md) 从 `cd185c6` 分出，只开展 CPU 研究开发与复核。下表保留此前快照。
+
 [项目首页](../README.md) · [实验编号](experiments.md#numbering) · [E4 v1 归档](../E4%20v1/README.md) · [E4.68-G 首轮审查](goal/E4_68G/audit.md)
 
 **2026-12-30 整理时，实验暂停。** `main` 是统一阅读入口。开发分支 `research/e4-v2` 暂停在 `3a5baca`，进度见 [E4.68-G 首轮报告](goal/E4_68G/README.md)。本次合并保留失败、反例与待核验项，未批准替换冻结基线、重跑留出或进入下一阶段。

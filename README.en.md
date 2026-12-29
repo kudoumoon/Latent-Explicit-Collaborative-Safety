@@ -6,6 +6,8 @@
 
 [中文](README.md) · [Getting started](docs/START_HERE.md) · [Evidence for the paper](docs/PAPER.md) · [Experiments](docs/HISTORY.md) · [Branches](docs/BRANCHES.md)
 
+[CPU studies and pre-experiment audits](docs/cpu_study/README.md)
+
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/figures/overview/drawer.png">
   <img src="docs/figures/overview/drawer.webp" width="100%" alt="A closing, stationary and opening drawer share a view at 23.5 cm. Only the opening drawer intersects the proposed 1.02 m movement."/>

@@ -6,6 +6,8 @@
 
 [English](README.en.md)　·　[快速上手](docs/START_HERE.md)　·　[论文证据地图](docs/PAPER.md)　·　[实验历程](docs/HISTORY.md)　·　[分支与快照](docs/BRANCHES.md)
 
+[主实验前的 CPU 研究与审查](docs/cpu_study/README.md)
+
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/figures/overview/drawer.png">
   <img src="docs/figures/overview/drawer.webp" width="100%" alt="同一抽屉回缩、静止或伸出。决策时都伸出 23.5 厘米，同向前进约 1.02 米，只有继续伸出时会穿透。"/>
