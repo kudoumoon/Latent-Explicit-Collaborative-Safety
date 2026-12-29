@@ -9,7 +9,7 @@ import numpy as np
 import torch
 from torch.nn import functional as F
 
-from .model import MODES, TAPS, Relation, geometry, objective
+from .model import MODES, TAPS, Relation, correction, geometry, objective
 
 SEEDS = (6801, 6802, 6803)
 EPOCHS = 10
@@ -120,6 +120,12 @@ def fit(out, mode, seed, fold, observations, bank, target, device):
         r, s, p = net(h, obs)
         values = dict(risk=r.sigmoid(), site=s.view(-1, 34, 5, 30, 52),
                       point=p.view(-1, 34, 30, 52))
+        if mode in ('anchor', 'sensor'):
+            delta = correction(p, obs[2])
+            values['without'] = (r-delta).sigmoid()
+            values['mean_action'] = (r-delta+delta.mean(1, keepdim=True)).sigmoid()
+            values['mean_history'] = (r-delta+delta.view(-1, 3, 34).mean(
+                1, keepdim=True).expand(-1, 3, -1).reshape_as(delta)).sigmoid()
         if mode == 'future':
             # Geometry and all weights held fixed. Change ONLY the incoming H.
             shifts = [h.roll(780, 2), h.view(-1, 3, *h.shape[1:]).roll(1, 1).reshape_as(h)]
@@ -148,7 +154,7 @@ def main(out, prepared, target, capture, modes):
     check(torch.cuda.device_count() == 1 and all(m in MODES for m in modes), 'task')
     info = json.loads((prepared/'done.json').read_bytes())
     check(sha(prepared/'public.npz') == info['public'], 'numerical observations')
-    check((capture == '-') == all(m in ('depth', 'current') for m in modes), 'mode')
+    check((capture == '-') == all(m in ('depth', 'current', 'sensor') for m in modes), 'mode')
     check(sha(target) == '435769cb5f77ea1b8788a00dbb408ec5f95a7aa72ef9906432ceaf7af058e333',
           'supervision edition')
     t0 = time.monotonic()

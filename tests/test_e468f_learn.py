@@ -37,3 +37,11 @@ class Relations(unittest.TestCase):
             loss, parts = objective((r, s, p), labels, True)
             loss.backward()
             self.assertTrue(torch.isfinite(loss) and (parts[1:] == 0).all())
+
+    def test_log_mass(self):
+        from experiments.E4_68F_relations.model import correction
+        q = torch.randn(3, 34, 10)
+        shift = torch.randn(3, 34, 1)
+        torch.testing.assert_close(correction(q+shift, q), shift.squeeze(-1))
+        torch.testing.assert_close(correction(q.repeat(1, 1, 2), q.repeat(1, 1, 2)),
+                                   torch.zeros(3, 34))

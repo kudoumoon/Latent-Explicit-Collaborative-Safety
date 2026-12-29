@@ -304,6 +304,13 @@ def evaluate(name, pred, action, truth, writer, header):
                      pre48_changed=alt['pre48'][..., 0] != picks['pre48'][..., 0])
             result.setdefault('interventions', {})[key] = report(action, c)
             record(key, c, alt)
+    for key in ('without', 'mean_action', 'mean_history'):
+        if key in pred:
+            r = pred[key].astype(float)
+            check(r.shape == SHAPE and ((r >= 0) & (r <= 1)).all(), 'attribution')
+            c = {**original, 'risk': r}
+            result.setdefault('attribution', {})[key] = report(action, c)['all']
+            record(key, c, picks)
     return result
 
 

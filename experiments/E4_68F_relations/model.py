@@ -4,7 +4,7 @@ from torch import nn
 from torch.nn import functional as F
 
 TAPS = (0, 24, 36, 44, 48)
-MODES = ('depth', 'global', 'absolute', 'signed', 'future', 'tail', 'current', 'scramble')
+MODES = ('depth', 'global', 'absolute', 'signed', 'future', 'tail', 'current', 'scramble', 'anchor', 'sensor')
 
 
 def geometry(z, valid, pose, k, action, current=False):
@@ -67,7 +67,7 @@ class Relation(nn.Module):
         self.global_risk = nn.Sequential(nn.Linear(width*2+4, 32), nn.SiLU(), nn.Linear(32, 1))
 
     def hidden(self, h, x):
-        if self.mode in ('depth', 'current'):
+        if self.mode in ('depth', 'current', 'sensor'):
             return torch.zeros_like(x), torch.zeros_like(x)
         if self.mode == 'tail':
             h = h[..., -h.shape[-1]//3:]
@@ -106,6 +106,8 @@ class Relation(nn.Module):
         pooled = bank.mean(1, keepdim=True).expand(-1, a, -1)
         base = self.global_risk(torch.cat((act, recalled, pooled), -1)).squeeze(-1)
         risk = base + (weight*warning).sum(-1)
+        if self.mode in ('anchor', 'sensor'):
+            risk = risk + correction(point, penalty)
         return risk, site.reshape(b, a, t, n), point
 
 
@@ -141,3 +143,7 @@ def objective(out, labels, future):
 
 def mean_over_actions(x, mask):
     return (x*mask).sum(-1, keepdim=True) / mask.sum(-1, keepdim=True).clamp_min(1)
+
+
+def correction(point, penalty):
+    return point.logsumexp(-1) - penalty[..., -point.size(-1):].logsumexp(-1)
