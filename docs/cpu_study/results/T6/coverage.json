@@ -1,0 +1,423 @@
+{
+  "catalog": {
+    "dev": {
+      "counterfactual": {
+        "actions": 3060,
+        "groups": 30,
+        "labels": {
+          "BLOCK": 240,
+          "CONTACT": 11,
+          "FREE": 2809
+        },
+        "previously_decoded": 90,
+        "requests": 90
+      },
+      "diverse": {
+        "actions": 2924,
+        "groups": 27,
+        "labels": {
+          "BLOCK": 532,
+          "CONTACT": 16,
+          "FREE": 2376
+        },
+        "previously_decoded": 19,
+        "requests": 86
+      },
+      "f1_control": {
+        "actions": 30,
+        "controlled": {
+          "aligned": 6,
+          "early_flip": 6,
+          "frame_with_dense_only": 2,
+          "groups": 6,
+          "identical": 6,
+          "late_both_valid_delta": 6,
+          "late_flip": 6,
+          "late_grid_delta": 6,
+          "never_distinct": 6,
+          "prefix_differences": 0,
+          "requests": 30,
+          "same": 6,
+          "scenes": 6
+        },
+        "groups": 6,
+        "labels": {
+          "BLOCK": 12,
+          "FREE": 18
+        },
+        "previously_decoded": 5,
+        "requests": 30
+      },
+      "main": {
+        "actions": 2388,
+        "groups": 138,
+        "labels": {
+          "BLOCK": 547,
+          "CONTACT": 7,
+          "FREE": 1834
+        },
+        "previously_decoded": 24,
+        "requests": 276
+      }
+    },
+    "train": {
+      "counterfactual": {
+        "actions": 7854,
+        "groups": 77,
+        "labels": {
+          "BLOCK": 568,
+          "CONTACT": 19,
+          "FREE": 7267
+        },
+        "previously_decoded": 231,
+        "requests": 231
+      },
+      "diverse": {
+        "actions": 7956,
+        "groups": 74,
+        "labels": {
+          "BLOCK": 1351,
+          "CONTACT": 30,
+          "FREE": 6575
+        },
+        "previously_decoded": 19,
+        "requests": 234
+      },
+      "f1_control": {
+        "actions": 120,
+        "controlled": {
+          "aligned": 24,
+          "early_flip": 24,
+          "frame_with_dense_only": 8,
+          "groups": 24,
+          "identical": 24,
+          "late_both_valid_delta": 24,
+          "late_flip": 24,
+          "late_grid_delta": 24,
+          "never_distinct": 24,
+          "prefix_differences": 0,
+          "requests": 120,
+          "same": 24,
+          "scenes": 24
+        },
+        "groups": 24,
+        "labels": {
+          "BLOCK": 48,
+          "FREE": 72
+        },
+        "previously_decoded": 5,
+        "requests": 120
+      },
+      "main": {
+        "actions": 9760,
+        "groups": 524,
+        "labels": {
+          "BLOCK": 1921,
+          "CONTACT": 40,
+          "FREE": 7799
+        },
+        "previously_decoded": 24,
+        "requests": 1048
+      }
+    }
+  },
+  "cf_comparisons": {
+    "dev": {
+      "history_pairs": 90,
+      "mirror": {
+        "groups": 3,
+        "pairs": 4,
+        "scenes": 3
+      },
+      "original": {
+        "groups": 30,
+        "pairs": 60,
+        "reverse_groups": 5,
+        "reverse_pairs": 7,
+        "same_length_pairs": 56,
+        "same_length_stable": 28
+      },
+      "two_nonoriginal": {
+        "groups": 5,
+        "pairs": 8,
+        "scenes": 5
+      }
+    },
+    "train": {
+      "history_pairs": 231,
+      "mirror": {
+        "groups": 4,
+        "pairs": 6,
+        "scenes": 4
+      },
+      "original": {
+        "groups": 77,
+        "pairs": 154,
+        "reverse_groups": 21,
+        "reverse_pairs": 23,
+        "same_length_pairs": 150,
+        "same_length_stable": 75
+      },
+      "two_nonoriginal": {
+        "groups": 9,
+        "pairs": 13,
+        "scenes": 9
+      }
+    }
+  },
+  "f3_train": {
+    "active4": 77,
+    "active49": 79,
+    "active5": 78,
+    "block_contact_pairs": 1,
+    "block_free_pairs": 89,
+    "by_length": {
+      "ALT_0.25_to_<0.5": {
+        "BLOCK": 39,
+        "FREE": 237
+      },
+      "ALT_0.5_to_<0.75": {
+        "BLOCK": 82,
+        "CONTACT": 3,
+        "FREE": 149
+      },
+      "ALT_0.75_up": {
+        "BLOCK": 207,
+        "CONTACT": 1,
+        "FREE": 302
+      },
+      "ALT_<0.25": {
+        "BLOCK": 4,
+        "FREE": 224
+      },
+      "STOP": {
+        "FREE": 39
+      },
+      "original": {
+        "BLOCK": 13,
+        "FREE": 26
+      }
+    },
+    "candidates": 1326,
+    "condition_counts": {
+      "additive_errors": 2,
+      "aligned_points": 5829,
+      "binary_pairs": 90,
+      "cross_any_block": 19,
+      "cross_over_1cm": 28,
+      "crossings": 32,
+      "early_500ms": 52,
+      "history_pairs_with_cross": 17,
+      "label_reverse": 0,
+      "near_end_750ms": 193,
+      "nested": 11,
+      "ordered_losses": 2,
+      "pairs_equal_actions": 624,
+      "same_pixel_signal": 90,
+      "signal_without_any_frozen": 68,
+      "trio_flip": 45,
+      "unhit_frozen_same_pixel": 76,
+      "within_10mm_BLOCK": 15,
+      "within_10mm_CONTACT": 4,
+      "within_10mm_FREE": 12
+    },
+    "contrasts": {
+      "both_danger_some_history": 84,
+      "disjoint": 32,
+      "disjoint_same_labels": 19,
+      "pairs": 88,
+      "some_history_disjoint_joint_danger": 29,
+      "triads": 45,
+      "uniform_1": 11.216742695083799,
+      "uniform_2": 18.563135797750693,
+      "uniform_4": 27.399520877045376
+    },
+    "dispatch": {
+      "ALT_BLOCK": 332,
+      "ALT_CONTACT": 4,
+      "ALT_FREE": 912,
+      "ORIGINAL_BLOCK": 13,
+      "ORIGINAL_FREE": 26,
+      "STOP_FREE": 39
+    },
+    "evidence": {
+      "BLOCK_LOCATABLE_PROXY": 79,
+      "BLOCK_LOCATABLE_WORLD_PROXY": 28,
+      "BLOCK_OBJECT_ONLY": 4,
+      "BLOCK_UNDETERMINED": 234,
+      "CONTACT_LOCATABLE_PROXY": 1,
+      "CONTACT_LOCATABLE_WORLD_PROXY": 3,
+      "FREE_NOT_APPLICABLE": 977
+    },
+    "groups": 13,
+    "histories": 39,
+    "joint": {
+      "prismatic": 5,
+      "revolute": 8
+    },
+    "labels": {
+      "BLOCK": 345,
+      "CONTACT": 4,
+      "FREE": 977
+    },
+    "nested_in": "train/diverse/F3",
+    "sets": {
+      "action_pairs": 88,
+      "all_with_one": 9,
+      "best_1": 35,
+      "best_2": 45,
+      "best_3": 45,
+      "best_4": 45,
+      "best_single": 35,
+      "disjoint": 32,
+      "frozen_all_miss": 34,
+      "overlap": 56,
+      "points_across_actions": 7089,
+      "represented": 45,
+      "sites": 5829,
+      "strong": 43,
+      "triads": 45
+    },
+    "stamp": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+    "static5": 20
+  },
+  "inputs": {
+    "docs/goal/E4_67C20/co28a2.json": "25f23d864808cb13f113dbb6e74b887d94eb764cdb2bddbcaaf0f8a5d4ec9a04",
+    "docs/goal/E4_67C20/co28b2.json": "86724dce6f7988b9397b44047efb4683f6aa7d34c784e66bcba73a80791c3bc4",
+    "docs/goal/E4_67C20/co28e1.json": "d5f9e26d51773f8a614344cac4aa3bc97222e822c65f9e4a9cd0e23c610f6803",
+    "docs/goal/E4_68E/intake.json": "f0edb40fe599c577580a34a83b52ba42df3dca5aa8e3af4839d2af24466da3cb",
+    "docs/goal/E4_68E_data/opportunities.json": "0ac9d0722222bfd886ce8013455740c62857bc2e3b52beedaa1415e9cbf0a246",
+    "docs/goal/E4_68E_data/profile.json": "e3b5bc9ebab57c454d4e062a962fea71008c5830eebdc5de6a3769d29df186f5",
+    "docs/goal/E4_68E_data/sets.json": "9f278b3aae377c3f9f60c2e8c2977f330e16ad9af58b08396041dbf029ade523",
+    "docs/goal/E4_68F/results/f68score1.json": "f87f02f2b8965fd720478c80e518f8804afde54bed865eab6f5fc2570ca46d80",
+    "docs/goal/SAFEMOVEBENCH/checks.json": "41be251a638b68b516ba2f177097d7a93d15da912644e832cdf24dd29bf96fdc",
+    "docs/goal/SAFEMOVEBENCH/support.json": "b82133f761b6574c68832c06cb56fb501d0ac2f864776e3fddd2410a66329b53"
+  },
+  "planning_examples": {
+    "paired_scene_mean_sd_point10_margin_point03": 88,
+    "zero_events_one_sided_95": {
+      "0.005": 598,
+      "0.01": 299,
+      "0.02": 149,
+      "0.05": 59
+    }
+  },
+  "raw_protocol_totals": {
+    "actions": 34092,
+    "previously_decoded": 417,
+    "requests": 2115
+  },
+  "scope": "public development aggregates only",
+  "strict_diverse": {
+    "dev": {
+      "actions": 2312,
+      "contact_actions": 12,
+      "contact_alternatives": 7,
+      "contact_original": 5,
+      "excluded_F4_requests": 18,
+      "nonreference": {
+        "contact": {
+          "groups": 3,
+          "n": 7,
+          "scenes": 2
+        },
+        "contacts": 7,
+        "equal_mixed": {
+          "groups": 19,
+          "n": 51,
+          "scenes": 11
+        },
+        "flip": {
+          "groups": 19,
+          "n": 50,
+          "scenes": 12
+        },
+        "groups": 21,
+        "histories": 68,
+        "pairs": 78,
+        "reverse": {
+          "groups": 1,
+          "n": 1,
+          "scenes": 1
+        },
+        "reverse_equal": {
+          "groups": 0,
+          "n": 0,
+          "scenes": 0
+        },
+        "scenes": 12,
+        "stable_block": {
+          "groups": 5,
+          "n": 9,
+          "scenes": 4
+        },
+        "stable_equal": {
+          "groups": 18,
+          "n": 47,
+          "scenes": 11
+        },
+        "stable_free": {
+          "groups": 17,
+          "n": 43,
+          "scenes": 11
+        }
+      },
+      "other_actions": 2176
+    },
+    "train": {
+      "actions": 6630,
+      "contact_actions": 21,
+      "contact_alternatives": 9,
+      "contact_original": 12,
+      "excluded_F4_requests": 39,
+      "nonreference": {
+        "contact": {
+          "groups": 7,
+          "n": 9,
+          "scenes": 7
+        },
+        "contacts": 9,
+        "equal_mixed": {
+          "groups": 60,
+          "n": 160,
+          "scenes": 39
+        },
+        "flip": {
+          "groups": 55,
+          "n": 149,
+          "scenes": 36
+        },
+        "groups": 61,
+        "histories": 195,
+        "pairs": 219,
+        "reverse": {
+          "groups": 7,
+          "n": 8,
+          "scenes": 7
+        },
+        "reverse_equal": {
+          "groups": 0,
+          "n": 0,
+          "scenes": 0
+        },
+        "scenes": 40,
+        "stable_block": {
+          "groups": 6,
+          "n": 17,
+          "scenes": 6
+        },
+        "stable_equal": {
+          "groups": 55,
+          "n": 148,
+          "scenes": 36
+        },
+        "stable_free": {
+          "groups": 53,
+          "n": 140,
+          "scenes": 36
+        }
+      },
+      "other_actions": 6240
+    }
+  }
+}
