@@ -94,6 +94,30 @@ class F3Tests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "prefix mask"):
             f3.clock_audit(row, events, True, clock, *args)
 
+    def test_outside_has_no_gate_but_inside_requires_one(self):
+        camera = np.eye(4)
+        intrinsic = np.array([[1., 0., 1.], [0., 1., 1.], [0., 0., 1.]])
+        args = (np.array([0., 0., -1.]), camera, intrinsic, np.ones((3, 3)),
+                np.zeros((3, 3), dtype=int), 1)
+        outside = dict(frame=0, front_facing=True, state="outside")
+        center = np.array([0., 0., 1.])
+        border = np.array([-1., 0., 1.])
+        self.assertIsNone(f3.fixed_probe(outside, border, *args))
+        with self.assertRaisesRegex(ValueError, "outside fixed projection"):
+            f3.fixed_probe(dict(outside, passes_strict_gate=False), border, *args)
+        with self.assertRaisesRegex(ValueError, "inside fixed projection"):
+            f3.fixed_probe(outside, center, *args)
+        inside = dict(outside, state="other_support", xy=[1, 1], center_instance=0,
+                      center_depth_m=1., center_abs_dz_mm=0., center_distance_mm=0.)
+        with self.assertRaisesRegex(ValueError, "missing pixel gate"):
+            f3.fixed_probe(inside, center, *args)
+        with self.assertRaisesRegex(ValueError, "fixed gate mismatch"):
+            f3.fixed_probe(dict(inside, passes_strict_gate=False), center, *args)
+        self.assertTrue(f3.fixed_probe(dict(inside, passes_strict_gate=True), center, *args))
+        deeper = np.array([0., 0., 1.006])
+        beyond = dict(inside, center_abs_dz_mm=6., center_distance_mm=6., passes_strict_gate=False)
+        self.assertFalse(f3.fixed_probe(beyond, deeper, *args))
+
     def test_no_overwrite_or_false_success(self):
         with TemporaryDirectory() as path, patch.object(f3, "audit", return_value=dict(candidate_label_disagreements=1)):
             with self.assertRaisesRegex(ValueError, "discrepancies"):

@@ -239,7 +239,7 @@ def clock_audit(row, events, original, clock, start, vector, samples, margin):
                 actionable_seconds=None)
 
 
-def inspect_sites(pkg, h, keys, records, view, obj, part, start, vectors):
+def inspect_sites(pkg, h, keys, records, view, obj, part, start, vectors, instance):
     z = pkg.scoring("relations/" + h)
     ids = z["evidence_keys"].tolist()
     columns = z["candidate_keys"].tolist()
@@ -252,7 +252,6 @@ def inspect_sites(pkg, h, keys, records, view, obj, part, start, vectors):
     x, y, right, bottom = np.array([a["xyxy"] for a in atoms]).T
     require(((frames >= 0) & (frames <= 48) & (x >= 0) & (y >= 0) & (x < 624) & (y < 360)
              & (right == x + 1) & (bottom == y + 1)).all(), "source pixel")
-    instance = pkg.scoring("instance_masks/" + h)["instance"]
     depth = view["depth_m"][frames, y, x]
     require(view["valid"][frames, y, x].all() and np.all(depth > 0) and
             np.all(instance[frames, y, x] == obj["active_id"]), "invalid observed surface")
@@ -327,6 +326,30 @@ def inspect_sites(pkg, h, keys, records, view, obj, part, start, vectors):
                 actions_with_local_refutation=int(refuted.any(axis=0).sum())), later
 
 
+def fixed_probe(row, point, normal, camera, intrinsic, depth, instance, active_id):
+    """An outside projection has no pixel on which to evaluate the strict gate."""
+    facing = bool((camera[:3, 3] - point) @ normal > 0)
+    require(row["front_facing"] is facing, "fixed normal")
+    local = camera[:3, :3].T @ (point - camera[:3, 3])
+    projected = intrinsic @ local
+    x, y = np.rint(projected[:2] / projected[2]).astype(int) if projected[2] > 0 else (-1, -1)
+    if not (1 <= x < depth.shape[1] - 1 and 1 <= y < depth.shape[0] - 1):
+        require(row["state"] == "outside" and set(row) == {"frame", "state", "front_facing"},
+                "outside fixed projection")
+        return None
+    require(row["state"] != "outside" and row["xy"] == [x, y], "inside fixed projection")
+    observed = float(depth[y, x])
+    require(row["center_instance"] == instance[y, x] and "passes_strict_gate" in row,
+            "missing pixel gate or instance mismatch")
+    require(observed > 0 and observed == row["center_depth_m"], "invalid fixed depth")
+    dz = abs(observed - local[2]) * 1000
+    distance = np.linalg.norm(observed * np.linalg.solve(intrinsic, [x, y, 1]) - local) * 1000
+    near([dz, distance], [row["center_abs_dz_mm"], row["center_distance_mm"]], "fixed depth residual")
+    matched = bool(facing and instance[y, x] != active_id and dz <= 5 and distance <= 10)
+    require(row["passes_strict_gate"] is matched, "fixed gate mismatch")
+    return matched
+
+
 def score_history(pkg, h, keys, order, view, records, geometry, model):
     obj = pkg.scoring("object_poses/" + h)
     part = pkg.scoring("part_poses/" + h)
@@ -348,7 +371,10 @@ def score_history(pkg, h, keys, order, view, records, geometry, model):
     require(len(signs) == 1, "prismatic motion")
     sign = signs[0]
     name = {-1: "retract", 0: "hold", 1: "extend"}[sign]
-    sites, later = inspect_sites(pkg, h, keys, records, view, obj, part, start, vectors)
+    instance = pkg.scoring("instance_masks/" + h)["instance"]
+    sites, later = inspect_sites(pkg, h, keys, records, view, obj, part, start, vectors, instance)
+    fixed_counts = Counter()
+    fixed_stats = {}
     samples = dynamic_gaps(geometry, model, vectors, sign)
     frozen = dynamic_gaps(geometry, model, vectors, 0)
     statuses, states, changes, missing = Counter(), Counter(), Counter(), Counter()
@@ -405,8 +431,21 @@ def score_history(pkg, h, keys, order, view, records, geometry, model):
         if key in records["fixed"]:
             fixed = records["fixed"][key]
             require(fixed["history_key"] == h and fixed["representative_only"] and not fixed["material_proved"]
-                    and not any(o["passes_strict_gate"] for o in fixed["observations"])
                     and not links and state["state"] == "UNDETERMINED", "fixed witness")
+            witness = event["fixed_witness"]
+            point = np.asarray(witness["point_physics_m"]) @ G
+            normal = np.asarray(witness["normal_to_body_hab"])
+            probes = index(fixed["observations"], "frame")
+            require(set(probes) == set(range(49)), "fixed observation frames")
+            results = [fixed_probe(probes[t], point, normal, camera[t], view["K_rgb"],
+                                   view["depth_m"][t], instance[t], obj["active_id"]) for t in range(49)]
+            require(True not in results, "unexpected fixed match")
+            values = [probes[t]["center_abs_dz_mm"] for t, hit in enumerate(results) if hit is not None]
+            counts = dict(frames=len(results), outside=results.count(None),
+                          evaluated=len(values), strict_hits=results.count(True))
+            fixed_counts.update(counts)
+            fixed_stats[key] = dict(counts, min_center_abs_dz_mm=min(values, default=None))
+
     def example(i):
         state = records["evidence_state"][keys[i]]
         return dict(state=state["state"], event_count=state["event_count"], reason=state["reason"],
@@ -418,14 +457,10 @@ def score_history(pkg, h, keys, order, view, records, geometry, model):
         chosen = [e for e in records["edges"].get(keys[i], {}) if records["atoms"][e]["frame"] == frame]
         return dict(frame=frame, sites=len(chosen), supported_next_frame=sum(later[e] == frame + 1 for e in chosen))
 
-    example_fixed = records["fixed"].get(keys[2])
     no_match = example(2)
-    if example_fixed is not None:
-        probes = example_fixed["observations"]
-        values = [r["center_abs_dz_mm"] for r in probes if r["center_abs_dz_mm"] is not None]
-        no_match.update(frames=len(probes), strict_hits=sum(r["passes_strict_gate"] for r in probes),
-                        min_center_abs_dz_mm=min(values, default=None))
-    result = dict(actions=N, statuses=statuses, event_states=states, missing_by_status_and_reason=missing,
+    if keys[2] in fixed_stats:
+        no_match.update(fixed_stats[keys[2]])
+    result = dict(actions=N, fixed_probes=fixed_counts, statuses=statuses, event_states=states, missing_by_status_and_reason=missing,
                   frozen_to_scheduled=changes, event_links=len(touching), event_sites=len(set(touching)),
                   event_sites_reobserved=len(repeated), shared_event_sites=sum(v > 1 for v in Counter(touching).values()),
                   label_disagreements=disagreements, sites=sites, a0=original,
