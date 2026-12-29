@@ -18,6 +18,8 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.68-A · 从原始双层表征到付费复核**](docs/goal/E4_68A/README.md)　C5 的三个种子各读 81、73、107 块，均纠正 28 次危险误放。配准 RGB 的风险误差更低，双层提名保留为研究原型。
+
 [**E4.68 · 隐式机制新研究方向**](docs/experiments.md#e4-68)　从 E4.67-C26 之后启用新编号，既有实验沿用原编号。
 
 [**E4.67-C26 · 找到的历史物证，真的改变了动作风险吗？**](docs/goal/E4_67C26/README.md)　受控回放中，障碍被移除与向用户移近对隐藏表征、几何输入的依赖不同。分段头改善同史排序，六次漏警仍在 0.6 米。强对照能用更少复核纠正同样的误放。[逐例干预](docs/goal/E4_67C26/interventions.csv) · [运行原型](docs/goal/E4_67C26/reproduce.md)

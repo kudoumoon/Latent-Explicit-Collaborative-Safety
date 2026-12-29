@@ -1,0 +1,2013 @@
+{
+  "intervention": {
+    "all": {
+      "arms": {
+        "B15": {
+          "add": {
+            "changed_correct": 16,
+            "changed_wrong": 0,
+            "correct_delta": 93,
+            "mean_logit": 6.4634651668546015,
+            "mean_probability": 0.17711854055690016,
+            "median_logit": 5.194837709675411
+          },
+          "both_cross": 4,
+          "n": 96,
+          "remove": {
+            "changed_correct": 16,
+            "changed_wrong": 0,
+            "correct_delta": 66,
+            "mean_logit": 2.569319813865701,
+            "mean_probability": 0.15948605418559347,
+            "median_logit": 1.3310882267712825
+          }
+        },
+        "B33": {
+          "add": {
+            "changed_correct": 12,
+            "changed_wrong": 2,
+            "correct_delta": 76,
+            "mean_logit": 5.621987721526767,
+            "mean_probability": 0.10385863597954957,
+            "median_logit": 5.011877046281575
+          },
+          "both_cross": 3,
+          "n": 96,
+          "remove": {
+            "changed_correct": 19,
+            "changed_wrong": 3,
+            "correct_delta": 66,
+            "mean_logit": 3.3903686929228365,
+            "mean_probability": 0.1939721942934648,
+            "median_logit": 2.086300033399775
+          }
+        },
+        "H": {
+          "add": {
+            "changed_correct": 80,
+            "changed_wrong": 1,
+            "correct_delta": 93,
+            "mean_logit": 15.0135406288316,
+            "mean_probability": 0.796429601332759,
+            "median_logit": 14.901603920040527
+          },
+          "both_cross": 55,
+          "n": 96,
+          "remove": {
+            "changed_correct": 55,
+            "changed_wrong": 0,
+            "correct_delta": 80,
+            "mean_logit": 9.97580723096255,
+            "mean_probability": 0.576410801280351,
+            "median_logit": 10.918494570019138
+          }
+        },
+        "all_support": {
+          "add": {
+            "changed_correct": 80,
+            "changed_wrong": 1,
+            "correct_delta": 94,
+            "mean_logit": 15.016874524409923,
+            "mean_probability": 0.7956339605573545,
+            "median_logit": 14.70508120164441
+          },
+          "both_cross": 53,
+          "n": 96,
+          "remove": {
+            "changed_correct": 53,
+            "changed_wrong": 0,
+            "correct_delta": 80,
+            "mean_logit": 8.646438827101669,
+            "mean_probability": 0.5611135943381077,
+            "median_logit": 8.848947990106051
+          }
+        },
+        "base": {
+          "add": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 0,
+            "mean_logit": 0.0,
+            "mean_probability": 0.0,
+            "median_logit": 0.0
+          },
+          "both_cross": 0,
+          "n": 96,
+          "remove": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 0,
+            "mean_logit": 0.0,
+            "mean_probability": 0.0,
+            "median_logit": 0.0
+          }
+        },
+        "both": {
+          "add": {
+            "changed_correct": 87,
+            "changed_wrong": 0,
+            "correct_delta": 96,
+            "mean_logit": 16.918153695056887,
+            "mean_probability": 0.902216299344357,
+            "median_logit": 16.214003201247788
+          },
+          "both_cross": 87,
+          "n": 96,
+          "remove": {
+            "changed_correct": 87,
+            "changed_wrong": 0,
+            "correct_delta": 96,
+            "mean_logit": 16.918153695056887,
+            "mean_probability": 0.902216299344357,
+            "median_logit": 16.214003201247788
+          }
+        },
+        "control": {
+          "add": {
+            "changed_correct": 1,
+            "changed_wrong": 0,
+            "correct_delta": 64,
+            "mean_logit": 1.020760078616646,
+            "mean_probability": 0.007125821775368126,
+            "median_logit": 0.10394923693320246
+          },
+          "both_cross": 0,
+          "n": 96,
+          "remove": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 64,
+            "mean_logit": 0.021490435447311232,
+            "mean_probability": 0.0010933972325496112,
+            "median_logit": 1.7988990128614546e-06
+          }
+        },
+        "equal_control": {
+          "add": {
+            "changed_correct": 1,
+            "changed_wrong": 0,
+            "correct_delta": 64,
+            "mean_logit": 1.017787075939095,
+            "mean_probability": 0.007027796959013507,
+            "median_logit": 0.10394923693320246
+          },
+          "both_cross": 0,
+          "n": 96,
+          "remove": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 64,
+            "mean_logit": 0.021490936476703956,
+            "mean_probability": 0.0010934096622369773,
+            "median_logit": 1.7988990128614546e-06
+          }
+        },
+        "equal_target": {
+          "add": {
+            "changed_correct": 50,
+            "changed_wrong": 0,
+            "correct_delta": 91,
+            "mean_logit": 10.730490600685897,
+            "mean_probability": 0.4889443747861155,
+            "median_logit": 10.188401455213265,
+            "selective": 82
+          },
+          "both_cross": 1,
+          "n": 96,
+          "remove": {
+            "changed_correct": 2,
+            "changed_wrong": 0,
+            "correct_delta": 86,
+            "mean_logit": 1.0065662653034424,
+            "mean_probability": 0.03937420910862976,
+            "median_logit": 0.727297193455706,
+            "selective": 62
+          }
+        },
+        "geometry": {
+          "add": {
+            "changed_correct": 32,
+            "changed_wrong": 0,
+            "correct_delta": 82,
+            "mean_logit": 6.942346464094339,
+            "mean_probability": 0.32580549806400594,
+            "median_logit": 5.474033790778041
+          },
+          "both_cross": 10,
+          "n": 96,
+          "remove": {
+            "changed_correct": 11,
+            "changed_wrong": 3,
+            "correct_delta": 53,
+            "mean_logit": 1.9046130662252896,
+            "mean_probability": 0.10578669801159812,
+            "median_logit": 0.9099223824916347
+          }
+        },
+        "target": {
+          "add": {
+            "changed_correct": 62,
+            "changed_wrong": 0,
+            "correct_delta": 92,
+            "mean_logit": 12.987803360990213,
+            "mean_probability": 0.63873676187675,
+            "median_logit": 13.182915252703204
+          },
+          "both_cross": 2,
+          "n": 96,
+          "remove": {
+            "changed_correct": 2,
+            "changed_wrong": 0,
+            "correct_delta": 86,
+            "mean_logit": 1.1655864544805923,
+            "mean_probability": 0.0460755452687433,
+            "median_logit": 0.7493730062387789
+          }
+        },
+        "top": {
+          "add": {
+            "changed_correct": 62,
+            "changed_wrong": 0,
+            "correct_delta": 92,
+            "mean_logit": 12.987803360990213,
+            "mean_probability": 0.63873676187675,
+            "median_logit": 13.182915252703204
+          },
+          "both_cross": 2,
+          "n": 96,
+          "remove": {
+            "changed_correct": 2,
+            "changed_wrong": 0,
+            "correct_delta": 86,
+            "mean_logit": 1.1655864544805923,
+            "mean_probability": 0.0460755452687433,
+            "median_logit": 0.7493730062387789
+          }
+        }
+      },
+      "matched": 96,
+      "n": 96,
+      "sole_at_final": 0,
+      "top_hit": 96
+    },
+    "move": {
+      "arms": {
+        "B15": {
+          "add": {
+            "changed_correct": 12,
+            "changed_wrong": 0,
+            "correct_delta": 33,
+            "mean_logit": 5.508937393392388,
+            "mean_probability": 0.30195344659310724,
+            "median_logit": 5.529861075497992
+          },
+          "both_cross": 2,
+          "n": 36,
+          "remove": {
+            "changed_correct": 2,
+            "changed_wrong": 0,
+            "correct_delta": 19,
+            "mean_logit": 1.3714827359920991,
+            "mean_probability": 0.07056878919713376,
+            "median_logit": 0.38631527913907515
+          }
+        },
+        "B33": {
+          "add": {
+            "changed_correct": 0,
+            "changed_wrong": 2,
+            "correct_delta": 16,
+            "mean_logit": -0.12599347483886825,
+            "mean_probability": -0.03828331656401515,
+            "median_logit": -0.18774628480901034
+          },
+          "both_cross": 0,
+          "n": 36,
+          "remove": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 17,
+            "mean_logit": 0.4353827555708974,
+            "mean_probability": 0.02977530416606277,
+            "median_logit": -0.0710795188471458
+          }
+        },
+        "H": {
+          "add": {
+            "changed_correct": 20,
+            "changed_wrong": 1,
+            "correct_delta": 33,
+            "mean_logit": 7.548560379434783,
+            "mean_probability": 0.49908183467205014,
+            "median_logit": 7.916529080061025
+          },
+          "both_cross": 2,
+          "n": 36,
+          "remove": {
+            "changed_correct": 2,
+            "changed_wrong": 0,
+            "correct_delta": 20,
+            "mean_logit": 1.6408379468462568,
+            "mean_probability": 0.07098046028937668,
+            "median_logit": 0.47416340318440886
+          }
+        },
+        "all_support": {
+          "add": {
+            "changed_correct": 20,
+            "changed_wrong": 1,
+            "correct_delta": 34,
+            "mean_logit": 7.601236033730465,
+            "mean_probability": 0.49607544496357725,
+            "median_logit": 8.049773089912534
+          },
+          "both_cross": 0,
+          "n": 36,
+          "remove": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 20,
+            "mean_logit": 0.9893965586119938,
+            "mean_probability": 0.03239177988768494,
+            "median_logit": 0.4738804774217531
+          }
+        },
+        "base": {
+          "add": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 0,
+            "mean_logit": 0.0,
+            "mean_probability": 0.0,
+            "median_logit": 0.0
+          },
+          "both_cross": 0,
+          "n": 36,
+          "remove": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 0,
+            "mean_logit": 0.0,
+            "mean_probability": 0.0,
+            "median_logit": 0.0
+          }
+        },
+        "both": {
+          "add": {
+            "changed_correct": 30,
+            "changed_wrong": 0,
+            "correct_delta": 36,
+            "mean_logit": 13.051097089149508,
+            "mean_probability": 0.8473262083259873,
+            "median_logit": 12.59782832643988
+          },
+          "both_cross": 30,
+          "n": 36,
+          "remove": {
+            "changed_correct": 30,
+            "changed_wrong": 0,
+            "correct_delta": 36,
+            "mean_logit": 13.051097089149508,
+            "mean_probability": 0.8473262083259873,
+            "median_logit": 12.59782832643988
+          }
+        },
+        "control": {
+          "add": {
+            "changed_correct": 1,
+            "changed_wrong": 0,
+            "correct_delta": 10,
+            "mean_logit": 0.14908566277988503,
+            "mean_probability": 0.01888142798090493,
+            "median_logit": -0.053154060600454134
+          },
+          "both_cross": 0,
+          "n": 36,
+          "remove": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 15,
+            "mean_logit": -0.005084377202486979,
+            "mean_probability": 0.00013879638686813096,
+            "median_logit": -6.62632748671399e-09
+          }
+        },
+        "equal_control": {
+          "add": {
+            "changed_correct": 1,
+            "changed_wrong": 0,
+            "correct_delta": 10,
+            "mean_logit": 0.14770568351550672,
+            "mean_probability": 0.018620029787498583,
+            "median_logit": -0.053154060600454134
+          },
+          "both_cross": 0,
+          "n": 36,
+          "remove": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 15,
+            "mean_logit": -0.005083198983585104,
+            "mean_probability": 0.00013882939349179975,
+            "median_logit": -6.582042910707742e-09
+          }
+        },
+        "equal_target": {
+          "add": {
+            "changed_correct": 4,
+            "changed_wrong": 0,
+            "correct_delta": 31,
+            "mean_logit": 3.3702438498117857,
+            "mean_probability": 0.12750093167797003,
+            "median_logit": 0.829960427842428,
+            "selective": 24
+          },
+          "both_cross": 0,
+          "n": 36,
+          "remove": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 30,
+            "mean_logit": 0.5916836785623549,
+            "mean_probability": 0.011460198024358558,
+            "median_logit": 0.2828407304991556,
+            "selective": 26
+          }
+        },
+        "geometry": {
+          "add": {
+            "changed_correct": 28,
+            "changed_wrong": 0,
+            "correct_delta": 30,
+            "mean_logit": 11.410259142303246,
+            "mean_probability": 0.7763457480366107,
+            "median_logit": 12.069961347317436
+          },
+          "both_cross": 10,
+          "n": 36,
+          "remove": {
+            "changed_correct": 11,
+            "changed_wrong": 0,
+            "correct_delta": 30,
+            "mean_logit": 5.502536709714723,
+            "mean_probability": 0.3482443736539373,
+            "median_logit": 5.422784422216429
+          }
+        },
+        "target": {
+          "add": {
+            "changed_correct": 4,
+            "changed_wrong": 0,
+            "correct_delta": 32,
+            "mean_logit": 3.7392427291801678,
+            "mean_probability": 0.13911106476665858,
+            "median_logit": 2.761794486031055
+          },
+          "both_cross": 0,
+          "n": 36,
+          "remove": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 28,
+            "mean_logit": 0.6249232106443804,
+            "mean_probability": 0.011518299084749394,
+            "median_logit": 0.3744508293774791
+          }
+        },
+        "top": {
+          "add": {
+            "changed_correct": 4,
+            "changed_wrong": 0,
+            "correct_delta": 32,
+            "mean_logit": 3.7392427291801678,
+            "mean_probability": 0.13911106476665858,
+            "median_logit": 2.761794486031055
+          },
+          "both_cross": 0,
+          "n": 36,
+          "remove": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 28,
+            "mean_logit": 0.6249232106443804,
+            "mean_probability": 0.011518299084749394,
+            "median_logit": 0.3744508293774791
+          }
+        }
+      },
+      "matched": 36,
+      "n": 36,
+      "sole_at_final": 0,
+      "top_hit": 36
+    },
+    "remove": {
+      "arms": {
+        "B15": {
+          "add": {
+            "changed_correct": 4,
+            "changed_wrong": 0,
+            "correct_delta": 60,
+            "mean_logit": 7.036181830931931,
+            "mean_probability": 0.10221759693517594,
+            "median_logit": 4.890393491004913
+          },
+          "both_cross": 2,
+          "n": 60,
+          "remove": {
+            "changed_correct": 14,
+            "changed_wrong": 0,
+            "correct_delta": 47,
+            "mean_logit": 3.2880220605898614,
+            "mean_probability": 0.21283641317866936,
+            "median_logit": 2.1616900617545194
+          }
+        },
+        "B33": {
+          "add": {
+            "changed_correct": 12,
+            "changed_wrong": 0,
+            "correct_delta": 60,
+            "mean_logit": 9.07077643934615,
+            "mean_probability": 0.1891438075056884,
+            "median_logit": 8.681128456609942
+          },
+          "both_cross": 3,
+          "n": 60,
+          "remove": {
+            "changed_correct": 19,
+            "changed_wrong": 3,
+            "correct_delta": 49,
+            "mean_logit": 5.163360255334,
+            "mean_probability": 0.292490328369906,
+            "median_logit": 3.9572066473191505
+          }
+        },
+        "H": {
+          "add": {
+            "changed_correct": 60,
+            "changed_wrong": 0,
+            "correct_delta": 60,
+            "mean_logit": 19.49252877846969,
+            "mean_probability": 0.9748382613291842,
+            "median_logit": 19.84737450949423
+          },
+          "both_cross": 53,
+          "n": 60,
+          "remove": {
+            "changed_correct": 53,
+            "changed_wrong": 0,
+            "correct_delta": 60,
+            "mean_logit": 14.976788801432324,
+            "mean_probability": 0.8796690058749357,
+            "median_logit": 15.166480716350858
+          }
+        },
+        "all_support": {
+          "add": {
+            "changed_correct": 60,
+            "changed_wrong": 0,
+            "correct_delta": 60,
+            "mean_logit": 19.4662576188176,
+            "mean_probability": 0.9753690699136208,
+            "median_logit": 19.885556840249457
+          },
+          "both_cross": 53,
+          "n": 60,
+          "remove": {
+            "changed_correct": 53,
+            "changed_wrong": 0,
+            "correct_delta": 60,
+            "mean_logit": 13.24066418819547,
+            "mean_probability": 0.8783466830083614,
+            "median_logit": 13.104169869530214
+          }
+        },
+        "base": {
+          "add": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 0,
+            "mean_logit": 0.0,
+            "mean_probability": 0.0,
+            "median_logit": 0.0
+          },
+          "both_cross": 0,
+          "n": 60,
+          "remove": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 0,
+            "mean_logit": 0.0,
+            "mean_probability": 0.0,
+            "median_logit": 0.0
+          }
+        },
+        "both": {
+          "add": {
+            "changed_correct": 57,
+            "changed_wrong": 0,
+            "correct_delta": 60,
+            "mean_logit": 19.238387658601315,
+            "mean_probability": 0.9351503539553788,
+            "median_logit": 19.53439073708862
+          },
+          "both_cross": 57,
+          "n": 60,
+          "remove": {
+            "changed_correct": 57,
+            "changed_wrong": 0,
+            "correct_delta": 60,
+            "mean_logit": 19.238387658601315,
+            "mean_probability": 0.9351503539553788,
+            "median_logit": 19.53439073708862
+          }
+        },
+        "control": {
+          "add": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 54,
+            "mean_logit": 1.5437647281187026,
+            "mean_probability": 7.24580520460426e-05,
+            "median_logit": 0.44376683332128275
+          },
+          "both_cross": 0,
+          "n": 60,
+          "remove": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 49,
+            "mean_logit": 0.03743532303719015,
+            "mean_probability": 0.0016661577399584993,
+            "median_logit": 4.302932577360252e-05
+          }
+        },
+        "equal_control": {
+          "add": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 54,
+            "mean_logit": 1.539835911393248,
+            "mean_probability": 7.245726192246076e-05,
+            "median_logit": 0.44376683332128275
+          },
+          "both_cross": 0,
+          "n": 60,
+          "remove": {
+            "changed_correct": 0,
+            "changed_wrong": 0,
+            "correct_delta": 49,
+            "mean_logit": 0.03743541775287739,
+            "mean_probability": 0.001666157823484084,
+            "median_logit": 4.302932577360252e-05
+          }
+        },
+        "equal_target": {
+          "add": {
+            "changed_correct": 46,
+            "changed_wrong": 0,
+            "correct_delta": 60,
+            "mean_logit": 15.146638651210365,
+            "mean_probability": 0.7058104406510028,
+            "median_logit": 15.510094485124078,
+            "selective": 58
+          },
+          "both_cross": 1,
+          "n": 60,
+          "remove": {
+            "changed_correct": 2,
+            "changed_wrong": 0,
+            "correct_delta": 56,
+            "mean_logit": 1.255495817348095,
+            "mean_probability": 0.05612261575919247,
+            "median_logit": 0.9796863869446195,
+            "selective": 36
+          }
+        },
+        "geometry": {
+          "add": {
+            "changed_correct": 4,
+            "changed_wrong": 0,
+            "correct_delta": 52,
+            "mean_logit": 4.261598857168995,
+            "mean_probability": 0.0554813480804431,
+            "median_logit": 3.1016798043160296
+          },
+          "both_cross": 0,
+          "n": 60,
+          "remove": {
+            "changed_correct": 0,
+            "changed_wrong": 3,
+            "correct_delta": 23,
+            "mean_logit": -0.2541411198683698,
+            "mean_probability": -0.039687907373805356,
+            "median_logit": 0.0
+          }
+        },
+        "target": {
+          "add": {
+            "changed_correct": 58,
+            "changed_wrong": 0,
+            "correct_delta": 60,
+            "mean_logit": 18.536939740076242,
+            "mean_probability": 0.9385121801428048,
+            "median_logit": 19.078107795808133
+          },
+          "both_cross": 2,
+          "n": 60,
+          "remove": {
+            "changed_correct": 2,
+            "changed_wrong": 0,
+            "correct_delta": 58,
+            "mean_logit": 1.4899844007823195,
+            "mean_probability": 0.06680989297913967,
+            "median_logit": 1.0305645568251056
+          }
+        },
+        "top": {
+          "add": {
+            "changed_correct": 58,
+            "changed_wrong": 0,
+            "correct_delta": 60,
+            "mean_logit": 18.536939740076242,
+            "mean_probability": 0.9385121801428048,
+            "median_logit": 19.078107795808133
+          },
+          "both_cross": 2,
+          "n": 60,
+          "remove": {
+            "changed_correct": 2,
+            "changed_wrong": 0,
+            "correct_delta": 58,
+            "mean_logit": 1.4899844007823195,
+            "mean_probability": 0.06680989297913967,
+            "median_logit": 1.0305645568251056
+          }
+        }
+      },
+      "matched": 60,
+      "n": 60,
+      "sole_at_final": 0,
+      "top_hit": 60
+    },
+    "scope": "Offline sibling exchanges. Both directions reuse each pair. H and reverse geometry create the same hybrid. A hybrid can be outside the observed distribution. Both replaces all inputs and checks the donor endpoint. Its crossing count is limited by baseline classification and does not bound hybrid changes. Top uses the dangerous prior. Target, control, sole and all_support use measured labels only after prediction. Sole requires one supporting tile at 0.8 m. Equal arms match fold-normalized L2, without matching prior geometry. No intervention establishes physical causation."
+  },
+  "requests": 2016,
+  "scope": "Independent C5 replays with cached historical observations. Each request pays for its own tiles. Examples include all requests for history 34 and the first available case of each listed kind. Unissued prior hits use offline labels.",
+  "service": {
+    "center": {
+      "actions": 1008,
+      "fixed": 28,
+      "miss_located": 20,
+      "mixed": 62,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "pixels": 712704,
+      "post": 616,
+      "reads": 696,
+      "risk_miss": 20,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 396,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "unknown": 0,
+      "unsafe_pass": 0
+    },
+    "examples": {
+      "center_34_0_0": {
+        "center": true,
+        "final": "PASS",
+        "history": 34,
+        "initial": "PASS",
+        "metres": 0.4,
+        "movement": [
+          0.18469944529401358,
+          0.3548043332712887
+        ],
+        "post": {
+          "position": 7,
+          "prefix_risk": [
+            4.692895797079932e-10
+          ],
+          "q": 5.3190876712255185e-08,
+          "risk": 4.692895797079932e-10,
+          "scores_q": [
+            4.937718997987739e-19,
+            1.1595832646427442e-09,
+            1.5629102623482533e-13,
+            1.3483300086199517e-19,
+            0.0,
+            5.990413241296839e-13,
+            1.3029641957678414e-19,
+            5.3190876712255185e-08,
+            2.688000417066546e-13
+          ],
+          "site": [
+            -47.25189018439703,
+            -26.23848289113014,
+            -33.64507185102754,
+            -48.45442704408237,
+            -10000.0,
+            -32.17103710716438,
+            -48.58053382863116,
+            -23.19059928556086,
+            -32.973652071850424
+          ],
+          "tile": 69
+        },
+        "prefix": 0,
+        "prior": {
+          "position": 7,
+          "prefix_risk": [
+            4.0652604317439936e-10
+          ],
+          "q": 3.7684822441850165e-06,
+          "risk": 4.0652604317439936e-10,
+          "scores_q": [
+            4.406523331626905e-14,
+            2.1613198177383279e-07,
+            3.980982366181799e-10,
+            1.8342554872282297e-14,
+            1.3802121441394156e-06,
+            1.048877832880258e-09,
+            1.800868345737563e-14,
+            3.7684822441850165e-06,
+            5.90945709743251e-10
+          ],
+          "site": [
+            -52.1324801191798,
+            -30.553206832869098,
+            -37.5960613691005,
+            -53.391230572762744,
+            -28.064787484057508,
+            -36.11797628267095,
+            -53.55845513257145,
+            -27.49004626424446,
+            -36.90881795359633
+          ],
+          "tile": 69
+        },
+        "prior_hit": false,
+        "reads": [
+          {
+            "count": [
+              0
+            ],
+            "position": 4,
+            "refuted": [
+              false
+            ],
+            "tile": 43
+          }
+        ],
+        "side": 0,
+        "truth": "FREE"
+      },
+      "center_34_0_1": {
+        "center": true,
+        "final": "PASS",
+        "history": 34,
+        "initial": "PASS",
+        "metres": 0.6,
+        "movement": [
+          0.27704916794102036,
+          0.532206499906933
+        ],
+        "post": {
+          "position": 7,
+          "prefix_risk": [
+            4.692895797079932e-10,
+            2.3076503365003185e-07
+          ],
+          "q": 0.056534731780325254,
+          "risk": 2.3076503365003185e-07,
+          "scores_q": [
+            8.158124224759275e-14,
+            8.205340585799657e-05,
+            3.751106166217263e-09,
+            1.9857160830400424e-14,
+            0.0,
+            2.7022715817427943e-08,
+            5.632946299289514e-14,
+            0.056534731780325254,
+            1.999443551588606e-08
+          ],
+          "site": [
+            -38.1950190332311,
+            -19.243705294715994,
+            -26.592145760977253,
+            -39.70313052653482,
+            -9999.30685281944,
+            -24.767051703155502,
+            -38.535645142360245,
+            -13.576167614212874,
+            -25.004904732555985
+          ],
+          "tile": 69
+        },
+        "prefix": 1,
+        "prior": {
+          "position": 7,
+          "prefix_risk": [
+            4.0652604317439936e-10,
+            1.1908753611867763e-06
+          ],
+          "q": 0.07637086715322657,
+          "risk": 1.1908753611867763e-06,
+          "scores_q": [
+            1.607297731306595e-11,
+            0.000370629821169629,
+            8.27018528149311e-08,
+            5.342486573481007e-12,
+            0.008319218779572778,
+            4.009722874679778e-07,
+            1.2180884200742127e-11,
+            0.07637086715322657,
+            3.1505592665941373e-07
+          ],
+          "site": [
+            -41.4953028420567,
+            -19.164814246340644,
+            -28.714329564654406,
+            -43.15526317885964,
+            -14.943757096601718,
+            -26.572619974959146,
+            -41.881973420041504,
+            -11.769305050559655,
+            -26.839918076514056
+          ],
+          "tile": 69
+        },
+        "prior_hit": false,
+        "reads": [
+          {
+            "count": [
+              0,
+              0
+            ],
+            "position": 4,
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 43
+          }
+        ],
+        "side": 0,
+        "truth": "CONTACT"
+      },
+      "center_34_0_2": {
+        "center": true,
+        "final": "REJECT",
+        "history": 34,
+        "initial": "REJECT",
+        "metres": 0.8,
+        "movement": [
+          0.36939889058802716,
+          0.7096086665425774
+        ],
+        "prefix": 2,
+        "prior": {
+          "position": 4,
+          "prefix_risk": [
+            4.0652604317439936e-10,
+            1.1908753611867741e-06,
+            0.9996469076589857
+          ],
+          "q": 0.9999044733254738,
+          "risk": 0.9996469076589857,
+          "scores_q": [
+            2.183269350409888e-09,
+            0.9947469239520034,
+            9.09000142633296e-06,
+            5.96080569025553e-10,
+            0.9999044733254738,
+            9.022936882216288e-05,
+            3.0639289921874386e-09,
+            0.9999364309269096,
+            0.00010221761974052443
+          ],
+          "site": [
+            -32.644697441859,
+            8.094073443852905,
+            -21.1570870867951,
+            -34.61882105233391,
+            9.368652821918614,
+            -18.177674061320403,
+            -32.03810351464695,
+            9.258154634604672,
+            -17.93616136205753
+          ],
+          "tile": 43
+        },
+        "prior_hit": true,
+        "reads": [],
+        "side": 0,
+        "truth": "PENETRATION"
+      },
+      "center_34_1_0": {
+        "center": true,
+        "final": "PASS",
+        "history": 34,
+        "initial": "PASS",
+        "metres": 0.4,
+        "movement": [
+          -0.18469944529401358,
+          0.3548043332712887
+        ],
+        "post": {
+          "position": 2,
+          "prefix_risk": [
+            5.2341105669123425e-09
+          ],
+          "q": 5.1828101292798076e-08,
+          "risk": 5.2341105669123425e-09,
+          "scores_q": [
+            1.4957849472262618e-28,
+            8.019032253161457e-19,
+            5.1828101292798076e-08,
+            2.2015777623113153e-24,
+            0.0,
+            2.3192006211935537e-08,
+            8.54405568430658e-22,
+            1.5117172556683e-16,
+            4.582705701889643e-08
+          ],
+          "site": [
+            -68.69041412296392,
+            -43.84844897961717,
+            -17.64123047939558,
+            -57.80535739673544,
+            -10000.0,
+            -18.516379357508693,
+            -51.22986645590974,
+            -38.34479452947629,
+            -17.946259405986233
+          ],
+          "tile": 34
+        },
+        "prefix": 0,
+        "prior": {
+          "position": 2,
+          "prefix_risk": [
+            9.797372905294804e-11
+          ],
+          "q": 3.09702545370281e-05,
+          "risk": 9.797372905294804e-11,
+          "scores_q": [
+            2.6435505331170493e-18,
+            3.553452901558977e-12,
+            3.09702545370281e-05,
+            1.209895685140354e-15,
+            3.150274276321449e-12,
+            2.010441735860484e-05,
+            4.868090922503644e-14,
+            8.452669938996827e-11,
+            3.3143925670178093e-05
+          ],
+          "site": [
+            -66.76018759883371,
+            -45.6176014610205,
+            -24.47941800343501,
+            -57.56789002881662,
+            -45.8472266512544,
+            -25.38184251755104,
+            -51.86962601018988,
+            -40.826000315028566,
+            -25.175251748879955
+          ],
+          "tile": 34
+        },
+        "prior_hit": false,
+        "reads": [
+          {
+            "count": [
+              0
+            ],
+            "position": 4,
+            "refuted": [
+              false
+            ],
+            "tile": 59
+          }
+        ],
+        "side": 1,
+        "truth": "FREE"
+      },
+      "center_34_1_1": {
+        "center": true,
+        "final": "REJECT",
+        "history": 34,
+        "initial": "PASS",
+        "metres": 0.6,
+        "movement": [
+          -0.27704916794102036,
+          0.532206499906933
+        ],
+        "post": {
+          "position": 8,
+          "prefix_risk": [
+            5.2341105669123425e-09,
+            0.588867305118387
+          ],
+          "q": 0.9420034666889321,
+          "risk": 0.588867305118387,
+          "scores_q": [
+            4.589534028377554e-23,
+            4.9078149872637166e-14,
+            0.07340255116765394,
+            4.3261122900512636e-19,
+            0.0,
+            0.3702267057996835,
+            1.0804927364122294e-16,
+            2.431709731934393e-11,
+            0.9420034666889321
+          ],
+          "site": [
+            -58.81931690779575,
+            -35.37695383291518,
+            -7.263527021459931,
+            -48.36059104694679,
+            -9999.30685281944,
+            -4.975291123272468,
+            -42.279784292935204,
+            -28.74002954785943,
+            2.555919099006273
+          ],
+          "tile": 86
+        },
+        "prefix": 1,
+        "prior": {
+          "position": 8,
+          "prefix_risk": [
+            9.797372905294804e-11,
+            0.27389328220644027
+          ],
+          "q": 0.901649176362131,
+          "risk": 0.27389328220644027,
+          "scores_q": [
+            4.54055033822704e-16,
+            4.743452743917045e-10,
+            0.1674657554159295,
+            2.1286526874446788e-13,
+            7.014486854135498e-10,
+            0.4002181573363081,
+            7.598006751361658e-12,
+            3.1955535533468986e-08,
+            0.901649176362131
+          ],
+          "site": [
+            -57.84669962764645,
+            -36.71187565745052,
+            -9.021643992684771,
+            -48.43865733743315,
+            -36.16910821299637,
+            -5.653428447196037,
+            -42.817785891928125,
+            -31.34820273868163,
+            1.221197222236538
+          ],
+          "tile": 86
+        },
+        "prior_hit": true,
+        "reads": [
+          {
+            "count": [
+              0,
+              0
+            ],
+            "position": 4,
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 59
+          },
+          {
+            "count": [
+              0,
+              224
+            ],
+            "position": 8,
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 86
+          }
+        ],
+        "side": 1,
+        "truth": "PENETRATION"
+      },
+      "center_34_1_2": {
+        "center": true,
+        "final": "REJECT",
+        "history": 34,
+        "initial": "PASS",
+        "metres": 0.8,
+        "movement": [
+          -0.36939889058802716,
+          0.7096086665425774
+        ],
+        "post": {
+          "position": 8,
+          "prefix_risk": [
+            5.2341105669123425e-09,
+            0.5888673051183873,
+            0.9977848597565385
+          ],
+          "q": 0.9999530051040851,
+          "risk": 0.9977848597565385,
+          "scores_q": [
+            5.513786710214284e-18,
+            3.6578997035221644e-08,
+            0.9986922549580071,
+            2.2980361256893653e-14,
+            0.0,
+            0.999715538570927,
+            2.9356670542013417e-12,
+            0.0005231791383227706,
+            0.9999530051040851
+          ],
+          "site": [
+            -49.95562467703874,
+            -23.31417739799757,
+            6.556244800491984,
+            -39.9061996344536,
+            -9998.901387711332,
+            7.174613971190219,
+            -34.10322875761124,
+            -14.112263848207514,
+            7.622892457064223
+          ],
+          "tile": 86
+        },
+        "prefix": 2,
+        "prior": {
+          "position": 5,
+          "prefix_risk": [
+            9.797372905294804e-11,
+            0.2738932822064404,
+            0.9787514542552651
+          ],
+          "q": 0.9994528351217998,
+          "risk": 0.9787514542552651,
+          "scores_q": [
+            4.909295570277715e-14,
+            1.0495729228991717e-06,
+            0.9981758441930306,
+            2.435670892507045e-11,
+            1.3999457065638229e-05,
+            0.9994528351217998,
+            8.853015860768736e-10,
+            0.0014276717409546333,
+            0.9998691445970592
+          ],
+          "site": [
+            -49.39066351599759,
+            -24.14231388767666,
+            4.868983030515544,
+            -39.81875527514707,
+            -20.60333463463383,
+            4.980812467904488,
+            -34.25501680729959,
+            -15.314700394301738,
+            4.932869045521188
+          ],
+          "tile": 60
+        },
+        "prior_hit": true,
+        "reads": [
+          {
+            "count": [
+              0,
+              0,
+              0
+            ],
+            "position": 4,
+            "refuted": [
+              false,
+              false,
+              true
+            ],
+            "tile": 59
+          },
+          {
+            "count": [
+              0,
+              224,
+              224
+            ],
+            "position": 8,
+            "refuted": [
+              false,
+              false,
+              false
+            ],
+            "tile": 86
+          }
+        ],
+        "side": 1,
+        "truth": "PENETRATION"
+      },
+      "center_corrected": {
+        "center": true,
+        "final": "REJECT",
+        "history": 0,
+        "initial": "PASS",
+        "metres": 0.8,
+        "movement": [
+          -0.356958250487847,
+          0.7159474892816201
+        ],
+        "prefix": 2,
+        "prior": {
+          "position": 1,
+          "prefix_risk": [
+            0.0003470139940579652,
+            0.0025334722866867895,
+            0.9717663385585469
+          ],
+          "q": 0.9997090399857691,
+          "risk": 0.9717663385585469,
+          "scores_q": [
+            0.0002643241092640863,
+            0.9997090399857691,
+            0.0006987838416840823,
+            0.008579876196329961,
+            0.9995264814948029,
+            0.0016140251375572402,
+            0.9566717428597786,
+            0.9988192122099742,
+            0.002281889535580293
+          ],
+          "site": [
+            -12.671380790372808,
+            5.06598786199923,
+            -10.77507310287324,
+            -8.735514565126293,
+            4.595388544674379,
+            -9.449649178249913,
+            1.1749216212583893,
+            3.788932476315239,
+            -8.874808322104483
+          ],
+          "tile": 60
+        },
+        "prior_hit": true,
+        "reads": [
+          {
+            "count": [
+              0,
+              0,
+              192
+            ],
+            "position": 4,
+            "refuted": [
+              false,
+              false,
+              false
+            ],
+            "tile": 86
+          }
+        ],
+        "side": 1,
+        "truth": "PENETRATION"
+      },
+      "center_miss_located": {
+        "center": true,
+        "final": "REJECT",
+        "history": 25,
+        "initial": "PASS",
+        "metres": 0.8,
+        "movement": [
+          -0.356958250487847,
+          0.7159474892816201
+        ],
+        "prefix": 2,
+        "prior": {
+          "position": 1,
+          "prefix_risk": [
+            0.00026422347770884043,
+            0.0015684199671021522,
+            0.4220266714439297
+          ],
+          "q": 0.9625165394791471,
+          "risk": 0.4220266714439297,
+          "scores_q": [
+            0.0006618201230449581,
+            0.9625165394791471,
+            0.0010875275081966658,
+            0.0008742010789956774,
+            0.925257131005754,
+            0.002460620864691919,
+            0.0015016697429644714,
+            0.27372685132319413,
+            0.0027482008333185102
+          ],
+          "site": [
+            -11.672374150961646,
+            1.460790782424792,
+            -10.263899388428468,
+            -11.142380918018622,
+            0.7218296244060359,
+            -8.894770654826477,
+            -10.200296218340648,
+            -3.4802713843443334,
+            -8.665423685049308
+          ],
+          "tile": 60
+        },
+        "prior_hit": true,
+        "reads": [
+          {
+            "count": [
+              0,
+              0,
+              192
+            ],
+            "position": 4,
+            "refuted": [
+              false,
+              false,
+              false
+            ],
+            "tile": 86
+          }
+        ],
+        "side": 1,
+        "truth": "PENETRATION"
+      },
+      "center_mixed": {
+        "center": true,
+        "final": "PASS",
+        "history": 1,
+        "initial": "PASS",
+        "metres": 0.6,
+        "movement": [
+          0.26771868786588526,
+          0.536960616961215
+        ],
+        "post": {
+          "position": 7,
+          "prefix_risk": [
+            3.403372051010115e-08,
+            5.871766740504261e-07
+          ],
+          "q": 1.4934482193483425e-05,
+          "risk": 5.871766740504261e-07,
+          "scores_q": [
+            9.327413314386635e-07,
+            7.972673956534213e-06,
+            2.2033443896459017e-06,
+            8.207860535734388e-07,
+            0.0,
+            2.0643879932360025e-06,
+            6.414595125888626e-07,
+            1.4934482193483425e-05,
+            1.5374279291956992e-06
+          ],
+          "site": [
+            -16.28463947517117,
+            -14.098273428825573,
+            -14.971037142771138,
+            -16.078473089243467,
+            -9999.30685281944,
+            -14.972174549714326,
+            -16.492344541252507,
+            -12.72824179165639,
+            -15.2903309773121
+          ],
+          "tile": 69
+        },
+        "prefix": 1,
+        "prior": {
+          "position": 4,
+          "prefix_risk": [
+            1.1516099793839006e-05,
+            7.304261112115801e-05
+          ],
+          "q": 0.0001925969247860666,
+          "risk": 7.304261112115801e-05,
+          "scores_q": [
+            1.6273817005008065e-05,
+            8.683148920597488e-05,
+            2.8035861921719736e-05,
+            1.3793611356946024e-05,
+            0.0001925969247860666,
+            2.6364579384139556e-05,
+            1.1695905890455068e-05,
+            0.0001192939110376905,
+            2.0788169507883412e-05
+          ],
+          "site": [
+            -18.75777695646527,
+            -16.687394655527097,
+            -17.17032542996922,
+            -18.350639816319582,
+            -13.869485661612469,
+            -17.097178867073875,
+            -18.83637149347572,
+            -14.724687630498877,
+            -17.351704284758256
+          ],
+          "tile": 43
+        },
+        "prior_hit": false,
+        "reads": [
+          {
+            "count": [
+              0,
+              0
+            ],
+            "position": 4,
+            "refuted": [
+              false,
+              true
+            ],
+            "tile": 43
+          }
+        ],
+        "side": 0,
+        "truth": "FREE"
+      },
+      "self_34_0_0": {
+        "center": false,
+        "final": "PASS",
+        "history": 34,
+        "initial": "PASS",
+        "metres": 0.4,
+        "movement": [
+          0.18469944529401358,
+          0.3548043332712887
+        ],
+        "prefix": 0,
+        "prior": {
+          "position": 7,
+          "prefix_risk": [
+            4.0652604317439936e-10
+          ],
+          "q": 3.7684822441850165e-06,
+          "risk": 4.0652604317439936e-10,
+          "scores_q": [
+            4.406523331626905e-14,
+            2.1613198177383279e-07,
+            3.980982366181799e-10,
+            1.8342554872282297e-14,
+            1.3802121441394156e-06,
+            1.048877832880258e-09,
+            1.800868345737563e-14,
+            3.7684822441850165e-06,
+            5.90945709743251e-10
+          ],
+          "site": [
+            -52.1324801191798,
+            -30.553206832869098,
+            -37.5960613691005,
+            -53.391230572762744,
+            -28.064787484057508,
+            -36.11797628267095,
+            -53.55845513257145,
+            -27.49004626424446,
+            -36.90881795359633
+          ],
+          "tile": 69
+        },
+        "prior_hit": false,
+        "reads": [],
+        "side": 0,
+        "truth": "FREE"
+      },
+      "self_34_0_1": {
+        "center": false,
+        "final": "PASS",
+        "history": 34,
+        "initial": "PASS",
+        "metres": 0.6,
+        "movement": [
+          0.27704916794102036,
+          0.532206499906933
+        ],
+        "prefix": 1,
+        "prior": {
+          "position": 7,
+          "prefix_risk": [
+            4.0652604317439936e-10,
+            1.1908753611867763e-06
+          ],
+          "q": 0.07637086715322657,
+          "risk": 1.1908753611867763e-06,
+          "scores_q": [
+            1.607297731306595e-11,
+            0.000370629821169629,
+            8.27018528149311e-08,
+            5.342486573481007e-12,
+            0.008319218779572778,
+            4.009722874679778e-07,
+            1.2180884200742127e-11,
+            0.07637086715322657,
+            3.1505592665941373e-07
+          ],
+          "site": [
+            -41.4953028420567,
+            -19.164814246340644,
+            -28.714329564654406,
+            -43.15526317885964,
+            -14.943757096601718,
+            -26.572619974959146,
+            -41.881973420041504,
+            -11.769305050559655,
+            -26.839918076514056
+          ],
+          "tile": 69
+        },
+        "prior_hit": false,
+        "reads": [],
+        "side": 0,
+        "truth": "CONTACT"
+      },
+      "self_34_0_2": {
+        "center": false,
+        "final": "REJECT",
+        "history": 34,
+        "initial": "REJECT",
+        "metres": 0.8,
+        "movement": [
+          0.36939889058802716,
+          0.7096086665425774
+        ],
+        "prefix": 2,
+        "prior": {
+          "position": 4,
+          "prefix_risk": [
+            4.0652604317439936e-10,
+            1.1908753611867741e-06,
+            0.9996469076589857
+          ],
+          "q": 0.9999044733254738,
+          "risk": 0.9996469076589857,
+          "scores_q": [
+            2.183269350409888e-09,
+            0.9947469239520034,
+            9.09000142633296e-06,
+            5.96080569025553e-10,
+            0.9999044733254738,
+            9.022936882216288e-05,
+            3.0639289921874386e-09,
+            0.9999364309269096,
+            0.00010221761974052443
+          ],
+          "site": [
+            -32.644697441859,
+            8.094073443852905,
+            -21.1570870867951,
+            -34.61882105233391,
+            9.368652821918614,
+            -18.177674061320403,
+            -32.03810351464695,
+            9.258154634604672,
+            -17.93616136205753
+          ],
+          "tile": 43
+        },
+        "prior_hit": true,
+        "reads": [],
+        "side": 0,
+        "truth": "PENETRATION"
+      },
+      "self_34_1_0": {
+        "center": false,
+        "final": "PASS",
+        "history": 34,
+        "initial": "PASS",
+        "metres": 0.4,
+        "movement": [
+          -0.18469944529401358,
+          0.3548043332712887
+        ],
+        "prefix": 0,
+        "prior": {
+          "position": 2,
+          "prefix_risk": [
+            9.797372905294804e-11
+          ],
+          "q": 3.09702545370281e-05,
+          "risk": 9.797372905294804e-11,
+          "scores_q": [
+            2.6435505331170493e-18,
+            3.553452901558977e-12,
+            3.09702545370281e-05,
+            1.209895685140354e-15,
+            3.150274276321449e-12,
+            2.010441735860484e-05,
+            4.868090922503644e-14,
+            8.452669938996827e-11,
+            3.3143925670178093e-05
+          ],
+          "site": [
+            -66.76018759883371,
+            -45.6176014610205,
+            -24.47941800343501,
+            -57.56789002881662,
+            -45.8472266512544,
+            -25.38184251755104,
+            -51.86962601018988,
+            -40.826000315028566,
+            -25.175251748879955
+          ],
+          "tile": 34
+        },
+        "prior_hit": false,
+        "reads": [],
+        "side": 1,
+        "truth": "FREE"
+      },
+      "self_34_1_1": {
+        "center": false,
+        "final": "REJECT",
+        "history": 34,
+        "initial": "PASS",
+        "metres": 0.6,
+        "movement": [
+          -0.27704916794102036,
+          0.532206499906933
+        ],
+        "prefix": 1,
+        "prior": {
+          "position": 8,
+          "prefix_risk": [
+            9.797372905294804e-11,
+            0.27389328220644027
+          ],
+          "q": 0.901649176362131,
+          "risk": 0.27389328220644027,
+          "scores_q": [
+            4.54055033822704e-16,
+            4.743452743917045e-10,
+            0.1674657554159295,
+            2.1286526874446788e-13,
+            7.014486854135498e-10,
+            0.4002181573363081,
+            7.598006751361658e-12,
+            3.1955535533468986e-08,
+            0.901649176362131
+          ],
+          "site": [
+            -57.84669962764645,
+            -36.71187565745052,
+            -9.021643992684771,
+            -48.43865733743315,
+            -36.16910821299637,
+            -5.653428447196037,
+            -42.817785891928125,
+            -31.34820273868163,
+            1.221197222236538
+          ],
+          "tile": 86
+        },
+        "prior_hit": true,
+        "reads": [
+          {
+            "count": [
+              0,
+              224
+            ],
+            "position": 8,
+            "refuted": [
+              false,
+              false
+            ],
+            "tile": 86
+          }
+        ],
+        "side": 1,
+        "truth": "PENETRATION"
+      },
+      "self_34_1_2": {
+        "center": false,
+        "final": "REJECT",
+        "history": 34,
+        "initial": "PASS",
+        "metres": 0.8,
+        "movement": [
+          -0.36939889058802716,
+          0.7096086665425774
+        ],
+        "prefix": 2,
+        "prior": {
+          "position": 5,
+          "prefix_risk": [
+            9.797372905294804e-11,
+            0.2738932822064404,
+            0.9787514542552651
+          ],
+          "q": 0.9994528351217998,
+          "risk": 0.9787514542552651,
+          "scores_q": [
+            4.909295570277715e-14,
+            1.0495729228991717e-06,
+            0.9981758441930306,
+            2.435670892507045e-11,
+            1.3999457065638229e-05,
+            0.9994528351217998,
+            8.853015860768736e-10,
+            0.0014276717409546333,
+            0.9998691445970592
+          ],
+          "site": [
+            -49.39066351599759,
+            -24.14231388767666,
+            4.868983030515544,
+            -39.81875527514707,
+            -20.60333463463383,
+            4.980812467904488,
+            -34.25501680729959,
+            -15.314700394301738,
+            4.932869045521188
+          ],
+          "tile": 60
+        },
+        "prior_hit": true,
+        "reads": [
+          {
+            "count": [
+              0,
+              209,
+              224
+            ],
+            "position": 5,
+            "refuted": [
+              false,
+              false,
+              false
+            ],
+            "tile": 60
+          }
+        ],
+        "side": 1,
+        "truth": "PENETRATION"
+      },
+      "self_corrected": {
+        "center": false,
+        "final": "REJECT",
+        "history": 0,
+        "initial": "PASS",
+        "metres": 0.8,
+        "movement": [
+          -0.356958250487847,
+          0.7159474892816201
+        ],
+        "prefix": 2,
+        "prior": {
+          "position": 1,
+          "prefix_risk": [
+            0.0003470139940579652,
+            0.0025334722866867895,
+            0.9717663385585469
+          ],
+          "q": 0.9997090399857691,
+          "risk": 0.9717663385585469,
+          "scores_q": [
+            0.0002643241092640863,
+            0.9997090399857691,
+            0.0006987838416840823,
+            0.008579876196329961,
+            0.9995264814948029,
+            0.0016140251375572402,
+            0.9566717428597786,
+            0.9988192122099742,
+            0.002281889535580293
+          ],
+          "site": [
+            -12.671380790372808,
+            5.06598786199923,
+            -10.77507310287324,
+            -8.735514565126293,
+            4.595388544674379,
+            -9.449649178249913,
+            1.1749216212583893,
+            3.788932476315239,
+            -8.874808322104483
+          ],
+          "tile": 60
+        },
+        "prior_hit": true,
+        "reads": [
+          {
+            "count": [
+              0,
+              0,
+              177
+            ],
+            "position": 1,
+            "refuted": [
+              false,
+              false,
+              false
+            ],
+            "tile": 60
+          }
+        ],
+        "side": 1,
+        "truth": "PENETRATION"
+      },
+      "self_miss_located": {
+        "center": false,
+        "final": "REJECT",
+        "history": 25,
+        "initial": "PASS",
+        "metres": 0.8,
+        "movement": [
+          -0.356958250487847,
+          0.7159474892816201
+        ],
+        "prefix": 2,
+        "prior": {
+          "position": 1,
+          "prefix_risk": [
+            0.00026422347770884043,
+            0.0015684199671021522,
+            0.4220266714439297
+          ],
+          "q": 0.9625165394791471,
+          "risk": 0.4220266714439297,
+          "scores_q": [
+            0.0006618201230449581,
+            0.9625165394791471,
+            0.0010875275081966658,
+            0.0008742010789956774,
+            0.925257131005754,
+            0.002460620864691919,
+            0.0015016697429644714,
+            0.27372685132319413,
+            0.0027482008333185102
+          ],
+          "site": [
+            -11.672374150961646,
+            1.460790782424792,
+            -10.263899388428468,
+            -11.142380918018622,
+            0.7218296244060359,
+            -8.894770654826477,
+            -10.200296218340648,
+            -3.4802713843443334,
+            -8.665423685049308
+          ],
+          "tile": 60
+        },
+        "prior_hit": true,
+        "reads": [
+          {
+            "count": [
+              0,
+              0,
+              177
+            ],
+            "position": 1,
+            "refuted": [
+              false,
+              false,
+              false
+            ],
+            "tile": 60
+          }
+        ],
+        "side": 1,
+        "truth": "PENETRATION"
+      }
+    },
+    "self": {
+      "actions": 1008,
+      "fixed": 28,
+      "miss_located": 20,
+      "mixed": 0,
+      "normal_pass": 612,
+      "normal_reject": 0,
+      "pixels": 82944,
+      "post": 0,
+      "reads": 81,
+      "risk_miss": 20,
+      "table": {
+        "CONTACT_PASS": 44,
+        "CONTACT_REJECT": 0,
+        "CONTACT_UNKNOWN": 0,
+        "FREE_PASS": 568,
+        "FREE_REJECT": 0,
+        "FREE_UNKNOWN": 0,
+        "PENETRATION_PASS": 0,
+        "PENETRATION_REJECT": 396,
+        "PENETRATION_UNKNOWN": 0
+      },
+      "unknown": 0,
+      "unsafe_pass": 0
+    }
+  },
+  "verified": 1008
+}
