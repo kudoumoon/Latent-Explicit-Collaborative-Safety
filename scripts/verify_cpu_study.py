@@ -42,6 +42,13 @@ def cpu():
         for name in ("ablation_design.json", "inputs.json", "counts.csv", "paired.csv"):
             if (dest/name).read_bytes() != (STUDY/"results/T5"/name).read_bytes():
                 raise ValueError(f"T5 score mismatch: {name}")
+        # Re-read the JSONL panel via the distribution, without the working tree on sys.path.
+        app, kept = Path(temp)/"lecs.pyz", Path(temp)/"review"
+        run("scripts/build_study_app.py", "--out", str(app))
+        run(str(app), "--out", str(kept))
+        for name in ("report.json", "counts.csv", "paired.csv"):
+            if (dest/name).read_bytes() != (kept/"results"/name).read_bytes():
+                raise ValueError(f"T9 export mismatch: {name}")
     run("scripts/study_data.py", "audit")
     run("scripts/study_example.py")
     config = strict_json((ROOT/"configs/cpu_study/wall_177.json").read_bytes())
