@@ -1,0 +1,2276 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "site": "ab7b162755b56ecdeb1a19a40a439448bd43851217f53d9bee6a0f6506913812",
+  "clock": "22dc0feef9d6538a827186aeaa16c2253d520b47f7477882640a7eb5d0fa4041",
+  "public": "4c92345ce3c101508e6085e6be28bfb63a9804305a0b9b7d8713101de2fe02bb",
+  "files": {
+    "cases.npz": "67c5ee125054f2ccaa71813d40cc2d724da13c27769c1dec635dd7ab7f9fdd03"
+  },
+  "paths": [
+    "static",
+    "ray",
+    "normal",
+    "late_ray",
+    "late_normal",
+    "centre",
+    "midpoint",
+    "translation",
+    "rigid",
+    "swap_t",
+    "swap_r"
+  ],
+  "opportunity": {
+    "base": {
+      "available": 4065,
+      "paths": 20325,
+      "joint": 3736,
+      "joint_positive": 1131,
+      "pair_hits": 11131,
+      "repair": 0,
+      "repair_centres": 0,
+      "repair_by_component": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 0,
+      "repair_three": 0,
+      "unresolved_pairs": 0,
+      "miss": 54,
+      "false": 135,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 66,
+      "distinct": 8168
+    },
+    "cheap": {
+      "available": 4065,
+      "paths": 28455,
+      "joint": 3738,
+      "joint_positive": 1133,
+      "pair_hits": 11293,
+      "repair": 162,
+      "repair_centres": 21,
+      "repair_by_component": [
+        0,
+        0,
+        112,
+        0,
+        0,
+        1,
+        0,
+        6,
+        0,
+        43,
+        0
+      ],
+      "repair_two": 159,
+      "repair_three": 3,
+      "unresolved_pairs": 0,
+      "miss": 54,
+      "false": 135,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 66,
+      "distinct": 8748
+    },
+    "patch": {
+      "available": 4065,
+      "paths": 28455,
+      "joint": 3751,
+      "joint_positive": 1139,
+      "pair_hits": 11807,
+      "repair": 676,
+      "repair_centres": 44,
+      "repair_by_component": [
+        0,
+        2,
+        659,
+        0,
+        1,
+        6,
+        7,
+        1,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 601,
+      "repair_three": 75,
+      "unresolved_pairs": 0,
+      "miss": 40,
+      "false": 93,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 69,
+      "distinct": 8860
+    },
+    "shuffled": {
+      "available": 4065,
+      "paths": 28455,
+      "joint": 3759,
+      "joint_positive": 1133,
+      "pair_hits": 11135,
+      "repair": 4,
+      "repair_centres": 4,
+      "repair_by_component": [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 4,
+      "repair_three": 0,
+      "unresolved_pairs": 0,
+      "miss": 51,
+      "false": 77,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 69,
+      "distinct": 8313
+    },
+    "plus_translation": {
+      "available": 4065,
+      "paths": 24390,
+      "joint": 3746,
+      "joint_positive": 1134,
+      "pair_hits": 11765,
+      "repair": 634,
+      "repair_centres": 34,
+      "repair_by_component": [
+        0,
+        0,
+        623,
+        0,
+        1,
+        2,
+        7,
+        1,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 560,
+      "repair_three": 74,
+      "unresolved_pairs": 0,
+      "miss": 42,
+      "false": 101,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 66,
+      "distinct": 8619
+    },
+    "plus_rigid": {
+      "available": 4065,
+      "paths": 24390,
+      "joint": 3749,
+      "joint_positive": 1137,
+      "pair_hits": 11281,
+      "repair": 150,
+      "repair_centres": 28,
+      "repair_by_component": [
+        0,
+        2,
+        136,
+        0,
+        1,
+        5,
+        5,
+        1,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 138,
+      "repair_three": 12,
+      "unresolved_pairs": 0,
+      "miss": 46,
+      "false": 96,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 69,
+      "distinct": 8603
+    },
+    "complete": {
+      "available": 4065,
+      "paths": 36585,
+      "joint": 3753,
+      "joint_positive": 1141,
+      "pair_hits": 11895,
+      "repair": 764,
+      "repair_centres": 61,
+      "repair_by_component": [
+        0,
+        2,
+        697,
+        0,
+        1,
+        7,
+        7,
+        7,
+        0,
+        43,
+        0
+      ],
+      "repair_two": 688,
+      "repair_three": 76,
+      "unresolved_pairs": 0,
+      "miss": 40,
+      "false": 93,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 69,
+      "distinct": 9424
+    },
+    "cheap_equal": {
+      "available": 4065,
+      "paths": 28455,
+      "joint": 3738,
+      "joint_positive": 1133,
+      "pair_hits": 11293,
+      "repair": 162,
+      "repair_centres": 21,
+      "repair_by_component": [
+        0,
+        0,
+        112,
+        0,
+        0,
+        1,
+        0,
+        6,
+        0,
+        43,
+        0
+      ],
+      "repair_two": 159,
+      "repair_three": 3,
+      "unresolved_pairs": 0,
+      "miss": 54,
+      "false": 135,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 66,
+      "distinct": 8748
+    },
+    "patch_equal": {
+      "available": 4065,
+      "paths": 28455,
+      "joint": 3751,
+      "joint_positive": 1139,
+      "pair_hits": 11807,
+      "repair": 676,
+      "repair_centres": 44,
+      "repair_by_component": [
+        0,
+        2,
+        659,
+        0,
+        1,
+        6,
+        7,
+        1,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 601,
+      "repair_three": 75,
+      "unresolved_pairs": 0,
+      "miss": 40,
+      "false": 93,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 69,
+      "distinct": 8860
+    }
+  },
+  "selected": {
+    "base": {
+      "available": 4065,
+      "paths": 4065,
+      "joint": 3022,
+      "joint_positive": 855,
+      "pair_hits": 6941,
+      "repair": 0,
+      "repair_centres": 0,
+      "repair_by_component": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 0,
+      "repair_three": 0,
+      "unresolved_pairs": 0,
+      "miss": 330,
+      "false": 5021,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 56,
+      "active_only_oracle": {
+        "complete_histories": 39,
+        "swap": 38,
+        "valid_swaps": 90,
+        "active": {
+          "n": 54,
+          "complete": 54,
+          "alarm": 53
+        },
+        "dual": {
+          "n": 42,
+          "complete": 42,
+          "alarm": 39
+        },
+        "fixed": {
+          "n": 249,
+          "complete": 249,
+          "alarm": 35
+        },
+        "free": {
+          "n": 977,
+          "complete": 977,
+          "alarm": 198
+        },
+        "contact": {
+          "n": 4,
+          "complete": 4,
+          "alarm": 2
+        }
+      },
+      "motion_mae_m": 0.10773977957151466,
+      "choice_count": [
+        1396,
+        1796,
+        375,
+        184,
+        314,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "delta_vs_base": {
+        "local": {
+          "n": 13524,
+          "added": 0,
+          "removed": 0
+        },
+        "active": {
+          "n": 54,
+          "added": 0,
+          "removed": 0
+        },
+        "dual": {
+          "n": 42,
+          "added": 0,
+          "removed": 0
+        },
+        "fixed": {
+          "n": 249,
+          "added": 0,
+          "removed": 0
+        },
+        "free": {
+          "n": 977,
+          "added": 0,
+          "removed": 0
+        },
+        "contact": {
+          "n": 4,
+          "added": 0,
+          "removed": 0
+        }
+      }
+    },
+    "cheap": {
+      "available": 4065,
+      "paths": 4065,
+      "joint": 3031,
+      "joint_positive": 863,
+      "pair_hits": 6950,
+      "repair": 0,
+      "repair_centres": 0,
+      "repair_by_component": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 0,
+      "repair_three": 0,
+      "unresolved_pairs": 0,
+      "miss": 326,
+      "false": 5014,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 56,
+      "active_only_oracle": {
+        "complete_histories": 39,
+        "swap": 38,
+        "valid_swaps": 90,
+        "active": {
+          "n": 54,
+          "complete": 54,
+          "alarm": 53
+        },
+        "dual": {
+          "n": 42,
+          "complete": 42,
+          "alarm": 39
+        },
+        "fixed": {
+          "n": 249,
+          "complete": 249,
+          "alarm": 35
+        },
+        "free": {
+          "n": 977,
+          "complete": 977,
+          "alarm": 198
+        },
+        "contact": {
+          "n": 4,
+          "complete": 4,
+          "alarm": 2
+        }
+      },
+      "motion_mae_m": 0.10663884784227066,
+      "choice_count": [
+        1394,
+        1671,
+        247,
+        184,
+        307,
+        110,
+        152,
+        0,
+        0,
+        0,
+        0
+      ],
+      "delta_vs_base": {
+        "local": {
+          "n": 13524,
+          "added": 19,
+          "removed": 10
+        },
+        "active": {
+          "n": 54,
+          "added": 0,
+          "removed": 0
+        },
+        "dual": {
+          "n": 42,
+          "added": 0,
+          "removed": 0
+        },
+        "fixed": {
+          "n": 249,
+          "added": 0,
+          "removed": 0
+        },
+        "free": {
+          "n": 977,
+          "added": 1,
+          "removed": 1
+        },
+        "contact": {
+          "n": 4,
+          "added": 0,
+          "removed": 0
+        }
+      }
+    },
+    "patch": {
+      "available": 4065,
+      "paths": 4065,
+      "joint": 3036,
+      "joint_positive": 859,
+      "pair_hits": 6986,
+      "repair": 1,
+      "repair_centres": 1,
+      "repair_by_component": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 1,
+      "repair_three": 0,
+      "unresolved_pairs": 0,
+      "miss": 329,
+      "false": 4968,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 56,
+      "active_only_oracle": {
+        "complete_histories": 39,
+        "swap": 36,
+        "valid_swaps": 90,
+        "active": {
+          "n": 54,
+          "complete": 54,
+          "alarm": 53
+        },
+        "dual": {
+          "n": 42,
+          "complete": 42,
+          "alarm": 39
+        },
+        "fixed": {
+          "n": 249,
+          "complete": 249,
+          "alarm": 37
+        },
+        "free": {
+          "n": 977,
+          "complete": 977,
+          "alarm": 200
+        },
+        "contact": {
+          "n": 4,
+          "complete": 4,
+          "alarm": 2
+        }
+      },
+      "motion_mae_m": 0.10722303070642483,
+      "choice_count": [
+        1396,
+        1707,
+        269,
+        181,
+        309,
+        0,
+        0,
+        65,
+        138,
+        0,
+        0
+      ],
+      "delta_vs_base": {
+        "local": {
+          "n": 13524,
+          "added": 60,
+          "removed": 15
+        },
+        "active": {
+          "n": 54,
+          "added": 0,
+          "removed": 0
+        },
+        "dual": {
+          "n": 42,
+          "added": 0,
+          "removed": 0
+        },
+        "fixed": {
+          "n": 249,
+          "added": 2,
+          "removed": 0
+        },
+        "free": {
+          "n": 977,
+          "added": 4,
+          "removed": 2
+        },
+        "contact": {
+          "n": 4,
+          "added": 0,
+          "removed": 0
+        }
+      }
+    },
+    "shuffled": {
+      "available": 4065,
+      "paths": 4065,
+      "joint": 3024,
+      "joint_positive": 855,
+      "pair_hits": 6941,
+      "repair": 0,
+      "repair_centres": 0,
+      "repair_by_component": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 0,
+      "repair_three": 0,
+      "unresolved_pairs": 0,
+      "miss": 330,
+      "false": 5015,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 56,
+      "active_only_oracle": {
+        "complete_histories": 39,
+        "swap": 38,
+        "valid_swaps": 90,
+        "active": {
+          "n": 54,
+          "complete": 54,
+          "alarm": 53
+        },
+        "dual": {
+          "n": 42,
+          "complete": 42,
+          "alarm": 39
+        },
+        "fixed": {
+          "n": 249,
+          "complete": 249,
+          "alarm": 35
+        },
+        "free": {
+          "n": 977,
+          "complete": 977,
+          "alarm": 198
+        },
+        "contact": {
+          "n": 4,
+          "complete": 4,
+          "alarm": 2
+        }
+      },
+      "motion_mae_m": 0.1093381851508916,
+      "choice_count": [
+        1393,
+        1790,
+        375,
+        184,
+        309,
+        0,
+        0,
+        0,
+        0,
+        8,
+        6
+      ],
+      "delta_vs_base": {
+        "local": {
+          "n": 13524,
+          "added": 0,
+          "removed": 0
+        },
+        "active": {
+          "n": 54,
+          "added": 0,
+          "removed": 0
+        },
+        "dual": {
+          "n": 42,
+          "added": 0,
+          "removed": 0
+        },
+        "fixed": {
+          "n": 249,
+          "added": 0,
+          "removed": 0
+        },
+        "free": {
+          "n": 977,
+          "added": 0,
+          "removed": 0
+        },
+        "contact": {
+          "n": 4,
+          "added": 0,
+          "removed": 0
+        }
+      }
+    },
+    "plus_translation": {
+      "available": 4065,
+      "paths": 4065,
+      "joint": 3025,
+      "joint_positive": 853,
+      "pair_hits": 6967,
+      "repair": 0,
+      "repair_centres": 0,
+      "repair_by_component": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 0,
+      "repair_three": 0,
+      "unresolved_pairs": 0,
+      "miss": 334,
+      "false": 5000,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 56,
+      "active_only_oracle": {
+        "complete_histories": 39,
+        "swap": 36,
+        "valid_swaps": 90,
+        "active": {
+          "n": 54,
+          "complete": 54,
+          "alarm": 53
+        },
+        "dual": {
+          "n": 42,
+          "complete": 42,
+          "alarm": 39
+        },
+        "fixed": {
+          "n": 249,
+          "complete": 249,
+          "alarm": 37
+        },
+        "free": {
+          "n": 977,
+          "complete": 977,
+          "alarm": 201
+        },
+        "contact": {
+          "n": 4,
+          "complete": 4,
+          "alarm": 2
+        }
+      },
+      "motion_mae_m": 0.10783888590574152,
+      "choice_count": [
+        1396,
+        1755,
+        279,
+        183,
+        311,
+        0,
+        0,
+        141,
+        0,
+        0,
+        0
+      ],
+      "delta_vs_base": {
+        "local": {
+          "n": 13524,
+          "added": 37,
+          "removed": 11
+        },
+        "active": {
+          "n": 54,
+          "added": 0,
+          "removed": 0
+        },
+        "dual": {
+          "n": 42,
+          "added": 0,
+          "removed": 0
+        },
+        "fixed": {
+          "n": 249,
+          "added": 2,
+          "removed": 0
+        },
+        "free": {
+          "n": 977,
+          "added": 4,
+          "removed": 1
+        },
+        "contact": {
+          "n": 4,
+          "added": 0,
+          "removed": 0
+        }
+      }
+    },
+    "plus_rigid": {
+      "available": 4065,
+      "paths": 4065,
+      "joint": 3035,
+      "joint_positive": 861,
+      "pair_hits": 6981,
+      "repair": 1,
+      "repair_centres": 1,
+      "repair_by_component": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 1,
+      "repair_three": 0,
+      "unresolved_pairs": 0,
+      "miss": 326,
+      "false": 4976,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 56,
+      "active_only_oracle": {
+        "complete_histories": 39,
+        "swap": 37,
+        "valid_swaps": 90,
+        "active": {
+          "n": 54,
+          "complete": 54,
+          "alarm": 53
+        },
+        "dual": {
+          "n": 42,
+          "complete": 42,
+          "alarm": 39
+        },
+        "fixed": {
+          "n": 249,
+          "complete": 249,
+          "alarm": 37
+        },
+        "free": {
+          "n": 977,
+          "complete": 977,
+          "alarm": 200
+        },
+        "contact": {
+          "n": 4,
+          "complete": 4,
+          "alarm": 2
+        }
+      },
+      "motion_mae_m": 0.10717981488172713,
+      "choice_count": [
+        1396,
+        1716,
+        272,
+        181,
+        311,
+        0,
+        0,
+        0,
+        189,
+        0,
+        0
+      ],
+      "delta_vs_base": {
+        "local": {
+          "n": 13524,
+          "added": 52,
+          "removed": 12
+        },
+        "active": {
+          "n": 54,
+          "added": 0,
+          "removed": 0
+        },
+        "dual": {
+          "n": 42,
+          "added": 0,
+          "removed": 0
+        },
+        "fixed": {
+          "n": 249,
+          "added": 2,
+          "removed": 0
+        },
+        "free": {
+          "n": 977,
+          "added": 3,
+          "removed": 1
+        },
+        "contact": {
+          "n": 4,
+          "added": 0,
+          "removed": 0
+        }
+      }
+    },
+    "complete": {
+      "available": 4065,
+      "paths": 4065,
+      "joint": 3045,
+      "joint_positive": 867,
+      "pair_hits": 6996,
+      "repair": 1,
+      "repair_centres": 1,
+      "repair_by_component": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 1,
+      "repair_three": 0,
+      "unresolved_pairs": 0,
+      "miss": 325,
+      "false": 4962,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 56,
+      "active_only_oracle": {
+        "complete_histories": 39,
+        "swap": 36,
+        "valid_swaps": 90,
+        "active": {
+          "n": 54,
+          "complete": 54,
+          "alarm": 53
+        },
+        "dual": {
+          "n": 42,
+          "complete": 42,
+          "alarm": 39
+        },
+        "fixed": {
+          "n": 249,
+          "complete": 249,
+          "alarm": 37
+        },
+        "free": {
+          "n": 977,
+          "complete": 977,
+          "alarm": 201
+        },
+        "contact": {
+          "n": 4,
+          "complete": 4,
+          "alarm": 2
+        }
+      },
+      "motion_mae_m": 0.10615835339796129,
+      "choice_count": [
+        1394,
+        1588,
+        173,
+        181,
+        303,
+        80,
+        148,
+        61,
+        137,
+        0,
+        0
+      ],
+      "delta_vs_base": {
+        "local": {
+          "n": 13524,
+          "added": 79,
+          "removed": 24
+        },
+        "active": {
+          "n": 54,
+          "added": 0,
+          "removed": 0
+        },
+        "dual": {
+          "n": 42,
+          "added": 0,
+          "removed": 0
+        },
+        "fixed": {
+          "n": 249,
+          "added": 2,
+          "removed": 0
+        },
+        "free": {
+          "n": 977,
+          "added": 5,
+          "removed": 2
+        },
+        "contact": {
+          "n": 4,
+          "added": 0,
+          "removed": 0
+        }
+      }
+    },
+    "cheap_equal": {
+      "available": 4065,
+      "paths": 4065,
+      "joint": 3031,
+      "joint_positive": 863,
+      "pair_hits": 6950,
+      "repair": 0,
+      "repair_centres": 0,
+      "repair_by_component": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 0,
+      "repair_three": 0,
+      "unresolved_pairs": 0,
+      "miss": 326,
+      "false": 5014,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 56,
+      "active_only_oracle": {
+        "complete_histories": 39,
+        "swap": 38,
+        "valid_swaps": 90,
+        "active": {
+          "n": 54,
+          "complete": 54,
+          "alarm": 53
+        },
+        "dual": {
+          "n": 42,
+          "complete": 42,
+          "alarm": 39
+        },
+        "fixed": {
+          "n": 249,
+          "complete": 249,
+          "alarm": 35
+        },
+        "free": {
+          "n": 977,
+          "complete": 977,
+          "alarm": 198
+        },
+        "contact": {
+          "n": 4,
+          "complete": 4,
+          "alarm": 2
+        }
+      },
+      "motion_mae_m": 0.10663884784227066,
+      "choice_count": [
+        1394,
+        1671,
+        247,
+        184,
+        307,
+        110,
+        152,
+        0,
+        0,
+        0,
+        0
+      ],
+      "delta_vs_base": {
+        "local": {
+          "n": 13524,
+          "added": 19,
+          "removed": 10
+        },
+        "active": {
+          "n": 54,
+          "added": 0,
+          "removed": 0
+        },
+        "dual": {
+          "n": 42,
+          "added": 0,
+          "removed": 0
+        },
+        "fixed": {
+          "n": 249,
+          "added": 0,
+          "removed": 0
+        },
+        "free": {
+          "n": 977,
+          "added": 1,
+          "removed": 1
+        },
+        "contact": {
+          "n": 4,
+          "added": 0,
+          "removed": 0
+        }
+      }
+    },
+    "patch_equal": {
+      "available": 4065,
+      "paths": 4065,
+      "joint": 3036,
+      "joint_positive": 859,
+      "pair_hits": 6986,
+      "repair": 1,
+      "repair_centres": 1,
+      "repair_by_component": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 1,
+      "repair_three": 0,
+      "unresolved_pairs": 0,
+      "miss": 329,
+      "false": 4968,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 56,
+      "active_only_oracle": {
+        "complete_histories": 39,
+        "swap": 36,
+        "valid_swaps": 90,
+        "active": {
+          "n": 54,
+          "complete": 54,
+          "alarm": 53
+        },
+        "dual": {
+          "n": 42,
+          "complete": 42,
+          "alarm": 39
+        },
+        "fixed": {
+          "n": 249,
+          "complete": 249,
+          "alarm": 37
+        },
+        "free": {
+          "n": 977,
+          "complete": 977,
+          "alarm": 200
+        },
+        "contact": {
+          "n": 4,
+          "complete": 4,
+          "alarm": 2
+        }
+      },
+      "motion_mae_m": 0.10722303070642483,
+      "choice_count": [
+        1396,
+        1707,
+        269,
+        181,
+        309,
+        0,
+        0,
+        65,
+        138,
+        0,
+        0
+      ],
+      "delta_vs_base": {
+        "local": {
+          "n": 13524,
+          "added": 60,
+          "removed": 15
+        },
+        "active": {
+          "n": 54,
+          "added": 0,
+          "removed": 0
+        },
+        "dual": {
+          "n": 42,
+          "added": 0,
+          "removed": 0
+        },
+        "fixed": {
+          "n": 249,
+          "added": 2,
+          "removed": 0
+        },
+        "free": {
+          "n": 977,
+          "added": 4,
+          "removed": 2
+        },
+        "contact": {
+          "n": 4,
+          "added": 0,
+          "removed": 0
+        }
+      }
+    },
+    "static": {
+      "available": 4065,
+      "paths": 4065,
+      "joint": 2920,
+      "joint_positive": 425,
+      "pair_hits": 3115,
+      "repair": 0,
+      "repair_centres": 0,
+      "repair_by_component": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 0,
+      "repair_three": 0,
+      "unresolved_pairs": 0,
+      "miss": 1618,
+      "false": 1076,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 0,
+      "active_only_oracle": {
+        "complete_histories": 39,
+        "swap": 0,
+        "valid_swaps": 90,
+        "active": {
+          "n": 54,
+          "complete": 54,
+          "alarm": 20
+        },
+        "dual": {
+          "n": 42,
+          "complete": 42,
+          "alarm": 33
+        },
+        "fixed": {
+          "n": 249,
+          "complete": 249,
+          "alarm": 3
+        },
+        "free": {
+          "n": 977,
+          "complete": 977,
+          "alarm": 13
+        },
+        "contact": {
+          "n": 4,
+          "complete": 4,
+          "alarm": 0
+        }
+      },
+      "motion_mae_m": 0.08420652635684361,
+      "choice_count": [
+        4065,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "delta_vs_base": {
+        "local": {
+          "n": 13524,
+          "added": 1662,
+          "removed": 5488
+        },
+        "active": {
+          "n": 54,
+          "added": 0,
+          "removed": 33
+        },
+        "dual": {
+          "n": 42,
+          "added": 0,
+          "removed": 6
+        },
+        "fixed": {
+          "n": 249,
+          "added": 0,
+          "removed": 32
+        },
+        "free": {
+          "n": 977,
+          "added": 0,
+          "removed": 185
+        },
+        "contact": {
+          "n": 4,
+          "added": 0,
+          "removed": 2
+        }
+      }
+    },
+    "ray": {
+      "available": 4065,
+      "paths": 4065,
+      "joint": 2781,
+      "joint_positive": 706,
+      "pair_hits": 5421,
+      "repair": 0,
+      "repair_centres": 0,
+      "repair_by_component": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 0,
+      "repair_three": 0,
+      "unresolved_pairs": 0,
+      "miss": 408,
+      "false": 6056,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 45,
+      "active_only_oracle": {
+        "complete_histories": 39,
+        "swap": 36,
+        "valid_swaps": 90,
+        "active": {
+          "n": 54,
+          "complete": 54,
+          "alarm": 52
+        },
+        "dual": {
+          "n": 42,
+          "complete": 42,
+          "alarm": 39
+        },
+        "fixed": {
+          "n": 249,
+          "complete": 249,
+          "alarm": 36
+        },
+        "free": {
+          "n": 977,
+          "complete": 977,
+          "alarm": 203
+        },
+        "contact": {
+          "n": 4,
+          "complete": 4,
+          "alarm": 2
+        }
+      },
+      "motion_mae_m": 0.1263729187504429,
+      "choice_count": [
+        0,
+        4065,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "delta_vs_base": {
+        "local": {
+          "n": 13524,
+          "added": 81,
+          "removed": 1601
+        },
+        "active": {
+          "n": 54,
+          "added": 0,
+          "removed": 1
+        },
+        "dual": {
+          "n": 42,
+          "added": 0,
+          "removed": 0
+        },
+        "fixed": {
+          "n": 249,
+          "added": 1,
+          "removed": 0
+        },
+        "free": {
+          "n": 977,
+          "added": 10,
+          "removed": 5
+        },
+        "contact": {
+          "n": 4,
+          "added": 0,
+          "removed": 0
+        }
+      }
+    },
+    "normal": {
+      "available": 4065,
+      "paths": 4065,
+      "joint": 3459,
+      "joint_positive": 1061,
+      "pair_hits": 5659,
+      "repair": 0,
+      "repair_centres": 0,
+      "repair_by_component": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 0,
+      "repair_three": 0,
+      "unresolved_pairs": 0,
+      "miss": 318,
+      "false": 2137,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 50,
+      "active_only_oracle": {
+        "complete_histories": 39,
+        "swap": 40,
+        "valid_swaps": 90,
+        "active": {
+          "n": 54,
+          "complete": 54,
+          "alarm": 50
+        },
+        "dual": {
+          "n": 42,
+          "complete": 42,
+          "alarm": 38
+        },
+        "fixed": {
+          "n": 249,
+          "complete": 249,
+          "alarm": 13
+        },
+        "free": {
+          "n": 977,
+          "complete": 977,
+          "alarm": 105
+        },
+        "contact": {
+          "n": 4,
+          "complete": 4,
+          "alarm": 0
+        }
+      },
+      "motion_mae_m": 0.07341818909064265,
+      "choice_count": [
+        0,
+        0,
+        4065,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "delta_vs_base": {
+        "local": {
+          "n": 13524,
+          "added": 1342,
+          "removed": 2624
+        },
+        "active": {
+          "n": 54,
+          "added": 0,
+          "removed": 3
+        },
+        "dual": {
+          "n": 42,
+          "added": 0,
+          "removed": 1
+        },
+        "fixed": {
+          "n": 249,
+          "added": 2,
+          "removed": 24
+        },
+        "free": {
+          "n": 977,
+          "added": 18,
+          "removed": 111
+        },
+        "contact": {
+          "n": 4,
+          "added": 0,
+          "removed": 2
+        }
+      }
+    },
+    "late_ray": {
+      "available": 4065,
+      "paths": 4065,
+      "joint": 2696,
+      "joint_positive": 549,
+      "pair_hits": 3058,
+      "repair": 0,
+      "repair_centres": 0,
+      "repair_by_component": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 0,
+      "repair_three": 0,
+      "unresolved_pairs": 0,
+      "miss": 581,
+      "false": 8249,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 38,
+      "active_only_oracle": {
+        "complete_histories": 39,
+        "swap": 51,
+        "valid_swaps": 90,
+        "active": {
+          "n": 54,
+          "complete": 54,
+          "alarm": 54
+        },
+        "dual": {
+          "n": 42,
+          "complete": 42,
+          "alarm": 40
+        },
+        "fixed": {
+          "n": 249,
+          "complete": 249,
+          "alarm": 53
+        },
+        "free": {
+          "n": 977,
+          "complete": 977,
+          "alarm": 429
+        },
+        "contact": {
+          "n": 4,
+          "complete": 4,
+          "alarm": 2
+        }
+      },
+      "motion_mae_m": 0.19185868042871185,
+      "choice_count": [
+        0,
+        0,
+        0,
+        4065,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "delta_vs_base": {
+        "local": {
+          "n": 13524,
+          "added": 1417,
+          "removed": 5300
+        },
+        "active": {
+          "n": 54,
+          "added": 1,
+          "removed": 0
+        },
+        "dual": {
+          "n": 42,
+          "added": 1,
+          "removed": 0
+        },
+        "fixed": {
+          "n": 249,
+          "added": 22,
+          "removed": 4
+        },
+        "free": {
+          "n": 977,
+          "added": 245,
+          "removed": 14
+        },
+        "contact": {
+          "n": 4,
+          "added": 0,
+          "removed": 0
+        }
+      }
+    },
+    "late_normal": {
+      "available": 4065,
+      "paths": 4065,
+      "joint": 3041,
+      "joint_positive": 596,
+      "pair_hits": 4974,
+      "repair": 0,
+      "repair_centres": 0,
+      "repair_by_component": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 0,
+      "repair_three": 0,
+      "unresolved_pairs": 0,
+      "miss": 594,
+      "false": 2299,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 48,
+      "active_only_oracle": {
+        "complete_histories": 39,
+        "swap": 52,
+        "valid_swaps": 90,
+        "active": {
+          "n": 54,
+          "complete": 54,
+          "alarm": 53
+        },
+        "dual": {
+          "n": 42,
+          "complete": 42,
+          "alarm": 39
+        },
+        "fixed": {
+          "n": 249,
+          "complete": 249,
+          "alarm": 46
+        },
+        "free": {
+          "n": 977,
+          "complete": 977,
+          "alarm": 190
+        },
+        "contact": {
+          "n": 4,
+          "complete": 4,
+          "alarm": 0
+        }
+      },
+      "motion_mae_m": 0.10220665201017681,
+      "choice_count": [
+        0,
+        0,
+        0,
+        0,
+        4065,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "delta_vs_base": {
+        "local": {
+          "n": 13524,
+          "added": 2107,
+          "removed": 4074
+        },
+        "active": {
+          "n": 54,
+          "added": 0,
+          "removed": 0
+        },
+        "dual": {
+          "n": 42,
+          "added": 1,
+          "removed": 1
+        },
+        "fixed": {
+          "n": 249,
+          "added": 35,
+          "removed": 24
+        },
+        "free": {
+          "n": 977,
+          "added": 95,
+          "removed": 103
+        },
+        "contact": {
+          "n": 4,
+          "added": 0,
+          "removed": 2
+        }
+      }
+    },
+    "centre": {
+      "available": 4065,
+      "paths": 4065,
+      "joint": 3458,
+      "joint_positive": 1060,
+      "pair_hits": 5636,
+      "repair": 0,
+      "repair_centres": 0,
+      "repair_by_component": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 0,
+      "repair_three": 0,
+      "unresolved_pairs": 0,
+      "miss": 322,
+      "false": 2147,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 49,
+      "active_only_oracle": {
+        "complete_histories": 39,
+        "swap": 40,
+        "valid_swaps": 90,
+        "active": {
+          "n": 54,
+          "complete": 54,
+          "alarm": 50
+        },
+        "dual": {
+          "n": 42,
+          "complete": 42,
+          "alarm": 39
+        },
+        "fixed": {
+          "n": 249,
+          "complete": 249,
+          "alarm": 14
+        },
+        "free": {
+          "n": 977,
+          "complete": 977,
+          "alarm": 105
+        },
+        "contact": {
+          "n": 4,
+          "complete": 4,
+          "alarm": 0
+        }
+      },
+      "motion_mae_m": 0.07363923962602699,
+      "choice_count": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4065,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "delta_vs_base": {
+        "local": {
+          "n": 13524,
+          "added": 1341,
+          "removed": 2646
+        },
+        "active": {
+          "n": 54,
+          "added": 0,
+          "removed": 3
+        },
+        "dual": {
+          "n": 42,
+          "added": 1,
+          "removed": 1
+        },
+        "fixed": {
+          "n": 249,
+          "added": 3,
+          "removed": 24
+        },
+        "free": {
+          "n": 977,
+          "added": 18,
+          "removed": 111
+        },
+        "contact": {
+          "n": 4,
+          "added": 0,
+          "removed": 2
+        }
+      }
+    },
+    "midpoint": {
+      "available": 4065,
+      "paths": 4065,
+      "joint": 3034,
+      "joint_positive": 823,
+      "pair_hits": 6193,
+      "repair": 162,
+      "repair_centres": 21,
+      "repair_by_component": [
+        0,
+        0,
+        112,
+        0,
+        0,
+        1,
+        0,
+        6,
+        0,
+        43,
+        0
+      ],
+      "repair_two": 159,
+      "repair_three": 3,
+      "unresolved_pairs": 0,
+      "miss": 297,
+      "false": 3537,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 56,
+      "active_only_oracle": {
+        "complete_histories": 39,
+        "swap": 39,
+        "valid_swaps": 90,
+        "active": {
+          "n": 54,
+          "complete": 54,
+          "alarm": 51
+        },
+        "dual": {
+          "n": 42,
+          "complete": 42,
+          "alarm": 39
+        },
+        "fixed": {
+          "n": 249,
+          "complete": 249,
+          "alarm": 16
+        },
+        "free": {
+          "n": 977,
+          "complete": 977,
+          "alarm": 116
+        },
+        "contact": {
+          "n": 4,
+          "complete": 4,
+          "alarm": 0
+        }
+      },
+      "motion_mae_m": 0.09211870425920746,
+      "choice_count": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4065,
+        0,
+        0,
+        0,
+        0
+      ],
+      "delta_vs_base": {
+        "local": {
+          "n": 13524,
+          "added": 1267,
+          "removed": 2015
+        },
+        "active": {
+          "n": 54,
+          "added": 0,
+          "removed": 2
+        },
+        "dual": {
+          "n": 42,
+          "added": 0,
+          "removed": 0
+        },
+        "fixed": {
+          "n": 249,
+          "added": 2,
+          "removed": 21
+        },
+        "free": {
+          "n": 977,
+          "added": 15,
+          "removed": 97
+        },
+        "contact": {
+          "n": 4,
+          "added": 0,
+          "removed": 2
+        }
+      }
+    },
+    "translation": {
+      "available": 4065,
+      "paths": 4065,
+      "joint": 3310,
+      "joint_positive": 871,
+      "pair_hits": 6871,
+      "repair": 634,
+      "repair_centres": 34,
+      "repair_by_component": [
+        0,
+        0,
+        623,
+        0,
+        1,
+        2,
+        7,
+        1,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 560,
+      "repair_three": 74,
+      "unresolved_pairs": 0,
+      "miss": 608,
+      "false": 1749,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 49,
+      "active_only_oracle": {
+        "complete_histories": 39,
+        "swap": 46,
+        "valid_swaps": 90,
+        "active": {
+          "n": 54,
+          "complete": 54,
+          "alarm": 48
+        },
+        "dual": {
+          "n": 42,
+          "complete": 42,
+          "alarm": 39
+        },
+        "fixed": {
+          "n": 249,
+          "complete": 249,
+          "alarm": 30
+        },
+        "free": {
+          "n": 977,
+          "complete": 977,
+          "alarm": 100
+        },
+        "contact": {
+          "n": 4,
+          "complete": 4,
+          "alarm": 0
+        }
+      },
+      "motion_mae_m": 0.21459105317098623,
+      "choice_count": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4065,
+        0,
+        0,
+        0
+      ],
+      "delta_vs_base": {
+        "local": {
+          "n": 13524,
+          "added": 2565,
+          "removed": 2635
+        },
+        "active": {
+          "n": 54,
+          "added": 0,
+          "removed": 5
+        },
+        "dual": {
+          "n": 42,
+          "added": 1,
+          "removed": 1
+        },
+        "fixed": {
+          "n": 249,
+          "added": 15,
+          "removed": 20
+        },
+        "free": {
+          "n": 977,
+          "added": 18,
+          "removed": 116
+        },
+        "contact": {
+          "n": 4,
+          "added": 0,
+          "removed": 2
+        }
+      }
+    },
+    "rigid": {
+      "available": 4065,
+      "paths": 4065,
+      "joint": 3300,
+      "joint_positive": 914,
+      "pair_hits": 5672,
+      "repair": 150,
+      "repair_centres": 28,
+      "repair_by_component": [
+        0,
+        2,
+        136,
+        0,
+        1,
+        5,
+        5,
+        1,
+        0,
+        0,
+        0
+      ],
+      "repair_two": 138,
+      "repair_three": 12,
+      "unresolved_pairs": 0,
+      "miss": 569,
+      "false": 2352,
+      "missing_positive": 0,
+      "missing_negative": 0,
+      "swap_joint": 52,
+      "active_only_oracle": {
+        "complete_histories": 39,
+        "swap": 45,
+        "valid_swaps": 90,
+        "active": {
+          "n": 54,
+          "complete": 54,
+          "alarm": 49
+        },
+        "dual": {
+          "n": 42,
+          "complete": 42,
+          "alarm": 38
+        },
+        "fixed": {
+          "n": 249,
+          "complete": 249,
+          "alarm": 26
+        },
+        "free": {
+          "n": 977,
+          "complete": 977,
+          "alarm": 123
+        },
+        "contact": {
+          "n": 4,
+          "complete": 4,
+          "alarm": 0
+        }
+      },
+      "motion_mae_m": 0.19366517629237376,
+      "choice_count": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4065,
+        0,
+        0
+      ],
+      "delta_vs_base": {
+        "local": {
+          "n": 13524,
+          "added": 1692,
+          "removed": 2961
+        },
+        "active": {
+          "n": 54,
+          "added": 0,
+          "removed": 4
+        },
+        "dual": {
+          "n": 42,
+          "added": 1,
+          "removed": 2
+        },
+        "fixed": {
+          "n": 249,
+          "added": 12,
+          "removed": 21
+        },
+        "free": {
+          "n": 977,
+          "added": 25,
+          "removed": 100
+        },
+        "contact": {
+          "n": 4,
+          "added": 0,
+          "removed": 2
+        }
+      }
+    }
+  },
+  "diagnostics": {
+    "translation": {
+      "used": 4065,
+      "ranks": [
+        0,
+        2169,
+        1896
+      ],
+      "support": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        60,
+        0,
+        0,
+        4002
+      ]
+    },
+    "rigid": {
+      "used": 4065,
+      "ranks": [
+        0,
+        0,
+        2190,
+        1875
+      ],
+      "support": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        60,
+        0,
+        0,
+        4002
+      ]
+    }
+  },
+  "components": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "scripts": {
+    "patch_motion.py": "fd8b5a9facb5acc462785153c29ca60afdff5106c466d1a38772f9c014345ae6",
+    "patch_scope.py": "7f2aa9fefdb6e0beea60844dc0dddcdc4e87acfb6a2bbeeedc1e0308bb5135f3",
+    "ray_score.py": "cd8296498f900acb03776210c24ff6f187eafabcfaba739ce8d35d688f10f0e5"
+  },
+  "scope": "F3 development only. Held selection sees frames 30 and 39. Raw individual methods use their own availability. Only teacher-active centres enter the alarm audit. An active surface alarm is not an overall decision. Roster fixed at M12."
+}
