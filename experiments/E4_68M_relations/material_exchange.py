@@ -373,5 +373,5 @@ def main(out, train, clock, prep, target, owners, group, data):
          'Magnitudes use seed, matched pair, active/control site set, source logit/motion m.')
 
 
-if __name__ == '____main__':
+if __name__ == '__main__':
     main(*map(Path, sys.argv[1:]))
