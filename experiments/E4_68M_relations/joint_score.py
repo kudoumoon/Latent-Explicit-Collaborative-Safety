@@ -38,7 +38,8 @@ def scores(model, meta, arm, fold, common, frozen, version):
         x = cross(row['support'].max(-1),row['fixed'],fold,row['old_law'],version,common[seed])
         chunk = dict(own=row['risk'], common=x, support=row['support'])
         bags.append(chunk)
-        yield str(seed), chunk
+        # The caller removes the large support field from its own dictionary.
+        yield str(seed), chunk.copy()
     yield 'mean', {name:np.mean([b[name] for b in bags], axis=0, dtype=float) for name in bags[0]}
 
 
