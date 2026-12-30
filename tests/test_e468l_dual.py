@@ -101,5 +101,14 @@ class Dual(unittest.TestCase):
                 d.private(path, [])
 
 
+class ReceiptEncoding(unittest.TestCase):
+    def test_half_is_serializable(self):
+        book = {k: np.zeros((1, 1, 4, 2, 2), bool)
+                for k in ('drop', 'old', 'now', 'hit', 'refute', 'unknown')}
+        book['ids'] = np.arange(4).reshape(1, 4)
+        book['old'][0, 0, 0, 1, 0] = book['drop'][0, 0, 0, 1, 0] = True
+        self.assertEqual(json.loads(json.dumps(d.receipts(book, 0, 0, [], set())))['drops'], [[36, 0, 1]])
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -159,7 +159,7 @@ def inputs(prep, target, owners, audit, dispute, field):
 
 def receipts(book, h, d, direct, centres):
     """A withdrawal is a specific old centre, frame and action half."""
-    drops = [[(36, 42)[t], int(book['ids'][h, j]), half]
+    drops = [[(36, 42)[t], int(book['ids'][h, j]), int(half)]
              for j, half, t in np.argwhere(book['drop'][h, d])]
     picks = {(score.TAPS[i//score.SIZE], int(i % score.SIZE)) for i in direct}
     nominated = any((t, p) in picks for t, p, _ in drops)
