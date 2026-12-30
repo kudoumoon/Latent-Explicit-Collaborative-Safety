@@ -46,3 +46,5 @@ g68support1	support	OUT F3 f68prep1/public.npz f68targ1/targets.npz
 g68surface1	surface_fit	OUT F3 f68prep1 f68cap2 f68targ1/targets.npz g68align1 g68observe1
 g68edit1	surface_swap	OUT F3 f68prep1 f68cap2 f68targ1/targets.npz g68align1 g68surface1
 g68point1	surface_points	OUT F3 f68prep1/public.npz g68surface1
+g68risk1	surface_risk	OUT f68prep1/public.npz f68targ1/targets.npz g68surface1 g68observe1 g68map1 g68fit1 g68labels1/replies.npz
+g68access1	surface_access	OUT f68prep1/public.npz f68targ1/targets.npz g68surface1 g68observe1 g68map1 g68labels1/replies.npz
