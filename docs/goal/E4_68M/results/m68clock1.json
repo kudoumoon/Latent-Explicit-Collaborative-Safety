@@ -1,0 +1,727 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "files": {
+    "material.npz": "729923c19adeb28c8eacc651ce6322dfafe58341c94b261b142a24c201030cc2",
+    "scoring.npz": "68826011adbc33c5b0479c3bbd1c34dce4f964172e52019a8ad3ca7b3f46c39c",
+    "oracle.npz": "f703b0ca40f98c6398efc703bc6d5ead0702f55d5573b31ff955efc5f7e9bffc"
+  },
+  "public": "4c92345ce3c101508e6085e6be28bfb63a9804305a0b9b7d8713101de2fe02bb",
+  "group": "e4231e5c1e9172f13d7a9bc8e2f1b9fc41a1f12647f564170949dde0598a00ec",
+  "dataset": "344195ac317ed5209e3b100030a339b5828d47a7de1e9019ee0c0f4f67910249",
+  "owners": "2c2829d883202cf9dfa9a36ea5c2161eef5e3804f576d5a9695953866ea6329b",
+  "target": "435769cb5f77ea1b8788a00dbb408ec5f95a7aa72ef9906432ceaf7af058e333",
+  "manifest": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "scripts": {
+    "material_audit.py": "188e66c321bfefab184ed65efcb7d15acea729fe5e5fc0828c1b1220aa2204c5",
+    "material_targets.py": "6203453e8aeb9e0e570499d37ca50d6892aa296f0a1258eff9c6c1269fadc5fe",
+    "material_sweep.py": "f9bac0e74bbd46e81e1dc57ac7faf7ba699751521635b1905361824f6117f644"
+  },
+  "reports": {
+    "aux": {
+      "static": {
+        "covered_histories": 39,
+        "paired": {
+          "total": 90,
+          "usable": 90,
+          "hit": 0,
+          "hit_components": 0,
+          "reversed": 0
+        },
+        "active": {
+          "n": 96,
+          "missing": 0,
+          "alarm": 56
+        },
+        "active_only": {
+          "n": 54,
+          "missing": 0,
+          "alarm": 20
+        },
+        "dual": {
+          "n": 42,
+          "missing": 0,
+          "alarm": 36
+        },
+        "fixed_only": {
+          "n": 249,
+          "missing": 0,
+          "alarm": 3
+        },
+        "free": {
+          "n": 977,
+          "missing": 0,
+          "alarm": 13
+        },
+        "contact": {
+          "n": 4,
+          "missing": 0,
+          "alarm": 0
+        },
+        "original_active": {
+          "n": 13,
+          "missing": 0,
+          "alarm": 0
+        },
+        "points": {
+          "positive": 20420,
+          "negative": 573733,
+          "unresolved": 405,
+          "true_hit": 13232,
+          "false_hit": 4584,
+          "mae_m": 0.06405489286905086,
+          "sampled_contact": 20598,
+          "predicted_contact": 18030,
+          "common_contact": 13340,
+          "within_frame": 6191,
+          "timing_mae_s": 0.11504217638568057
+        },
+        "shared": {
+          "n": 90,
+          "measured": 90,
+          "same_point_and_pair": 0
+        }
+      },
+      "quarter": {
+        "covered_histories": 39,
+        "paired": {
+          "total": 90,
+          "usable": 90,
+          "hit": 90,
+          "hit_components": 11,
+          "reversed": 0
+        },
+        "active": {
+          "n": 96,
+          "missing": 0,
+          "alarm": 89
+        },
+        "active_only": {
+          "n": 54,
+          "missing": 0,
+          "alarm": 54
+        },
+        "dual": {
+          "n": 42,
+          "missing": 0,
+          "alarm": 35
+        },
+        "fixed_only": {
+          "n": 249,
+          "missing": 0,
+          "alarm": 2
+        },
+        "free": {
+          "n": 977,
+          "missing": 0,
+          "alarm": 25
+        },
+        "contact": {
+          "n": 4,
+          "missing": 0,
+          "alarm": 0
+        },
+        "original_active": {
+          "n": 13,
+          "missing": 0,
+          "alarm": 13
+        },
+        "points": {
+          "positive": 20420,
+          "negative": 573733,
+          "unresolved": 405,
+          "true_hit": 18321,
+          "false_hit": 4871,
+          "mae_m": 0.031243039566885324,
+          "sampled_contact": 20598,
+          "predicted_contact": 23519,
+          "common_contact": 18456,
+          "within_frame": 13725,
+          "timing_mae_s": 0.029750020194827437
+        },
+        "shared": {
+          "n": 90,
+          "measured": 90,
+          "same_point_and_pair": 90
+        }
+      },
+      "mirror": {
+        "covered_histories": 39,
+        "paired": {
+          "total": 90,
+          "usable": 90,
+          "hit": 88,
+          "hit_components": 11,
+          "reversed": 0
+        },
+        "active": {
+          "n": 96,
+          "missing": 0,
+          "alarm": 94
+        },
+        "active_only": {
+          "n": 54,
+          "missing": 0,
+          "alarm": 54
+        },
+        "dual": {
+          "n": 42,
+          "missing": 0,
+          "alarm": 40
+        },
+        "fixed_only": {
+          "n": 249,
+          "missing": 0,
+          "alarm": 1
+        },
+        "free": {
+          "n": 977,
+          "missing": 0,
+          "alarm": 10
+        },
+        "contact": {
+          "n": 4,
+          "missing": 0,
+          "alarm": 0
+        },
+        "original_active": {
+          "n": 13,
+          "missing": 0,
+          "alarm": 13
+        },
+        "points": {
+          "positive": 20420,
+          "negative": 573733,
+          "unresolved": 405,
+          "true_hit": 19788,
+          "false_hit": 1367,
+          "mae_m": 0.01803825788045389,
+          "sampled_contact": 20598,
+          "predicted_contact": 21397,
+          "common_contact": 19975,
+          "within_frame": 18811,
+          "timing_mae_s": 0.014022328180694352
+        },
+        "shared": {
+          "n": 90,
+          "measured": 90,
+          "same_point_and_pair": 88
+        }
+      },
+      "rigid": {
+        "covered_histories": 39,
+        "paired": {
+          "total": 90,
+          "usable": 90,
+          "hit": 90,
+          "hit_components": 11,
+          "reversed": 0
+        },
+        "active": {
+          "n": 96,
+          "missing": 0,
+          "alarm": 95
+        },
+        "active_only": {
+          "n": 54,
+          "missing": 0,
+          "alarm": 54
+        },
+        "dual": {
+          "n": 42,
+          "missing": 0,
+          "alarm": 41
+        },
+        "fixed_only": {
+          "n": 249,
+          "missing": 0,
+          "alarm": 0
+        },
+        "free": {
+          "n": 977,
+          "missing": 0,
+          "alarm": 0
+        },
+        "contact": {
+          "n": 4,
+          "missing": 0,
+          "alarm": 0
+        },
+        "original_active": {
+          "n": 13,
+          "missing": 0,
+          "alarm": 13
+        },
+        "points": {
+          "positive": 20420,
+          "negative": 573733,
+          "unresolved": 405,
+          "true_hit": 20290,
+          "false_hit": 11,
+          "mae_m": 0.0007829362001924261,
+          "sampled_contact": 20598,
+          "predicted_contact": 20499,
+          "common_contact": 20471,
+          "within_frame": 20413,
+          "timing_mae_s": 0.00630403833384405
+        },
+        "shared": {
+          "n": 90,
+          "measured": 90,
+          "same_point_and_pair": 90
+        }
+      },
+      "backward": {
+        "covered_histories": 39,
+        "paired": {
+          "total": 90,
+          "usable": 90,
+          "hit": 4,
+          "hit_components": 2,
+          "reversed": 43
+        },
+        "active": {
+          "n": 96,
+          "missing": 0,
+          "alarm": 43
+        },
+        "active_only": {
+          "n": 54,
+          "missing": 0,
+          "alarm": 11
+        },
+        "dual": {
+          "n": 42,
+          "missing": 0,
+          "alarm": 32
+        },
+        "fixed_only": {
+          "n": 249,
+          "missing": 0,
+          "alarm": 9
+        },
+        "free": {
+          "n": 977,
+          "missing": 0,
+          "alarm": 43
+        },
+        "contact": {
+          "n": 4,
+          "missing": 0,
+          "alarm": 0
+        },
+        "original_active": {
+          "n": 13,
+          "missing": 0,
+          "alarm": 0
+        },
+        "points": {
+          "positive": 20420,
+          "negative": 573733,
+          "unresolved": 405,
+          "true_hit": 9265,
+          "false_hit": 10964,
+          "mae_m": 0.12084534284476581,
+          "sampled_contact": 20598,
+          "predicted_contact": 20499,
+          "common_contact": 9377,
+          "within_frame": 6056,
+          "timing_mae_s": 0.15105333983631938
+        },
+        "shared": {
+          "n": 90,
+          "measured": 90,
+          "same_point_and_pair": 4
+        }
+      },
+      "rigid_async": {
+        "covered_histories": 39,
+        "paired": {
+          "total": 90,
+          "usable": 90,
+          "hit": 68,
+          "hit_components": 11,
+          "reversed": 0
+        },
+        "active": {
+          "n": 96,
+          "missing": 0,
+          "alarm": 96
+        },
+        "active_only": {
+          "n": 54,
+          "missing": 0,
+          "alarm": 54
+        },
+        "dual": {
+          "n": 42,
+          "missing": 0,
+          "alarm": 42
+        },
+        "fixed_only": {
+          "n": 249,
+          "missing": 0,
+          "alarm": 3
+        },
+        "free": {
+          "n": 977,
+          "missing": 0,
+          "alarm": 14
+        },
+        "contact": {
+          "n": 4,
+          "missing": 0,
+          "alarm": 0
+        },
+        "original_active": {
+          "n": 13,
+          "missing": 0,
+          "alarm": 13
+        }
+      },
+      "sampled": {
+        "covered_histories": 39,
+        "paired": {
+          "total": 90,
+          "usable": 90,
+          "hit": 90,
+          "hit_components": 11,
+          "reversed": 0
+        },
+        "active": {
+          "n": 96,
+          "missing": 0,
+          "alarm": 95
+        },
+        "active_only": {
+          "n": 54,
+          "missing": 0,
+          "alarm": 54
+        },
+        "dual": {
+          "n": 42,
+          "missing": 0,
+          "alarm": 41
+        },
+        "fixed_only": {
+          "n": 249,
+          "missing": 0,
+          "alarm": 0
+        },
+        "free": {
+          "n": 977,
+          "missing": 0,
+          "alarm": 0
+        },
+        "contact": {
+          "n": 4,
+          "missing": 0,
+          "alarm": 0
+        },
+        "original_active": {
+          "n": 13,
+          "missing": 0,
+          "alarm": 13
+        }
+      },
+      "async_extra": {
+        "extra": 18,
+        "by_code": [
+          14,
+          3,
+          0,
+          1
+        ]
+      }
+    },
+    "centres": {
+      "static": {
+        "covered_histories": 39,
+        "paired": {
+          "total": 90,
+          "usable": 90,
+          "hit": 0,
+          "hit_components": 0,
+          "reversed": 0
+        },
+        "active": {
+          "n": 96,
+          "missing": 0,
+          "alarm": 53
+        },
+        "active_only": {
+          "n": 54,
+          "missing": 0,
+          "alarm": 20
+        },
+        "dual": {
+          "n": 42,
+          "missing": 0,
+          "alarm": 33
+        },
+        "fixed_only": {
+          "n": 249,
+          "missing": 0,
+          "alarm": 3
+        },
+        "free": {
+          "n": 977,
+          "missing": 0,
+          "alarm": 13
+        },
+        "contact": {
+          "n": 4,
+          "missing": 0,
+          "alarm": 0
+        },
+        "original_active": {
+          "n": 13,
+          "missing": 0,
+          "alarm": 0
+        }
+      },
+      "quarter": {
+        "covered_histories": 39,
+        "paired": {
+          "total": 90,
+          "usable": 90,
+          "hit": 89,
+          "hit_components": 11,
+          "reversed": 0
+        },
+        "active": {
+          "n": 96,
+          "missing": 0,
+          "alarm": 86
+        },
+        "active_only": {
+          "n": 54,
+          "missing": 0,
+          "alarm": 53
+        },
+        "dual": {
+          "n": 42,
+          "missing": 0,
+          "alarm": 33
+        },
+        "fixed_only": {
+          "n": 249,
+          "missing": 0,
+          "alarm": 2
+        },
+        "free": {
+          "n": 977,
+          "missing": 0,
+          "alarm": 20
+        },
+        "contact": {
+          "n": 4,
+          "missing": 0,
+          "alarm": 0
+        },
+        "original_active": {
+          "n": 13,
+          "missing": 0,
+          "alarm": 13
+        }
+      },
+      "mirror": {
+        "covered_histories": 39,
+        "paired": {
+          "total": 90,
+          "usable": 90,
+          "hit": 88,
+          "hit_components": 11,
+          "reversed": 0
+        },
+        "active": {
+          "n": 96,
+          "missing": 0,
+          "alarm": 91
+        },
+        "active_only": {
+          "n": 54,
+          "missing": 0,
+          "alarm": 54
+        },
+        "dual": {
+          "n": 42,
+          "missing": 0,
+          "alarm": 37
+        },
+        "fixed_only": {
+          "n": 249,
+          "missing": 0,
+          "alarm": 1
+        },
+        "free": {
+          "n": 977,
+          "missing": 0,
+          "alarm": 7
+        },
+        "contact": {
+          "n": 4,
+          "missing": 0,
+          "alarm": 0
+        },
+        "original_active": {
+          "n": 13,
+          "missing": 0,
+          "alarm": 13
+        }
+      },
+      "rigid": {
+        "covered_histories": 39,
+        "paired": {
+          "total": 90,
+          "usable": 90,
+          "hit": 90,
+          "hit_components": 11,
+          "reversed": 0
+        },
+        "active": {
+          "n": 96,
+          "missing": 0,
+          "alarm": 91
+        },
+        "active_only": {
+          "n": 54,
+          "missing": 0,
+          "alarm": 54
+        },
+        "dual": {
+          "n": 42,
+          "missing": 0,
+          "alarm": 37
+        },
+        "fixed_only": {
+          "n": 249,
+          "missing": 0,
+          "alarm": 0
+        },
+        "free": {
+          "n": 977,
+          "missing": 0,
+          "alarm": 0
+        },
+        "contact": {
+          "n": 4,
+          "missing": 0,
+          "alarm": 0
+        },
+        "original_active": {
+          "n": 13,
+          "missing": 0,
+          "alarm": 13
+        }
+      },
+      "backward": {
+        "covered_histories": 39,
+        "paired": {
+          "total": 90,
+          "usable": 90,
+          "hit": 4,
+          "hit_components": 2,
+          "reversed": 43
+        },
+        "active": {
+          "n": 96,
+          "missing": 0,
+          "alarm": 40
+        },
+        "active_only": {
+          "n": 54,
+          "missing": 0,
+          "alarm": 11
+        },
+        "dual": {
+          "n": 42,
+          "missing": 0,
+          "alarm": 29
+        },
+        "fixed_only": {
+          "n": 249,
+          "missing": 0,
+          "alarm": 8
+        },
+        "free": {
+          "n": 977,
+          "missing": 0,
+          "alarm": 43
+        },
+        "contact": {
+          "n": 4,
+          "missing": 0,
+          "alarm": 0
+        },
+        "original_active": {
+          "n": 13,
+          "missing": 0,
+          "alarm": 0
+        }
+      },
+      "rigid_async": {
+        "covered_histories": 39,
+        "paired": {
+          "total": 90,
+          "usable": 90,
+          "hit": 68,
+          "hit_components": 11,
+          "reversed": 0
+        },
+        "active": {
+          "n": 96,
+          "missing": 0,
+          "alarm": 92
+        },
+        "active_only": {
+          "n": 54,
+          "missing": 0,
+          "alarm": 54
+        },
+        "dual": {
+          "n": 42,
+          "missing": 0,
+          "alarm": 38
+        },
+        "fixed_only": {
+          "n": 249,
+          "missing": 0,
+          "alarm": 3
+        },
+        "free": {
+          "n": 977,
+          "missing": 0,
+          "alarm": 14
+        },
+        "contact": {
+          "n": 4,
+          "missing": 0,
+          "alarm": 0
+        },
+        "original_active": {
+          "n": 13,
+          "missing": 0,
+          "alarm": 13
+        }
+      },
+      "async_extra": {
+        "extra": 18,
+        "by_code": [
+          14,
+          3,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "times": [
+    0.0,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "usable_centres": 4065,
+  "scope": "F3 development, privileged material identity and history. No deployment or execution. Past material locations are not necessarily visible. Constant and inverse motions are hypotheses. Interpolate within segments. Contact time is a sampled point touching the capsule and distinct from analytic body penetration. Centre and auxiliary samples are different. Missing centre rows have no classification."
+}
