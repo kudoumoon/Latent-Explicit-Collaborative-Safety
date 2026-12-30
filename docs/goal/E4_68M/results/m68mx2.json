@@ -1,0 +1,3624 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "files": {
+    "panel.npz": "2fb13c6a5d8a765bd5430f49a264f8aa15de971c9ca911957e816a861a6a3857",
+    "material.npz": "424e45f25431b003435dca5e2d1604042186c353bf94f545df2a61a33c14e880",
+    "geometry.npz": "dee82882c3559edb6d6994af018a9bde9f0386d0fac9ce75e8e3ccf0dc609508",
+    "misplaced.npz": "9e6539dc76ae55f9ec6d391cef97569daddea65a56d7afbf35348e3b0dc71228",
+    "broadcast.npz": "513179390a8224e4c160ec8c03396e822a750e4828ec65f64ae7f6e1bf365958",
+    "terminal.npz": "c72d9ed8511cf8ed3deeec71cd2ae8565d39b461715ffef5bf2e20c01fbb04b0"
+  },
+  "train": "b32faf7a36faf36a2c1bf83e08256a7bfc237f05d406a70aa7166e788eeaef14",
+  "clock": "22dc0feef9d6538a827186aeaa16c2253d520b47f7477882640a7eb5d0fa4041",
+  "script": "7b1d2a9ddcd3bfeea7c9c06e19af88723c0fdd9e05c93f6d26d6f8f31d257c38",
+  "sources": {
+    "public": "4c92345ce3c101508e6085e6be28bfb63a9804305a0b9b7d8713101de2fe02bb",
+    "owners": "2c2829d883202cf9dfa9a36ea5c2161eef5e3804f576d5a9695953866ea6329b",
+    "target": "435769cb5f77ea1b8788a00dbb408ec5f95a7aa72ef9906432ceaf7af058e333",
+    "dataset": "344195ac317ed5209e3b100030a339b5828d47a7de1e9019ee0c0f4f67910249",
+    "group": "e4231e5c1e9172f13d7a9bc8e2f1b9fc41a1f12647f564170949dde0598a00ec",
+    "fixed_from": "716576435c3d532d1537a86f9591968847aabc2708a6a7d7ac77993ff95729ad",
+    "capture": "13c313a355346239480288a86f85919383a2248ecda93ccdeb006ab00536df54",
+    "field": "052ed07cafdd5c79f1a883fa5a91f68441a16622e725793f5e48d49972cbe200",
+    "geo": "6798941390e0339fa9ade1169fe2e5236a177e47f522108958d6dcf395cbe0fd",
+    "steps": 36
+  },
+  "runtime": {
+    "numpy": "1.26.4",
+    "torch": "2.8.0+cu128",
+    "device": "cpu"
+  },
+  "arms": [
+    "material",
+    "geometry",
+    "misplaced",
+    "broadcast",
+    "terminal"
+  ],
+  "seeds": [
+    6801,
+    6802,
+    6803
+  ],
+  "threshold": 0.5,
+  "outcomes": [
+    "active",
+    "risk"
+  ],
+  "coverage": {
+    "pairs": 90,
+    "components": 11,
+    "event_actions": 45,
+    "no_active": 0,
+    "insufficient": 0,
+    "matched": 90,
+    "other": 58,
+    "missing_other": 32,
+    "active_sites": 13346,
+    "control_sites": 13346,
+    "mean_error_m": 0.11529779434204102,
+    "mae_m": 0.11601094156503677,
+    "max_error_m": 0.3326423168182373
+  },
+  "reports": {
+    "material": {
+      "active": {
+        "base": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05168353846227681,
+            "gap_after": 0.05168353846227681,
+            "drop": {
+              "n": 90,
+              "mean": 0.0,
+              "positive": 0,
+              "negative": 0,
+              "components": 11,
+              "macro": 0.0,
+              "components_positive": 0,
+              "components_negative": 0
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "whole": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05168353846227681,
+            "gap_after": -0.05168353846227681,
+            "drop": {
+              "n": 90,
+              "mean": 0.10336707692455362,
+              "positive": 72,
+              "negative": 18,
+              "components": 11,
+              "macro": 0.10653861858552754,
+              "components_positive": 9,
+              "components_negative": 2
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.05617283832217599,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "active_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05168353846227681,
+            "gap_after": -0.02068648074788076,
+            "drop": {
+              "n": 90,
+              "mean": 0.07237001921015758,
+              "positive": 79,
+              "negative": 11,
+              "components": 11,
+              "macro": 0.07331280840203316,
+              "components_positive": 10,
+              "components_negative": 1
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.03720453711247993,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "active_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05168353846227681,
+            "gap_after": 0.021266837114537203,
+            "drop": {
+              "n": 90,
+              "mean": 0.030416701347739605,
+              "positive": 53,
+              "negative": 37,
+              "components": 11,
+              "macro": 0.03172348429345422,
+              "components_positive": 8,
+              "components_negative": 3
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.019207340242319747,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "active_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05168353846227681,
+            "gap_after": -0.05048242902590168,
+            "drop": {
+              "n": 90,
+              "mean": 0.10216596748817851,
+              "positive": 72,
+              "negative": 18,
+              "components": 11,
+              "macro": 0.10429273491179702,
+              "components_positive": 9,
+              "components_negative": 2
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.05527984142710252,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05168353846227681,
+            "gap_after": 0.051692974291465896,
+            "drop": {
+              "n": 90,
+              "mean": -9.435829189089226e-06,
+              "positive": 2,
+              "negative": 2,
+              "components": 11,
+              "macro": 1.625107093290681e-05,
+              "components_positive": 1,
+              "components_negative": 2
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 1.5823074199002185e-05,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05168353846227681,
+            "gap_after": 0.04963089671951753,
+            "drop": {
+              "n": 90,
+              "mean": 0.00205264174275928,
+              "positive": 14,
+              "negative": 4,
+              "components": 11,
+              "macro": 0.0031711388040672637,
+              "components_positive": 6,
+              "components_negative": 2
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0006168792693308373,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05168353846227681,
+            "gap_after": 0.05015084863536888,
+            "drop": {
+              "n": 90,
+              "mean": 0.0015326898269079345,
+              "positive": 12,
+              "negative": 4,
+              "components": 11,
+              "macro": 0.00291733821910439,
+              "components_positive": 5,
+              "components_negative": 2
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0005535229869272516,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "drop_difference": {
+          "motion": {
+            "n": 90,
+            "mean": 0.07237945503934666,
+            "positive": 79,
+            "negative": 11,
+            "components": 11,
+            "macro": 0.07329655733110026,
+            "components_positive": 10,
+            "components_negative": 1
+          },
+          "source": {
+            "n": 90,
+            "mean": 0.02836405960498032,
+            "positive": 53,
+            "negative": 37,
+            "components": 11,
+            "macro": 0.028552345489386958,
+            "components_positive": 8,
+            "components_negative": 3
+          },
+          "both": {
+            "n": 90,
+            "mean": 0.10063327766127055,
+            "positive": 72,
+            "negative": 18,
+            "components": 11,
+            "macro": 0.10137539669269265,
+            "components_positive": 9,
+            "components_negative": 2
+          }
+        }
+      },
+      "risk": {
+        "base": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.029633835289213387,
+            "gap_after": 0.029633835289213387,
+            "drop": {
+              "n": 90,
+              "mean": 0.0,
+              "positive": 0,
+              "negative": 0,
+              "components": 11,
+              "macro": 0.0,
+              "components_positive": 0,
+              "components_negative": 0
+            },
+            "correct_before": 8,
+            "correct_after": 8,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 4,
+            "quiet_after": 39,
+            "double_after": 39,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "whole": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.029633835289213387,
+            "gap_after": -0.029633835289213387,
+            "drop": {
+              "n": 90,
+              "mean": 0.05926767057842677,
+              "positive": 72,
+              "negative": 18,
+              "components": 11,
+              "macro": 0.060028302059932176,
+              "components_positive": 10,
+              "components_negative": 1
+            },
+            "correct_before": 8,
+            "correct_after": 4,
+            "correct_to_reversed": 8,
+            "lost": 8,
+            "gained": 4,
+            "reversed_after": 8,
+            "quiet_after": 39,
+            "double_after": 39,
+            "any_change": 12,
+            "exchanged": 12,
+            "danger_off": 8,
+            "legal_on": 8
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.033953854493026084,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 1,
+            "removed": 1
+          }
+        },
+        "active_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.029633835289213387,
+            "gap_after": -0.010303997662332323,
+            "drop": {
+              "n": 90,
+              "mean": 0.03993783295154571,
+              "positive": 79,
+              "negative": 11,
+              "components": 11,
+              "macro": 0.04060911859451519,
+              "components_positive": 10,
+              "components_negative": 1
+            },
+            "correct_before": 8,
+            "correct_after": 2,
+            "correct_to_reversed": 3,
+            "lost": 7,
+            "gained": 1,
+            "reversed_after": 8,
+            "quiet_after": 42,
+            "double_after": 38,
+            "any_change": 10,
+            "exchanged": 4,
+            "danger_off": 8,
+            "legal_on": 4
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.022747499333030878,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "active_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.029633835289213387,
+            "gap_after": 0.010458043769553857,
+            "drop": {
+              "n": 90,
+              "mean": 0.019175791519659535,
+              "positive": 53,
+              "negative": 37,
+              "components": 11,
+              "macro": 0.01897391370224832,
+              "components_positive": 8,
+              "components_negative": 3
+            },
+            "correct_before": 8,
+            "correct_after": 7,
+            "correct_to_reversed": 1,
+            "lost": 5,
+            "gained": 4,
+            "reversed_after": 2,
+            "quiet_after": 42,
+            "double_after": 39,
+            "any_change": 10,
+            "exchanged": 3,
+            "danger_off": 4,
+            "legal_on": 2
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.011522433088942515,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 1,
+            "removed": 1
+          }
+        },
+        "active_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.029633835289213387,
+            "gap_after": -0.02915706148854008,
+            "drop": {
+              "n": 90,
+              "mean": 0.05879089677775346,
+              "positive": 72,
+              "negative": 18,
+              "components": 11,
+              "macro": 0.05915496257519479,
+              "components_positive": 10,
+              "components_negative": 1
+            },
+            "correct_before": 8,
+            "correct_after": 3,
+            "correct_to_reversed": 8,
+            "lost": 8,
+            "gained": 3,
+            "reversed_after": 8,
+            "quiet_after": 39,
+            "double_after": 40,
+            "any_change": 12,
+            "exchanged": 11,
+            "danger_off": 8,
+            "legal_on": 8
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.03349689225098868,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 1,
+            "removed": 1
+          }
+        },
+        "control_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.029633835289213387,
+            "gap_after": 0.02964136920593403,
+            "drop": {
+              "n": 90,
+              "mean": -7.533916720638596e-06,
+              "positive": 2,
+              "negative": 2,
+              "components": 11,
+              "macro": 1.3073134903938417e-06,
+              "components_positive": 1,
+              "components_negative": 2
+            },
+            "correct_before": 8,
+            "correct_after": 8,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 4,
+            "quiet_after": 39,
+            "double_after": 39,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 7.4600008712420964e-06,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.029633835289213387,
+            "gap_after": 0.02871525949902004,
+            "drop": {
+              "n": 90,
+              "mean": 0.0009185757901933471,
+              "positive": 14,
+              "negative": 4,
+              "components": 11,
+              "macro": 0.0013388645919886514,
+              "components_positive": 6,
+              "components_negative": 2
+            },
+            "correct_before": 8,
+            "correct_after": 8,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 4,
+            "quiet_after": 39,
+            "double_after": 39,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.00030562247353038626,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.029633835289213387,
+            "gap_after": 0.02899617950121561,
+            "drop": {
+              "n": 90,
+              "mean": 0.0006376557879977768,
+              "positive": 12,
+              "negative": 4,
+              "components": 11,
+              "macro": 0.0011934815256884612,
+              "components_positive": 5,
+              "components_negative": 2
+            },
+            "correct_before": 8,
+            "correct_after": 8,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 4,
+            "quiet_after": 39,
+            "double_after": 39,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.00025777872009524055,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "drop_difference": {
+          "motion": {
+            "n": 90,
+            "mean": 0.03994536686826635,
+            "positive": 79,
+            "negative": 11,
+            "components": 11,
+            "macro": 0.0406078112810248,
+            "components_positive": 10,
+            "components_negative": 1
+          },
+          "source": {
+            "n": 90,
+            "mean": 0.018257215729466186,
+            "positive": 53,
+            "negative": 37,
+            "components": 11,
+            "macro": 0.017635049110259673,
+            "components_positive": 8,
+            "components_negative": 3
+          },
+          "both": {
+            "n": 90,
+            "mean": 0.05815324098975568,
+            "positive": 72,
+            "negative": 18,
+            "components": 11,
+            "macro": 0.05796148104950633,
+            "components_positive": 10,
+            "components_negative": 1
+          }
+        }
+      },
+      "magnitudes": {
+        "active": {
+          "source_logit": 2.8580556479708354,
+          "motion_m": 0.12121496448404348
+        },
+        "control": {
+          "source_logit": 0.5447797262796865,
+          "motion_m": 0.018502188971285784
+        }
+      }
+    },
+    "geometry": {
+      "active": {
+        "base": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05356470487183996,
+            "gap_after": 0.05356470487183996,
+            "drop": {
+              "n": 90,
+              "mean": 0.0,
+              "positive": 0,
+              "negative": 0,
+              "components": 11,
+              "macro": 0.0,
+              "components_positive": 0,
+              "components_negative": 0
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "whole": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05356470487183996,
+            "gap_after": -0.05356470487183996,
+            "drop": {
+              "n": 90,
+              "mean": 0.10712940974367992,
+              "positive": 69,
+              "negative": 19,
+              "components": 11,
+              "macro": 0.1087066063497479,
+              "components_positive": 8,
+              "components_negative": 3
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.05830334881106499,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "active_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05356470487183996,
+            "gap_after": -0.011236259230860959,
+            "drop": {
+              "n": 90,
+              "mean": 0.0648009641027009,
+              "positive": 73,
+              "negative": 16,
+              "components": 11,
+              "macro": 0.06273398427716034,
+              "components_positive": 10,
+              "components_negative": 1
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.03503623866240611,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "active_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05356470487183996,
+            "gap_after": 0.011236259230860959,
+            "drop": {
+              "n": 90,
+              "mean": 0.04232844564097899,
+              "positive": 62,
+              "negative": 27,
+              "components": 11,
+              "macro": 0.04597262207258756,
+              "components_positive": 8,
+              "components_negative": 3
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.023915850453014517,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "active_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05356470487183996,
+            "gap_after": -0.053386468605862734,
+            "drop": {
+              "n": 90,
+              "mean": 0.1069511734777027,
+              "positive": 69,
+              "negative": 19,
+              "components": 11,
+              "macro": 0.10790580777790058,
+              "components_positive": 8,
+              "components_negative": 3
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.05830334729097526,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05356470487183996,
+            "gap_after": 0.05357456607399165,
+            "drop": {
+              "n": 90,
+              "mean": -9.861202151687262e-06,
+              "positive": 1,
+              "negative": 1,
+              "components": 11,
+              "macro": -4.335897363195523e-05,
+              "components_positive": 1,
+              "components_negative": 1
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05356470487183996,
+            "gap_after": 0.05329470686890462,
+            "drop": {
+              "n": 90,
+              "mean": 0.00026999800293533885,
+              "positive": 2,
+              "negative": 1,
+              "components": 11,
+              "macro": 0.0011107150578137598,
+              "components_positive": 1,
+              "components_negative": 1
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05356470487183996,
+            "gap_after": 0.05338436511379702,
+            "drop": {
+              "n": 90,
+              "mean": 0.00018033975804293556,
+              "positive": 2,
+              "negative": 2,
+              "components": 11,
+              "macro": 0.0008015551820698409,
+              "components_positive": 1,
+              "components_negative": 2
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "drop_difference": {
+          "motion": {
+            "n": 90,
+            "mean": 0.06481082530485258,
+            "positive": 73,
+            "negative": 16,
+            "components": 11,
+            "macro": 0.06277734325079229,
+            "components_positive": 10,
+            "components_negative": 1
+          },
+          "source": {
+            "n": 90,
+            "mean": 0.042058447638043645,
+            "positive": 62,
+            "negative": 27,
+            "components": 11,
+            "macro": 0.0448619070147738,
+            "components_positive": 8,
+            "components_negative": 3
+          },
+          "both": {
+            "n": 90,
+            "mean": 0.10677083371965976,
+            "positive": 69,
+            "negative": 19,
+            "components": 11,
+            "macro": 0.10710425259583077,
+            "components_positive": 8,
+            "components_negative": 3
+          }
+        }
+      },
+      "risk": {
+        "base": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.032755093221311225,
+            "gap_after": 0.032755093221311225,
+            "drop": {
+              "n": 90,
+              "mean": 0.0,
+              "positive": 0,
+              "negative": 0,
+              "components": 11,
+              "macro": 0.0,
+              "components_positive": 0,
+              "components_negative": 0
+            },
+            "correct_before": 11,
+            "correct_after": 11,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 1,
+            "quiet_after": 39,
+            "double_after": 39,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "whole": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.032755093221311225,
+            "gap_after": -0.032755093221311225,
+            "drop": {
+              "n": 90,
+              "mean": 0.06551018644262245,
+              "positive": 69,
+              "negative": 19,
+              "components": 11,
+              "macro": 0.06652132813075579,
+              "components_positive": 8,
+              "components_negative": 3
+            },
+            "correct_before": 11,
+            "correct_after": 1,
+            "correct_to_reversed": 11,
+            "lost": 11,
+            "gained": 1,
+            "reversed_after": 11,
+            "quiet_after": 39,
+            "double_after": 39,
+            "any_change": 12,
+            "exchanged": 12,
+            "danger_off": 11,
+            "legal_on": 11
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.03766903580947854,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 1,
+            "removed": 1
+          }
+        },
+        "active_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.032755093221311225,
+            "gap_after": -0.0054846759195681,
+            "drop": {
+              "n": 90,
+              "mean": 0.038239769140879315,
+              "positive": 73,
+              "negative": 16,
+              "components": 11,
+              "macro": 0.03730330149633717,
+              "components_positive": 11,
+              "components_negative": 0
+            },
+            "correct_before": 11,
+            "correct_after": 2,
+            "correct_to_reversed": 2,
+            "lost": 9,
+            "gained": 0,
+            "reversed_after": 4,
+            "quiet_after": 44,
+            "double_after": 40,
+            "any_change": 10,
+            "exchanged": 2,
+            "danger_off": 8,
+            "legal_on": 4
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.02280566976245107,
+            "alarms_before": 19,
+            "alarms_after": 20,
+            "added": 1,
+            "removed": 0
+          }
+        },
+        "active_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.032755093221311225,
+            "gap_after": 0.0054846759195681,
+            "drop": {
+              "n": 90,
+              "mean": 0.027270417301743125,
+              "positive": 62,
+              "negative": 27,
+              "components": 11,
+              "macro": 0.029218026634418602,
+              "components_positive": 8,
+              "components_negative": 3
+            },
+            "correct_before": 11,
+            "correct_after": 4,
+            "correct_to_reversed": 2,
+            "lost": 9,
+            "gained": 2,
+            "reversed_after": 2,
+            "quiet_after": 44,
+            "double_after": 40,
+            "any_change": 11,
+            "exchanged": 3,
+            "danger_off": 8,
+            "legal_on": 3
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.015349496177386967,
+            "alarms_before": 19,
+            "alarms_after": 20,
+            "added": 1,
+            "removed": 0
+          }
+        },
+        "active_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.032755093221311225,
+            "gap_after": -0.03263397845957015,
+            "drop": {
+              "n": 90,
+              "mean": 0.06538907168088137,
+              "positive": 69,
+              "negative": 19,
+              "components": 11,
+              "macro": 0.06599061759282845,
+              "components_positive": 8,
+              "components_negative": 3
+            },
+            "correct_before": 11,
+            "correct_after": 1,
+            "correct_to_reversed": 11,
+            "lost": 11,
+            "gained": 1,
+            "reversed_after": 11,
+            "quiet_after": 39,
+            "double_after": 39,
+            "any_change": 12,
+            "exchanged": 12,
+            "danger_off": 11,
+            "legal_on": 11
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.03766903478181226,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 1,
+            "removed": 1
+          }
+        },
+        "control_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.032755093221311225,
+            "gap_after": 0.032761733509876115,
+            "drop": {
+              "n": 90,
+              "mean": -6.640288564893318e-06,
+              "positive": 1,
+              "negative": 1,
+              "components": 11,
+              "macro": -2.8670661979250453e-05,
+              "components_positive": 1,
+              "components_negative": 1
+            },
+            "correct_before": 11,
+            "correct_after": 11,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 1,
+            "quiet_after": 39,
+            "double_after": 39,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.032755093221311225,
+            "gap_after": 0.03257653713226319,
+            "drop": {
+              "n": 90,
+              "mean": 0.00017855608904803323,
+              "positive": 2,
+              "negative": 1,
+              "components": 11,
+              "macro": 0.00073354540750234,
+              "components_positive": 1,
+              "components_negative": 1
+            },
+            "correct_before": 11,
+            "correct_after": 11,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 1,
+            "quiet_after": 39,
+            "double_after": 39,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.032755093221311225,
+            "gap_after": 0.0326328879153287,
+            "drop": {
+              "n": 90,
+              "mean": 0.00012220530598251888,
+              "positive": 2,
+              "negative": 2,
+              "components": 11,
+              "macro": 0.0005311095955395939,
+              "components_positive": 1,
+              "components_negative": 2
+            },
+            "correct_before": 11,
+            "correct_after": 11,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 1,
+            "quiet_after": 39,
+            "double_after": 39,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "drop_difference": {
+          "motion": {
+            "n": 90,
+            "mean": 0.03824640942944422,
+            "positive": 73,
+            "negative": 16,
+            "components": 11,
+            "macro": 0.03733197215831642,
+            "components_positive": 11,
+            "components_negative": 0
+          },
+          "source": {
+            "n": 90,
+            "mean": 0.02709186121269509,
+            "positive": 62,
+            "negative": 27,
+            "components": 11,
+            "macro": 0.028484481226916266,
+            "components_positive": 8,
+            "components_negative": 3
+          },
+          "both": {
+            "n": 90,
+            "mean": 0.06526686637489885,
+            "positive": 69,
+            "negative": 19,
+            "components": 11,
+            "macro": 0.06545950799728886,
+            "components_positive": 8,
+            "components_negative": 3
+          }
+        }
+      },
+      "magnitudes": {
+        "active": {
+          "source_logit": 1.7172634574691283,
+          "motion_m": 0.13518324572484766
+        },
+        "control": {
+          "source_logit": 0.343029844032173,
+          "motion_m": 0.017332263657563317
+        }
+      }
+    },
+    "misplaced": {
+      "active": {
+        "base": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.053872914846848564,
+            "gap_after": 0.053872914846848564,
+            "drop": {
+              "n": 90,
+              "mean": 0.0,
+              "positive": 0,
+              "negative": 0,
+              "components": 11,
+              "macro": 0.0,
+              "components_positive": 0,
+              "components_negative": 0
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "whole": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.053872914846848564,
+            "gap_after": -0.053872914846848564,
+            "drop": {
+              "n": 90,
+              "mean": 0.10774582969369713,
+              "positive": 77,
+              "negative": 13,
+              "components": 11,
+              "macro": 0.10408107218135036,
+              "components_positive": 9,
+              "components_negative": 2
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.04689769034712823,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "active_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.053872914846848564,
+            "gap_after": -0.021760737495841804,
+            "drop": {
+              "n": 90,
+              "mean": 0.07563365234269037,
+              "positive": 78,
+              "negative": 12,
+              "components": 11,
+              "macro": 0.07163438211063468,
+              "components_positive": 11,
+              "components_negative": 0
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.032529237781833295,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "active_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.053872914846848564,
+            "gap_after": 0.021650850759060297,
+            "drop": {
+              "n": 90,
+              "mean": 0.032222064087788264,
+              "positive": 63,
+              "negative": 27,
+              "components": 11,
+              "macro": 0.032599009345332636,
+              "components_positive": 8,
+              "components_negative": 3
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.015018171047385055,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "active_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.053872914846848564,
+            "gap_after": -0.053768434030590236,
+            "drop": {
+              "n": 90,
+              "mean": 0.1076413488774388,
+              "positive": 77,
+              "negative": 13,
+              "components": 11,
+              "macro": 0.10344501467647427,
+              "components_positive": 9,
+              "components_negative": 2
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.04689438709582407,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.053872914846848564,
+            "gap_after": 0.053877068793884035,
+            "drop": {
+              "n": 90,
+              "mean": -4.153947035471752e-06,
+              "positive": 2,
+              "negative": 4,
+              "components": 11,
+              "macro": -7.001626672167134e-06,
+              "components_positive": 2,
+              "components_negative": 3
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 3.536370978958624e-06,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.053872914846848564,
+            "gap_after": 0.053852202674305,
+            "drop": {
+              "n": 90,
+              "mean": 2.071217254356112e-05,
+              "positive": 3,
+              "negative": 3,
+              "components": 11,
+              "macro": 0.00010814035142009924,
+              "components_positive": 2,
+              "components_negative": 3
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.00012038836533995897,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.053872914846848564,
+            "gap_after": 0.05385635005379165,
+            "drop": {
+              "n": 90,
+              "mean": 1.656479305691174e-05,
+              "positive": 3,
+              "negative": 3,
+              "components": 11,
+              "macro": 0.0001030699679195276,
+              "components_positive": 2,
+              "components_negative": 3
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0001239247363189176,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "drop_difference": {
+          "motion": {
+            "n": 90,
+            "mean": 0.07563780628972584,
+            "positive": 78,
+            "negative": 12,
+            "components": 11,
+            "macro": 0.07164138373730686,
+            "components_positive": 11,
+            "components_negative": 0
+          },
+          "source": {
+            "n": 90,
+            "mean": 0.03220135191524471,
+            "positive": 63,
+            "negative": 27,
+            "components": 11,
+            "macro": 0.032490868993912535,
+            "components_positive": 8,
+            "components_negative": 3
+          },
+          "both": {
+            "n": 90,
+            "mean": 0.10762478408438189,
+            "positive": 77,
+            "negative": 13,
+            "components": 11,
+            "macro": 0.1033419447085547,
+            "components_positive": 9,
+            "components_negative": 2
+          }
+        }
+      },
+      "risk": {
+        "base": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.032890841916755384,
+            "gap_after": 0.032890841916755384,
+            "drop": {
+              "n": 90,
+              "mean": 0.0,
+              "positive": 0,
+              "negative": 0,
+              "components": 11,
+              "macro": 0.0,
+              "components_positive": 0,
+              "components_negative": 0
+            },
+            "correct_before": 7,
+            "correct_after": 7,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 2,
+            "quiet_after": 41,
+            "double_after": 40,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "whole": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.032890841916755384,
+            "gap_after": -0.032890841916755384,
+            "drop": {
+              "n": 90,
+              "mean": 0.06578168383351077,
+              "positive": 77,
+              "negative": 13,
+              "components": 11,
+              "macro": 0.06481068935057128,
+              "components_positive": 10,
+              "components_negative": 1
+            },
+            "correct_before": 7,
+            "correct_after": 2,
+            "correct_to_reversed": 7,
+            "lost": 7,
+            "gained": 2,
+            "reversed_after": 7,
+            "quiet_after": 41,
+            "double_after": 40,
+            "any_change": 9,
+            "exchanged": 9,
+            "danger_off": 7,
+            "legal_on": 7
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.030212266777438674,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 1,
+            "removed": 1
+          }
+        },
+        "active_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.032890841916755384,
+            "gap_after": -0.011695976389778985,
+            "drop": {
+              "n": 90,
+              "mean": 0.044586818306534375,
+              "positive": 78,
+              "negative": 12,
+              "components": 11,
+              "macro": 0.04278484197578045,
+              "components_positive": 11,
+              "components_negative": 0
+            },
+            "correct_before": 7,
+            "correct_after": 1,
+            "correct_to_reversed": 2,
+            "lost": 6,
+            "gained": 0,
+            "reversed_after": 3,
+            "quiet_after": 45,
+            "double_after": 41,
+            "any_change": 7,
+            "exchanged": 2,
+            "danger_off": 5,
+            "legal_on": 3
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.021110817426066283,
+            "alarms_before": 19,
+            "alarms_after": 20,
+            "added": 1,
+            "removed": 0
+          }
+        },
+        "active_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.032890841916755384,
+            "gap_after": 0.011633245481385125,
+            "drop": {
+              "n": 90,
+              "mean": 0.02125759643537026,
+              "positive": 63,
+              "negative": 27,
+              "components": 11,
+              "macro": 0.022110816467591,
+              "components_positive": 8,
+              "components_negative": 3
+            },
+            "correct_before": 7,
+            "correct_after": 3,
+            "correct_to_reversed": 1,
+            "lost": 5,
+            "gained": 1,
+            "reversed_after": 1,
+            "quiet_after": 45,
+            "double_after": 41,
+            "any_change": 7,
+            "exchanged": 2,
+            "danger_off": 4,
+            "legal_on": 2
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.009572673225026022,
+            "alarms_before": 19,
+            "alarms_after": 20,
+            "added": 1,
+            "removed": 0
+          }
+        },
+        "active_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.032890841916755384,
+            "gap_after": -0.03281723823812272,
+            "drop": {
+              "n": 90,
+              "mean": 0.06570808015487811,
+              "positive": 77,
+              "negative": 13,
+              "components": 11,
+              "macro": 0.06437617273192213,
+              "components_positive": 10,
+              "components_negative": 1
+            },
+            "correct_before": 7,
+            "correct_after": 2,
+            "correct_to_reversed": 7,
+            "lost": 7,
+            "gained": 2,
+            "reversed_after": 7,
+            "quiet_after": 41,
+            "double_after": 40,
+            "any_change": 9,
+            "exchanged": 9,
+            "danger_off": 7,
+            "legal_on": 7
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.030228043424672092,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 1,
+            "removed": 1
+          }
+        },
+        "control_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.032890841916755384,
+            "gap_after": 0.032893376769842914,
+            "drop": {
+              "n": 90,
+              "mean": -2.5348530875318124e-06,
+              "positive": 2,
+              "negative": 4,
+              "components": 11,
+              "macro": -4.669293911771048e-06,
+              "components_positive": 2,
+              "components_negative": 3
+            },
+            "correct_before": 7,
+            "correct_after": 7,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 2,
+            "quiet_after": 41,
+            "double_after": 40,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 1.789252648408545e-06,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.032890841916755384,
+            "gap_after": 0.03287686308224995,
+            "drop": {
+              "n": 90,
+              "mean": 1.3978834505434184e-05,
+              "positive": 3,
+              "negative": 3,
+              "components": 11,
+              "macro": 7.296553013300712e-05,
+              "components_positive": 2,
+              "components_negative": 3
+            },
+            "correct_before": 7,
+            "correct_after": 7,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 2,
+            "quiet_after": 41,
+            "double_after": 40,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 6.37876747668473e-05,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.032890841916755384,
+            "gap_after": 0.03287945919566683,
+            "drop": {
+              "n": 90,
+              "mean": 1.1382721088549886e-05,
+              "positive": 3,
+              "negative": 3,
+              "components": 11,
+              "macro": 6.928641085672832e-05,
+              "components_positive": 2,
+              "components_negative": 3
+            },
+            "correct_before": 7,
+            "correct_after": 7,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 2,
+            "quiet_after": 41,
+            "double_after": 40,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 6.557692741525585e-05,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "drop_difference": {
+          "motion": {
+            "n": 90,
+            "mean": 0.044589353159621904,
+            "positive": 78,
+            "negative": 12,
+            "components": 11,
+            "macro": 0.042789511269692215,
+            "components_positive": 11,
+            "components_negative": 0
+          },
+          "source": {
+            "n": 90,
+            "mean": 0.02124361760086483,
+            "positive": 63,
+            "negative": 27,
+            "components": 11,
+            "macro": 0.022037850937457994,
+            "components_positive": 8,
+            "components_negative": 3
+          },
+          "both": {
+            "n": 90,
+            "mean": 0.06569669743378956,
+            "positive": 77,
+            "negative": 13,
+            "components": 11,
+            "macro": 0.0643068863210654,
+            "components_positive": 10,
+            "components_negative": 1
+          }
+        }
+      },
+      "magnitudes": {
+        "active": {
+          "source_logit": 2.227016060815054,
+          "motion_m": 0.13292562898559637
+        },
+        "control": {
+          "source_logit": 0.7414765082190863,
+          "motion_m": 0.02217244276490638
+        }
+      }
+    },
+    "broadcast": {
+      "active": {
+        "base": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05990962806951116,
+            "gap_after": 0.05990962806951116,
+            "drop": {
+              "n": 90,
+              "mean": 0.0,
+              "positive": 0,
+              "negative": 0,
+              "components": 11,
+              "macro": 0.0,
+              "components_positive": 0,
+              "components_negative": 0
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "whole": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05990962806951116,
+            "gap_after": -0.05990962806951116,
+            "drop": {
+              "n": 90,
+              "mean": 0.11981925613902232,
+              "positive": 75,
+              "negative": 15,
+              "components": 11,
+              "macro": 0.12547770237098588,
+              "components_positive": 8,
+              "components_negative": 3
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0577499317808141,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "active_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05990962806951116,
+            "gap_after": -0.0037789122167008896,
+            "drop": {
+              "n": 90,
+              "mean": 0.06368854028621206,
+              "positive": 78,
+              "negative": 12,
+              "components": 11,
+              "macro": 0.06446569355326996,
+              "components_positive": 11,
+              "components_negative": 0
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.03214321318671278,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "active_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05990962806951116,
+            "gap_after": 0.003980536151815344,
+            "drop": {
+              "n": 90,
+              "mean": 0.05592909191769581,
+              "positive": 65,
+              "negative": 25,
+              "components": 11,
+              "macro": 0.0603710474338232,
+              "components_positive": 8,
+              "components_negative": 3
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.025352296103648413,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "active_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05990962806951116,
+            "gap_after": -0.05946707227439792,
+            "drop": {
+              "n": 90,
+              "mean": 0.11937670034390907,
+              "positive": 75,
+              "negative": 15,
+              "components": 11,
+              "macro": 0.12368040648994572,
+              "components_positive": 8,
+              "components_negative": 3
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.05727280777525799,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05990962806951116,
+            "gap_after": 0.059908271815489834,
+            "drop": {
+              "n": 90,
+              "mean": 1.3562540213262384e-06,
+              "positive": 2,
+              "negative": 6,
+              "components": 11,
+              "macro": -4.3871690227530264e-06,
+              "components_positive": 2,
+              "components_negative": 3
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05990962806951116,
+            "gap_after": 0.05957566550760357,
+            "drop": {
+              "n": 90,
+              "mean": 0.00033396256190759113,
+              "positive": 6,
+              "negative": 6,
+              "components": 11,
+              "macro": 0.0017233245883776678,
+              "components_positive": 4,
+              "components_negative": 3
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.00011853876405920104,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05990962806951116,
+            "gap_after": 0.05958322478389297,
+            "drop": {
+              "n": 90,
+              "mean": 0.0003264032856181806,
+              "positive": 7,
+              "negative": 5,
+              "components": 11,
+              "macro": 0.0015914820962482023,
+              "components_positive": 5,
+              "components_negative": 2
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.00011633704791123828,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "drop_difference": {
+          "motion": {
+            "n": 90,
+            "mean": 0.06368718403219073,
+            "positive": 78,
+            "negative": 12,
+            "components": 11,
+            "macro": 0.06447008072229271,
+            "components_positive": 11,
+            "components_negative": 0
+          },
+          "source": {
+            "n": 90,
+            "mean": 0.05559512935578822,
+            "positive": 65,
+            "negative": 25,
+            "components": 11,
+            "macro": 0.05864772284544553,
+            "components_positive": 8,
+            "components_negative": 3
+          },
+          "both": {
+            "n": 90,
+            "mean": 0.1190502970582909,
+            "positive": 75,
+            "negative": 15,
+            "components": 11,
+            "macro": 0.12208892439369752,
+            "components_positive": 8,
+            "components_negative": 3
+          }
+        }
+      },
+      "risk": {
+        "base": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.036151700549655504,
+            "gap_after": 0.036151700549655504,
+            "drop": {
+              "n": 90,
+              "mean": 0.0,
+              "positive": 0,
+              "negative": 0,
+              "components": 11,
+              "macro": 0.0,
+              "components_positive": 0,
+              "components_negative": 0
+            },
+            "correct_before": 13,
+            "correct_after": 13,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 2,
+            "quiet_after": 36,
+            "double_after": 39,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "whole": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.036151700549655504,
+            "gap_after": -0.036151700549655504,
+            "drop": {
+              "n": 90,
+              "mean": 0.07230340109931101,
+              "positive": 75,
+              "negative": 15,
+              "components": 11,
+              "macro": 0.07554600658741867,
+              "components_positive": 8,
+              "components_negative": 3
+            },
+            "correct_before": 13,
+            "correct_after": 2,
+            "correct_to_reversed": 13,
+            "lost": 13,
+            "gained": 2,
+            "reversed_after": 13,
+            "quiet_after": 36,
+            "double_after": 39,
+            "any_change": 15,
+            "exchanged": 15,
+            "danger_off": 13,
+            "legal_on": 13
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.03648918070669832,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 1,
+            "removed": 1
+          }
+        },
+        "active_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.036151700549655504,
+            "gap_after": -0.0010509892746254216,
+            "drop": {
+              "n": 90,
+              "mean": 0.03720268982428091,
+              "positive": 77,
+              "negative": 13,
+              "components": 11,
+              "macro": 0.03792409254520229,
+              "components_positive": 11,
+              "components_negative": 0
+            },
+            "correct_before": 13,
+            "correct_after": 3,
+            "correct_to_reversed": 3,
+            "lost": 11,
+            "gained": 1,
+            "reversed_after": 5,
+            "quiet_after": 42,
+            "double_after": 40,
+            "any_change": 13,
+            "exchanged": 4,
+            "danger_off": 10,
+            "legal_on": 5
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.020630275252564192,
+            "alarms_before": 19,
+            "alarms_after": 20,
+            "added": 1,
+            "removed": 0
+          }
+        },
+        "active_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.036151700549655504,
+            "gap_after": 0.0011763433615366574,
+            "drop": {
+              "n": 90,
+              "mean": 0.03497535718811883,
+              "positive": 65,
+              "negative": 25,
+              "components": 11,
+              "macro": 0.03721955962328599,
+              "components_positive": 8,
+              "components_negative": 3
+            },
+            "correct_before": 13,
+            "correct_after": 5,
+            "correct_to_reversed": 2,
+            "lost": 10,
+            "gained": 2,
+            "reversed_after": 3,
+            "quiet_after": 42,
+            "double_after": 40,
+            "any_change": 12,
+            "exchanged": 3,
+            "danger_off": 9,
+            "legal_on": 3
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0157268468247748,
+            "alarms_before": 19,
+            "alarms_after": 20,
+            "added": 1,
+            "removed": 0
+          }
+        },
+        "active_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.036151700549655504,
+            "gap_after": -0.03586945942154638,
+            "drop": {
+              "n": 90,
+              "mean": 0.07202115997120187,
+              "positive": 75,
+              "negative": 15,
+              "components": 11,
+              "macro": 0.07440949532419745,
+              "components_positive": 8,
+              "components_negative": 3
+            },
+            "correct_before": 13,
+            "correct_after": 2,
+            "correct_to_reversed": 13,
+            "lost": 13,
+            "gained": 2,
+            "reversed_after": 13,
+            "quiet_after": 36,
+            "double_after": 39,
+            "any_change": 15,
+            "exchanged": 15,
+            "danger_off": 13,
+            "legal_on": 13
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.03623337262235154,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 1,
+            "removed": 1
+          }
+        },
+        "control_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.036151700549655504,
+            "gap_after": 0.03615175033057179,
+            "drop": {
+              "n": 90,
+              "mean": -4.978091628545419e-08,
+              "positive": 3,
+              "negative": 5,
+              "components": 11,
+              "macro": -4.103915257888668e-06,
+              "components_positive": 3,
+              "components_negative": 2
+            },
+            "correct_before": 13,
+            "correct_after": 13,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 2,
+            "quiet_after": 36,
+            "double_after": 39,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.036151700549655504,
+            "gap_after": 0.0359195406790133,
+            "drop": {
+              "n": 90,
+              "mean": 0.0002321598706422037,
+              "positive": 6,
+              "negative": 6,
+              "components": 11,
+              "macro": 0.0011183081025427062,
+              "components_positive": 4,
+              "components_negative": 3
+            },
+            "correct_before": 13,
+            "correct_after": 13,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 2,
+            "quiet_after": 36,
+            "double_after": 39,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 5.9649690814402906e-05,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.036151700549655504,
+            "gap_after": 0.03592935745362883,
+            "drop": {
+              "n": 90,
+              "mean": 0.0002223430960266658,
+              "positive": 7,
+              "negative": 5,
+              "components": 11,
+              "macro": 0.0010285076468881903,
+              "components_positive": 5,
+              "components_negative": 2
+            },
+            "correct_before": 13,
+            "correct_after": 13,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 2,
+            "quiet_after": 36,
+            "double_after": 39,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 5.8021032433401084e-05,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "drop_difference": {
+          "motion": {
+            "n": 90,
+            "mean": 0.0372027396051972,
+            "positive": 77,
+            "negative": 13,
+            "components": 11,
+            "macro": 0.03792819646046018,
+            "components_positive": 11,
+            "components_negative": 0
+          },
+          "source": {
+            "n": 90,
+            "mean": 0.03474319731747663,
+            "positive": 65,
+            "negative": 25,
+            "components": 11,
+            "macro": 0.03610125152074328,
+            "components_positive": 8,
+            "components_negative": 3
+          },
+          "both": {
+            "n": 90,
+            "mean": 0.07179881687517521,
+            "positive": 75,
+            "negative": 15,
+            "components": 11,
+            "macro": 0.07338098767730927,
+            "components_positive": 8,
+            "components_negative": 3
+          }
+        }
+      },
+      "magnitudes": {
+        "active": {
+          "source_logit": 2.3172666941223987,
+          "motion_m": 0.1279984013338867
+        },
+        "control": {
+          "source_logit": 0.4462337975606647,
+          "motion_m": 0.015525693057982418
+        }
+      }
+    },
+    "terminal": {
+      "active": {
+        "base": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05108439312488944,
+            "gap_after": 0.05108439312488944,
+            "drop": {
+              "n": 90,
+              "mean": 0.0,
+              "positive": 0,
+              "negative": 0,
+              "components": 11,
+              "macro": 0.0,
+              "components_positive": 0,
+              "components_negative": 0
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "whole": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05108439312488944,
+            "gap_after": -0.05108439312488944,
+            "drop": {
+              "n": 90,
+              "mean": 0.10216878624977888,
+              "positive": 73,
+              "negative": 17,
+              "components": 11,
+              "macro": 0.10043968869881197,
+              "components_positive": 9,
+              "components_negative": 2
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.05668174352325585,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "active_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05108439312488944,
+            "gap_after": -0.021626299743851028,
+            "drop": {
+              "n": 90,
+              "mean": 0.07271069286874048,
+              "positive": 78,
+              "negative": 12,
+              "components": 11,
+              "macro": 0.07005098040657814,
+              "components_positive": 10,
+              "components_negative": 1
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.03970074155314387,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "active_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05108439312488944,
+            "gap_after": 0.02217407250018031,
+            "drop": {
+              "n": 90,
+              "mean": 0.028910320624709128,
+              "positive": 61,
+              "negative": 29,
+              "components": 11,
+              "macro": 0.029513284808608018,
+              "components_positive": 8,
+              "components_negative": 3
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.017203548425358945,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "active_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05108439312488944,
+            "gap_after": -0.05014668407815474,
+            "drop": {
+              "n": 90,
+              "mean": 0.10123107720304417,
+              "positive": 73,
+              "negative": 17,
+              "components": 11,
+              "macro": 0.09911200394759877,
+              "components_positive": 9,
+              "components_negative": 2
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0564160883298208,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05108439312488944,
+            "gap_after": 0.05108366338191209,
+            "drop": {
+              "n": 90,
+              "mean": 7.297429773542616e-07,
+              "positive": 1,
+              "negative": 2,
+              "components": 11,
+              "macro": 1.4118850231170654e-06,
+              "components_positive": 1,
+              "components_negative": 1
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 2.537757672112683e-06,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05108439312488944,
+            "gap_after": 0.049967178288433285,
+            "drop": {
+              "n": 90,
+              "mean": 0.0011172148364561576,
+              "positive": 8,
+              "negative": 1,
+              "components": 11,
+              "macro": 0.0016100734867381331,
+              "components_positive": 3,
+              "components_negative": 1
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.00019238788859340657,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.05108439312488944,
+            "gap_after": 0.05027521666553284,
+            "drop": {
+              "n": 90,
+              "mean": 0.0008091764593565907,
+              "positive": 7,
+              "negative": 1,
+              "components": 11,
+              "macro": 0.0012091577730395575,
+              "components_positive": 3,
+              "components_negative": 1
+            },
+            "correct_before": 0,
+            "correct_after": 0,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 90,
+            "double_after": 0,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.00015898138798516354,
+            "alarms_before": 0,
+            "alarms_after": 0,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "drop_difference": {
+          "motion": {
+            "n": 90,
+            "mean": 0.07270996312576312,
+            "positive": 78,
+            "negative": 12,
+            "components": 11,
+            "macro": 0.07004956852155503,
+            "components_positive": 10,
+            "components_negative": 1
+          },
+          "source": {
+            "n": 90,
+            "mean": 0.02779310578825297,
+            "positive": 61,
+            "negative": 29,
+            "components": 11,
+            "macro": 0.027903211321869882,
+            "components_positive": 8,
+            "components_negative": 3
+          },
+          "both": {
+            "n": 90,
+            "mean": 0.10042190074368759,
+            "positive": 73,
+            "negative": 17,
+            "components": 11,
+            "macro": 0.0979028461745592,
+            "components_positive": 9,
+            "components_negative": 2
+          }
+        }
+      },
+      "risk": {
+        "base": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.029275833235846635,
+            "gap_after": 0.029275833235846635,
+            "drop": {
+              "n": 90,
+              "mean": 0.0,
+              "positive": 0,
+              "negative": 0,
+              "components": 11,
+              "macro": 0.0,
+              "components_positive": 0,
+              "components_negative": 0
+            },
+            "correct_before": 10,
+            "correct_after": 10,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 1,
+            "quiet_after": 37,
+            "double_after": 42,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.0,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "whole": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.029275833235846635,
+            "gap_after": -0.029275833235846635,
+            "drop": {
+              "n": 90,
+              "mean": 0.05855166647169327,
+              "positive": 71,
+              "negative": 19,
+              "components": 11,
+              "macro": 0.05725829164036598,
+              "components_positive": 9,
+              "components_negative": 2
+            },
+            "correct_before": 10,
+            "correct_after": 1,
+            "correct_to_reversed": 10,
+            "lost": 10,
+            "gained": 1,
+            "reversed_after": 10,
+            "quiet_after": 37,
+            "double_after": 42,
+            "any_change": 11,
+            "exchanged": 11,
+            "danger_off": 10,
+            "legal_on": 10
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.03452300430200565,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 1,
+            "removed": 1
+          }
+        },
+        "active_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.029275833235846635,
+            "gap_after": -0.011180505377274972,
+            "drop": {
+              "n": 90,
+              "mean": 0.040456338613121604,
+              "positive": 78,
+              "negative": 12,
+              "components": 11,
+              "macro": 0.03912959093547831,
+              "components_positive": 10,
+              "components_negative": 1
+            },
+            "correct_before": 10,
+            "correct_after": 0,
+            "correct_to_reversed": 4,
+            "lost": 10,
+            "gained": 0,
+            "reversed_after": 4,
+            "quiet_after": 43,
+            "double_after": 43,
+            "any_change": 11,
+            "exchanged": 4,
+            "danger_off": 9,
+            "legal_on": 5
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.024618208943598566,
+            "alarms_before": 19,
+            "alarms_after": 20,
+            "added": 1,
+            "removed": 0
+          }
+        },
+        "active_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.029275833235846635,
+            "gap_after": 0.011430634944527234,
+            "drop": {
+              "n": 90,
+              "mean": 0.017845198291319392,
+              "positive": 61,
+              "negative": 29,
+              "components": 11,
+              "macro": 0.01772795711653402,
+              "components_positive": 8,
+              "components_negative": 3
+            },
+            "correct_before": 10,
+            "correct_after": 4,
+            "correct_to_reversed": 0,
+            "lost": 6,
+            "gained": 0,
+            "reversed_after": 0,
+            "quiet_after": 43,
+            "double_after": 43,
+            "any_change": 7,
+            "exchanged": 0,
+            "danger_off": 5,
+            "legal_on": 1
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.010059644842798685,
+            "alarms_before": 19,
+            "alarms_after": 20,
+            "added": 1,
+            "removed": 0
+          }
+        },
+        "active_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.029275833235846635,
+            "gap_after": -0.028832242223951553,
+            "drop": {
+              "n": 90,
+              "mean": 0.058108075459798174,
+              "positive": 71,
+              "negative": 19,
+              "components": 11,
+              "macro": 0.05661377423640455,
+              "components_positive": 9,
+              "components_negative": 2
+            },
+            "correct_before": 10,
+            "correct_after": 1,
+            "correct_to_reversed": 10,
+            "lost": 10,
+            "gained": 1,
+            "reversed_after": 10,
+            "quiet_after": 37,
+            "double_after": 42,
+            "any_change": 11,
+            "exchanged": 11,
+            "danger_off": 10,
+            "legal_on": 10
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 0.03439341365605935,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 1,
+            "removed": 1
+          }
+        },
+        "control_motion": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.029275833235846635,
+            "gap_after": 0.029275533005043316,
+            "drop": {
+              "n": 90,
+              "mean": 3.002308033134899e-07,
+              "positive": 1,
+              "negative": 2,
+              "components": 11,
+              "macro": 5.671472260463081e-07,
+              "components_positive": 1,
+              "components_negative": 1
+            },
+            "correct_before": 10,
+            "correct_after": 10,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 1,
+            "quiet_after": 37,
+            "double_after": 42,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 1.1365989158888669e-06,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_source": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.029275833235846635,
+            "gap_after": 0.0287547258315263,
+            "drop": {
+              "n": 90,
+              "mean": 0.0005211074043203306,
+              "positive": 8,
+              "negative": 1,
+              "components": 11,
+              "macro": 0.0007360419164402342,
+              "components_positive": 3,
+              "components_negative": 1
+            },
+            "correct_before": 10,
+            "correct_after": 10,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 1,
+            "quiet_after": 37,
+            "double_after": 42,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 8.220533872472912e-05,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "control_both": {
+          "primary": {
+            "n": 90,
+            "gap_before": 0.029275833235846635,
+            "gap_after": 0.028896192268089017,
+            "drop": {
+              "n": 90,
+              "mean": 0.0003796409677576156,
+              "positive": 7,
+              "negative": 1,
+              "components": 11,
+              "macro": 0.0005722164806693522,
+              "components_positive": 3,
+              "components_negative": 1
+            },
+            "correct_before": 10,
+            "correct_after": 10,
+            "correct_to_reversed": 0,
+            "lost": 0,
+            "gained": 0,
+            "reversed_after": 1,
+            "quiet_after": 37,
+            "double_after": 42,
+            "any_change": 0,
+            "exchanged": 0,
+            "danger_off": 0,
+            "legal_on": 0
+          },
+          "other": {
+            "pairs": 58,
+            "endpoints": 116,
+            "mae_change": 6.724217499809736e-05,
+            "alarms_before": 19,
+            "alarms_after": 19,
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "drop_difference": {
+          "motion": {
+            "n": 90,
+            "mean": 0.04045603838231829,
+            "positive": 78,
+            "negative": 12,
+            "components": 11,
+            "macro": 0.03912902378825227,
+            "components_positive": 10,
+            "components_negative": 1
+          },
+          "source": {
+            "n": 90,
+            "mean": 0.01732409088699906,
+            "positive": 61,
+            "negative": 29,
+            "components": 11,
+            "macro": 0.016991915200093785,
+            "components_positive": 8,
+            "components_negative": 3
+          },
+          "both": {
+            "n": 90,
+            "mean": 0.05772843449204057,
+            "positive": 71,
+            "negative": 19,
+            "components": 11,
+            "macro": 0.05604155775573519,
+            "components_positive": 9,
+            "components_negative": 2
+          }
+        }
+      },
+      "magnitudes": {
+        "active": {
+          "source_logit": 2.872613746270435,
+          "motion_m": 0.12078830299796695
+        },
+        "control": {
+          "source_logit": 0.45634678771456927,
+          "motion_m": 0.01546627076155906
+        }
+      }
+    }
+  },
+  "drift": {
+    "material": {
+      "6801": {
+        "log_support": 7.62939453125e-06,
+        "probability": 1.1920928955078125e-07,
+        "whole_vs_donor": 0.0,
+        "whole_flag_differences": 0
+      },
+      "6802": {
+        "log_support": 7.62939453125e-06,
+        "probability": 1.1920928955078125e-07,
+        "whole_vs_donor": 0.0,
+        "whole_flag_differences": 0
+      },
+      "6803": {
+        "log_support": 7.62939453125e-06,
+        "probability": 8.940696716308594e-08,
+        "whole_vs_donor": 0.0,
+        "whole_flag_differences": 0
+      },
+      "mean_probability": 5.960464477539063e-08
+    },
+    "geometry": {
+      "6801": {
+        "log_support": 7.62939453125e-06,
+        "probability": 8.940696716308594e-08,
+        "whole_vs_donor": 0.0,
+        "whole_flag_differences": 0
+      },
+      "6802": {
+        "log_support": 7.62939453125e-06,
+        "probability": 1.1920928955078125e-07,
+        "whole_vs_donor": 0.0,
+        "whole_flag_differences": 0
+      },
+      "6803": {
+        "log_support": 7.62939453125e-06,
+        "probability": 8.940696716308594e-08,
+        "whole_vs_donor": 0.0,
+        "whole_flag_differences": 0
+      },
+      "mean_probability": 5.960464477539063e-08
+    },
+    "misplaced": {
+      "6801": {
+        "log_support": 7.62939453125e-06,
+        "probability": 1.1920928955078125e-07,
+        "whole_vs_donor": 0.0,
+        "whole_flag_differences": 0
+      },
+      "6802": {
+        "log_support": 7.62939453125e-06,
+        "probability": 1.1920928955078125e-07,
+        "whole_vs_donor": 0.0,
+        "whole_flag_differences": 0
+      },
+      "6803": {
+        "log_support": 7.62939453125e-06,
+        "probability": 8.940696716308594e-08,
+        "whole_vs_donor": 0.0,
+        "whole_flag_differences": 0
+      },
+      "mean_probability": 4.470348358154297e-08
+    },
+    "broadcast": {
+      "6801": {
+        "log_support": 7.62939453125e-06,
+        "probability": 8.940696716308594e-08,
+        "whole_vs_donor": 0.0,
+        "whole_flag_differences": 0
+      },
+      "6802": {
+        "log_support": 7.62939453125e-06,
+        "probability": 1.1920928955078125e-07,
+        "whole_vs_donor": 0.0,
+        "whole_flag_differences": 0
+      },
+      "6803": {
+        "log_support": 7.62939453125e-06,
+        "probability": 1.1920928955078125e-07,
+        "whole_vs_donor": 0.0,
+        "whole_flag_differences": 0
+      },
+      "mean_probability": 3.9736429924275285e-08
+    },
+    "terminal": {
+      "6801": {
+        "log_support": 7.62939453125e-06,
+        "probability": 7.450580596923828e-08,
+        "whole_vs_donor": 0.0,
+        "whole_flag_differences": 0
+      },
+      "6802": {
+        "log_support": 7.62939453125e-06,
+        "probability": 1.1920928955078125e-07,
+        "whole_vs_donor": 0.0,
+        "whole_flag_differences": 0
+      },
+      "6803": {
+        "log_support": 7.62939453125e-06,
+        "probability": 1.043081283569336e-07,
+        "whole_vs_donor": 0.0,
+        "whole_flag_differences": 0
+      },
+      "mean_probability": 3.9736429868764134e-08
+    }
+  },
+  "tolerance": {
+    "log_support_atol": 2e-05,
+    "log_support_rtol": 2e-06,
+    "probability_atol": 1e-05,
+    "baseline_flag_changes_allowed": 0
+  },
+  "scope": "Post hoc F3 development OOF. Only done.json is public. No candidate executed. Exchange model outputs at corresponding decision-frame sites in both directions. The privileged part mask selects addresses only. No measured motion is substituted. This tests readout dependence, not HY token locality or independent generalization.",
+  "matching": "Match every valid part centre to a distinct valid nonpart centre by minimum sum absolute stationary 3D capsule clearance differences on the primary action. Error is control minus part in metres, pooled over repeated pair-sites. No partial match. Magnitudes average absolute logit differences and Euclidean displacement differences across frames, sites, fully matched pairs, then seeds. They may differ.",
+  "scores": "Reuse the recipient fixed logits and fold calibration. Exchange motion, source logit or both. Whole exchanges both everywhere. Mean of three seed probabilities before flagging at or above threshold. Active is the marginal, risk the total alarm. Gap is dangerous minus legal, drop is original minus edited gap. Drop_difference is part minus control on matched pairs. Macro weights supported components equally. Pairs share endpoints. Correct requires only the dangerous endpoint flagged. Exchanged requires two unequal flags before the edit and both changed. Any_change requires either endpoint changed.",
+  "other": "Same sites on the most directionally distinct equal-length action FREE in both histories, excluding dispatches 0 and 1 on either side. Lowest index breaks ties. MAE_change is the mean absolute probability change over these repeated endpoints. Unchanged labels do not establish irrelevant motion or equal clearance.",
+  "private": "Panel pair indexes swap. Primary rows precede available other actions. Assignment maps active sites to controls, -1 otherwise. Per arm, baseline and original use seed, history, action, outcome. Edits use seed, eligible row, endpoint, outcome. Active and control rows require a nonempty respective mask at the indexed pair. Magnitudes use seed, matched pair, active/control site set, source logit/motion m."
+}
