@@ -44,3 +44,5 @@ g68bank3	bank	OUT f68targ1/targets.npz g68labels1/replies.npz g68fit1/early.npz 
 g68observe1	surface_reply	OUT F3 f68prep1/public.npz g68labels1/replies.npz g68reply4/tickets.csv
 g68support1	support	OUT F3 f68prep1/public.npz f68targ1/targets.npz
 g68surface1	surface_fit	OUT F3 f68prep1 f68cap2 f68targ1/targets.npz g68align1 g68observe1
+g68edit1	surface_swap	OUT F3 f68prep1 f68cap2 f68targ1/targets.npz g68align1 g68surface1
+g68point1	surface_points	OUT F3 f68prep1/public.npz g68surface1
