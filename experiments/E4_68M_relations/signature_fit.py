@@ -67,7 +67,7 @@ def objective(bank, weights, label):
     return err[select].square().mean(), count, (label[select] == 1).sum()
 
 
-def train(arm, bank, tokens, tr, label, plan):
+def train(arm, bank, tokens, tr, label, plan, loss_fn=objective):
     model = PathWeights(arm).to(bank.xyz.device)
     opt = torch.optim.AdamW(model.parameters(),lr=.003,weight_decay=.01)
     trace = []
@@ -77,7 +77,7 @@ def train(arm, bank, tokens, tr, label, plan):
         b = bank.batch(rows)
         x = None if arm in ('geometry','prior') else tokens[rows]
         weights = model(b,x)
-        loss,n,pos = objective(b,weights,label[ix])
+        loss,n,pos = loss_fn(b,weights,label[ix])
         fit.update(model,opt,loss)
         trace.append([float(loss.detach()),int(n),int(pos)])
     f.check(len(trace)==wide.STEPS and np.isfinite(trace).all(),'loss trace')
@@ -98,8 +98,8 @@ def score(bank, source, weights):
 
 
 @torch.no_grad()
-def infer(bank,tokens,rows,base,geometry,trained):
-    values = {arm:[] for arm in ARMS}
+def infer(bank,tokens,rows,base,geometry,trained,arms=ARMS):
+    values = {arm:[] for arm in arms}
     for i in range(0,len(rows),6):
         ix = rows[i:i+6]
         b, x = bank.batch(ix), tokens[ix]
@@ -115,7 +115,8 @@ def infer(bank,tokens,rows,base,geometry,trained):
         normal = tb.PATHS.index('normal')
         ws['normal'] = torch.zeros_like(old)
         ws['normal'][..., normal] = b.available[..., normal].float()
-        for arm,w in ws.items():
+        for arm in arms:
+            w = ws[arm]
             identity = geo if arm=='pure' else src
             values[arm].append((score(b,identity,w).cpu(),identity.cpu(),w.cpu()))
     return {arm:tuple(torch.cat(p) for p in zip(*pieces)) for arm,pieces in values.items()}
@@ -133,7 +134,16 @@ def collect(records, arm, te, pred, fixed, law, shared):
         records[arm][key][te] = tensor.numpy()
 
 
-def main(out,data,group,prep,cap,target,owners,ref,cache,parent,labels):
+JOINT_TRAIN = ('signature', 'geometry', 'misplaced')
+JOINT_ARMS = (*JOINT_TRAIN, 'pure', 'original', 'redirect')
+
+
+def main(out,data,group,prep,cap,target,owners,ref,cache,parent,labels,*,joint=False):
+    if joint:
+        from .joint_target import objective as loss_fn
+        arms, trained_arms = JOINT_ARMS, JOINT_TRAIN
+    else:
+        loss_fn, arms, trained_arms = objective, ARMS, TRAIN
     device = setup()
     f.check(curve.pinned(out,ref)==curve_score.FIXED_FROM and curve.pinned(out,cache)==CACHE
             and curve.pinned(out,parent)==PARENT and curve.pinned(out,labels)==LABELS,
@@ -153,7 +163,7 @@ def main(out,data,group,prep,cap,target,owners,ref,cache,parent,labels):
     files,curves = {},{}
     for seed in f.SEEDS:
         fixed = curve.anchor(ref,root,seed)
-        records = {arm:{} for arm in ARMS}
+        records = {arm:{} for arm in arms}
         seen = np.zeros(39,int)
         for k,mask in enumerate(masks):
             tr,te = (np.flatnonzero(mask[q]) for q in ('core','test_core'))
@@ -163,16 +173,16 @@ def main(out,data,group,prep,cap,target,owners,ref,cache,parent,labels):
             sources = [recover(parent,old,seed,k,key,tr,te,device)
                        for key in ('transport','geometry')]
             trained, trace = {},{}
-            for arm in TRAIN:
+            for arm in trained_arms:
                 torch.manual_seed(seed)
-                trained[arm],trace[arm] = train(arm,bank,tokens,tr,target_rows,plan)
+                trained[arm],trace[arm] = train(arm,bank,tokens,tr,target_rows,plan,loss_fn)
                 print(arm,seed,k,trace[arm][-1],flush=True)
-            train_rows = infer(bank,tokens,tr,*sources,trained)
-            test_rows = infer(bank,tokens,te,*sources,trained)
-            laws = {a:curve.calibrate(-tb.RADIUS*train_rows[a][0].amax(-1),code[tr]) for a in ARMS}
-            for arm in ARMS:
+            train_rows = infer(bank,tokens,tr,*sources,trained,arms)
+            test_rows = infer(bank,tokens,te,*sources,trained,arms)
+            laws = {a:curve.calibrate(-tb.RADIUS*train_rows[a][0].amax(-1),code[tr]) for a in arms}
+            for arm in arms:
                 collect(records,arm,te,test_rows[arm],fixed[te],laws[arm],laws['signature'])
-            for arm in TRAIN:
+            for arm in trained_arms:
                 name = f'{arm}_{seed}_{k}'
                 fit.nested.save(out,name+'.pt',trained[arm],trace[arm],tr,files,
                                 arm=arm,seed=seed,fold=k,test=te.tolist(),
@@ -191,8 +201,8 @@ def main(out,data,group,prep,cap,target,owners,ref,cache,parent,labels):
     with (out/'training.json').open('x') as stream:
         json.dump(curves,stream,allow_nan=False)
     files['training.json'] = f.sha(out/'training.json')
-    seal(out,architecture='Signature',public=info['public'],files=files,site=probe_edit.SITE,
-         seeds=f.SEEDS,arms=ARMS,trained=TRAIN,steps=wide.STEPS,group=wide.GROUP,dataset=wide.DATA,
+    seal(out,architecture='JointSignature' if joint else 'Signature',public=info['public'],files=files,site=probe_edit.SITE,
+         seeds=f.SEEDS,arms=arms,trained=trained_arms,steps=wide.STEPS,group=wide.GROUP,dataset=wide.DATA,
          target=TARGET,owners=OWNERS,parent=PARENT,labels=LABELS,cache=CACHE,paths=tb.PATHS,
          fixed_from=curve_score.FIXED_FROM,peak=torch.cuda.max_memory_allocated(),
          reserved=torch.cuda.max_memory_reserved(),trace_fields=['loss','disagreements','positive'])

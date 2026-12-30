@@ -21,12 +21,15 @@ ARMS = ('signature', 'geometry', 'misplaced', 'broadcast', 'prior', 'pure',
 SEEDS = ms.SEEDS
 
 
-def inputs(out, model, site, target, prep):
+def inputs(out, model, site, target, prep, *, joint=False):
     pin = pinned(out, model)
     check(pinned(out, site) == probe_edit.SITE, 'site receipt')
     meta = json.loads((model/'done.json').read_bytes())
     info = json.loads((site/'done.json').read_bytes())
-    check(meta['architecture'] == 'Signature' and meta['arms'] == list(ARMS)
+    arms = signature_fit.JOINT_ARMS if joint else ARMS
+    version = 'JointSignature' if joint else 'Signature'
+    check(meta['architecture'] == version and meta['arms'] == list(arms)
+          and meta['trained'] == list(signature_fit.JOINT_TRAIN if joint else signature_fit.TRAIN)
           and meta['labels'] == signature_fit.LABELS and meta['parent'] == signature_fit.PARENT
           and meta['group'] == wide.GROUP and meta['dataset'] == wide.DATA
           and meta['fixed_from'] == cs.FIXED_FROM and meta['steps'] == wide.STEPS
