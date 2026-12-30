@@ -87,7 +87,7 @@ def pinned(out, folder):
     return key
 
 
-def main(out, data, group, prep, cap, target, owners, field, geo, reference):
+def main(out, data, group, prep, cap, target, owners, field, geo, reference, *, network=Curve):
     key = pinned(out, reference)
     meta = json.loads((reference/'done.json').read_bytes())
     f.check(meta['group'] == wide.GROUP and meta['dataset'] == wide.DATA and meta['geo'] == fit.GEO
@@ -118,7 +118,7 @@ def main(out, data, group, prep, cap, target, owners, field, geo, reference):
                 plan = wide.schedule(groups, mask, seed, k)['core']
                 x = (common[0], *graphs[k], measured.center, measured.actions, measured.valid[:, -1])
                 torch.manual_seed(seed)
-                model, trace = train(Curve(arm).to(device), x, bank, tr, targets[k], plan)
+                model, trace = train(network(arm).to(device), x, bank, tr, targets[k], plan)
                 train_gap = predict(model, x, bank, tr)['gap']
                 law = calibrate(train_gap, code[tr])
                 tag = f'{arm}_{seed}_{k}'
@@ -133,6 +133,10 @@ def main(out, data, group, prep, cap, target, owners, field, geo, reference):
                         records[name] = np.full((39, *val.shape[1:]), np.nan, np.float32)
                     records[name][te] = val.numpy()
                 seen[te] += 1
+                if network is not Curve:
+                    score = values['support'].unflatten(0, (-1, 3))
+                    f.check(torch.allclose(score, score[:, :1].expand_as(score), atol=1.e-5, rtol=0.),
+                            'support changed across equal terminal views')
                 del model
                 print(tag, trace[-1], flush=True)
             f.check((seen == 1).all(), 'OOF roster')
@@ -140,7 +144,8 @@ def main(out, data, group, prep, cap, target, owners, field, geo, reference):
     with (out/'training.json').open('x') as stream:
         json.dump(curves, stream, allow_nan=False)
     files['training.json'] = f.sha(out/'training.json')
-    seal(out, files=files, public=info['public'], group=wide.GROUP, dataset=wide.DATA,
+    edition = {} if network is Curve else dict(architecture=network.__name__)
+    seal(out, **edition, files=files, public=info['public'], group=wide.GROUP, dataset=wide.DATA,
          owners=OWNERS, target=TARGET, arms=ARMS, seeds=f.SEEDS, steps=wide.STEPS,
          fixed_from=key, capture=f.sha(cap/'done.json'), field=FIELD, geo=fit.GEO,
          peak=torch.cuda.max_memory_allocated(), reserved=torch.cuda.max_memory_reserved())

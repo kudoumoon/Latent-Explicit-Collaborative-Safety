@@ -137,8 +137,9 @@ def replay(training, meta, net, saved, k, mask, arm, seed, x, bank):
 
 
 @torch.no_grad()
-def main(out, data, group, prep, cap, target, owners, field, geo, training, reference, roster):
+def main(out, data, group, prep, cap, target, owners, field, geo, training, reference, roster, *, network=Curve):
     pin, meta, _, labels, code, bounds, _ = score.inputs(out, prep, target, owners, training)
+    f.check(meta.get('architecture', 'Curve') == network.__name__, 'architecture receipt')
     info, device = inputs(prep, cap), setup()
     f.check(meta['capture'] == f.sha(cap/'done.json') and
             fit.pinned(out, reference) == meta['fixed_from'], 'frozen reference')
@@ -166,7 +167,7 @@ def main(out, data, group, prep, cap, target, owners, field, geo, training, refe
             maps = {k: {} for k in panels}
             for k, mask in enumerate(masks):
                 x = (common[0], *graph[k], measured.center, measured.actions, measured.valid[:, -1])
-                net = Curve(arm).to(device).eval()
+                net = network(arm).to(device).eval()
                 te, fixed, law = replay(training, meta, net, old, k, mask, arm, seed, x, bank)
                 cache = {}
                 for key, cases in panels.items():
