@@ -96,7 +96,7 @@ def history(pack, sample, hist, keys, h, chosen, physical, visibility, events, m
                           endpoints, chosen, t) for t in range(49)])
     for j, c in enumerate(keys):
         event, ref = events[c], visibility[c]
-        f.check(ref['history_key'] == key and event['history_key'] == key and
+        f.check(ref['history_key'] == key and event['candidate_key'] == c and
                 ref['representative_only'] and not ref['material_proved'], 'proxy')
         witness = event['fixed_witness']
         point = np.asarray(witness['point_physics_m']) @ G
@@ -138,6 +138,9 @@ def main(out, root, public, target, judge, mapped, labels):
             return indexed(pack.read(sample+'scoring/'+name+'.json')['rows'], 'candidate_key')
 
         physical, vis, events = map(data, ('physical_truth', 'fixed_visibility', 'collision'))
+        all_keys = [c for req in requests.values() for c in dispatch_keys(req)]
+        f.check(len(set(all_keys)) == len(all_keys) == 102 and
+                set(all_keys) == set(events) == set(physical), 'candidate identity')
         model = pack.read(sample+'scoring/geometry/model.json')
         for branch, rec in enumerate(hist):
             h = 3*i + branch
