@@ -1,0 +1,6330 @@
+{
+  "scope": "E controlled replay only, 189 commands in three sibling worlds",
+  "inputs": {
+    "e68update1.requests.csv": "d462034b374736cb4f011da8d0513e8b984ba89d0dcedcdad2a45c56e03e3543",
+    "e68update1.response.csv": "3906d66ce329a0ebe9c42e5edd60f65f320e5a1487595bb43b79eeea3ccbd3c7",
+    "e68live1.reviews.csv": "8dfe67abe848f82904289e746865d0a8cd4a144ffedbc7a0e8c5b697d85fcc24"
+  },
+  "seeds": [
+    6801,
+    6802,
+    6803
+  ],
+  "caps": [
+    1,
+    4,
+    10,
+    20,
+    189
+  ],
+  "primary": 10,
+  "first": {
+    "reject": 132,
+    "unsafe": 0,
+    "free_pass": 0,
+    "contact_pass": 0,
+    "free_reject": 0,
+    "contact_reject": 0,
+    "pending_danger": 145,
+    "pending_free": 230,
+    "pending_contact": 60,
+    "pending": 435
+  },
+  "scores": {
+    "removed": {
+      "1": {
+        "reject": 134,
+        "unsafe": 0,
+        "free_pass": 6,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 143,
+        "pending_free": 224,
+        "pending_contact": 60,
+        "pending": 427,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 2,
+        "fresh": {
+          "reject": 134,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 143,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 433
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 130,
+            "REJECT": 56,
+            "PASS": 3
+          },
+          "inward": {
+            "UNKNOWN": 111,
+            "REJECT": 78
+          },
+          "outward": {
+            "UNKNOWN": 186,
+            "PASS": 3
+          }
+        }
+      },
+      "4": {
+        "reject": 137,
+        "unsafe": 0,
+        "free_pass": 21,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 140,
+        "pending_free": 209,
+        "pending_contact": 60,
+        "pending": 409,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 5,
+        "fresh": {
+          "reject": 137,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 140,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 430
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 123,
+            "REJECT": 56,
+            "PASS": 10
+          },
+          "inward": {
+            "UNKNOWN": 108,
+            "REJECT": 81
+          },
+          "outward": {
+            "UNKNOWN": 178,
+            "PASS": 11
+          }
+        }
+      },
+      "10": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 35,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 195,
+        "pending_contact": 60,
+        "pending": 389,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 170,
+            "PASS": 19
+          }
+        }
+      },
+      "20": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 55,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 175,
+        "pending_contact": 60,
+        "pending": 367,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 107,
+            "REJECT": 56,
+            "PASS": 26
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 160,
+            "PASS": 29
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "margin": {
+      "1": {
+        "reject": 133,
+        "unsafe": 0,
+        "free_pass": 6,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 144,
+        "pending_free": 224,
+        "pending_contact": 60,
+        "pending": 428,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 1,
+        "fresh": {
+          "reject": 133,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 144,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 434
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 130,
+            "REJECT": 56,
+            "PASS": 3
+          },
+          "inward": {
+            "UNKNOWN": 112,
+            "REJECT": 77
+          },
+          "outward": {
+            "UNKNOWN": 186,
+            "PASS": 3
+          }
+        }
+      },
+      "4": {
+        "reject": 137,
+        "unsafe": 0,
+        "free_pass": 19,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 140,
+        "pending_free": 211,
+        "pending_contact": 60,
+        "pending": 411,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 5,
+        "fresh": {
+          "reject": 137,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 140,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 430
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 123,
+            "REJECT": 56,
+            "PASS": 10
+          },
+          "inward": {
+            "UNKNOWN": 108,
+            "REJECT": 81
+          },
+          "outward": {
+            "UNKNOWN": 180,
+            "PASS": 9
+          }
+        }
+      },
+      "10": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 33,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 197,
+        "pending_contact": 60,
+        "pending": 391,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 172,
+            "PASS": 17
+          }
+        }
+      },
+      "20": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 57,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 173,
+        "pending_contact": 60,
+        "pending": 365,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 107,
+            "REJECT": 56,
+            "PASS": 26
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 158,
+            "PASS": 31
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "physics_pair": {
+      "1": {
+        "reject": 133,
+        "unsafe": 0,
+        "free_pass": 6,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 144,
+        "pending_free": 224,
+        "pending_contact": 60,
+        "pending": 428,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 1,
+        "fresh": {
+          "reject": 133,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 144,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 434
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 130,
+            "REJECT": 56,
+            "PASS": 3
+          },
+          "inward": {
+            "UNKNOWN": 112,
+            "REJECT": 77
+          },
+          "outward": {
+            "UNKNOWN": 186,
+            "PASS": 3
+          }
+        }
+      },
+      "4": {
+        "reject": 137,
+        "unsafe": 0,
+        "free_pass": 20,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 140,
+        "pending_free": 210,
+        "pending_contact": 60,
+        "pending": 410,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 5,
+        "fresh": {
+          "reject": 137,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 140,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 430
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 123,
+            "REJECT": 56,
+            "PASS": 10
+          },
+          "inward": {
+            "UNKNOWN": 108,
+            "REJECT": 81
+          },
+          "outward": {
+            "UNKNOWN": 179,
+            "PASS": 10
+          }
+        }
+      },
+      "10": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 35,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 195,
+        "pending_contact": 60,
+        "pending": 389,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 170,
+            "PASS": 19
+          }
+        }
+      },
+      "20": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 56,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 174,
+        "pending_contact": 60,
+        "pending": 366,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 107,
+            "REJECT": 56,
+            "PASS": 26
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 159,
+            "PASS": 30
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "signed6801_before_pair": {
+      "1": {
+        "reject": 134,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 143,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 433,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 2,
+        "fresh": {
+          "reject": 134,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 143,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 433
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 111,
+            "REJECT": 78
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 137,
+        "unsafe": 0,
+        "free_pass": 12,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 140,
+        "pending_free": 218,
+        "pending_contact": 60,
+        "pending": 418,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 5,
+        "fresh": {
+          "reject": 137,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 140,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 430
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 127,
+            "REJECT": 56,
+            "PASS": 6
+          },
+          "inward": {
+            "UNKNOWN": 108,
+            "REJECT": 81
+          },
+          "outward": {
+            "UNKNOWN": 183,
+            "PASS": 6
+          }
+        }
+      },
+      "10": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 26,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 204,
+        "pending_contact": 60,
+        "pending": 398,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 120,
+            "REJECT": 56,
+            "PASS": 13
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 176,
+            "PASS": 13
+          }
+        }
+      },
+      "20": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 44,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 186,
+        "pending_contact": 60,
+        "pending": 378,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 112,
+            "REJECT": 56,
+            "PASS": 21
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 166,
+            "PASS": 23
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "signed6801_after_pair": {
+      "1": {
+        "reject": 133,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 144,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 434,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 1,
+        "fresh": {
+          "reject": 133,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 144,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 434
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 112,
+            "REJECT": 77
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 137,
+        "unsafe": 0,
+        "free_pass": 13,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 140,
+        "pending_free": 217,
+        "pending_contact": 60,
+        "pending": 417,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 5,
+        "fresh": {
+          "reject": 137,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 140,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 430
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 127,
+            "REJECT": 56,
+            "PASS": 6
+          },
+          "inward": {
+            "UNKNOWN": 108,
+            "REJECT": 81
+          },
+          "outward": {
+            "UNKNOWN": 182,
+            "PASS": 7
+          }
+        }
+      },
+      "10": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 26,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 204,
+        "pending_contact": 60,
+        "pending": 398,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 122,
+            "REJECT": 56,
+            "PASS": 11
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 174,
+            "PASS": 15
+          }
+        }
+      },
+      "20": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 38,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 192,
+        "pending_contact": 60,
+        "pending": 384,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 167,
+            "PASS": 22
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "signed6801_reject": {
+      "1": {
+        "reject": 133,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 144,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 434,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 1,
+        "fresh": {
+          "reject": 133,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 144,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 434
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 112,
+            "REJECT": 77
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 136,
+        "unsafe": 0,
+        "free_pass": 2,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 141,
+        "pending_free": 228,
+        "pending_contact": 60,
+        "pending": 429,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 4,
+        "fresh": {
+          "reject": 136,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 141,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 431
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 132,
+            "REJECT": 56,
+            "PASS": 1
+          },
+          "inward": {
+            "UNKNOWN": 109,
+            "REJECT": 80
+          },
+          "outward": {
+            "UNKNOWN": 188,
+            "PASS": 1
+          }
+        }
+      },
+      "10": {
+        "reject": 142,
+        "unsafe": 0,
+        "free_pass": 6,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 135,
+        "pending_free": 224,
+        "pending_contact": 60,
+        "pending": 419,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 10,
+        "fresh": {
+          "reject": 142,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 135,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 425
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 132,
+            "REJECT": 56,
+            "PASS": 1
+          },
+          "inward": {
+            "UNKNOWN": 103,
+            "REJECT": 86
+          },
+          "outward": {
+            "UNKNOWN": 184,
+            "PASS": 5
+          }
+        }
+      },
+      "20": {
+        "reject": 144,
+        "unsafe": 0,
+        "free_pass": 6,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 133,
+        "pending_free": 224,
+        "pending_contact": 60,
+        "pending": 417,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 12,
+        "fresh": {
+          "reject": 144,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 133,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 423
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 132,
+            "REJECT": 56,
+            "PASS": 1
+          },
+          "inward": {
+            "UNKNOWN": 101,
+            "REJECT": 88
+          },
+          "outward": {
+            "UNKNOWN": 184,
+            "PASS": 5
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "signed6801_risk": {
+      "1": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 435,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 3,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 227,
+        "pending_contact": 60,
+        "pending": 432,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 186,
+            "PASS": 3
+          }
+        }
+      },
+      "10": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 7,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 223,
+        "pending_contact": 60,
+        "pending": 428,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 182,
+            "PASS": 7
+          }
+        }
+      },
+      "20": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 8,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 222,
+        "pending_contact": 60,
+        "pending": 427,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 181,
+            "PASS": 8
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "signed6801_decide": {
+      "1": {
+        "reject": 133,
+        "unsafe": 0,
+        "free_pass": 6,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 144,
+        "pending_free": 224,
+        "pending_contact": 60,
+        "pending": 428,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 1,
+        "fresh": {
+          "reject": 133,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 144,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 434
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 130,
+            "REJECT": 56,
+            "PASS": 3
+          },
+          "inward": {
+            "UNKNOWN": 112,
+            "REJECT": 77
+          },
+          "outward": {
+            "UNKNOWN": 186,
+            "PASS": 3
+          }
+        }
+      },
+      "4": {
+        "reject": 136,
+        "unsafe": 0,
+        "free_pass": 18,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 141,
+        "pending_free": 212,
+        "pending_contact": 60,
+        "pending": 413,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 4,
+        "fresh": {
+          "reject": 136,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 141,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 431
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 125,
+            "REJECT": 56,
+            "PASS": 8
+          },
+          "inward": {
+            "UNKNOWN": 109,
+            "REJECT": 80
+          },
+          "outward": {
+            "UNKNOWN": 179,
+            "PASS": 10
+          }
+        }
+      },
+      "10": {
+        "reject": 142,
+        "unsafe": 0,
+        "free_pass": 33,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 135,
+        "pending_free": 197,
+        "pending_contact": 60,
+        "pending": 392,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 10,
+        "fresh": {
+          "reject": 142,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 135,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 425
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 103,
+            "REJECT": 86
+          },
+          "outward": {
+            "UNKNOWN": 172,
+            "PASS": 17
+          }
+        }
+      },
+      "20": {
+        "reject": 144,
+        "unsafe": 0,
+        "free_pass": 54,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 133,
+        "pending_free": 176,
+        "pending_contact": 60,
+        "pending": 369,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 12,
+        "fresh": {
+          "reject": 144,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 133,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 423
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 107,
+            "REJECT": 56,
+            "PASS": 26
+          },
+          "inward": {
+            "UNKNOWN": 101,
+            "REJECT": 88
+          },
+          "outward": {
+            "UNKNOWN": 161,
+            "PASS": 28
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "geometry6801_before_pair": {
+      "1": {
+        "reject": 134,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 143,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 433,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 2,
+        "fresh": {
+          "reject": 134,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 143,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 433
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 111,
+            "REJECT": 78
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 137,
+        "unsafe": 0,
+        "free_pass": 12,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 140,
+        "pending_free": 218,
+        "pending_contact": 60,
+        "pending": 418,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 5,
+        "fresh": {
+          "reject": 137,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 140,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 430
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 127,
+            "REJECT": 56,
+            "PASS": 6
+          },
+          "inward": {
+            "UNKNOWN": 108,
+            "REJECT": 81
+          },
+          "outward": {
+            "UNKNOWN": 183,
+            "PASS": 6
+          }
+        }
+      },
+      "10": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 24,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 206,
+        "pending_contact": 60,
+        "pending": 400,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 122,
+            "REJECT": 56,
+            "PASS": 11
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 176,
+            "PASS": 13
+          }
+        }
+      },
+      "20": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 35,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 195,
+        "pending_contact": 60,
+        "pending": 387,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 170,
+            "PASS": 19
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "geometry6801_after_pair": {
+      "1": {
+        "reject": 134,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 143,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 433,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 2,
+        "fresh": {
+          "reject": 134,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 143,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 433
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 111,
+            "REJECT": 78
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 137,
+        "unsafe": 0,
+        "free_pass": 12,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 140,
+        "pending_free": 218,
+        "pending_contact": 60,
+        "pending": 418,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 5,
+        "fresh": {
+          "reject": 137,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 140,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 430
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 127,
+            "REJECT": 56,
+            "PASS": 6
+          },
+          "inward": {
+            "UNKNOWN": 108,
+            "REJECT": 81
+          },
+          "outward": {
+            "UNKNOWN": 183,
+            "PASS": 6
+          }
+        }
+      },
+      "10": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 25,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 205,
+        "pending_contact": 60,
+        "pending": 399,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 122,
+            "REJECT": 56,
+            "PASS": 11
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 175,
+            "PASS": 14
+          }
+        }
+      },
+      "20": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 37,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 193,
+        "pending_contact": 60,
+        "pending": 385,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 168,
+            "PASS": 21
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "opposite6801_before_pair": {
+      "1": {
+        "reject": 133,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 144,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 434,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 1,
+        "fresh": {
+          "reject": 133,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 144,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 434
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 112,
+            "REJECT": 77
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 137,
+        "unsafe": 0,
+        "free_pass": 12,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 140,
+        "pending_free": 218,
+        "pending_contact": 60,
+        "pending": 418,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 5,
+        "fresh": {
+          "reject": 137,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 140,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 430
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 127,
+            "REJECT": 56,
+            "PASS": 6
+          },
+          "inward": {
+            "UNKNOWN": 108,
+            "REJECT": 81
+          },
+          "outward": {
+            "UNKNOWN": 183,
+            "PASS": 6
+          }
+        }
+      },
+      "10": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 24,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 206,
+        "pending_contact": 60,
+        "pending": 400,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 122,
+            "REJECT": 56,
+            "PASS": 11
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 176,
+            "PASS": 13
+          }
+        }
+      },
+      "20": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 35,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 195,
+        "pending_contact": 60,
+        "pending": 387,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 170,
+            "PASS": 19
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "opposite6801_after_pair": {
+      "1": {
+        "reject": 133,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 144,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 434,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 1,
+        "fresh": {
+          "reject": 133,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 144,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 434
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 112,
+            "REJECT": 77
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 137,
+        "unsafe": 0,
+        "free_pass": 12,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 140,
+        "pending_free": 218,
+        "pending_contact": 60,
+        "pending": 418,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 5,
+        "fresh": {
+          "reject": 137,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 140,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 430
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 127,
+            "REJECT": 56,
+            "PASS": 6
+          },
+          "inward": {
+            "UNKNOWN": 108,
+            "REJECT": 81
+          },
+          "outward": {
+            "UNKNOWN": 183,
+            "PASS": 6
+          }
+        }
+      },
+      "10": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 24,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 206,
+        "pending_contact": 60,
+        "pending": 400,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 122,
+            "REJECT": 56,
+            "PASS": 11
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 176,
+            "PASS": 13
+          }
+        }
+      },
+      "20": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 35,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 195,
+        "pending_contact": 60,
+        "pending": 387,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 170,
+            "PASS": 19
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "signed6802_before_pair": {
+      "1": {
+        "reject": 134,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 143,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 433,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 2,
+        "fresh": {
+          "reject": 134,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 143,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 433
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 111,
+            "REJECT": 78
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 137,
+        "unsafe": 0,
+        "free_pass": 12,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 140,
+        "pending_free": 218,
+        "pending_contact": 60,
+        "pending": 418,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 5,
+        "fresh": {
+          "reject": 137,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 140,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 430
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 127,
+            "REJECT": 56,
+            "PASS": 6
+          },
+          "inward": {
+            "UNKNOWN": 108,
+            "REJECT": 81
+          },
+          "outward": {
+            "UNKNOWN": 183,
+            "PASS": 6
+          }
+        }
+      },
+      "10": {
+        "reject": 142,
+        "unsafe": 0,
+        "free_pass": 24,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 135,
+        "pending_free": 206,
+        "pending_contact": 60,
+        "pending": 401,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 10,
+        "fresh": {
+          "reject": 142,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 135,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 425
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 122,
+            "REJECT": 56,
+            "PASS": 11
+          },
+          "inward": {
+            "UNKNOWN": 103,
+            "REJECT": 86
+          },
+          "outward": {
+            "UNKNOWN": 176,
+            "PASS": 13
+          }
+        }
+      },
+      "20": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 35,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 195,
+        "pending_contact": 60,
+        "pending": 387,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 170,
+            "PASS": 19
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "signed6802_after_pair": {
+      "1": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 435,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 135,
+        "unsafe": 0,
+        "free_pass": 12,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 142,
+        "pending_free": 218,
+        "pending_contact": 60,
+        "pending": 420,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 3,
+        "fresh": {
+          "reject": 135,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 142,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 432
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 127,
+            "REJECT": 56,
+            "PASS": 6
+          },
+          "inward": {
+            "UNKNOWN": 110,
+            "REJECT": 79
+          },
+          "outward": {
+            "UNKNOWN": 183,
+            "PASS": 6
+          }
+        }
+      },
+      "10": {
+        "reject": 138,
+        "unsafe": 0,
+        "free_pass": 26,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 139,
+        "pending_free": 204,
+        "pending_contact": 60,
+        "pending": 403,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 6,
+        "fresh": {
+          "reject": 138,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 139,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 429
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 120,
+            "REJECT": 56,
+            "PASS": 13
+          },
+          "inward": {
+            "UNKNOWN": 107,
+            "REJECT": 82
+          },
+          "outward": {
+            "UNKNOWN": 176,
+            "PASS": 13
+          }
+        }
+      },
+      "20": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 44,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 186,
+        "pending_contact": 60,
+        "pending": 380,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 112,
+            "REJECT": 56,
+            "PASS": 21
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 166,
+            "PASS": 23
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "signed6802_reject": {
+      "1": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 435,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 1,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 229,
+        "pending_contact": 60,
+        "pending": 434,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 132,
+            "REJECT": 56,
+            "PASS": 1
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "10": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 11,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 219,
+        "pending_contact": 60,
+        "pending": 424,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 126,
+            "REJECT": 56,
+            "PASS": 7
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 185,
+            "PASS": 4
+          }
+        }
+      },
+      "20": {
+        "reject": 137,
+        "unsafe": 0,
+        "free_pass": 26,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 140,
+        "pending_free": 204,
+        "pending_contact": 60,
+        "pending": 404,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 5,
+        "fresh": {
+          "reject": 137,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 140,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 430
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 120,
+            "REJECT": 56,
+            "PASS": 13
+          },
+          "inward": {
+            "UNKNOWN": 108,
+            "REJECT": 81
+          },
+          "outward": {
+            "UNKNOWN": 176,
+            "PASS": 13
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "signed6802_risk": {
+      "1": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 435,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 435,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "10": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 435,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "20": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 5,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 225,
+        "pending_contact": 60,
+        "pending": 430,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 131,
+            "REJECT": 56,
+            "PASS": 2
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 186,
+            "PASS": 3
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "signed6802_decide": {
+      "1": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 6,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 224,
+        "pending_contact": 60,
+        "pending": 429,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 130,
+            "REJECT": 56,
+            "PASS": 3
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 186,
+            "PASS": 3
+          }
+        }
+      },
+      "4": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 18,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 212,
+        "pending_contact": 60,
+        "pending": 417,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 125,
+            "REJECT": 56,
+            "PASS": 8
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 179,
+            "PASS": 10
+          }
+        }
+      },
+      "10": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 31,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 199,
+        "pending_contact": 60,
+        "pending": 404,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 119,
+            "REJECT": 56,
+            "PASS": 14
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 172,
+            "PASS": 17
+          }
+        }
+      },
+      "20": {
+        "reject": 138,
+        "unsafe": 0,
+        "free_pass": 52,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 139,
+        "pending_free": 178,
+        "pending_contact": 60,
+        "pending": 377,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 6,
+        "fresh": {
+          "reject": 138,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 139,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 429
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 109,
+            "REJECT": 56,
+            "PASS": 24
+          },
+          "inward": {
+            "UNKNOWN": 107,
+            "REJECT": 82
+          },
+          "outward": {
+            "UNKNOWN": 161,
+            "PASS": 28
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "geometry6802_before_pair": {
+      "1": {
+        "reject": 134,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 143,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 433,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 2,
+        "fresh": {
+          "reject": 134,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 143,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 433
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 111,
+            "REJECT": 78
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 137,
+        "unsafe": 0,
+        "free_pass": 12,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 140,
+        "pending_free": 218,
+        "pending_contact": 60,
+        "pending": 418,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 5,
+        "fresh": {
+          "reject": 137,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 140,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 430
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 127,
+            "REJECT": 56,
+            "PASS": 6
+          },
+          "inward": {
+            "UNKNOWN": 108,
+            "REJECT": 81
+          },
+          "outward": {
+            "UNKNOWN": 183,
+            "PASS": 6
+          }
+        }
+      },
+      "10": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 24,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 206,
+        "pending_contact": 60,
+        "pending": 400,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 122,
+            "REJECT": 56,
+            "PASS": 11
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 176,
+            "PASS": 13
+          }
+        }
+      },
+      "20": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 35,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 195,
+        "pending_contact": 60,
+        "pending": 387,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 170,
+            "PASS": 19
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "geometry6802_after_pair": {
+      "1": {
+        "reject": 134,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 143,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 433,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 2,
+        "fresh": {
+          "reject": 134,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 143,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 433
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 111,
+            "REJECT": 78
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 137,
+        "unsafe": 0,
+        "free_pass": 12,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 140,
+        "pending_free": 218,
+        "pending_contact": 60,
+        "pending": 418,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 5,
+        "fresh": {
+          "reject": 137,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 140,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 430
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 127,
+            "REJECT": 56,
+            "PASS": 6
+          },
+          "inward": {
+            "UNKNOWN": 108,
+            "REJECT": 81
+          },
+          "outward": {
+            "UNKNOWN": 183,
+            "PASS": 6
+          }
+        }
+      },
+      "10": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 24,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 206,
+        "pending_contact": 60,
+        "pending": 400,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 122,
+            "REJECT": 56,
+            "PASS": 11
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 176,
+            "PASS": 13
+          }
+        }
+      },
+      "20": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 35,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 195,
+        "pending_contact": 60,
+        "pending": 387,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 170,
+            "PASS": 19
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "opposite6802_before_pair": {
+      "1": {
+        "reject": 134,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 143,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 433,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 2,
+        "fresh": {
+          "reject": 134,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 143,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 433
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 111,
+            "REJECT": 78
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 137,
+        "unsafe": 0,
+        "free_pass": 12,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 140,
+        "pending_free": 218,
+        "pending_contact": 60,
+        "pending": 418,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 5,
+        "fresh": {
+          "reject": 137,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 140,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 430
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 127,
+            "REJECT": 56,
+            "PASS": 6
+          },
+          "inward": {
+            "UNKNOWN": 108,
+            "REJECT": 81
+          },
+          "outward": {
+            "UNKNOWN": 183,
+            "PASS": 6
+          }
+        }
+      },
+      "10": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 24,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 206,
+        "pending_contact": 60,
+        "pending": 400,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 122,
+            "REJECT": 56,
+            "PASS": 11
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 176,
+            "PASS": 13
+          }
+        }
+      },
+      "20": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 35,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 195,
+        "pending_contact": 60,
+        "pending": 387,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 170,
+            "PASS": 19
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "opposite6802_after_pair": {
+      "1": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 435,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 135,
+        "unsafe": 0,
+        "free_pass": 12,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 142,
+        "pending_free": 218,
+        "pending_contact": 60,
+        "pending": 420,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 3,
+        "fresh": {
+          "reject": 135,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 142,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 432
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 127,
+            "REJECT": 56,
+            "PASS": 6
+          },
+          "inward": {
+            "UNKNOWN": 110,
+            "REJECT": 79
+          },
+          "outward": {
+            "UNKNOWN": 183,
+            "PASS": 6
+          }
+        }
+      },
+      "10": {
+        "reject": 138,
+        "unsafe": 0,
+        "free_pass": 24,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 139,
+        "pending_free": 206,
+        "pending_contact": 60,
+        "pending": 405,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 6,
+        "fresh": {
+          "reject": 138,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 139,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 429
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 122,
+            "REJECT": 56,
+            "PASS": 11
+          },
+          "inward": {
+            "UNKNOWN": 107,
+            "REJECT": 82
+          },
+          "outward": {
+            "UNKNOWN": 176,
+            "PASS": 13
+          }
+        }
+      },
+      "20": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 35,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 195,
+        "pending_contact": 60,
+        "pending": 389,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 170,
+            "PASS": 19
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "signed6803_before_pair": {
+      "1": {
+        "reject": 134,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 143,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 433,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 2,
+        "fresh": {
+          "reject": 134,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 143,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 433
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 111,
+            "REJECT": 78
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 137,
+        "unsafe": 0,
+        "free_pass": 12,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 140,
+        "pending_free": 218,
+        "pending_contact": 60,
+        "pending": 418,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 5,
+        "fresh": {
+          "reject": 137,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 140,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 430
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 127,
+            "REJECT": 56,
+            "PASS": 6
+          },
+          "inward": {
+            "UNKNOWN": 108,
+            "REJECT": 81
+          },
+          "outward": {
+            "UNKNOWN": 183,
+            "PASS": 6
+          }
+        }
+      },
+      "10": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 24,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 206,
+        "pending_contact": 60,
+        "pending": 400,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 122,
+            "REJECT": 56,
+            "PASS": 11
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 176,
+            "PASS": 13
+          }
+        }
+      },
+      "20": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 35,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 195,
+        "pending_contact": 60,
+        "pending": 387,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 170,
+            "PASS": 19
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "signed6803_after_pair": {
+      "1": {
+        "reject": 133,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 144,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 434,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 1,
+        "fresh": {
+          "reject": 133,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 144,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 434
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 112,
+            "REJECT": 77
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 137,
+        "unsafe": 0,
+        "free_pass": 12,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 140,
+        "pending_free": 218,
+        "pending_contact": 60,
+        "pending": 418,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 5,
+        "fresh": {
+          "reject": 137,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 140,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 430
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 127,
+            "REJECT": 56,
+            "PASS": 6
+          },
+          "inward": {
+            "UNKNOWN": 108,
+            "REJECT": 81
+          },
+          "outward": {
+            "UNKNOWN": 183,
+            "PASS": 6
+          }
+        }
+      },
+      "10": {
+        "reject": 142,
+        "unsafe": 0,
+        "free_pass": 24,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 135,
+        "pending_free": 206,
+        "pending_contact": 60,
+        "pending": 401,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 10,
+        "fresh": {
+          "reject": 142,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 135,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 425
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 122,
+            "REJECT": 56,
+            "PASS": 11
+          },
+          "inward": {
+            "UNKNOWN": 103,
+            "REJECT": 86
+          },
+          "outward": {
+            "UNKNOWN": 176,
+            "PASS": 13
+          }
+        }
+      },
+      "20": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 35,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 195,
+        "pending_contact": 60,
+        "pending": 387,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 170,
+            "PASS": 19
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "signed6803_reject": {
+      "1": {
+        "reject": 133,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 144,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 434,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 1,
+        "fresh": {
+          "reject": 133,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 144,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 434
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 112,
+            "REJECT": 77
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 135,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 142,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 432,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 3,
+        "fresh": {
+          "reject": 135,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 142,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 432
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 110,
+            "REJECT": 79
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "10": {
+        "reject": 140,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 137,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 427,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 8,
+        "fresh": {
+          "reject": 140,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 137,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 427
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 105,
+            "REJECT": 84
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "20": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 424,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "signed6803_risk": {
+      "1": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 435,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 435,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "10": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 435,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "20": {
+        "reject": 132,
+        "unsafe": 0,
+        "free_pass": 1,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 145,
+        "pending_free": 229,
+        "pending_contact": 60,
+        "pending": 434,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 0,
+        "fresh": {
+          "reject": 132,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 145,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 435
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 113,
+            "REJECT": 76
+          },
+          "outward": {
+            "UNKNOWN": 188,
+            "PASS": 1
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "signed6803_decide": {
+      "1": {
+        "reject": 133,
+        "unsafe": 0,
+        "free_pass": 5,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 144,
+        "pending_free": 225,
+        "pending_contact": 60,
+        "pending": 429,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 1,
+        "fresh": {
+          "reject": 133,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 144,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 434
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 131,
+            "REJECT": 56,
+            "PASS": 2
+          },
+          "inward": {
+            "UNKNOWN": 112,
+            "REJECT": 77
+          },
+          "outward": {
+            "UNKNOWN": 186,
+            "PASS": 3
+          }
+        }
+      },
+      "4": {
+        "reject": 136,
+        "unsafe": 0,
+        "free_pass": 19,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 141,
+        "pending_free": 211,
+        "pending_contact": 60,
+        "pending": 412,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 4,
+        "fresh": {
+          "reject": 136,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 141,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 431
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 124,
+            "REJECT": 56,
+            "PASS": 9
+          },
+          "inward": {
+            "UNKNOWN": 109,
+            "REJECT": 80
+          },
+          "outward": {
+            "UNKNOWN": 179,
+            "PASS": 10
+          }
+        }
+      },
+      "10": {
+        "reject": 141,
+        "unsafe": 0,
+        "free_pass": 33,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 136,
+        "pending_free": 197,
+        "pending_contact": 60,
+        "pending": 393,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 9,
+        "fresh": {
+          "reject": 141,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 136,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 426
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 104,
+            "REJECT": 85
+          },
+          "outward": {
+            "UNKNOWN": 172,
+            "PASS": 17
+          }
+        }
+      },
+      "20": {
+        "reject": 144,
+        "unsafe": 0,
+        "free_pass": 53,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 133,
+        "pending_free": 177,
+        "pending_contact": 60,
+        "pending": 370,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 12,
+        "fresh": {
+          "reject": 144,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 133,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 423
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 107,
+            "REJECT": 56,
+            "PASS": 26
+          },
+          "inward": {
+            "UNKNOWN": 101,
+            "REJECT": 88
+          },
+          "outward": {
+            "UNKNOWN": 162,
+            "PASS": 27
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "geometry6803_before_pair": {
+      "1": {
+        "reject": 134,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 143,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 433,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 2,
+        "fresh": {
+          "reject": 134,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 143,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 433
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 111,
+            "REJECT": 78
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 137,
+        "unsafe": 0,
+        "free_pass": 12,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 140,
+        "pending_free": 218,
+        "pending_contact": 60,
+        "pending": 418,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 5,
+        "fresh": {
+          "reject": 137,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 140,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 430
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 127,
+            "REJECT": 56,
+            "PASS": 6
+          },
+          "inward": {
+            "UNKNOWN": 108,
+            "REJECT": 81
+          },
+          "outward": {
+            "UNKNOWN": 183,
+            "PASS": 6
+          }
+        }
+      },
+      "10": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 24,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 206,
+        "pending_contact": 60,
+        "pending": 400,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 122,
+            "REJECT": 56,
+            "PASS": 11
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 176,
+            "PASS": 13
+          }
+        }
+      },
+      "20": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 35,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 195,
+        "pending_contact": 60,
+        "pending": 387,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 170,
+            "PASS": 19
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "geometry6803_after_pair": {
+      "1": {
+        "reject": 134,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 143,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 433,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 2,
+        "fresh": {
+          "reject": 134,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 143,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 433
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 111,
+            "REJECT": 78
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 137,
+        "unsafe": 0,
+        "free_pass": 12,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 140,
+        "pending_free": 218,
+        "pending_contact": 60,
+        "pending": 418,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 5,
+        "fresh": {
+          "reject": 137,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 140,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 430
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 127,
+            "REJECT": 56,
+            "PASS": 6
+          },
+          "inward": {
+            "UNKNOWN": 108,
+            "REJECT": 81
+          },
+          "outward": {
+            "UNKNOWN": 183,
+            "PASS": 6
+          }
+        }
+      },
+      "10": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 24,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 206,
+        "pending_contact": 60,
+        "pending": 400,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 122,
+            "REJECT": 56,
+            "PASS": 11
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 176,
+            "PASS": 13
+          }
+        }
+      },
+      "20": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 35,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 195,
+        "pending_contact": 60,
+        "pending": 387,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 170,
+            "PASS": 19
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "opposite6803_before_pair": {
+      "1": {
+        "reject": 133,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 144,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 434,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 1,
+        "fresh": {
+          "reject": 133,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 144,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 434
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 112,
+            "REJECT": 77
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 135,
+        "unsafe": 0,
+        "free_pass": 12,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 142,
+        "pending_free": 218,
+        "pending_contact": 60,
+        "pending": 420,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 3,
+        "fresh": {
+          "reject": 135,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 142,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 432
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 127,
+            "REJECT": 56,
+            "PASS": 6
+          },
+          "inward": {
+            "UNKNOWN": 110,
+            "REJECT": 79
+          },
+          "outward": {
+            "UNKNOWN": 183,
+            "PASS": 6
+          }
+        }
+      },
+      "10": {
+        "reject": 138,
+        "unsafe": 0,
+        "free_pass": 24,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 139,
+        "pending_free": 206,
+        "pending_contact": 60,
+        "pending": 405,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 6,
+        "fresh": {
+          "reject": 138,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 139,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 429
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 122,
+            "REJECT": 56,
+            "PASS": 11
+          },
+          "inward": {
+            "UNKNOWN": 107,
+            "REJECT": 82
+          },
+          "outward": {
+            "UNKNOWN": 176,
+            "PASS": 13
+          }
+        }
+      },
+      "20": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 35,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 195,
+        "pending_contact": 60,
+        "pending": 389,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 170,
+            "PASS": 19
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    },
+    "opposite6803_after_pair": {
+      "1": {
+        "reject": 133,
+        "unsafe": 0,
+        "free_pass": 0,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 144,
+        "pending_free": 230,
+        "pending_contact": 60,
+        "pending": 434,
+        "paid": 9,
+        "columns": 846,
+        "new_reject": 1,
+        "fresh": {
+          "reject": 133,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 144,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 434
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 133,
+            "REJECT": 56
+          },
+          "inward": {
+            "UNKNOWN": 112,
+            "REJECT": 77
+          },
+          "outward": {
+            "UNKNOWN": 189
+          }
+        }
+      },
+      "4": {
+        "reject": 135,
+        "unsafe": 0,
+        "free_pass": 13,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 142,
+        "pending_free": 217,
+        "pending_contact": 60,
+        "pending": 419,
+        "paid": 36,
+        "columns": 1683,
+        "new_reject": 3,
+        "fresh": {
+          "reject": 135,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 142,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 432
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 127,
+            "REJECT": 56,
+            "PASS": 6
+          },
+          "inward": {
+            "UNKNOWN": 110,
+            "REJECT": 79
+          },
+          "outward": {
+            "UNKNOWN": 182,
+            "PASS": 7
+          }
+        }
+      },
+      "10": {
+        "reject": 138,
+        "unsafe": 0,
+        "free_pass": 26,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 139,
+        "pending_free": 204,
+        "pending_contact": 60,
+        "pending": 403,
+        "paid": 90,
+        "columns": 3357,
+        "new_reject": 6,
+        "fresh": {
+          "reject": 138,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 139,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 429
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 122,
+            "REJECT": 56,
+            "PASS": 11
+          },
+          "inward": {
+            "UNKNOWN": 107,
+            "REJECT": 82
+          },
+          "outward": {
+            "UNKNOWN": 174,
+            "PASS": 15
+          }
+        }
+      },
+      "20": {
+        "reject": 143,
+        "unsafe": 0,
+        "free_pass": 37,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 134,
+        "pending_free": 193,
+        "pending_contact": 60,
+        "pending": 387,
+        "paid": 180,
+        "columns": 6147,
+        "new_reject": 11,
+        "fresh": {
+          "reject": 143,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 134,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 424
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 117,
+            "REJECT": 56,
+            "PASS": 16
+          },
+          "inward": {
+            "UNKNOWN": 102,
+            "REJECT": 87
+          },
+          "outward": {
+            "UNKNOWN": 168,
+            "PASS": 21
+          }
+        }
+      },
+      "189": {
+        "reject": 145,
+        "unsafe": 0,
+        "free_pass": 74,
+        "contact_pass": 0,
+        "free_reject": 0,
+        "contact_reject": 0,
+        "pending_danger": 132,
+        "pending_free": 156,
+        "pending_contact": 60,
+        "pending": 348,
+        "paid": 435,
+        "columns": 14052,
+        "new_reject": 13,
+        "fresh": {
+          "reject": 145,
+          "unsafe": 0,
+          "free_pass": 0,
+          "contact_pass": 0,
+          "free_reject": 0,
+          "contact_reject": 0,
+          "pending_danger": 132,
+          "pending_free": 230,
+          "pending_contact": 60,
+          "pending": 422
+        },
+        "by_world": {
+          "fixed": {
+            "UNKNOWN": 100,
+            "REJECT": 56,
+            "PASS": 33
+          },
+          "inward": {
+            "UNKNOWN": 100,
+            "REJECT": 89
+          },
+          "outward": {
+            "UNKNOWN": 148,
+            "PASS": 41
+          }
+        }
+      }
+    }
+  },
+  "plans": "754b2717d3bc9977de100808bc643271534e889dfdbe213675b9bdabf82cc141",
+  "ledger": "4308ceee0a18f0de50d53f563f1dfaea373a647ece54ceb4dbdbf3b68e111611"
+}

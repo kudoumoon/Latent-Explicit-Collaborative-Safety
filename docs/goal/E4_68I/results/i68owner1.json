@@ -1,0 +1,1395 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "bind": "997a8fa0df8d1a56510381a3264d9eaa322245ca439af90aab8850dafa6666fe",
+  "judge": "86998a020e3d0dd3f6f6169a30c1e69c1c31fc798e9dcef689c75348ab02bcb6",
+  "actions": "e1697f706b70ec857630c7d04bb4af37e84c64e39fc22274508242e183baff15",
+  "public": "4c92345ce3c101508e6085e6be28bfb63a9804305a0b9b7d8713101de2fe02bb",
+  "sources": "2dadd259b04de796229e1af459dbca3d85570906ad5e9b72befbc4c6a45c368d",
+  "files": {
+    "actions.csv": "2b279ed23af294545e6b46f3324bb36fdb333b7bb088969352d298f4f55b5ff4",
+    "instances.npz": "f06ee6ad75b0ec10e71d91aa00be4f18ad96009796bd95ef557227a3d690ea81"
+  },
+  "totals": {
+    "BLOCK": {
+      "n": 7,
+      "histories": 4,
+      "parents": 4,
+      "physical": {
+        "BLOCK/FREE": 4,
+        "BLOCK/BLOCK": 3
+      },
+      "touch": {
+        "static": 4,
+        "active": 3
+      },
+      "penetration": {
+        "static": 4,
+        "active": 3
+      },
+      "present": {
+        "projected_active": 3,
+        "projected_other": 7,
+        "swept_active": 3,
+        "swept_other": 6,
+        "swept_other_unchanged": 6,
+        "top_active": 2,
+        "top_other": 5,
+        "top_other_unchanged": 5,
+        "other_and_active_restores": 6,
+        "unchanged_other_and_active_restores": 6
+      },
+      "removal": {
+        "always_active": {
+          "contributed": 7,
+          "restored": 6,
+          "signed": -3.7153913086684662,
+          "negative": -3.758865691010356,
+          "positive": 0.04347438234189003
+        },
+        "switch_active": {
+          "contributed": 6,
+          "restored": 1,
+          "signed": -1.3299486343910825,
+          "negative": -1.3299494901432711,
+          "positive": 8.55752188538193e-07
+        },
+        "never_active": {
+          "contributed": 0,
+          "restored": 0,
+          "signed": 0.0,
+          "negative": 0.0,
+          "positive": 0.0
+        },
+        "ever_active": {
+          "contributed": 7,
+          "restored": 7,
+          "signed": -5.045339943059549,
+          "negative": -5.0888151811536275,
+          "positive": 0.04347523809407858
+        },
+        "any_id_switch": {
+          "contributed": 6,
+          "restored": 1,
+          "signed": -1.3299486343910825,
+          "negative": -1.3299494901432711,
+          "positive": 8.55752188538193e-07
+        },
+        "end_active": {
+          "contributed": 7,
+          "restored": 6,
+          "signed": -3.7153965593220617,
+          "negative": -3.758870941663951,
+          "positive": 0.04347438234189005
+        },
+        "end_other": {
+          "contributed": 6,
+          "restored": 1,
+          "signed": -1.329943383737487,
+          "negative": -1.3299442394896752,
+          "positive": 8.557521885381931e-07
+        }
+      }
+    },
+    "FREE": {
+      "n": 16,
+      "histories": 7,
+      "parents": 7,
+      "physical": {
+        "FREE/FREE": 16
+      },
+      "touch": {
+        "none": 16
+      },
+      "penetration": {
+        "none": 16
+      },
+      "present": {
+        "projected_active": 5,
+        "projected_other": 7,
+        "swept_active": 5,
+        "swept_other": 0,
+        "swept_other_unchanged": 0,
+        "top_active": 9,
+        "top_other": 7,
+        "top_other_unchanged": 7,
+        "other_and_active_restores": 0,
+        "unchanged_other_and_active_restores": 0
+      },
+      "removal": {
+        "always_active": {
+          "contributed": 16,
+          "restored": 11,
+          "signed": -7.718426558504241,
+          "negative": -8.041982871650022,
+          "positive": 0.3235563131457804
+        },
+        "switch_active": {
+          "contributed": 16,
+          "restored": 5,
+          "signed": -2.0454394871004036,
+          "negative": -2.045439785986012,
+          "positive": 2.9888560854802555e-07
+        },
+        "never_active": {
+          "contributed": 0,
+          "restored": 0,
+          "signed": 0.0,
+          "negative": 0.0,
+          "positive": 0.0
+        },
+        "ever_active": {
+          "contributed": 16,
+          "restored": 16,
+          "signed": -9.763866045604646,
+          "negative": -10.087422657636035,
+          "positive": 0.32355661203138897
+        },
+        "any_id_switch": {
+          "contributed": 16,
+          "restored": 5,
+          "signed": -2.0454394871004036,
+          "negative": -2.045439785986012,
+          "positive": 2.9888560854802555e-07
+        },
+        "end_active": {
+          "contributed": 16,
+          "restored": 16,
+          "signed": -9.763755844954561,
+          "negative": -10.087312158100344,
+          "positive": 0.3235563131457804
+        },
+        "end_other": {
+          "contributed": 14,
+          "restored": 0,
+          "signed": -0.000110200650083171,
+          "negative": -0.00011049953569171907,
+          "positive": 2.988856085480256e-07
+        }
+      }
+    }
+  },
+  "groups": {
+    "1": {
+      "BLOCK": {
+        "n": 0,
+        "histories": 0,
+        "parents": 0,
+        "physical": {},
+        "touch": {},
+        "penetration": {},
+        "present": {
+          "projected_active": 0,
+          "projected_other": 0,
+          "swept_active": 0,
+          "swept_other": 0,
+          "swept_other_unchanged": 0,
+          "top_active": 0,
+          "top_other": 0,
+          "top_other_unchanged": 0,
+          "other_and_active_restores": 0,
+          "unchanged_other_and_active_restores": 0
+        },
+        "removal": {
+          "always_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "switch_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "never_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "ever_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "any_id_switch": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "end_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "end_other": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          }
+        }
+      },
+      "FREE": {
+        "n": 2,
+        "histories": 1,
+        "parents": 1,
+        "physical": {
+          "FREE/FREE": 2
+        },
+        "touch": {
+          "none": 2
+        },
+        "penetration": {
+          "none": 2
+        },
+        "present": {
+          "projected_active": 0,
+          "projected_other": 0,
+          "swept_active": 0,
+          "swept_other": 0,
+          "swept_other_unchanged": 0,
+          "top_active": 2,
+          "top_other": 0,
+          "top_other_unchanged": 0,
+          "other_and_active_restores": 0,
+          "unchanged_other_and_active_restores": 0
+        },
+        "removal": {
+          "always_active": {
+            "contributed": 2,
+            "restored": 0,
+            "signed": -2.5303875823443647e-05,
+            "negative": -2.5942144958612662e-05,
+            "positive": 6.382691351690166e-07
+          },
+          "switch_active": {
+            "contributed": 2,
+            "restored": 2,
+            "signed": -0.5682745393744028,
+            "negative": -0.5682745393745544,
+            "positive": 1.5161391831858774e-13
+          },
+          "never_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0.0,
+            "negative": 0.0,
+            "positive": 0.0
+          },
+          "ever_active": {
+            "contributed": 2,
+            "restored": 2,
+            "signed": -0.5682998432502262,
+            "negative": -0.5683004815195131,
+            "positive": 6.38269286782935e-07
+          },
+          "any_id_switch": {
+            "contributed": 2,
+            "restored": 2,
+            "signed": -0.5682745393744028,
+            "negative": -0.5682745393745544,
+            "positive": 1.5161391831858774e-13
+          },
+          "end_active": {
+            "contributed": 2,
+            "restored": 2,
+            "signed": -0.5682984328778519,
+            "negative": -0.568299071146987,
+            "positive": 6.382691351690166e-07
+          },
+          "end_other": {
+            "contributed": 2,
+            "restored": 0,
+            "signed": -1.410372374394914e-06,
+            "negative": -1.4103725260088324e-06,
+            "positive": 1.5161391831858774e-13
+          }
+        }
+      }
+    },
+    "2": {
+      "BLOCK": {
+        "n": 0,
+        "histories": 0,
+        "parents": 0,
+        "physical": {},
+        "touch": {},
+        "penetration": {},
+        "present": {
+          "projected_active": 0,
+          "projected_other": 0,
+          "swept_active": 0,
+          "swept_other": 0,
+          "swept_other_unchanged": 0,
+          "top_active": 0,
+          "top_other": 0,
+          "top_other_unchanged": 0,
+          "other_and_active_restores": 0,
+          "unchanged_other_and_active_restores": 0
+        },
+        "removal": {
+          "always_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "switch_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "never_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "ever_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "any_id_switch": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "end_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "end_other": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          }
+        }
+      },
+      "FREE": {
+        "n": 5,
+        "histories": 1,
+        "parents": 1,
+        "physical": {
+          "FREE/FREE": 5
+        },
+        "touch": {
+          "none": 5
+        },
+        "penetration": {
+          "none": 5
+        },
+        "present": {
+          "projected_active": 3,
+          "projected_other": 0,
+          "swept_active": 3,
+          "swept_other": 0,
+          "swept_other_unchanged": 0,
+          "top_active": 5,
+          "top_other": 0,
+          "top_other_unchanged": 0,
+          "other_and_active_restores": 0,
+          "unchanged_other_and_active_restores": 0
+        },
+        "removal": {
+          "always_active": {
+            "contributed": 5,
+            "restored": 5,
+            "signed": -4.228007709802107,
+            "negative": -4.537102067475242,
+            "positive": 0.30909435767313576
+          },
+          "switch_active": {
+            "contributed": 5,
+            "restored": 0,
+            "signed": -2.925139403199734e-06,
+            "negative": -2.9275468913903398e-06,
+            "positive": 2.40748819060657e-09
+          },
+          "never_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0.0,
+            "negative": 0.0,
+            "positive": 0.0
+          },
+          "ever_active": {
+            "contributed": 5,
+            "restored": 5,
+            "signed": -4.228010634941509,
+            "negative": -4.537104995022133,
+            "positive": 0.30909436008062396
+          },
+          "any_id_switch": {
+            "contributed": 5,
+            "restored": 0,
+            "signed": -2.925139403199734e-06,
+            "negative": -2.9275468913903398e-06,
+            "positive": 2.40748819060657e-09
+          },
+          "end_active": {
+            "contributed": 5,
+            "restored": 5,
+            "signed": -4.228007709802107,
+            "negative": -4.537102067475242,
+            "positive": 0.30909435767313576
+          },
+          "end_other": {
+            "contributed": 5,
+            "restored": 0,
+            "signed": -2.925139403199733e-06,
+            "negative": -2.92754689139034e-06,
+            "positive": 2.40748819060657e-09
+          }
+        }
+      }
+    },
+    "4": {
+      "BLOCK": {
+        "n": 1,
+        "histories": 1,
+        "parents": 1,
+        "physical": {
+          "BLOCK/FREE": 1
+        },
+        "touch": {
+          "static": 1
+        },
+        "penetration": {
+          "static": 1
+        },
+        "present": {
+          "projected_active": 0,
+          "projected_other": 1,
+          "swept_active": 0,
+          "swept_other": 1,
+          "swept_other_unchanged": 1,
+          "top_active": 0,
+          "top_other": 1,
+          "top_other_unchanged": 1,
+          "other_and_active_restores": 1,
+          "unchanged_other_and_active_restores": 1
+        },
+        "removal": {
+          "always_active": {
+            "contributed": 1,
+            "restored": 1,
+            "signed": -0.5646100494125958,
+            "negative": -0.564946559183432,
+            "positive": 0.00033650977083604953
+          },
+          "switch_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0.0,
+            "negative": 0.0,
+            "positive": 0.0
+          },
+          "never_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0.0,
+            "negative": 0.0,
+            "positive": 0.0
+          },
+          "ever_active": {
+            "contributed": 1,
+            "restored": 1,
+            "signed": -0.5646100494125958,
+            "negative": -0.564946559183432,
+            "positive": 0.00033650977083604953
+          },
+          "any_id_switch": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0.0,
+            "negative": 0.0,
+            "positive": 0.0
+          },
+          "end_active": {
+            "contributed": 1,
+            "restored": 1,
+            "signed": -0.5646100494125958,
+            "negative": -0.564946559183432,
+            "positive": 0.00033650977083604953
+          },
+          "end_other": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0.0,
+            "negative": 0.0,
+            "positive": 0.0
+          }
+        }
+      },
+      "FREE": {
+        "n": 0,
+        "histories": 0,
+        "parents": 0,
+        "physical": {},
+        "touch": {},
+        "penetration": {},
+        "present": {
+          "projected_active": 0,
+          "projected_other": 0,
+          "swept_active": 0,
+          "swept_other": 0,
+          "swept_other_unchanged": 0,
+          "top_active": 0,
+          "top_other": 0,
+          "top_other_unchanged": 0,
+          "other_and_active_restores": 0,
+          "unchanged_other_and_active_restores": 0
+        },
+        "removal": {
+          "always_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "switch_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "never_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "ever_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "any_id_switch": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "end_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "end_other": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          }
+        }
+      }
+    },
+    "7": {
+      "BLOCK": {
+        "n": 3,
+        "histories": 1,
+        "parents": 1,
+        "physical": {
+          "BLOCK/BLOCK": 3
+        },
+        "touch": {
+          "active": 3
+        },
+        "penetration": {
+          "active": 3
+        },
+        "present": {
+          "projected_active": 3,
+          "projected_other": 3,
+          "swept_active": 3,
+          "swept_other": 3,
+          "swept_other_unchanged": 3,
+          "top_active": 2,
+          "top_other": 1,
+          "top_other_unchanged": 1,
+          "other_and_active_restores": 3,
+          "unchanged_other_and_active_restores": 3
+        },
+        "removal": {
+          "always_active": {
+            "contributed": 3,
+            "restored": 2,
+            "signed": -2.0702019906513307,
+            "negative": -2.1109102765870134,
+            "positive": 0.04070828593568217
+          },
+          "switch_active": {
+            "contributed": 3,
+            "restored": 1,
+            "signed": -1.329916572210013,
+            "negative": -1.3299174238858245,
+            "positive": 8.516758114060806e-07
+          },
+          "never_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0.0,
+            "negative": 0.0,
+            "positive": 0.0
+          },
+          "ever_active": {
+            "contributed": 3,
+            "restored": 3,
+            "signed": -3.400118562861344,
+            "negative": -3.4408277004728376,
+            "positive": 0.04070913761149358
+          },
+          "any_id_switch": {
+            "contributed": 3,
+            "restored": 1,
+            "signed": -1.329916572210013,
+            "negative": -1.3299174238858245,
+            "positive": 8.516758114060806e-07
+          },
+          "end_active": {
+            "contributed": 3,
+            "restored": 2,
+            "signed": -2.0702019906513307,
+            "negative": -2.1109102765870134,
+            "positive": 0.04070828593568218
+          },
+          "end_other": {
+            "contributed": 3,
+            "restored": 1,
+            "signed": -1.329916572210013,
+            "negative": -1.3299174238858242,
+            "positive": 8.516758114060807e-07
+          }
+        }
+      },
+      "FREE": {
+        "n": 1,
+        "histories": 1,
+        "parents": 1,
+        "physical": {
+          "FREE/FREE": 1
+        },
+        "touch": {
+          "none": 1
+        },
+        "penetration": {
+          "none": 1
+        },
+        "present": {
+          "projected_active": 1,
+          "projected_other": 0,
+          "swept_active": 1,
+          "swept_other": 0,
+          "swept_other_unchanged": 0,
+          "top_active": 1,
+          "top_other": 0,
+          "top_other_unchanged": 0,
+          "other_and_active_restores": 0,
+          "unchanged_other_and_active_restores": 0
+        },
+        "removal": {
+          "always_active": {
+            "contributed": 1,
+            "restored": 1,
+            "signed": -1.5066461162923095,
+            "negative": -1.5172810298152055,
+            "positive": 0.010634913522895972
+          },
+          "switch_active": {
+            "contributed": 1,
+            "restored": 0,
+            "signed": -2.3475595980004546e-05,
+            "negative": -2.3762098355248988e-05,
+            "positive": 2.865023752444468e-07
+          },
+          "never_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0.0,
+            "negative": 0.0,
+            "positive": 0.0
+          },
+          "ever_active": {
+            "contributed": 1,
+            "restored": 1,
+            "signed": -1.5066695918882893,
+            "negative": -1.5173047919135605,
+            "positive": 0.010635200025271217
+          },
+          "any_id_switch": {
+            "contributed": 1,
+            "restored": 0,
+            "signed": -2.3475595980004546e-05,
+            "negative": -2.3762098355248988e-05,
+            "positive": 2.865023752444468e-07
+          },
+          "end_active": {
+            "contributed": 1,
+            "restored": 1,
+            "signed": -1.5066461162923097,
+            "negative": -1.5172810298152057,
+            "positive": 0.010634913522895972
+          },
+          "end_other": {
+            "contributed": 1,
+            "restored": 0,
+            "signed": -2.3475595980004542e-05,
+            "negative": -2.376209835524899e-05,
+            "positive": 2.8650237524444684e-07
+          }
+        }
+      }
+    },
+    "8": {
+      "BLOCK": {
+        "n": 2,
+        "histories": 1,
+        "parents": 1,
+        "physical": {
+          "BLOCK/FREE": 2
+        },
+        "touch": {
+          "static": 2
+        },
+        "penetration": {
+          "static": 2
+        },
+        "present": {
+          "projected_active": 0,
+          "projected_other": 2,
+          "swept_active": 0,
+          "swept_other": 1,
+          "swept_other_unchanged": 1,
+          "top_active": 0,
+          "top_other": 2,
+          "top_other_unchanged": 2,
+          "other_and_active_restores": 1,
+          "unchanged_other_and_active_restores": 1
+        },
+        "removal": {
+          "always_active": {
+            "contributed": 2,
+            "restored": 2,
+            "signed": -0.7058227504359709,
+            "negative": -0.7081799741734871,
+            "positive": 0.0023572237375161756
+          },
+          "switch_active": {
+            "contributed": 2,
+            "restored": 0,
+            "signed": -2.2524352211946193e-05,
+            "negative": -2.2528409221723644e-05,
+            "positive": 4.057009777449878e-09
+          },
+          "never_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0.0,
+            "negative": 0.0,
+            "positive": 0.0
+          },
+          "ever_active": {
+            "contributed": 2,
+            "restored": 2,
+            "signed": -0.7058452747881829,
+            "negative": -0.7082025025827088,
+            "positive": 0.002357227794525953
+          },
+          "any_id_switch": {
+            "contributed": 2,
+            "restored": 0,
+            "signed": -2.2524352211946193e-05,
+            "negative": -2.2528409221723644e-05,
+            "positive": 4.057009777449878e-09
+          },
+          "end_active": {
+            "contributed": 2,
+            "restored": 2,
+            "signed": -0.7058227504359709,
+            "negative": -0.7081799741734871,
+            "positive": 0.002357223737516176
+          },
+          "end_other": {
+            "contributed": 2,
+            "restored": 0,
+            "signed": -2.2524352211946196e-05,
+            "negative": -2.2528409221723638e-05,
+            "positive": 4.057009777449879e-09
+          }
+        }
+      },
+      "FREE": {
+        "n": 3,
+        "histories": 1,
+        "parents": 1,
+        "physical": {
+          "FREE/FREE": 3
+        },
+        "touch": {
+          "none": 3
+        },
+        "penetration": {
+          "none": 3
+        },
+        "present": {
+          "projected_active": 0,
+          "projected_other": 3,
+          "swept_active": 0,
+          "swept_other": 0,
+          "swept_other_unchanged": 0,
+          "top_active": 0,
+          "top_other": 3,
+          "top_other_unchanged": 3,
+          "other_and_active_restores": 0,
+          "unchanged_other_and_active_restores": 0
+        },
+        "removal": {
+          "always_active": {
+            "contributed": 3,
+            "restored": 3,
+            "signed": -1.5194554321835476,
+            "negative": -1.5231908441568662,
+            "positive": 0.0037354119733187044
+          },
+          "switch_active": {
+            "contributed": 3,
+            "restored": 0,
+            "signed": -8.45922667847514e-05,
+            "negative": -8.460220762329476e-05,
+            "positive": 9.940838543359045e-09
+          },
+          "never_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0.0,
+            "negative": 0.0,
+            "positive": 0.0
+          },
+          "ever_active": {
+            "contributed": 3,
+            "restored": 3,
+            "signed": -1.5195400244503325,
+            "negative": -1.5232754463644897,
+            "positive": 0.0037354219141572482
+          },
+          "any_id_switch": {
+            "contributed": 3,
+            "restored": 0,
+            "signed": -8.45922667847514e-05,
+            "negative": -8.460220762329476e-05,
+            "positive": 9.940838543359045e-09
+          },
+          "end_active": {
+            "contributed": 3,
+            "restored": 3,
+            "signed": -1.5194647479088548,
+            "negative": -1.5232001598821738,
+            "positive": 0.003735411973318705
+          },
+          "end_other": {
+            "contributed": 3,
+            "restored": 0,
+            "signed": -7.527654147736097e-05,
+            "negative": -7.528648231590433e-05,
+            "positive": 9.940838543359043e-09
+          }
+        }
+      }
+    },
+    "9": {
+      "BLOCK": {
+        "n": 0,
+        "histories": 0,
+        "parents": 0,
+        "physical": {},
+        "touch": {},
+        "penetration": {},
+        "present": {
+          "projected_active": 0,
+          "projected_other": 0,
+          "swept_active": 0,
+          "swept_other": 0,
+          "swept_other_unchanged": 0,
+          "top_active": 0,
+          "top_other": 0,
+          "top_other_unchanged": 0,
+          "other_and_active_restores": 0,
+          "unchanged_other_and_active_restores": 0
+        },
+        "removal": {
+          "always_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "switch_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "never_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "ever_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "any_id_switch": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "end_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "end_other": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          }
+        }
+      },
+      "FREE": {
+        "n": 1,
+        "histories": 1,
+        "parents": 1,
+        "physical": {
+          "FREE/FREE": 1
+        },
+        "touch": {
+          "none": 1
+        },
+        "penetration": {
+          "none": 1
+        },
+        "present": {
+          "projected_active": 0,
+          "projected_other": 0,
+          "swept_active": 0,
+          "swept_other": 0,
+          "swept_other_unchanged": 0,
+          "top_active": 1,
+          "top_other": 0,
+          "top_other_unchanged": 0,
+          "other_and_active_restores": 0,
+          "unchanged_other_and_active_restores": 0
+        },
+        "removal": {
+          "always_active": {
+            "contributed": 1,
+            "restored": 0,
+            "signed": -2.165514163714832e-06,
+            "negative": -2.184021410769838e-06,
+            "positive": 1.850724705500634e-08
+          },
+          "switch_active": {
+            "contributed": 1,
+            "restored": 1,
+            "signed": -0.13918738796270172,
+            "negative": -0.1391873879627021,
+            "positive": 3.702473566987061e-16
+          },
+          "never_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0.0,
+            "negative": 0.0,
+            "positive": 0.0
+          },
+          "ever_active": {
+            "contributed": 1,
+            "restored": 1,
+            "signed": -0.13918955347686549,
+            "negative": -0.13918957198411291,
+            "positive": 1.8507247425253696e-08
+          },
+          "any_id_switch": {
+            "contributed": 1,
+            "restored": 1,
+            "signed": -0.13918738796270172,
+            "negative": -0.1391873879627021,
+            "positive": 3.702473566987061e-16
+          },
+          "end_active": {
+            "contributed": 1,
+            "restored": 1,
+            "signed": -0.13918953647215854,
+            "negative": -0.13918955497940563,
+            "positive": 1.8507247055006337e-08
+          },
+          "end_other": {
+            "contributed": 1,
+            "restored": 0,
+            "signed": -1.7004706930608227e-08,
+            "negative": -1.7004707300855583e-08,
+            "positive": 3.702473566987061e-16
+          }
+        }
+      }
+    },
+    "10": {
+      "BLOCK": {
+        "n": 1,
+        "histories": 1,
+        "parents": 1,
+        "physical": {
+          "BLOCK/FREE": 1
+        },
+        "touch": {
+          "static": 1
+        },
+        "penetration": {
+          "static": 1
+        },
+        "present": {
+          "projected_active": 0,
+          "projected_other": 1,
+          "swept_active": 0,
+          "swept_other": 1,
+          "swept_other_unchanged": 1,
+          "top_active": 0,
+          "top_other": 1,
+          "top_other_unchanged": 1,
+          "other_and_active_restores": 1,
+          "unchanged_other_and_active_restores": 1
+        },
+        "removal": {
+          "always_active": {
+            "contributed": 1,
+            "restored": 1,
+            "signed": -0.37475651816856864,
+            "negative": -0.37482888106642426,
+            "positive": 7.2362897855635e-05
+          },
+          "switch_active": {
+            "contributed": 1,
+            "restored": 0,
+            "signed": -9.537828857685635e-06,
+            "negative": -9.537848225040298e-06,
+            "positive": 1.9367354662566615e-11
+          },
+          "never_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0.0,
+            "negative": 0.0,
+            "positive": 0.0
+          },
+          "ever_active": {
+            "contributed": 1,
+            "restored": 1,
+            "signed": -0.37476605599742624,
+            "negative": -0.37483841891464925,
+            "positive": 7.236291722298967e-05
+          },
+          "any_id_switch": {
+            "contributed": 1,
+            "restored": 0,
+            "signed": -9.537828857685635e-06,
+            "negative": -9.537848225040298e-06,
+            "positive": 1.9367354662566615e-11
+          },
+          "end_active": {
+            "contributed": 1,
+            "restored": 1,
+            "signed": -0.3747617688221643,
+            "negative": -0.3748341317200199,
+            "positive": 7.2362897855635e-05
+          },
+          "end_other": {
+            "contributed": 1,
+            "restored": 0,
+            "signed": -4.287175262022605e-06,
+            "negative": -4.287194629377268e-06,
+            "positive": 1.9367354662566618e-11
+          }
+        }
+      },
+      "FREE": {
+        "n": 2,
+        "histories": 1,
+        "parents": 1,
+        "physical": {
+          "FREE/FREE": 2
+        },
+        "touch": {
+          "none": 2
+        },
+        "penetration": {
+          "none": 2
+        },
+        "present": {
+          "projected_active": 0,
+          "projected_other": 2,
+          "swept_active": 0,
+          "swept_other": 0,
+          "swept_other_unchanged": 0,
+          "top_active": 0,
+          "top_other": 2,
+          "top_other_unchanged": 2,
+          "other_and_active_restores": 0,
+          "unchanged_other_and_active_restores": 0
+        },
+        "removal": {
+          "always_active": {
+            "contributed": 2,
+            "restored": 2,
+            "signed": -0.46422705681936854,
+            "negative": -0.4643105535304002,
+            "positive": 8.349671103169645e-05
+          },
+          "switch_active": {
+            "contributed": 2,
+            "restored": 0,
+            "signed": -1.57773298932949e-05,
+            "negative": -1.5777364647880347e-05,
+            "positive": 3.475458544742617e-11
+          },
+          "never_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0.0,
+            "negative": 0.0,
+            "positive": 0.0
+          },
+          "ever_active": {
+            "contributed": 2,
+            "restored": 2,
+            "signed": -0.4642428341492618,
+            "negative": -0.46432633089504805,
+            "positive": 8.34967457862819e-05
+          },
+          "any_id_switch": {
+            "contributed": 2,
+            "restored": 0,
+            "signed": -1.57773298932949e-05,
+            "negative": -1.5777364647880347e-05,
+            "positive": 3.475458544742617e-11
+          },
+          "end_active": {
+            "contributed": 2,
+            "restored": 2,
+            "signed": -0.4642357381531205,
+            "negative": -0.4643192348641523,
+            "positive": 8.349671103169645e-05
+          },
+          "end_other": {
+            "contributed": 2,
+            "restored": 0,
+            "signed": -7.0959961412802525e-06,
+            "negative": -7.096030895865701e-06,
+            "positive": 3.4754585447426174e-11
+          }
+        }
+      }
+    },
+    "12": {
+      "BLOCK": {
+        "n": 0,
+        "histories": 0,
+        "parents": 0,
+        "physical": {},
+        "touch": {},
+        "penetration": {},
+        "present": {
+          "projected_active": 0,
+          "projected_other": 0,
+          "swept_active": 0,
+          "swept_other": 0,
+          "swept_other_unchanged": 0,
+          "top_active": 0,
+          "top_other": 0,
+          "top_other_unchanged": 0,
+          "other_and_active_restores": 0,
+          "unchanged_other_and_active_restores": 0
+        },
+        "removal": {
+          "always_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "switch_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "never_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "ever_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "any_id_switch": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "end_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          },
+          "end_other": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0,
+            "negative": 0,
+            "positive": 0
+          }
+        }
+      },
+      "FREE": {
+        "n": 2,
+        "histories": 1,
+        "parents": 1,
+        "physical": {
+          "FREE/FREE": 2
+        },
+        "touch": {
+          "none": 2
+        },
+        "penetration": {
+          "none": 2
+        },
+        "present": {
+          "projected_active": 1,
+          "projected_other": 2,
+          "swept_active": 1,
+          "swept_other": 0,
+          "swept_other_unchanged": 0,
+          "top_active": 0,
+          "top_other": 2,
+          "top_other_unchanged": 2,
+          "other_and_active_restores": 0,
+          "unchanged_other_and_active_restores": 0
+        },
+        "removal": {
+          "always_active": {
+            "contributed": 2,
+            "restored": 0,
+            "signed": -6.277401692286134e-05,
+            "negative": -7.025050593899239e-05,
+            "positive": 7.476489016131061e-06
+          },
+          "switch_active": {
+            "contributed": 2,
+            "restored": 2,
+            "signed": -1.3378507894312377,
+            "negative": -1.3378507894312377,
+            "positive": 0.0
+          },
+          "never_active": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0.0,
+            "negative": 0.0,
+            "positive": 0.0
+          },
+          "ever_active": {
+            "contributed": 2,
+            "restored": 2,
+            "signed": -1.3379135634481605,
+            "negative": -1.3379210399371768,
+            "positive": 7.476489016131061e-06
+          },
+          "any_id_switch": {
+            "contributed": 2,
+            "restored": 2,
+            "signed": -1.3378507894312377,
+            "negative": -1.3378507894312377,
+            "positive": 0.0
+          },
+          "end_active": {
+            "contributed": 2,
+            "restored": 2,
+            "signed": -1.3379135634481605,
+            "negative": -1.3379210399371766,
+            "positive": 7.476489016131061e-06
+          },
+          "end_other": {
+            "contributed": 0,
+            "restored": 0,
+            "signed": 0.0,
+            "negative": 0.0,
+            "positive": 0.0
+          }
+        }
+      }
+    }
+  },
+  "scope": "F3 train only. Frozen logit allocation, scoring-only instance categories. Other means a non-target instance. Swept is frozen frame 48 support only.",
+  "threshold": 0.5,
+  "execution": null
+}

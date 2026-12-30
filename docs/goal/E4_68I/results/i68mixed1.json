@@ -1,0 +1,6746 @@
+{
+  "scope": "I4 physical replay with mixed queues. Repeated histories across draws.",
+  "inputs": {
+    "e68update1.requests.csv": "d462034b374736cb4f011da8d0513e8b984ba89d0dcedcdad2a45c56e03e3543",
+    "e68update1.response.csv": "3906d66ce329a0ebe9c42e5edd60f65f320e5a1487595bb43b79eeea3ccbd3c7",
+    "e68live1.reviews.csv": "8dfe67abe848f82904289e746865d0a8cd4a144ffedbc7a0e8c5b697d85fcc24"
+  },
+  "primary": 6804,
+  "models": [
+    6801,
+    6802,
+    6803
+  ],
+  "columns": 3357,
+  "cost": 90,
+  "receipts": "b51ab5f617ba2f1f691f617e5614066462a7c5a35233d368b91aab889ea7beba",
+  "actions": "b622c3ecd78328000f4a1e6de3dfa751acf94b383d8c91e9d68fe3494ff9d410",
+  "draws": {
+    "6804": {
+      "mixed": 4,
+      "rooms": [
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "margin": [
+          12,
+          42,
+          381,
+          60
+        ],
+        "physics_pair": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "signed6801_before_pair": [
+          4,
+          32,
+          399,
+          60
+        ],
+        "signed6801_after_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "signed6801_reject": [
+          12,
+          0,
+          423,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          11,
+          41,
+          383,
+          60
+        ],
+        "geometry6801_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6801_before_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "opposite6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "signed6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6802_reject": [
+          2,
+          8,
+          425,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          1,
+          38,
+          396,
+          60
+        ],
+        "geometry6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6802_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6802_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "opposite6802_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_reject": [
+          5,
+          0,
+          430,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          45,
+          390,
+          60
+        ],
+        "geometry6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6803_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ]
+      }
+    },
+    "6805": {
+      "mixed": 4,
+      "rooms": [
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          10,
+          45,
+          380,
+          60
+        ],
+        "margin": [
+          13,
+          41,
+          381,
+          60
+        ],
+        "physics_pair": [
+          10,
+          45,
+          380,
+          60
+        ],
+        "signed6801_before_pair": [
+          3,
+          33,
+          399,
+          60
+        ],
+        "signed6801_after_pair": [
+          8,
+          30,
+          397,
+          60
+        ],
+        "signed6801_reject": [
+          13,
+          0,
+          422,
+          60
+        ],
+        "signed6801_risk": [
+          1,
+          0,
+          434,
+          60
+        ],
+        "signed6801_decide": [
+          11,
+          41,
+          383,
+          60
+        ],
+        "geometry6801_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6801_before_pair": [
+          6,
+          30,
+          399,
+          60
+        ],
+        "opposite6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "signed6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          31,
+          403,
+          60
+        ],
+        "signed6802_reject": [
+          1,
+          7,
+          427,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          1,
+          38,
+          396,
+          60
+        ],
+        "geometry6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6802_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6802_before_pair": [
+          5,
+          30,
+          400,
+          60
+        ],
+        "opposite6802_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_reject": [
+          6,
+          0,
+          429,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          44,
+          391,
+          60
+        ],
+        "geometry6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6803_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ]
+      }
+    },
+    "6806": {
+      "mixed": 4,
+      "rooms": [
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "margin": [
+          13,
+          41,
+          381,
+          60
+        ],
+        "physics_pair": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "signed6801_before_pair": [
+          3,
+          32,
+          400,
+          60
+        ],
+        "signed6801_after_pair": [
+          8,
+          29,
+          398,
+          60
+        ],
+        "signed6801_reject": [
+          13,
+          0,
+          422,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          9,
+          41,
+          385,
+          60
+        ],
+        "geometry6801_before_pair": [
+          3,
+          29,
+          403,
+          60
+        ],
+        "geometry6801_after_pair": [
+          13,
+          29,
+          393,
+          60
+        ],
+        "opposite6801_before_pair": [
+          6,
+          29,
+          400,
+          60
+        ],
+        "opposite6801_after_pair": [
+          13,
+          29,
+          393,
+          60
+        ],
+        "signed6802_before_pair": [
+          3,
+          29,
+          403,
+          60
+        ],
+        "signed6802_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6802_reject": [
+          1,
+          5,
+          429,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          1,
+          38,
+          396,
+          60
+        ],
+        "geometry6802_before_pair": [
+          2,
+          29,
+          404,
+          60
+        ],
+        "geometry6802_after_pair": [
+          13,
+          29,
+          393,
+          60
+        ],
+        "opposite6802_before_pair": [
+          5,
+          29,
+          401,
+          60
+        ],
+        "opposite6802_after_pair": [
+          3,
+          29,
+          403,
+          60
+        ],
+        "signed6803_before_pair": [
+          2,
+          29,
+          404,
+          60
+        ],
+        "signed6803_after_pair": [
+          2,
+          29,
+          404,
+          60
+        ],
+        "signed6803_reject": [
+          5,
+          0,
+          430,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          43,
+          392,
+          60
+        ],
+        "geometry6803_before_pair": [
+          3,
+          29,
+          403,
+          60
+        ],
+        "geometry6803_after_pair": [
+          13,
+          29,
+          393,
+          60
+        ],
+        "opposite6803_before_pair": [
+          2,
+          29,
+          404,
+          60
+        ],
+        "opposite6803_after_pair": [
+          2,
+          29,
+          404,
+          60
+        ]
+      }
+    },
+    "6807": {
+      "mixed": 4,
+      "rooms": [
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          8,
+          45,
+          382,
+          60
+        ],
+        "margin": [
+          11,
+          42,
+          382,
+          60
+        ],
+        "physics_pair": [
+          8,
+          46,
+          381,
+          60
+        ],
+        "signed6801_before_pair": [
+          4,
+          33,
+          398,
+          60
+        ],
+        "signed6801_after_pair": [
+          8,
+          30,
+          397,
+          60
+        ],
+        "signed6801_reject": [
+          13,
+          0,
+          422,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          11,
+          41,
+          383,
+          60
+        ],
+        "geometry6801_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "geometry6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6801_before_pair": [
+          6,
+          30,
+          399,
+          60
+        ],
+        "opposite6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "signed6802_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6802_after_pair": [
+          2,
+          32,
+          401,
+          60
+        ],
+        "signed6802_reject": [
+          0,
+          7,
+          428,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          1,
+          38,
+          396,
+          60
+        ],
+        "geometry6802_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "geometry6802_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6802_before_pair": [
+          6,
+          30,
+          399,
+          60
+        ],
+        "opposite6802_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6803_after_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6803_reject": [
+          5,
+          0,
+          430,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          43,
+          392,
+          60
+        ],
+        "geometry6803_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "geometry6803_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "opposite6803_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ]
+      }
+    },
+    "6808": {
+      "mixed": 4,
+      "rooms": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          8,
+          45,
+          382,
+          60
+        ],
+        "margin": [
+          13,
+          40,
+          382,
+          60
+        ],
+        "physics_pair": [
+          8,
+          45,
+          382,
+          60
+        ],
+        "signed6801_before_pair": [
+          4,
+          33,
+          398,
+          60
+        ],
+        "signed6801_after_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "signed6801_reject": [
+          12,
+          0,
+          423,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          11,
+          41,
+          383,
+          60
+        ],
+        "geometry6801_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6801_before_pair": [
+          6,
+          30,
+          399,
+          60
+        ],
+        "opposite6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "signed6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6802_after_pair": [
+          2,
+          31,
+          402,
+          60
+        ],
+        "signed6802_reject": [
+          1,
+          6,
+          428,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          0,
+          38,
+          397,
+          60
+        ],
+        "geometry6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6802_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6802_before_pair": [
+          5,
+          30,
+          400,
+          60
+        ],
+        "opposite6802_after_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "signed6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_reject": [
+          5,
+          0,
+          430,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          43,
+          392,
+          60
+        ],
+        "geometry6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6803_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "opposite6803_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ]
+      }
+    },
+    "6809": {
+      "mixed": 4,
+      "rooms": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          8,
+          45,
+          382,
+          60
+        ],
+        "margin": [
+          12,
+          42,
+          381,
+          60
+        ],
+        "physics_pair": [
+          8,
+          46,
+          381,
+          60
+        ],
+        "signed6801_before_pair": [
+          5,
+          34,
+          396,
+          60
+        ],
+        "signed6801_after_pair": [
+          8,
+          30,
+          397,
+          60
+        ],
+        "signed6801_reject": [
+          12,
+          0,
+          423,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          10,
+          41,
+          384,
+          60
+        ],
+        "geometry6801_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6801_before_pair": [
+          8,
+          30,
+          397,
+          60
+        ],
+        "opposite6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "signed6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6802_after_pair": [
+          2,
+          31,
+          402,
+          60
+        ],
+        "signed6802_reject": [
+          0,
+          5,
+          430,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          0,
+          38,
+          397,
+          60
+        ],
+        "geometry6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6802_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6802_before_pair": [
+          5,
+          30,
+          400,
+          60
+        ],
+        "opposite6802_after_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6803_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6803_after_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "signed6803_reject": [
+          5,
+          0,
+          430,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          43,
+          392,
+          60
+        ],
+        "geometry6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6803_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "opposite6803_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ]
+      }
+    },
+    "6810": {
+      "mixed": 4,
+      "rooms": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "margin": [
+          12,
+          42,
+          381,
+          60
+        ],
+        "physics_pair": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "signed6801_before_pair": [
+          2,
+          32,
+          401,
+          60
+        ],
+        "signed6801_after_pair": [
+          7,
+          28,
+          400,
+          60
+        ],
+        "signed6801_reject": [
+          13,
+          0,
+          422,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          11,
+          40,
+          384,
+          60
+        ],
+        "geometry6801_before_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "geometry6801_after_pair": [
+          13,
+          29,
+          393,
+          60
+        ],
+        "opposite6801_before_pair": [
+          5,
+          28,
+          402,
+          60
+        ],
+        "opposite6801_after_pair": [
+          13,
+          28,
+          394,
+          60
+        ],
+        "signed6802_before_pair": [
+          1,
+          28,
+          406,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "signed6802_reject": [
+          0,
+          7,
+          428,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          0,
+          38,
+          397,
+          60
+        ],
+        "geometry6802_before_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "geometry6802_after_pair": [
+          13,
+          29,
+          393,
+          60
+        ],
+        "opposite6802_before_pair": [
+          4,
+          28,
+          403,
+          60
+        ],
+        "opposite6802_after_pair": [
+          1,
+          28,
+          406,
+          60
+        ],
+        "signed6803_before_pair": [
+          2,
+          28,
+          405,
+          60
+        ],
+        "signed6803_after_pair": [
+          1,
+          28,
+          406,
+          60
+        ],
+        "signed6803_reject": [
+          6,
+          0,
+          429,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          44,
+          391,
+          60
+        ],
+        "geometry6803_before_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "geometry6803_after_pair": [
+          13,
+          29,
+          393,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          28,
+          406,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          29,
+          405,
+          60
+        ]
+      }
+    },
+    "6811": {
+      "mixed": 4,
+      "rooms": [
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          8,
+          45,
+          382,
+          60
+        ],
+        "margin": [
+          11,
+          43,
+          381,
+          60
+        ],
+        "physics_pair": [
+          8,
+          45,
+          382,
+          60
+        ],
+        "signed6801_before_pair": [
+          3,
+          33,
+          399,
+          60
+        ],
+        "signed6801_after_pair": [
+          9,
+          30,
+          396,
+          60
+        ],
+        "signed6801_reject": [
+          11,
+          0,
+          424,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          8,
+          40,
+          387,
+          60
+        ],
+        "geometry6801_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "geometry6801_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6801_before_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "opposite6801_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "signed6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6802_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6802_reject": [
+          0,
+          7,
+          428,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          0,
+          38,
+          397,
+          60
+        ],
+        "geometry6802_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "geometry6802_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6802_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "opposite6802_after_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_reject": [
+          6,
+          0,
+          429,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          44,
+          391,
+          60
+        ],
+        "geometry6803_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "geometry6803_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "opposite6803_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ]
+      }
+    },
+    "6812": {
+      "mixed": 4,
+      "rooms": [
+        [
+          2,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "margin": [
+          11,
+          42,
+          382,
+          60
+        ],
+        "physics_pair": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "signed6801_before_pair": [
+          3,
+          31,
+          401,
+          60
+        ],
+        "signed6801_after_pair": [
+          5,
+          29,
+          401,
+          60
+        ],
+        "signed6801_reject": [
+          13,
+          0,
+          422,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          11,
+          40,
+          384,
+          60
+        ],
+        "geometry6801_before_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "geometry6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6801_before_pair": [
+          6,
+          29,
+          400,
+          60
+        ],
+        "opposite6801_after_pair": [
+          13,
+          29,
+          393,
+          60
+        ],
+        "signed6802_before_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6802_reject": [
+          0,
+          6,
+          429,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          0,
+          38,
+          397,
+          60
+        ],
+        "geometry6802_before_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "geometry6802_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6802_before_pair": [
+          4,
+          29,
+          402,
+          60
+        ],
+        "opposite6802_after_pair": [
+          2,
+          29,
+          404,
+          60
+        ],
+        "signed6803_before_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "signed6803_after_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "signed6803_reject": [
+          6,
+          0,
+          429,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          45,
+          390,
+          60
+        ],
+        "geometry6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6803_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ]
+      }
+    },
+    "6813": {
+      "mixed": 4,
+      "rooms": [
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          10,
+          45,
+          380,
+          60
+        ],
+        "margin": [
+          13,
+          41,
+          381,
+          60
+        ],
+        "physics_pair": [
+          10,
+          45,
+          380,
+          60
+        ],
+        "signed6801_before_pair": [
+          3,
+          33,
+          399,
+          60
+        ],
+        "signed6801_after_pair": [
+          8,
+          30,
+          397,
+          60
+        ],
+        "signed6801_reject": [
+          12,
+          0,
+          423,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          9,
+          41,
+          385,
+          60
+        ],
+        "geometry6801_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6801_before_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "opposite6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "signed6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          32,
+          402,
+          60
+        ],
+        "signed6802_reject": [
+          1,
+          6,
+          428,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          1,
+          38,
+          396,
+          60
+        ],
+        "geometry6802_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6802_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6802_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "opposite6802_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_reject": [
+          5,
+          0,
+          430,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          43,
+          392,
+          60
+        ],
+        "geometry6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6803_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ]
+      }
+    },
+    "6814": {
+      "mixed": 4,
+      "rooms": [
+        [
+          6,
+          4
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          7,
+          45,
+          383,
+          60
+        ],
+        "margin": [
+          9,
+          42,
+          384,
+          60
+        ],
+        "physics_pair": [
+          7,
+          45,
+          383,
+          60
+        ],
+        "signed6801_before_pair": [
+          5,
+          34,
+          396,
+          60
+        ],
+        "signed6801_after_pair": [
+          8,
+          30,
+          397,
+          60
+        ],
+        "signed6801_reject": [
+          12,
+          0,
+          423,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          10,
+          41,
+          384,
+          60
+        ],
+        "geometry6801_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "geometry6801_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6801_before_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "opposite6801_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "signed6802_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6802_after_pair": [
+          2,
+          31,
+          402,
+          60
+        ],
+        "signed6802_reject": [
+          0,
+          6,
+          429,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          1,
+          38,
+          396,
+          60
+        ],
+        "geometry6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6802_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6802_before_pair": [
+          5,
+          30,
+          400,
+          60
+        ],
+        "opposite6802_after_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6803_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6803_after_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6803_reject": [
+          5,
+          0,
+          430,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          45,
+          390,
+          60
+        ],
+        "geometry6803_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "geometry6803_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "opposite6803_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ]
+      }
+    },
+    "6815": {
+      "mixed": 4,
+      "rooms": [
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          8,
+          45,
+          382,
+          60
+        ],
+        "margin": [
+          12,
+          41,
+          382,
+          60
+        ],
+        "physics_pair": [
+          8,
+          46,
+          381,
+          60
+        ],
+        "signed6801_before_pair": [
+          2,
+          32,
+          401,
+          60
+        ],
+        "signed6801_after_pair": [
+          8,
+          29,
+          398,
+          60
+        ],
+        "signed6801_reject": [
+          12,
+          0,
+          423,
+          60
+        ],
+        "signed6801_risk": [
+          1,
+          0,
+          434,
+          60
+        ],
+        "signed6801_decide": [
+          9,
+          41,
+          385,
+          60
+        ],
+        "geometry6801_before_pair": [
+          2,
+          29,
+          404,
+          60
+        ],
+        "geometry6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6801_before_pair": [
+          5,
+          29,
+          401,
+          60
+        ],
+        "opposite6801_after_pair": [
+          13,
+          29,
+          393,
+          60
+        ],
+        "signed6802_before_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "signed6802_reject": [
+          1,
+          7,
+          427,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          1,
+          38,
+          396,
+          60
+        ],
+        "geometry6802_before_pair": [
+          2,
+          29,
+          404,
+          60
+        ],
+        "geometry6802_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6802_before_pair": [
+          4,
+          29,
+          402,
+          60
+        ],
+        "opposite6802_after_pair": [
+          3,
+          29,
+          403,
+          60
+        ],
+        "signed6803_before_pair": [
+          2,
+          29,
+          404,
+          60
+        ],
+        "signed6803_after_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "signed6803_reject": [
+          7,
+          0,
+          428,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          45,
+          390,
+          60
+        ],
+        "geometry6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6803_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ]
+      }
+    },
+    "6816": {
+      "mixed": 4,
+      "rooms": [
+        [
+          6,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          7,
+          45,
+          383,
+          60
+        ],
+        "margin": [
+          11,
+          43,
+          381,
+          60
+        ],
+        "physics_pair": [
+          7,
+          46,
+          382,
+          60
+        ],
+        "signed6801_before_pair": [
+          3,
+          33,
+          399,
+          60
+        ],
+        "signed6801_after_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "signed6801_reject": [
+          13,
+          0,
+          422,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          11,
+          41,
+          383,
+          60
+        ],
+        "geometry6801_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6801_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6801_before_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "opposite6801_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "signed6802_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          31,
+          403,
+          60
+        ],
+        "signed6802_reject": [
+          1,
+          6,
+          428,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          0,
+          38,
+          397,
+          60
+        ],
+        "geometry6802_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6802_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6802_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "opposite6802_after_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_reject": [
+          7,
+          0,
+          428,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          44,
+          391,
+          60
+        ],
+        "geometry6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6803_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ]
+      }
+    },
+    "6817": {
+      "mixed": 4,
+      "rooms": [
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "margin": [
+          11,
+          43,
+          381,
+          60
+        ],
+        "physics_pair": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "signed6801_before_pair": [
+          4,
+          33,
+          398,
+          60
+        ],
+        "signed6801_after_pair": [
+          7,
+          29,
+          399,
+          60
+        ],
+        "signed6801_reject": [
+          13,
+          0,
+          422,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          11,
+          40,
+          384,
+          60
+        ],
+        "geometry6801_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6801_before_pair": [
+          6,
+          29,
+          400,
+          60
+        ],
+        "opposite6801_after_pair": [
+          13,
+          29,
+          393,
+          60
+        ],
+        "signed6802_before_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6802_reject": [
+          1,
+          7,
+          427,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          0,
+          38,
+          397,
+          60
+        ],
+        "geometry6802_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6802_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6802_before_pair": [
+          4,
+          29,
+          402,
+          60
+        ],
+        "opposite6802_after_pair": [
+          2,
+          29,
+          404,
+          60
+        ],
+        "signed6803_before_pair": [
+          2,
+          29,
+          404,
+          60
+        ],
+        "signed6803_after_pair": [
+          3,
+          29,
+          403,
+          60
+        ],
+        "signed6803_reject": [
+          5,
+          0,
+          430,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          44,
+          391,
+          60
+        ],
+        "geometry6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6803_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ]
+      }
+    },
+    "6818": {
+      "mixed": 4,
+      "rooms": [
+        [
+          4,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          8,
+          45,
+          382,
+          60
+        ],
+        "margin": [
+          11,
+          43,
+          381,
+          60
+        ],
+        "physics_pair": [
+          8,
+          46,
+          381,
+          60
+        ],
+        "signed6801_before_pair": [
+          2,
+          34,
+          399,
+          60
+        ],
+        "signed6801_after_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "signed6801_reject": [
+          13,
+          0,
+          422,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          10,
+          41,
+          384,
+          60
+        ],
+        "geometry6801_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6801_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6801_before_pair": [
+          6,
+          30,
+          399,
+          60
+        ],
+        "opposite6801_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "signed6802_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6802_reject": [
+          1,
+          7,
+          427,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          0,
+          38,
+          397,
+          60
+        ],
+        "geometry6802_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6802_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6802_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "opposite6802_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_reject": [
+          5,
+          0,
+          430,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          44,
+          391,
+          60
+        ],
+        "geometry6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6803_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ]
+      }
+    },
+    "6819": {
+      "mixed": 4,
+      "rooms": [
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          8,
+          45,
+          382,
+          60
+        ],
+        "margin": [
+          10,
+          43,
+          382,
+          60
+        ],
+        "physics_pair": [
+          8,
+          46,
+          381,
+          60
+        ],
+        "signed6801_before_pair": [
+          4,
+          34,
+          397,
+          60
+        ],
+        "signed6801_after_pair": [
+          8,
+          30,
+          397,
+          60
+        ],
+        "signed6801_reject": [
+          12,
+          0,
+          423,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          11,
+          41,
+          383,
+          60
+        ],
+        "geometry6801_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "geometry6801_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6801_before_pair": [
+          5,
+          30,
+          400,
+          60
+        ],
+        "opposite6801_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "signed6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6802_reject": [
+          1,
+          6,
+          428,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          1,
+          38,
+          396,
+          60
+        ],
+        "geometry6802_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "geometry6802_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6802_before_pair": [
+          6,
+          30,
+          399,
+          60
+        ],
+        "opposite6802_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_reject": [
+          5,
+          0,
+          430,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          44,
+          391,
+          60
+        ],
+        "geometry6803_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "geometry6803_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ]
+      }
+    },
+    "6820": {
+      "mixed": 4,
+      "rooms": [
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "margin": [
+          12,
+          42,
+          381,
+          60
+        ],
+        "physics_pair": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "signed6801_before_pair": [
+          3,
+          33,
+          399,
+          60
+        ],
+        "signed6801_after_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "signed6801_reject": [
+          11,
+          0,
+          424,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          9,
+          40,
+          386,
+          60
+        ],
+        "geometry6801_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6801_before_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "opposite6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "signed6802_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          31,
+          403,
+          60
+        ],
+        "signed6802_reject": [
+          0,
+          7,
+          428,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          1,
+          38,
+          396,
+          60
+        ],
+        "geometry6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6802_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6802_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "opposite6802_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_reject": [
+          5,
+          0,
+          430,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          43,
+          392,
+          60
+        ],
+        "geometry6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6803_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ]
+      }
+    },
+    "6821": {
+      "mixed": 4,
+      "rooms": [
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "margin": [
+          12,
+          42,
+          381,
+          60
+        ],
+        "physics_pair": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "signed6801_before_pair": [
+          3,
+          33,
+          399,
+          60
+        ],
+        "signed6801_after_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "signed6801_reject": [
+          13,
+          0,
+          422,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          1,
+          434,
+          60
+        ],
+        "signed6801_decide": [
+          10,
+          40,
+          385,
+          60
+        ],
+        "geometry6801_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6801_before_pair": [
+          5,
+          30,
+          400,
+          60
+        ],
+        "opposite6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "signed6802_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          33,
+          401,
+          60
+        ],
+        "signed6802_reject": [
+          1,
+          8,
+          426,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          0,
+          38,
+          397,
+          60
+        ],
+        "geometry6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6802_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6802_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "opposite6802_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_reject": [
+          7,
+          0,
+          428,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          43,
+          392,
+          60
+        ],
+        "geometry6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6803_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ]
+      }
+    },
+    "6822": {
+      "mixed": 4,
+      "rooms": [
+        [
+          6,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          10,
+          45,
+          380,
+          60
+        ],
+        "margin": [
+          13,
+          41,
+          381,
+          60
+        ],
+        "physics_pair": [
+          10,
+          45,
+          380,
+          60
+        ],
+        "signed6801_before_pair": [
+          4,
+          33,
+          398,
+          60
+        ],
+        "signed6801_after_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "signed6801_reject": [
+          10,
+          1,
+          424,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          1,
+          434,
+          60
+        ],
+        "signed6801_decide": [
+          9,
+          40,
+          386,
+          60
+        ],
+        "geometry6801_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6801_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6801_before_pair": [
+          5,
+          30,
+          400,
+          60
+        ],
+        "opposite6801_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "signed6802_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6802_reject": [
+          1,
+          6,
+          428,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          0,
+          38,
+          397,
+          60
+        ],
+        "geometry6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6802_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6802_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "opposite6802_after_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6803_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6803_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_reject": [
+          3,
+          0,
+          432,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          45,
+          390,
+          60
+        ],
+        "geometry6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6803_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ]
+      }
+    },
+    "6823": {
+      "mixed": 4,
+      "rooms": [
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "margin": [
+          13,
+          41,
+          381,
+          60
+        ],
+        "physics_pair": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "signed6801_before_pair": [
+          2,
+          33,
+          400,
+          60
+        ],
+        "signed6801_after_pair": [
+          8,
+          30,
+          397,
+          60
+        ],
+        "signed6801_reject": [
+          13,
+          0,
+          422,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          12,
+          40,
+          383,
+          60
+        ],
+        "geometry6801_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6801_before_pair": [
+          5,
+          30,
+          400,
+          60
+        ],
+        "opposite6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "signed6802_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          31,
+          403,
+          60
+        ],
+        "signed6802_reject": [
+          1,
+          6,
+          428,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          0,
+          38,
+          397,
+          60
+        ],
+        "geometry6802_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6802_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6802_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "opposite6802_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_reject": [
+          5,
+          0,
+          430,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          43,
+          392,
+          60
+        ],
+        "geometry6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6803_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ]
+      }
+    },
+    "6824": {
+      "mixed": 4,
+      "rooms": [
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "margin": [
+          13,
+          41,
+          381,
+          60
+        ],
+        "physics_pair": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "signed6801_before_pair": [
+          3,
+          33,
+          399,
+          60
+        ],
+        "signed6801_after_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "signed6801_reject": [
+          13,
+          0,
+          422,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          10,
+          40,
+          385,
+          60
+        ],
+        "geometry6801_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6801_before_pair": [
+          5,
+          30,
+          400,
+          60
+        ],
+        "opposite6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "signed6802_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          31,
+          403,
+          60
+        ],
+        "signed6802_reject": [
+          0,
+          6,
+          429,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          1,
+          38,
+          396,
+          60
+        ],
+        "geometry6802_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6802_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6802_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "opposite6802_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_reject": [
+          6,
+          0,
+          429,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          42,
+          393,
+          60
+        ],
+        "geometry6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6803_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ]
+      }
+    },
+    "6825": {
+      "mixed": 4,
+      "rooms": [
+        [
+          6,
+          1
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          8,
+          45,
+          382,
+          60
+        ],
+        "margin": [
+          13,
+          41,
+          381,
+          60
+        ],
+        "physics_pair": [
+          8,
+          46,
+          381,
+          60
+        ],
+        "signed6801_before_pair": [
+          4,
+          33,
+          398,
+          60
+        ],
+        "signed6801_after_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "signed6801_reject": [
+          12,
+          0,
+          423,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          10,
+          40,
+          385,
+          60
+        ],
+        "geometry6801_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6801_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6801_before_pair": [
+          5,
+          30,
+          400,
+          60
+        ],
+        "opposite6801_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "signed6802_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6802_reject": [
+          1,
+          6,
+          428,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          0,
+          38,
+          397,
+          60
+        ],
+        "geometry6802_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6802_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6802_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "opposite6802_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_reject": [
+          6,
+          0,
+          429,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          43,
+          392,
+          60
+        ],
+        "geometry6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6803_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ]
+      }
+    },
+    "6826": {
+      "mixed": 4,
+      "rooms": [
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          8,
+          45,
+          382,
+          60
+        ],
+        "margin": [
+          12,
+          40,
+          383,
+          60
+        ],
+        "physics_pair": [
+          8,
+          45,
+          382,
+          60
+        ],
+        "signed6801_before_pair": [
+          3,
+          33,
+          399,
+          60
+        ],
+        "signed6801_after_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "signed6801_reject": [
+          12,
+          0,
+          423,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          9,
+          41,
+          385,
+          60
+        ],
+        "geometry6801_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6801_before_pair": [
+          5,
+          30,
+          400,
+          60
+        ],
+        "opposite6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "signed6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          31,
+          403,
+          60
+        ],
+        "signed6802_reject": [
+          0,
+          7,
+          428,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          1,
+          38,
+          396,
+          60
+        ],
+        "geometry6802_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6802_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6802_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "opposite6802_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_reject": [
+          5,
+          0,
+          430,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          42,
+          393,
+          60
+        ],
+        "geometry6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6803_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ]
+      }
+    },
+    "6827": {
+      "mixed": 4,
+      "rooms": [
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          10,
+          45,
+          380,
+          60
+        ],
+        "margin": [
+          10,
+          43,
+          382,
+          60
+        ],
+        "physics_pair": [
+          10,
+          45,
+          380,
+          60
+        ],
+        "signed6801_before_pair": [
+          5,
+          34,
+          396,
+          60
+        ],
+        "signed6801_after_pair": [
+          8,
+          30,
+          397,
+          60
+        ],
+        "signed6801_reject": [
+          13,
+          0,
+          422,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          11,
+          41,
+          383,
+          60
+        ],
+        "geometry6801_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "geometry6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6801_before_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "opposite6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "signed6802_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6802_after_pair": [
+          2,
+          32,
+          401,
+          60
+        ],
+        "signed6802_reject": [
+          1,
+          5,
+          429,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          0,
+          37,
+          398,
+          60
+        ],
+        "geometry6802_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "geometry6802_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6802_before_pair": [
+          6,
+          30,
+          399,
+          60
+        ],
+        "opposite6802_after_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6803_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6803_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_reject": [
+          5,
+          0,
+          430,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          44,
+          391,
+          60
+        ],
+        "geometry6803_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "geometry6803_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "opposite6803_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ]
+      }
+    },
+    "6828": {
+      "mixed": 3,
+      "rooms": [
+        [
+          4,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "upper": 59,
+      "result": {
+        "removed": [
+          7,
+          45,
+          383,
+          60
+        ],
+        "margin": [
+          11,
+          40,
+          384,
+          60
+        ],
+        "physics_pair": [
+          7,
+          45,
+          383,
+          60
+        ],
+        "signed6801_before_pair": [
+          3,
+          31,
+          401,
+          60
+        ],
+        "signed6801_after_pair": [
+          6,
+          29,
+          400,
+          60
+        ],
+        "signed6801_reject": [
+          11,
+          0,
+          424,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          9,
+          41,
+          385,
+          60
+        ],
+        "geometry6801_before_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "geometry6801_after_pair": [
+          11,
+          29,
+          395,
+          60
+        ],
+        "opposite6801_before_pair": [
+          4,
+          29,
+          402,
+          60
+        ],
+        "opposite6801_after_pair": [
+          11,
+          29,
+          395,
+          60
+        ],
+        "signed6802_before_pair": [
+          2,
+          29,
+          404,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "signed6802_reject": [
+          1,
+          7,
+          427,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          1,
+          38,
+          396,
+          60
+        ],
+        "geometry6802_before_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "geometry6802_after_pair": [
+          11,
+          29,
+          395,
+          60
+        ],
+        "opposite6802_before_pair": [
+          4,
+          29,
+          402,
+          60
+        ],
+        "opposite6802_after_pair": [
+          2,
+          29,
+          404,
+          60
+        ],
+        "signed6803_before_pair": [
+          2,
+          29,
+          404,
+          60
+        ],
+        "signed6803_after_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "signed6803_reject": [
+          6,
+          0,
+          429,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          43,
+          392,
+          60
+        ],
+        "geometry6803_before_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "geometry6803_after_pair": [
+          11,
+          29,
+          395,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          29,
+          405,
+          60
+        ]
+      }
+    },
+    "6829": {
+      "mixed": 4,
+      "rooms": [
+        [
+          7,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "upper": 59,
+      "result": {
+        "removed": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "margin": [
+          11,
+          42,
+          382,
+          60
+        ],
+        "physics_pair": [
+          9,
+          45,
+          381,
+          60
+        ],
+        "signed6801_before_pair": [
+          3,
+          33,
+          399,
+          60
+        ],
+        "signed6801_after_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "signed6801_reject": [
+          12,
+          0,
+          423,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          10,
+          41,
+          384,
+          60
+        ],
+        "geometry6801_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6801_after_pair": [
+          11,
+          30,
+          394,
+          60
+        ],
+        "opposite6801_before_pair": [
+          6,
+          30,
+          399,
+          60
+        ],
+        "opposite6801_after_pair": [
+          11,
+          30,
+          394,
+          60
+        ],
+        "signed6802_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          32,
+          402,
+          60
+        ],
+        "signed6802_reject": [
+          0,
+          8,
+          427,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          0,
+          38,
+          397,
+          60
+        ],
+        "geometry6802_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "geometry6802_after_pair": [
+          11,
+          30,
+          394,
+          60
+        ],
+        "opposite6802_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "opposite6802_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_reject": [
+          6,
+          0,
+          429,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          44,
+          391,
+          60
+        ],
+        "geometry6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6803_after_pair": [
+          11,
+          30,
+          394,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ]
+      }
+    },
+    "6830": {
+      "mixed": 4,
+      "rooms": [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          8,
+          45,
+          382,
+          60
+        ],
+        "margin": [
+          10,
+          43,
+          382,
+          60
+        ],
+        "physics_pair": [
+          8,
+          47,
+          380,
+          60
+        ],
+        "signed6801_before_pair": [
+          4,
+          33,
+          398,
+          60
+        ],
+        "signed6801_after_pair": [
+          8,
+          30,
+          397,
+          60
+        ],
+        "signed6801_reject": [
+          12,
+          0,
+          423,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          10,
+          41,
+          384,
+          60
+        ],
+        "geometry6801_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6801_before_pair": [
+          8,
+          30,
+          397,
+          60
+        ],
+        "opposite6801_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "signed6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6802_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6802_reject": [
+          0,
+          6,
+          429,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          0,
+          38,
+          397,
+          60
+        ],
+        "geometry6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6802_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6802_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "opposite6802_after_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_after_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6803_reject": [
+          7,
+          0,
+          428,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          45,
+          390,
+          60
+        ],
+        "geometry6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6803_after_pair": [
+          13,
+          30,
+          392,
+          60
+        ],
+        "opposite6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "opposite6803_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ]
+      }
+    },
+    "6831": {
+      "mixed": 4,
+      "rooms": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "upper": 59,
+      "result": {
+        "removed": [
+          8,
+          45,
+          382,
+          60
+        ],
+        "margin": [
+          12,
+          40,
+          383,
+          60
+        ],
+        "physics_pair": [
+          8,
+          45,
+          382,
+          60
+        ],
+        "signed6801_before_pair": [
+          4,
+          34,
+          397,
+          60
+        ],
+        "signed6801_after_pair": [
+          8,
+          30,
+          397,
+          60
+        ],
+        "signed6801_reject": [
+          10,
+          0,
+          425,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          9,
+          40,
+          386,
+          60
+        ],
+        "geometry6801_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6801_after_pair": [
+          11,
+          30,
+          394,
+          60
+        ],
+        "opposite6801_before_pair": [
+          5,
+          30,
+          400,
+          60
+        ],
+        "opposite6801_after_pair": [
+          11,
+          30,
+          394,
+          60
+        ],
+        "signed6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          32,
+          402,
+          60
+        ],
+        "signed6802_reject": [
+          1,
+          7,
+          427,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          0,
+          38,
+          397,
+          60
+        ],
+        "geometry6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6802_after_pair": [
+          11,
+          30,
+          394,
+          60
+        ],
+        "opposite6802_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "opposite6802_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6803_reject": [
+          5,
+          0,
+          430,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          43,
+          392,
+          60
+        ],
+        "geometry6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "geometry6803_after_pair": [
+          11,
+          30,
+          394,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ]
+      }
+    },
+    "6832": {
+      "mixed": 4,
+      "rooms": [
+        [
+          6,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          8,
+          45,
+          382,
+          60
+        ],
+        "margin": [
+          12,
+          42,
+          381,
+          60
+        ],
+        "physics_pair": [
+          8,
+          46,
+          381,
+          60
+        ],
+        "signed6801_before_pair": [
+          4,
+          34,
+          397,
+          60
+        ],
+        "signed6801_after_pair": [
+          8,
+          30,
+          397,
+          60
+        ],
+        "signed6801_reject": [
+          10,
+          0,
+          425,
+          60
+        ],
+        "signed6801_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6801_decide": [
+          9,
+          40,
+          386,
+          60
+        ],
+        "geometry6801_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "geometry6801_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6801_before_pair": [
+          7,
+          30,
+          398,
+          60
+        ],
+        "opposite6801_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "signed6802_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6802_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6802_reject": [
+          0,
+          6,
+          429,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          0,
+          38,
+          397,
+          60
+        ],
+        "geometry6802_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "geometry6802_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6802_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "opposite6802_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_before_pair": [
+          3,
+          30,
+          402,
+          60
+        ],
+        "signed6803_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "signed6803_reject": [
+          4,
+          0,
+          431,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          44,
+          391,
+          60
+        ],
+        "geometry6803_before_pair": [
+          4,
+          30,
+          401,
+          60
+        ],
+        "geometry6803_after_pair": [
+          12,
+          30,
+          393,
+          60
+        ],
+        "opposite6803_before_pair": [
+          2,
+          30,
+          403,
+          60
+        ],
+        "opposite6803_after_pair": [
+          2,
+          30,
+          403,
+          60
+        ]
+      }
+    },
+    "6833": {
+      "mixed": 4,
+      "rooms": [
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "upper": 60,
+      "result": {
+        "removed": [
+          10,
+          45,
+          380,
+          60
+        ],
+        "margin": [
+          11,
+          43,
+          381,
+          60
+        ],
+        "physics_pair": [
+          10,
+          45,
+          380,
+          60
+        ],
+        "signed6801_before_pair": [
+          4,
+          33,
+          398,
+          60
+        ],
+        "signed6801_after_pair": [
+          8,
+          29,
+          398,
+          60
+        ],
+        "signed6801_reject": [
+          13,
+          0,
+          422,
+          60
+        ],
+        "signed6801_risk": [
+          1,
+          0,
+          434,
+          60
+        ],
+        "signed6801_decide": [
+          11,
+          40,
+          384,
+          60
+        ],
+        "geometry6801_before_pair": [
+          3,
+          29,
+          403,
+          60
+        ],
+        "geometry6801_after_pair": [
+          11,
+          29,
+          395,
+          60
+        ],
+        "opposite6801_before_pair": [
+          7,
+          29,
+          399,
+          60
+        ],
+        "opposite6801_after_pair": [
+          11,
+          29,
+          395,
+          60
+        ],
+        "signed6802_before_pair": [
+          2,
+          29,
+          404,
+          60
+        ],
+        "signed6802_after_pair": [
+          1,
+          30,
+          404,
+          60
+        ],
+        "signed6802_reject": [
+          1,
+          8,
+          426,
+          60
+        ],
+        "signed6802_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6802_decide": [
+          1,
+          38,
+          396,
+          60
+        ],
+        "geometry6802_before_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "geometry6802_after_pair": [
+          11,
+          29,
+          395,
+          60
+        ],
+        "opposite6802_before_pair": [
+          3,
+          29,
+          403,
+          60
+        ],
+        "opposite6802_after_pair": [
+          3,
+          29,
+          403,
+          60
+        ],
+        "signed6803_before_pair": [
+          3,
+          29,
+          403,
+          60
+        ],
+        "signed6803_after_pair": [
+          3,
+          29,
+          403,
+          60
+        ],
+        "signed6803_reject": [
+          6,
+          0,
+          429,
+          60
+        ],
+        "signed6803_risk": [
+          0,
+          0,
+          435,
+          60
+        ],
+        "signed6803_decide": [
+          0,
+          45,
+          390,
+          60
+        ],
+        "geometry6803_before_pair": [
+          3,
+          29,
+          403,
+          60
+        ],
+        "geometry6803_after_pair": [
+          11,
+          29,
+          395,
+          60
+        ],
+        "opposite6803_before_pair": [
+          1,
+          29,
+          405,
+          60
+        ],
+        "opposite6803_after_pair": [
+          1,
+          29,
+          405,
+          60
+        ]
+      }
+    }
+  },
+  "format": [
+    "new_reject",
+    "free_pass",
+    "pending",
+    "pending_contact"
+  ]
+}

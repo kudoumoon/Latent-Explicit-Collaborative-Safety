@@ -1,0 +1,2037 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "census": {
+    "n": 1326,
+    "danger": 345,
+    "free": 977,
+    "contact": 4
+  },
+  "disputed": {
+    "n": 46,
+    "danger": 24,
+    "free": 20,
+    "contact": 2
+  },
+  "center": {
+    "n": 28,
+    "danger": 13,
+    "free": 15,
+    "contact": 0
+  },
+  "offline_any_address": {
+    "hit": {
+      "n": 31,
+      "danger": 16,
+      "free": 15,
+      "contact": 0
+    },
+    "source": {
+      "n": 7,
+      "danger": 7,
+      "free": 0,
+      "contact": 0
+    },
+    "static": {
+      "n": 0,
+      "danger": 0,
+      "free": 0,
+      "contact": 0
+    },
+    "sync": {
+      "n": 9,
+      "danger": 9,
+      "free": 0,
+      "contact": 0
+    },
+    "new_projection": {
+      "n": 3,
+      "danger": 3,
+      "free": 0,
+      "contact": 0
+    }
+  },
+  "methods": {
+    "geometry": {
+      "tickets": 46,
+      "extra_depth": 6578,
+      "depth_bytes": 26312,
+      "mask_bytes": 6578,
+      "valid": 6578,
+      "payload_bytes": 32890,
+      "empty": 0,
+      "partial": 0,
+      "events": {
+        "hit": {
+          "n": 31,
+          "danger": 16,
+          "free": 15,
+          "contact": 0
+        },
+        "sync": {
+          "n": 8,
+          "danger": 8,
+          "free": 0,
+          "contact": 0
+        },
+        "source": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "static": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "sync_added": {
+          "n": 8,
+          "danger": 8,
+          "free": 0,
+          "contact": 0
+        },
+        "source_added": {
+          "n": 1,
+          "danger": 1,
+          "free": 0,
+          "contact": 0
+        },
+        "static_added": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "new_projection": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "no_projection": {
+          "n": 15,
+          "danger": 8,
+          "free": 5,
+          "contact": 2
+        },
+        "annotated": {
+          "n": 8,
+          "danger": 8,
+          "free": 0,
+          "contact": 0
+        },
+        "hit_and_annotated": {
+          "n": 4,
+          "danger": 4,
+          "free": 0,
+          "contact": 0
+        },
+        "annotated_without_hit": {
+          "n": 4,
+          "danger": 4,
+          "free": 0,
+          "contact": 0
+        },
+        "new_projection_and_annotated": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "new_projection_without_annotation": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "hit_and_sync": {
+          "n": 4,
+          "danger": 4,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "shadow": {
+        "alerts": 267,
+        "missed": 162,
+        "false_free": 82,
+        "false_contact": 2
+      },
+      "shadow_vs_center": {
+        "gained": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "shadow_vs_a": {
+        "gained": {
+          "n": 25,
+          "danger": 12,
+          "free": 13,
+          "contact": 0
+        },
+        "lost": {
+          "n": 15,
+          "danger": 8,
+          "free": 5,
+          "contact": 2
+        },
+        "net": {
+          "n": 10,
+          "danger": 4,
+          "free": 8,
+          "contact": -2
+        }
+      },
+      "shadow_vs_b": {
+        "gained": {
+          "n": 6,
+          "danger": 4,
+          "free": 2,
+          "contact": 0
+        },
+        "lost": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": 6,
+          "danger": 4,
+          "free": 2,
+          "contact": 0
+        }
+      },
+      "parents": [
+        {
+          "group": 0,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 2,
+          "shadow": {
+            "alerts": 15,
+            "missed": 16,
+            "false_free": 1,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 1,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 5,
+            "missed": 1,
+            "false_free": 3,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 2,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 3,
+          "shadow": {
+            "alerts": 21,
+            "missed": 9,
+            "false_free": 1,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 3,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 6,
+            "missed": 13,
+            "false_free": 1,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 4,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 31,
+            "missed": 27,
+            "false_free": 0,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 5,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 33,
+            "missed": 12,
+            "false_free": 24,
+            "false_contact": 1
+          }
+        },
+        {
+          "group": 6,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 3,
+            "missed": 1,
+            "false_free": 0,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 7,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 2,
+          "shadow": {
+            "alerts": 26,
+            "missed": 16,
+            "false_free": 3,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 8,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 31,
+            "missed": 18,
+            "false_free": 13,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 9,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 19,
+            "missed": 14,
+            "false_free": 4,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 10,
+          "new_projection": {
+            "n": 3,
+            "danger": 3,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 28,
+            "missed": 10,
+            "false_free": 3,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 11,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 1,
+          "shadow": {
+            "alerts": 19,
+            "missed": 19,
+            "false_free": 2,
+            "false_contact": 1
+          }
+        },
+        {
+          "group": 12,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 30,
+            "missed": 6,
+            "false_free": 27,
+            "false_contact": 0
+          }
+        }
+      ]
+    },
+    "reply_hit": {
+      "tickets": 46,
+      "extra_depth": 6578,
+      "depth_bytes": 26312,
+      "mask_bytes": 6578,
+      "valid": 6578,
+      "payload_bytes": 32890,
+      "empty": 0,
+      "partial": 0,
+      "events": {
+        "hit": {
+          "n": 26,
+          "danger": 12,
+          "free": 14,
+          "contact": 0
+        },
+        "sync": {
+          "n": 6,
+          "danger": 6,
+          "free": 0,
+          "contact": 0
+        },
+        "source": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "static": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "sync_added": {
+          "n": 6,
+          "danger": 6,
+          "free": 0,
+          "contact": 0
+        },
+        "source_added": {
+          "n": 1,
+          "danger": 1,
+          "free": 0,
+          "contact": 0
+        },
+        "static_added": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "new_projection": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "no_projection": {
+          "n": 18,
+          "danger": 11,
+          "free": 5,
+          "contact": 2
+        },
+        "annotated": {
+          "n": 6,
+          "danger": 6,
+          "free": 0,
+          "contact": 0
+        },
+        "hit_and_annotated": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "annotated_without_hit": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "new_projection_and_annotated": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "new_projection_without_annotation": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "hit_and_sync": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "shadow": {
+        "alerts": 264,
+        "missed": 165,
+        "false_free": 82,
+        "false_contact": 2
+      },
+      "shadow_vs_center": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "shadow_vs_a": {
+        "gained": {
+          "n": 25,
+          "danger": 12,
+          "free": 13,
+          "contact": 0
+        },
+        "lost": {
+          "n": 18,
+          "danger": 11,
+          "free": 5,
+          "contact": 2
+        },
+        "net": {
+          "n": 7,
+          "danger": 1,
+          "free": 8,
+          "contact": -2
+        }
+      },
+      "shadow_vs_b": {
+        "gained": {
+          "n": 3,
+          "danger": 1,
+          "free": 2,
+          "contact": 0
+        },
+        "lost": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": 3,
+          "danger": 1,
+          "free": 2,
+          "contact": 0
+        }
+      },
+      "parents": [
+        {
+          "group": 0,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 1,
+          "shadow": {
+            "alerts": 15,
+            "missed": 16,
+            "false_free": 1,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 1,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 5,
+            "missed": 1,
+            "false_free": 3,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 2,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 3,
+          "shadow": {
+            "alerts": 21,
+            "missed": 9,
+            "false_free": 1,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 3,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 6,
+            "missed": 13,
+            "false_free": 1,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 4,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 31,
+            "missed": 27,
+            "false_free": 0,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 5,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 33,
+            "missed": 12,
+            "false_free": 24,
+            "false_contact": 1
+          }
+        },
+        {
+          "group": 6,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 3,
+            "missed": 1,
+            "false_free": 0,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 7,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 1,
+          "shadow": {
+            "alerts": 26,
+            "missed": 16,
+            "false_free": 3,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 8,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 31,
+            "missed": 18,
+            "false_free": 13,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 9,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 19,
+            "missed": 14,
+            "false_free": 4,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 10,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 25,
+            "missed": 13,
+            "false_free": 3,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 11,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 1,
+          "shadow": {
+            "alerts": 19,
+            "missed": 19,
+            "false_free": 2,
+            "false_contact": 1
+          }
+        },
+        {
+          "group": 12,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 30,
+            "missed": 6,
+            "false_free": 27,
+            "false_contact": 0
+          }
+        }
+      ]
+    },
+    "gap_geometry": {
+      "tickets": 46,
+      "extra_depth": 6578,
+      "depth_bytes": 26312,
+      "mask_bytes": 6578,
+      "valid": 6578,
+      "payload_bytes": 32890,
+      "empty": 0,
+      "partial": 0,
+      "events": {
+        "hit": {
+          "n": 29,
+          "danger": 15,
+          "free": 14,
+          "contact": 0
+        },
+        "sync": {
+          "n": 7,
+          "danger": 7,
+          "free": 0,
+          "contact": 0
+        },
+        "source": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "static": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "sync_added": {
+          "n": 7,
+          "danger": 7,
+          "free": 0,
+          "contact": 0
+        },
+        "source_added": {
+          "n": 1,
+          "danger": 1,
+          "free": 0,
+          "contact": 0
+        },
+        "static_added": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "new_projection": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "no_projection": {
+          "n": 15,
+          "danger": 8,
+          "free": 5,
+          "contact": 2
+        },
+        "annotated": {
+          "n": 7,
+          "danger": 7,
+          "free": 0,
+          "contact": 0
+        },
+        "hit_and_annotated": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "annotated_without_hit": {
+          "n": 4,
+          "danger": 4,
+          "free": 0,
+          "contact": 0
+        },
+        "new_projection_and_annotated": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "new_projection_without_annotation": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "hit_and_sync": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "shadow": {
+        "alerts": 267,
+        "missed": 162,
+        "false_free": 82,
+        "false_contact": 2
+      },
+      "shadow_vs_center": {
+        "gained": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "shadow_vs_a": {
+        "gained": {
+          "n": 25,
+          "danger": 12,
+          "free": 13,
+          "contact": 0
+        },
+        "lost": {
+          "n": 15,
+          "danger": 8,
+          "free": 5,
+          "contact": 2
+        },
+        "net": {
+          "n": 10,
+          "danger": 4,
+          "free": 8,
+          "contact": -2
+        }
+      },
+      "shadow_vs_b": {
+        "gained": {
+          "n": 6,
+          "danger": 4,
+          "free": 2,
+          "contact": 0
+        },
+        "lost": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": 6,
+          "danger": 4,
+          "free": 2,
+          "contact": 0
+        }
+      },
+      "parents": [
+        {
+          "group": 0,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 1,
+          "shadow": {
+            "alerts": 15,
+            "missed": 16,
+            "false_free": 1,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 1,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 5,
+            "missed": 1,
+            "false_free": 3,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 2,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 3,
+          "shadow": {
+            "alerts": 21,
+            "missed": 9,
+            "false_free": 1,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 3,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 6,
+            "missed": 13,
+            "false_free": 1,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 4,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 31,
+            "missed": 27,
+            "false_free": 0,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 5,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 33,
+            "missed": 12,
+            "false_free": 24,
+            "false_contact": 1
+          }
+        },
+        {
+          "group": 6,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 3,
+            "missed": 1,
+            "false_free": 0,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 7,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 2,
+          "shadow": {
+            "alerts": 26,
+            "missed": 16,
+            "false_free": 3,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 8,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 31,
+            "missed": 18,
+            "false_free": 13,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 9,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 19,
+            "missed": 14,
+            "false_free": 4,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 10,
+          "new_projection": {
+            "n": 3,
+            "danger": 3,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 28,
+            "missed": 10,
+            "false_free": 3,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 11,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 1,
+          "shadow": {
+            "alerts": 19,
+            "missed": 19,
+            "false_free": 2,
+            "false_contact": 1
+          }
+        },
+        {
+          "group": 12,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 30,
+            "missed": 6,
+            "false_free": 27,
+            "false_contact": 0
+          }
+        }
+      ]
+    },
+    "gap_reply": {
+      "tickets": 46,
+      "extra_depth": 6578,
+      "depth_bytes": 26312,
+      "mask_bytes": 6578,
+      "valid": 6578,
+      "payload_bytes": 32890,
+      "empty": 0,
+      "partial": 0,
+      "events": {
+        "hit": {
+          "n": 28,
+          "danger": 13,
+          "free": 15,
+          "contact": 0
+        },
+        "sync": {
+          "n": 7,
+          "danger": 7,
+          "free": 0,
+          "contact": 0
+        },
+        "source": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "static": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "sync_added": {
+          "n": 7,
+          "danger": 7,
+          "free": 0,
+          "contact": 0
+        },
+        "source_added": {
+          "n": 1,
+          "danger": 1,
+          "free": 0,
+          "contact": 0
+        },
+        "static_added": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "new_projection": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "no_projection": {
+          "n": 18,
+          "danger": 11,
+          "free": 5,
+          "contact": 2
+        },
+        "annotated": {
+          "n": 7,
+          "danger": 7,
+          "free": 0,
+          "contact": 0
+        },
+        "hit_and_annotated": {
+          "n": 4,
+          "danger": 4,
+          "free": 0,
+          "contact": 0
+        },
+        "annotated_without_hit": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "new_projection_and_annotated": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "new_projection_without_annotation": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "hit_and_sync": {
+          "n": 4,
+          "danger": 4,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "shadow": {
+        "alerts": 264,
+        "missed": 165,
+        "false_free": 82,
+        "false_contact": 2
+      },
+      "shadow_vs_center": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "shadow_vs_a": {
+        "gained": {
+          "n": 25,
+          "danger": 12,
+          "free": 13,
+          "contact": 0
+        },
+        "lost": {
+          "n": 18,
+          "danger": 11,
+          "free": 5,
+          "contact": 2
+        },
+        "net": {
+          "n": 7,
+          "danger": 1,
+          "free": 8,
+          "contact": -2
+        }
+      },
+      "shadow_vs_b": {
+        "gained": {
+          "n": 3,
+          "danger": 1,
+          "free": 2,
+          "contact": 0
+        },
+        "lost": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": 3,
+          "danger": 1,
+          "free": 2,
+          "contact": 0
+        }
+      },
+      "parents": [
+        {
+          "group": 0,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 2,
+          "shadow": {
+            "alerts": 15,
+            "missed": 16,
+            "false_free": 1,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 1,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 5,
+            "missed": 1,
+            "false_free": 3,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 2,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 3,
+          "shadow": {
+            "alerts": 21,
+            "missed": 9,
+            "false_free": 1,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 3,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 6,
+            "missed": 13,
+            "false_free": 1,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 4,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 31,
+            "missed": 27,
+            "false_free": 0,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 5,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 33,
+            "missed": 12,
+            "false_free": 24,
+            "false_contact": 1
+          }
+        },
+        {
+          "group": 6,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 3,
+            "missed": 1,
+            "false_free": 0,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 7,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 1,
+          "shadow": {
+            "alerts": 26,
+            "missed": 16,
+            "false_free": 3,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 8,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 31,
+            "missed": 18,
+            "false_free": 13,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 9,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 19,
+            "missed": 14,
+            "false_free": 4,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 10,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 25,
+            "missed": 13,
+            "false_free": 3,
+            "false_contact": 0
+          }
+        },
+        {
+          "group": 11,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 1,
+          "shadow": {
+            "alerts": 19,
+            "missed": 19,
+            "false_free": 2,
+            "false_contact": 1
+          }
+        },
+        {
+          "group": 12,
+          "new_projection": {
+            "n": 0,
+            "danger": 0,
+            "free": 0,
+            "contact": 0
+          },
+          "sync": 0,
+          "shadow": {
+            "alerts": 30,
+            "missed": 6,
+            "false_free": 27,
+            "false_contact": 0
+          }
+        }
+      ]
+    }
+  },
+  "vs_geometry": {
+    "reply_hit": {
+      "hit": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 5,
+          "danger": 4,
+          "free": 1,
+          "contact": 0
+        },
+        "net": {
+          "n": -5,
+          "danger": -4,
+          "free": -1,
+          "contact": 0
+        }
+      },
+      "new_projection": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": -3,
+          "danger": -3,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "sync": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 2,
+          "danger": 2,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": -2,
+          "danger": -2,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "source": {
+        "gained": {
+          "n": 1,
+          "danger": 1,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 1,
+          "danger": 1,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "static": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "hit_and_annotated": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 1,
+          "danger": 1,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": -1,
+          "danger": -1,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "shadow": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": -3,
+          "danger": -3,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "different_address": 36
+    },
+    "gap_geometry": {
+      "hit": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 2,
+          "danger": 1,
+          "free": 1,
+          "contact": 0
+        },
+        "net": {
+          "n": -2,
+          "danger": -1,
+          "free": -1,
+          "contact": 0
+        }
+      },
+      "new_projection": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "sync": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 1,
+          "danger": 1,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": -1,
+          "danger": -1,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "source": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "static": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "hit_and_annotated": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 1,
+          "danger": 1,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": -1,
+          "danger": -1,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "shadow": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "different_address": 19
+    },
+    "gap_reply": {
+      "hit": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": -3,
+          "danger": -3,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "new_projection": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": -3,
+          "danger": -3,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "sync": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 1,
+          "danger": 1,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": -1,
+          "danger": -1,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "source": {
+        "gained": {
+          "n": 1,
+          "danger": 1,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 1,
+          "danger": 1,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "static": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "hit_and_annotated": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "shadow": {
+        "gained": {
+          "n": 0,
+          "danger": 0,
+          "free": 0,
+          "contact": 0
+        },
+        "lost": {
+          "n": 3,
+          "danger": 3,
+          "free": 0,
+          "contact": 0
+        },
+        "net": {
+          "n": -3,
+          "danger": -3,
+          "free": 0,
+          "contact": 0
+        }
+      },
+      "different_address": 17
+    }
+  },
+  "matched_i3": {
+    "tickets": 46,
+    "depth_before": 19734,
+    "depth_after": 6578,
+    "before_payload_bytes": 98670,
+    "after_payload_bytes": 32890,
+    "same_projection": true,
+    "same_shadow": true
+  },
+  "decision": null,
+  "execution": null,
+  "files": {
+    "i3_plans.csv": "41f23f396b739e53b56d836b770b644c1f08672d7ff659d1b3154f4e10c8a501",
+    "plans.csv": "af790aa91b332470b949342066396ca2e68d3d5484670d7a55fb27462ea8e06a",
+    "receipts.csv": "ae86efe7f20e318a1375822e9924da7e6e7ba0985139bca4a09222654841af7b",
+    "actions.csv": "2437b535bee0d5375107a339f5ff7a35ac68b958f954b54a254b815f677d3056"
+  },
+  "public": "4c92345ce3c101508e6085e6be28bfb63a9804305a0b9b7d8713101de2fe02bb",
+  "target": "435769cb5f77ea1b8788a00dbb408ec5f95a7aa72ef9906432ceaf7af058e333",
+  "predictions": "d2cbffb757bf44ca9fb819120dd406cdabd9afe95df3b37a7f2c7dc0a232210f",
+  "g4": "3376f7290548036a85bfb7da541fb4b36981706682512612a3f6093f4993e135",
+  "replies": "b9ecdedd6447af9be123d4eb55e8d901ce2ded1e0a41ad30920585c17147008d",
+  "review": "be78d3f63b357333fea7d8ae8afd6adc09f9a3185420516b5db7ce97774e3c93",
+  "authentication": {
+    "files": 78,
+    "depth_mask_bytes_hashed": 2146445184,
+    "lineage": 13,
+    "trajectories": 13,
+    "calibration": 39
+  },
+  "fee": 143,
+  "frames": [
+    48
+  ],
+  "scope": "F3 training disagreements. One paid frame. Shared pre-existing centers 36, 42, 48.",
+  "cost": "Logical source depth and bool mask bytes, including missing. Excludes headers and I/O.",
+  "proxy": "Only frame 48 noncenters. Co-occurrence within a patch is not pixel identity.",
+  "limits": "Projection is advisory only. No refutation, permission or physical execution."
+}

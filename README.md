@@ -18,6 +18,8 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.68-I · 持续危险与局部物证保护**](docs/goal/E4_68I/README.md)　同价预警救回 5 个扩展候选，原指令仍漏 3 个危险。逐帧核查 143 次共同漏警，并单独验证受控物理判决。
+
 [**E4.68-H5 · 核心机制选型与主实验准备**](docs/goal/E4_68H5/README.md)　保留跨时提名、独立预警与按段核验。补读四址新增两次预警，未通过替换测试。[主实验设计](docs/goal/E4_68H5/main.md) · [复算与审查](docs/goal/E4_68H5/audit.md)
 
 [**E4.68-H · 补查之后，风险判断为什么没变？**](docs/goal/E4_68H/README.md)　比较相对安全关系、逐来源撤销与单动作检索。保留局部物理核验，尚未验证执行收益。[逐例反证](docs/goal/E4_68H/cases.md) · [复现与审查](docs/goal/E4_68H/reproduce.md)
