@@ -26,6 +26,30 @@ def example(width=0.):
 
 
 class TestSharedLoss(unittest.TestCase):
+    def test_asymmetric_intervals_against_scalar_four_cell_arithmetic(self):
+        p = example()
+        rng = np.random.default_rng(608)
+        low = rng.uniform(-.2, .7, p.lower.shape)
+        high = low + rng.uniform(0., .04, low.shape)
+        p = replace(p, lower=low, upper=high)
+        d = rng.uniform(.1, .9, sp.GRID)
+        errors, signs = [], []
+        for i, k in ((0, 1), (0, 2), (1, 2)):
+            for a, b in PAIRS:
+                for j in (7, 13):
+                    err = []
+                    for n in np.flatnonzero(p.patch == j):
+                        lo = low[i, a, n] + low[k, b, n] - high[k, a, n] - high[i, b, n]
+                        hi = high[i, a, n] + high[k, b, n] - low[k, a, n] - low[i, b, n]
+                        guess = d[i, a, j] + d[k, b, j] - d[k, a, j] - d[i, b, j]
+                        err.append(max(lo - guess, guess - hi, 0.))
+                        if lo > 0 or hi < 0:
+                            signs.append((guess > 0 and lo > 0) or (guess < 0 and hi < 0))
+                    errors.append(np.mean(err))
+        result = sp.point_stats(d, p)['double']
+        self.assertAlmostEqual(result['mae_mm'], np.mean(errors) * 1000., 11)
+        self.assertEqual((result['sign_n'], result['correct']), (len(signs), sum(signs)))
+
     def test_inverse_multiplicity_coverage_sign_and_zero(self):
         p = example()
         d = np.zeros(sp.GRID)
@@ -154,6 +178,8 @@ def synthetic_pack(root, failure=None):
                 local[1, 0] = 2.e-6
             if failure == 'velocity':
                 vel[2, 0] *= 2
+            if failure == 'reversed':
+                vel *= -1
             if failure == 'pixels':
                 txy[1] = txy[0]
         y, x = txy[:4, 2], txy[:4, 1]
@@ -204,7 +230,7 @@ class TestSharedReader(unittest.TestCase):
     def test_reject_corrupted_identity_and_candidate_mapping(self):
         for fault, error in [('instance', 'active part'), ('keys', 'candidate dispatch'),
                              ('local', 'physical point'), ('velocity', 'candidate velocity'),
-                             ('pixels', 'auxiliary pixels')]:
+                             ('pixels', 'auxiliary pixels'), ('reversed', 'shared part')]:
             with self.subTest(fault=fault), TemporaryDirectory() as temp:
                 root = Path(temp)
                 pin, actions, valid = synthetic_pack(root, fault)
@@ -226,9 +252,24 @@ class TestSharedReader(unittest.TestCase):
                 test = set(loader.call_args.args[1])
                 self.assertEqual(test, set(range(fold, 13, 4)))
                 self.assertEqual(train, set(range(13)) - test)
-            for bad in ([], [1, 1], [-1], [13], [True]):
+            for bad in (4, -1, True):
                 with self.assertRaises(ValueError):
                     sp._fold(bad, True)
+
+    def test_bad_parent_ids_are_rejected_before_access(self):
+        with patch.object(sp, 'Pack') as pack:
+            for bad in ([], [1, 1], [-1], [13], [True]):
+                with self.assertRaisesRegex(ValueError, 'parent allow-list'):
+                    sp.load_points(None, bad, None, None)
+            pack.assert_not_called()
+
+    def test_training_target_has_no_pixel_or_instance_metadata(self):
+        p = replace(example(), pixel_depth=np.ones((4, 3)), center_active=np.ones((3, 4), bool))
+        with patch.object(sp, 'load_points', return_value={2: p}):
+            t = sp.load_train_points(None, 1, None, None)[2]
+        self.assertIsNone(t.pixel_depth)
+        self.assertIsNone(t.center_active)
+        np.testing.assert_array_equal(p.patch, t.patch)
 
 
 if __name__ == '__main__':
