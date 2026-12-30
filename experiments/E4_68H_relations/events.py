@@ -30,21 +30,42 @@ def represent(geo, base, state, distances, mode):
     return torch.cat((geo, base[:, :, None, None, None].expand(-1, -1, 4, 2, -1), extra), -1)
 
 
+def schedule(fold):
+    train, test = f.fold_ids(fold)
+    batches = [test, *np.array_split(train, 3)]
+    rows = np.concatenate(batches)
+    f.check(np.array_equal(np.sort(rows), np.arange(39)), 'fold permutation')
+    return batches, np.argsort(rows)
+
+
 @torch.no_grad()
 def frozen(trained, lock, seed, fold, bank, obs, links, ids, device, encoder):
     name = f'{encoder}_{seed}'
     model, test = checkpoint(trained, lock, name, seed, encoder, fold, device, network)
-    states, motion = [], []
-    for rows in np.array_split(np.arange(39), 5):
+    def compute(rows):
         group = obs.subset(rows)
-        st, forecast = model.encode(group, bank[rows] if encoder == "surface" else None, tuple(x[rows] for x in links))
-        states.append(st)
-        motion.append(model.knots(group, st, forecast))
-    states, motion = torch.cat(states), torch.cat(motion)
+        idx = torch.as_tensor(rows, device=device)
+        image = bank.index_select(0, idx) if encoder == 'surface' else None
+        st, forecast = model.encode(group, image, tuple(x[idx] for x in links))
+        return st, model.knots(group, st, forecast)
+
+    # H1 predicted a whole held parent fold at once. Use that same kernel geometry.
+    # Report the previous regrouping error independently without feeding it to training.
+    batches, inverse = schedule(fold)
+    jobs = [compute(rows) for rows in batches]
+    states, motion = [torch.cat(values)[inverse] for values in zip(*jobs)]
     with np.load(trained/f'blind_{name}.npz') as archive:
         for key, tensor in [('motion', motion), ('state', states)]:
-            f.check(np.allclose(tensor[test].cpu().numpy(), archive[key][test], atol=1e-5, rtol=0.),
-                    'replay drift')
+            f.check(np.array_equal(tensor[test].cpu().numpy(), archive[key][test]),
+                    f'whole-fold replay drift {encoder} {seed} {fold} {key}')
+    if fold == 0 and seed == 6802:
+        old = [compute(rows) for rows in np.array_split(np.arange(39), 5)]
+        for tag, values, reference in zip(('state', 'motion'), zip(*old), (states, motion)):
+            err = abs(torch.cat(values)[test]-reference[test])
+            print('regrouped', encoder, tag, err.max().item(), (err > 1.e-5).sum().item(),
+                  'whole_fold_exact', flush=True)
+        del old
+    del jobs
     # Signed-learning H1 representations are always from THIS outer fold.
     h = torch.arange(39, device=device)[:, None]
     center = obs.center[h, ids][:, None]

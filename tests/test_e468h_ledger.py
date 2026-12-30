@@ -85,3 +85,11 @@ class TestLedger(unittest.TestCase):
         self.assertFalse(t[0, 0, 0, :, 3].any())
         self.assertTrue(t[0, 0, 1:, :, 3].all())
         self.assertFalse(t[..., 4].any())
+
+    def test_replay_preserves_exact_h1_folds(self):
+        for fold in range(4):
+            chunks, restore = e.schedule(fold)
+            train, test = m.f.fold_ids(fold)
+            np.testing.assert_array_equal(chunks[0], test)
+            np.testing.assert_array_equal(np.concatenate(chunks[1:]), train)
+            np.testing.assert_array_equal(np.concatenate(chunks)[restore], np.arange(39))
