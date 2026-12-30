@@ -1,6 +1,6 @@
 # E4.68-M · 同一个历史来源如何影响不同动作
 
-[预设和边界](PROTOCOL.md) · [实现](../../../experiments/E4_68M_relations/) · [逐作业回执](results/)
+[阶段性选择与未决问题](Convergence.md) · [预设和边界](PROTOCOL.md) · [实现](../../../experiments/E4_68M_relations/) · [逐作业回执](results/)
 
 ## M1　增加母场景后，物证命中和预警是否同步改善？
 
