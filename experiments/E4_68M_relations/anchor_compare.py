@@ -197,7 +197,7 @@ def main(out, train5, score5, train6, score6, prep, target, owners, group, data)
     seal(out, m5=m5, m6=m6, script=digest(Path(__file__)), files={'cases.npz': pin},
          scope='Post hoc paired F3 train-only OOF estimates. No execution. Only done.json is public.',
          arms=cs.ARMS, seeds=cs.SEEDS, threshold=cs.THRESHOLD, methods=methods,
-         order=['m5', 'm6'], states=STATES,
+         version_order=['m5', 'm6'], states=STATES,
          counts='Average probabilities and gaps before scoring. Original is action 0. Gain and loss '
                 'count newly correct and newly incorrect units. Improved, worsened and tied refer '
                 'to net component counts. Macro delta averages supported component accuracy changes. '

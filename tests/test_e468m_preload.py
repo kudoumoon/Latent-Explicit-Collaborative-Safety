@@ -1,6 +1,6 @@
 import unittest
 
-from experiments.E4_68M_relations.capture import ready_memory
+from experiments.E4_68M_relations.capture import phase_memory, ready_memory
 
 
 class Preload(unittest.TestCase):
@@ -22,3 +22,18 @@ class Preload(unittest.TestCase):
     def test_telemetry_error_is_fatal(self):
         with self.assertRaisesRegex(RuntimeError, 'sensor'):
             ready_memory(10, 2, [RuntimeError('sensor')], lambda: (11, 20))
+
+
+class Transition(unittest.TestCase):
+    def test_dit_can_wait_without_retrying_vision(self):
+        sizes, steps = iter([(7, 20), (9, 20), (10, 20)]), []
+        self.assertEqual(phase_memory(10, [], sizes.__next__, steps.append), 10)
+        self.assertEqual(steps, [1, 1])
+
+    def test_monitor_failure_during_wait(self):
+        fail = []
+        with self.assertRaisesRegex(RuntimeError, 'sensor'):
+            phase_memory(10, fail, lambda: (8, 20),
+                         lambda t: fail.append(RuntimeError('sensor')))
+        with self.assertRaisesRegex(ValueError, 'invalid phase'):
+            phase_memory(21, [], lambda: (8, 20))

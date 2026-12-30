@@ -65,6 +65,23 @@ def ready_memory(required, wait, failed, sample, sleep=time.sleep):
     raise ValueError('admission')
 
 
+def phase_memory(required, failed, sample, sleep=time.sleep):
+    """Wait with the DiT weights still on CPU. Never retry a failed computation."""
+    elapsed = 0
+    while True:
+        if failed:
+            raise failed[0]
+        free, total = sample()
+        check(0 < required <= total, 'invalid phase admission')
+        if free >= required:
+            print('transition ready', elapsed, free, required, flush=True)
+            return free
+        if elapsed % 60 == 0:
+            print('waiting for DiT', elapsed, free, required, flush=True)
+        sleep(1)
+        elapsed += 1
+
+
 @torch.no_grad()
 def main(out, root, pin, cache, start, end, failed):
     import world_models.hy_worldplay as hy
@@ -110,6 +127,7 @@ def main(out, root, pin, cache, start, end, failed):
     del vae, vision
     gc.collect()
     torch.cuda.empty_cache()
+    phase_memory(cap, failed, torch.cuda.mem_get_info)
     dit.to(device)
     records = {}
     size = 0
