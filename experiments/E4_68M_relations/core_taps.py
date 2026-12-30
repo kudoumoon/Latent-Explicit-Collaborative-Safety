@@ -96,13 +96,23 @@ def main(out, prep, cap):
 
 
 @torch.no_grad()
-def load(folder, device):
+def load(folder, device, *, producer=None):
     """Read only the pinned cache. Reproduce F.hidden's per-layer float32 norms."""
     folder = Path(folder)
     manifest = folder/'done.json'
     check(not manifest.is_symlink(), 'cache receipt path')
-    meta = json.loads(manifest.read_bytes())
-    check(all(meta[k] == v for k, v in identity().items()), 'cache edition')
+    raw = manifest.read_bytes()
+    meta = json.loads(raw)
+    expected = identity()
+    if producer is not None:
+        # The sealed F3 cache predates M3's revised capture validator. Bind its
+        # entire receipt, both original producers, and the current tensor layout.
+        check(producer == 'm68taps1' and
+              digest(raw) == '3ce25c98c4c05bcaa8229feeeeee0cbc105e2c0033b57def4b5095c6cdb3ce4d',
+              'pinned F3 receipt')
+        expected.update(script='037572f617f4d5780a24a200fe4957a4b29398ea99a69f9390f0d49306ba52ed',
+                        reader='2e72f1894c17c7a4a14f58a4780d705b62796854a330db9b64cb0b72b8d7c28e')
+    check(all(meta[k] == v for k, v in expected.items()), 'cache edition')
     names = [f'{i:03d}.pt' for i in range(w.BATCH)]
     check(set(meta['files']) == set(meta['sources']) == set(names)
           and sum((folder/name).stat().st_size for name in names) == meta['bytes'],

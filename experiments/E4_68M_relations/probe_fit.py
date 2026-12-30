@@ -188,7 +188,7 @@ def main(out, data, group, prep, cap, target, owners, field, geo, reference, clo
     code = truth(target, owners)
     with np.load(prep/'public.npz') as src:
         measured = view(src, device)
-    bank = core_taps.load(cache, device)
+    bank = core_taps.load(cache, device, producer='m68taps1')
     files, curves = {}, {}
     for seed in f.SEEDS:
         fixed = curve.anchor(reference, receipt, seed)

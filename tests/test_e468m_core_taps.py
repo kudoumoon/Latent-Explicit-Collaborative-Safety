@@ -99,6 +99,13 @@ class CoreTaps(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'cache digest'):
             c.load(self.out, 'cpu')
 
+    def test_explicit_archive_rejects_every_other_receipt(self):
+        self.fixture()
+        c.main(self.out, self.prep, self.cap)
+        for version in ('m68taps1', 'other'):
+            with self.assertRaisesRegex(ValueError, 'pinned F3 receipt'):
+                c.load(self.out, 'cpu', producer=version)
+
     def test_reserve_before_reading_any_input(self):
         self.space.return_value = SimpleNamespace(free=50*2**30 + 1)
         with self.assertRaisesRegex(ValueError, 'disk reserve'):
