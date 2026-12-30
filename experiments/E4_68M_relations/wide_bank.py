@@ -25,6 +25,11 @@ def _records(folder, start, pin, sources, cameras):
     end = start + BATCH
     check((seal['input'], seal['start'], seal['end']) == (pin, start, end)
           and set(seal['records']) == set(sources), f'capture manifest {start}:{end}')
+    stream = 'equivalence' in seal
+    if stream:
+        from .stream_kv import verify_gate
+        check(start >= 117, 'unexpected modified capture')
+        verify_gate(folder,seal)
     frames = FULL if start == 0 else list(TAPS)
     rows = []
     for i in range(start, end):
@@ -37,7 +42,8 @@ def _records(folder, start, pin, sources, cameras):
         check(m['index'] == key and m['source'] == sources[key], 'capture source ' + key)
         check(m['slots'] == len(frames) and m['frame_ids'] == frames
               and (start == 0 or m['source_slots'] == len(FULL))
-              and m['native_repeat'] is (i == start), 'capture clock or pilot ' + key)
+              and m['native_repeat'] is (i == start and not stream)
+              and (m.get('stream_repeat') is (i == start) if stream else 'stream_repeat' not in m), 'capture clock or pilot ' + key)
         check(np.array_equal(m['model_k'], cameras[i]), 'capture camera ' + key)
         # Compact captures retain only three of the four native tail slots.
         # Their original tail digest is covered by the sealed metadata.

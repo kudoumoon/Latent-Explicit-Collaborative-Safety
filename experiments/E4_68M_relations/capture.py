@@ -1,6 +1,6 @@
 """E4.68-M. Capture a new Diverse batch and retain only F's five training taps.
 
-Arguments are OUT DATA/sensors INDEX_SHA256 E452_PACK START END. The 39 F3
+Arguments are OUT DATA/sensors INDEX_SHA256 E452_PACK START END [ORIGINAL_F_CAPTURE]. The 39 F3
 histories already have a capture. Only the four subsequent batches are valid.
 """
 import gc
@@ -83,12 +83,18 @@ def phase_memory(required, failed, sample, sleep=time.sleep):
 
 
 @torch.no_grad()
-def main(out, root, pin, cache, start, end, failed):
+def main(out, root, pin, cache, start, end, failed, reference=None):
     import world_models.hy_worldplay as hy
     base = Path(os.environ['A'])
     check(Path(hy.__file__).resolve() == (base/NPW/'world_models/hy_worldplay.py').resolve(),
           'adapter path')
     jobs = manifest(root, pin, start, end)
+    stream = reference is not None
+    if stream:
+        from . import stream_kv
+        check(start>=117, 'only missing batches')
+        source0 = json.loads((root/'index.json').read_bytes())['000']
+        original = stream_kv.reference(base,reference,source0)
     check(not (out/'done.json').exists() and not any(out.glob('*.partial'))
           and not any(out.glob('*.pt')) and not any(out.glob('[0-9][0-9][0-9].json')),
           'output exists')
@@ -113,7 +119,8 @@ def main(out, root, pin, cache, start, end, failed):
     del head
     torch.cuda.empty_cache()
     stage = {}
-    for i, source in jobs.items():
+    sequence = {'000':source0,**jobs} if stream else jobs
+    for i, source in sequence.items():
         if failed:
             raise failed[0]
         sensor = root/(i+'.npz')
@@ -131,7 +138,7 @@ def main(out, root, pin, cache, start, end, failed):
     dit.to(device)
     records = {}
     size = 0
-    for i, source in jobs.items():
+    for i, source in sequence.items():
         if failed:
             raise failed[0]
         check(shutil.disk_usage(out).free > RESERVE, 'disk reserve')
@@ -139,7 +146,18 @@ def main(out, root, pin, cache, start, end, failed):
         visual = restore(bundle, device)
         args = (hy, dit, text, visual, path, k, device, points)
         pilot = i == f'{start:03d}'
-        state = collect(dit, lambda: context(*args), bundle[0][0], pilot)
+        if stream:
+            def write_only():
+                return stream_kv.inspect_write(dit.double_blocks,lambda:context(*args))
+            state = collect(dit,write_only,bundle[0][0],pilot)
+            if i=='000':
+                gate = stream_kv.certify(state,reference,original,bundle[1],k)
+                store(out/'equivalence.json',gate)
+                print('equal F3 000',clock_row(t0),flush=True)
+                del bundle,visual,args,state
+                continue
+        else:
+            state = collect(dit, lambda: context(*args), bundle[0][0], pilot)
         tail = tensor_sha(state['H'][-4:])
         taps = compact(state)
         del visual, args, state
@@ -149,20 +167,23 @@ def main(out, root, pin, cache, start, end, failed):
         meta = out/(i+'.json')
         store(meta, dict(index=i, source=source, slots=len(TAPS), frame_ids=TAPS,
                          source_slots=13, model_k=k.tolist(), visual=bundle[1],
-                         native_repeat=pilot, tail=tail, sha=sha(dest),
+                         native_repeat=pilot and not stream, tail=tail, sha=sha(dest),
+                         **(dict(stream_repeat=pilot) if stream else {}),
                          bytes=dest.stat().st_size, **clock_row(t0)))
         records[i] = sha(meta)
         print('sealed', i, len(records), size, clock_row(t0), flush=True)
         del bundle, taps
     check(not stage and records.keys() == jobs.keys(), 'incomplete records')
-    return dict(input=pin, start=start, end=end, records=records, bytes=size)
+    return dict(input=pin, start=start, end=end, records=records, bytes=size,
+                **(dict(equivalence=sha(out/'equivalence.json')) if stream else {}))
 
 
 if __name__ == '__main__':
-    folder, source, pin, cache, start, end = sys.argv[1:]
+    folder, source, pin, cache, start, end, *extra = sys.argv[1:]
+    check(len(extra)<=1,'optional reference folder')
     out, root = Path(folder), Path(source)
     check(not out.resolve().is_relative_to(root.resolve()), 'separate capture directory')
     os.umask(0o077)
     with telemetry(out) as failure:
-        seal = main(out, root, pin, Path(cache), int(start), int(end), failure)
+        seal = main(out, root, pin, Path(cache), int(start), int(end), failure, Path(extra[0]) if extra else None)
     store(out/'done.json', seal)
