@@ -56,11 +56,15 @@ def checkpoint(folder, meta, arm, seed, fold, device):
 
 def swap_pair(net, bank, x, h, k, masks):
     image = exchange(bank[[h, k]], masks['matched'], masks['clear'])
-    # Each copy retains both receiving histories' original sensors and transport.
-    pred = net(image, tuple(v[[h, k]*3] for v in x))
-    p = torch.cat((pred['risk'].sigmoid()[..., None], pred['logp'].exp(),
-                   pred['fixed'][..., None], pred['risk'][..., None]), -1)
-    z = p.reshape(3, 2, *p.shape[1:]).cpu().numpy()
+    # Keep the same two batch positions under all treatments. Repeated inputs
+    # in distinct vector lanes can differ at the last bit even with no HY.
+    inputs = tuple(v[[h, k]] for v in x)
+    records = []
+    for block in image.split(2):
+        pred = net(block, inputs)
+        records.append(torch.cat((pred['risk'].sigmoid()[..., None], pred['logp'].exp(),
+                                  pred['fixed'][..., None], pred['risk'][..., None]), -1))
+    z = torch.stack(records).cpu().numpy()
     f.check(np.isfinite(z).all() and (z[..., 5] == z[:1, ..., 5]).all(), 'fixed path drift')
     if net.arm == 'geometry':
         f.check((z == z[:1]).all(), 'geometry control changed')
@@ -89,7 +93,7 @@ def replay(folder, meta, arm, seed, common, edges, bank, cases):
     f.check((seen == 1).all() and len(rows) == len(cases), 'missing OOF replay')
     z = np.stack([rows[j] for j in range(len(cases))])
     ids = np.asarray([[r[1], r[2]] for r in cases])
-    # Batch size six may change the last bits. Always subtract the same-batch baseline.
+    # Batch size two may change the last bits. Always subtract the same-batch baseline.
     drift = {}
     for key, actual in [('risk', z[:, 0, ..., 0]), ('state', z[:, 0, ..., 1:5])]:
         expected = saved[key][ids]
