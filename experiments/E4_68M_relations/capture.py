@@ -50,6 +50,21 @@ def compact(state):
     return {key: state[key][SLOTS] for key in LAYERS}
 
 
+def ready_memory(required, wait, failed, sample, sleep=time.sleep):
+    """Only before loading weights. Do not restart or shorten any capture."""
+    check(0 <= wait <= 90 and required > 0, 'preload recheck range')
+    for elapsed in range(wait + 1):
+        if failed:
+            raise failed[0]
+        free, total = sample()
+        if free >= required:
+            return free, total
+        print('below admission', elapsed, free, required, flush=True)
+        if elapsed < wait:
+            sleep(1)
+    raise ValueError('admission')
+
+
 @torch.no_grad()
 def main(out, root, pin, cache, start, end, failed):
     import world_models.hy_worldplay as hy
@@ -68,8 +83,9 @@ def main(out, root, pin, cache, start, end, failed):
     torch.backends.cudnn.allow_tf32 = False
     check(torch.cuda.device_count() == 1, 'device binding')
     device = torch.device('cuda')
-    free, total = torch.cuda.mem_get_info()
     cap, required = (int(os.environ[k])*2**20 for k in ('CAP_MIB', 'START_MIB'))
+    wait = int(os.environ.get('E468M_WAIT_FOR_FREE_SECONDS', '0'))
+    free, total = ready_memory(required, wait, failed, torch.cuda.mem_get_info)
     check(0 < cap <= required <= free, 'admission')
     torch.cuda.set_per_process_memory_fraction(cap/total)
     t0 = time.monotonic()
