@@ -13,6 +13,17 @@ from .model import Evidence, Design
 MODES = ('source', 'union', 'sever', 'geo', 'mean', 'roll')
 
 
+CHAIN = {'chain': 'source', 'product': 'source', 'maskmax': 'source',
+         'chain_geo': 'geo', 'chain_mean': 'mean', 'chain_roll': 'roll', 'chain_sever': 'sever'}
+
+
+def reduce_risk(fixed, moving, arm):
+    if arm not in CHAIN or arm == 'maskmax':
+        return torch.maximum(fixed, moving)
+    # P(F or A) = P(F) + (1-P(F)) P(A | not F).
+    return torch.logsumexp(torch.stack((fixed, moving, fixed + moving)), 0)
+
+
 def references(x, device):
     """H5's four signed support fields before its spatial maximum. No paid pixels."""
     z = x['z'][:, ray.FRAMES].reshape(39, 3, -1)
@@ -69,6 +80,8 @@ def association(site, votes, motion):
 
 class Competition(Evidence):
     def __init__(self, mode, channels=6144, width=12):
+        self.rule = mode
+        mode = CHAIN.get(mode, mode)
         if mode not in MODES:
             raise ValueError(mode)
         content = {'geo': 'geometry', 'mean': 'global'}.get(mode, 'local')
@@ -95,8 +108,8 @@ class Competition(Evidence):
 
         independent = conditional(average)
         active = independent if self.arm == 'sever' else conditional(local)
-        risk = torch.maximum(fixed, active)
-        return (risk, *out[1:6], fixed, active, torch.maximum(fixed, independent))
+        risk = reduce_risk(fixed, active, self.rule)
+        return (risk, *out[1:6], fixed, active, reduce_risk(fixed, independent, self.rule))
 
 
 def objective(out, labels, mode):
@@ -106,6 +119,10 @@ def objective(out, labels, mode):
     logits = torch.stack(out[6:8], -1)
     if mode == 'union':
         target = labels[0].unsqueeze(-1).expand_as(target)
-    terms = F.binary_cross_entropy_with_logits(logits, target, reduction='none').mean((0, 1))
+    errors = F.binary_cross_entropy_with_logits(logits, target, reduction='none')
+    terms = errors.mean((0, 1))
+    if mode in CHAIN and mode != 'product':
+        mask = 1.-target[..., 0]
+        terms = torch.stack((terms[0], (mask*errors[..., 1]).sum()/mask.sum()))
     total = base + terms.mean()
     return total, torch.cat((parts, terms.detach(), (out[6] >= out[7]).float().mean().view(1)))

@@ -11,7 +11,7 @@ from experiments.E4_68F_relations import learn as f
 from experiments.E4_68F_relations.closest import geometry as prior
 from experiments.E4_68G_relations.feedback import supervision as replies
 from experiments.E4_68G_relations.mapped import same_fold, inputs, setup
-from .relation import Competition, MODES, references, objective
+from .relation import CHAIN, Competition, MODES, references, objective
 
 
 def fit(out, mode, seed, fold, obs, bank, target, feedback, owner, device):
@@ -35,7 +35,7 @@ def fit(out, mode, seed, fold, obs, bank, target, feedback, owner, device):
         net.reply.bias.copy_(torch.logit(labels[3].float().mean((0, 1, 2)), eps=1.e-6))
     opt = torch.optim.AdamW(net.parameters(), lr=.003, weight_decay=.01)
     rng = np.random.default_rng(seed+fold)
-    trace = []
+    trace, batches = [], []
     for epoch in range(f.EPOCHS):
         terms = []
         for batch in np.array_split(rng.permutation(len(train)//3), 3):
@@ -43,7 +43,9 @@ def fit(out, mode, seed, fold, obs, bank, target, feedback, owner, device):
             selected = ids[local]
             sample = tuple(x.index_select(0, selected) for x in obs)
             supervised = tuple(a.index_select(0, local) for a in labels)
-            h = None if mode == 'geo' else bank.index_select(0, selected)
+            h = None if mode in ('geo', 'chain_geo') else bank.index_select(0, selected)
+            if mode in CHAIN:
+                batches.append([epoch, int((supervised[4][..., 0] == 0).sum()), len(local)*34])
             opt.zero_grad(set_to_none=True)
             value, parts = objective(net(h, sample), supervised, mode)
             value.backward()
@@ -55,12 +57,12 @@ def fit(out, mode, seed, fold, obs, bank, target, feedback, owner, device):
     prefix = f'{mode}_{seed}_{fold}'
     with (out / (prefix+'.pt')).open('xb') as file:
         torch.save(dict(state=net.state_dict(), seed=seed, mode=mode, fold=fold,
-                        train=train.tolist(), test=test.tolist(), losses=trace), file)
+                        train=train.tolist(), test=test.tolist(), losses=trace, batches=batches), file)
     net.eval()
     with torch.no_grad():
         selected = torch.as_tensor(test, device=device)
         sample = tuple(x.index_select(0, selected) for x in obs)
-        h = None if mode == 'geo' else bank.index_select(0, selected)
+        h = None if mode in ('geo', 'chain_geo') else bank.index_select(0, selected)
         r, site, _, _, _, _, fixed, active, unpaired = net(h, sample)
         f.check(torch.allclose(fixed, fixed[::3].repeat_interleave(3, dim=0), atol=1e-6, rtol=0),
                 'motion entered stationary component')
@@ -98,7 +100,7 @@ def main(out, prep, target, capture, mapper, feedback, owner, modes):
     files, report = {}, {}
     f.check(modes and len(set(modes)) == len(modes), 'arms')
     for name in modes:
-        source = 'geo' if name == 'geo' else 'hy'
+        source = 'geo' if name in ('geo', 'chain_geo') else 'hy'
         avg = {}
         maps = [same_fold(mapper, seal, source, fold, device) for fold in range(4)]
         for seed in f.SEEDS:
