@@ -92,7 +92,8 @@ def run():
     for a, field, b in [('evaluate','trained','fit'), ('surface_swap','train','fit'),
                         ('events','trained','fit'), ('events','tiles','tiles'),
                         ('replay','trained','events'), ('complement','events','events'),
-                        ('second','trained','complement'), ('bridge','trained','complement')]:
+                        ('second','trained','complement'), ('bridge','trained','complement'),
+                        ('selected','trained','complement'), ('selected','previous','second')]:
         ref(a, field, b)
     check_traces(ok['fit'], data('fit'), 'modes', 60, 10, 5)
     check_traces(ok['events'], data('events'), 'arms', 60, 60, 3)
@@ -139,6 +140,28 @@ def run():
     for m in data('bridge')['methods'].values():
         assert m['sync'] <= data('bridge')['union'] and m['residual'] <= data('bridge')['union_residual']
         warning(m['post'], m['pre'])
+    assert {r['task'] for r in rows if r['exit'] != '0'} == {'h68events1', 'h68bridge1'}
+    assert (data('bridge')['plans']['plans.npz'] == manifests['h68bridge1']['plans.npz']
+            == manifests[ok['bridge']]['plans.npz'])
+    assert data('selected')['cost_per_arm'] == 1326*858
+    assert data('selected')['requests'] == manifests[ok['selected']]['requests.csv']
+    assert data('second')['selections'] == manifests[ok['second']]['selection.csv']
+    for policy, pool in data('selected')['pools'].items():
+        h3 = data('second')['pools'][policy]
+        h4 = pool['selected']
+        assert sum(row['n'] for row in pool['pairs']['by_overlap']) == 90
+        assert h3['two']['reply']['sync'] == h4['shared']['sync']
+        assert h3['two']['original']['sync'] == h4['original']['sync']
+        for item in h4.values():
+            cmp = item['reply_minus']
+            assert sum(item['by_group']) == item['sync'] <= pool['first'] + pool['available']
+            assert h4['reply']['sync'] - item['sync'] == cmp['gain'] - cmp['loss'] == sum(cmp['delta'])
+            assert cmp['gain'] + cmp['loss'] <= item['meaningful'] <= item['switched']
+            warning(item['score'], h3['first'])
+            warning(item['combined'])
+        for shift in pool['shifts'].values():
+            warning(shift['score'], h3['initial'])
+            warning(shift['vs_true'], pool['shifts']['0']['score'])
     print('Public locks and summaries verified.', len(rows), 'runs, 168 trained models.')
 
 

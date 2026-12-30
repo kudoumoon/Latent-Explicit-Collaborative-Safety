@@ -30,7 +30,7 @@ def recount(folder, public=None, everything=False):
         for k in lines:
             assert Path(k).name == k
             if everything or k in ('done.json', 'interventions.csv', 'restore.csv',
-                                   'events.csv', 'selection.csv', 'actions.csv', 'exit'):
+                                   'events.csv', 'selection.csv', 'actions.csv', 'requests.csv', 'exit'):
                 assert digest(data/k) == lines[k], (name, k)
         assert int((data/'exit').read_text()) == 0
         return data, json.loads((data/'done.json').read_text())
@@ -90,7 +90,28 @@ def recount(folder, public=None, everything=False):
             for x in subset:
                 assert 0 < int(x[arm+'_index']) <= 3
                 assert int(x['one']) <= int(x[arm+'_sync']) <= int(x['oracle_sync']) <= int(x['all_hits'])
-    return dict(interventions=2148, restore=5304, scope=len(ledger), warnings=len(actions),
+    sd, selected = load('h68selected1')
+    req = records(sd, 'requests.csv')
+    assert len(req) == 2652
+    for policy, pool in selected['pools'].items():
+        subset = [a for a in req if a['policy'] == policy]
+        assert len(subset) == 1326 and all((int(r['h']), int(r['d'])) == divmod(j, 34)
+                                           for j, r in enumerate(subset))
+        for key, val in pool['selected'].items():
+            assert all(1 <= int(r[key]) <= 3 and r['hit_'+key] in ('0', '1') for r in subset)
+            assert sum(int(r['hit_'+key]) for r in subset) == val['sync']
+            assert sum(r['reply'] != r[key] for r in subset) == val['switched']
+            assert sum(int(r['hit_reply']) > int(r['hit_'+key]) for r in subset) == val['reply_minus']['gain']
+            assert sum(int(r['hit_reply']) < int(r['hit_'+key]) for r in subset) == val['reply_minus']['loss']
+    # Recompute all crossing cases without selecting one side of an error tradeoff.
+    def crosses(row, key):
+        return (float(row[key+'_before']) >= .5) != (float(row[key+'_local']) >= .5)
+    flips = [a for a in actions if crosses(a, 'relation')]
+    assert all(crosses(a, 'relation') == crosses(a, 'swap') for a in actions)
+    assert all(float(a['prior']) >= .5 for a in flips)
+    assert {(int(a['h']), int(a['d'])) for a in flips} == {(33,10), (33,29), (34,10), (34,29)}
+    assert all(float(a['relation_local']) == float(a['relation_first']) for a in flips)
+    return dict(requests=len(req), crossings=len(flips), interventions=2148, restore=5304, scope=len(ledger), warnings=len(actions),
                 selections=len(rows), independent_models=len(report['models']))
 
 

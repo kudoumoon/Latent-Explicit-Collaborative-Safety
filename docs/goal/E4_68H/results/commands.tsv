@@ -1,0 +1,19 @@
+task	package	module	arguments
+h68fit1	E4_68H_relations	fit	OUT F3 f68prep1 f68cap2 f68targ1/targets.npz g68align1 g68observe1
+h68tiles1	E4_68H_relations	tiles	OUT F3 f68prep1/public.npz g68observe1 g68labels1/replies.npz
+h68scope1	E4_68H_relations	scope	OUT f68prep1/public.npz f68targ1/targets.npz h68tiles1 g68labels1/replies.npz g68map1 g68reply4/tickets.csv
+h68test1	E4_68H_relations	test	discover
+h68test2	E4_68H_relations	test	discover
+h68score1	E4_68H_relations	evaluate	OUT F3 f68prep1/public.npz f68targ1/targets.npz h68fit1 g68map1 g68observe1 g68labels1/replies.npz g68surface1
+h68edit1	E4_68G_relations	surface_swap	OUT F3 f68prep1 f68cap2 f68targ1/targets.npz g68align1 h68fit1
+h68events1	E4_68H_relations	events	OUT f68prep1 f68cap2 f68targ1/targets.npz g68align1 h68fit1 h68tiles1
+h68events2	E4_68H_relations	events	OUT f68prep1 f68cap2 f68targ1/targets.npz g68align1 h68fit1 h68tiles1
+h68replay1	E4_68H_relations	replay	OUT f68prep1/public.npz f68targ1/targets.npz h68tiles1 h68events2 g68labels1/replies.npz g68map1 g68reply4/tickets.csv
+h68joint1	E4_68H_relations	complement	OUT f68prep1 f68cap2 f68targ1/targets.npz g68align1 h68fit1 h68tiles1 h68events2 g68reply4/tickets.csv
+h68second1	E4_68H_relations	second	OUT f68targ1/targets.npz h68tiles1 h68joint1 g68labels1/replies.npz g68map1
+h68bridge1	E4_68H_relations	bridge	OUT f68prep1/public.npz f68targ1/targets.npz h68tiles1 h68joint1 g68labels1/replies.npz g68map1 g68reply4/tickets.csv
+h68test3	E4_68H_relations	test	discover
+h68bridge2	E4_68H_relations	bridge	OUT f68prep1/public.npz f68targ1/targets.npz h68tiles1 h68joint1 g68labels1/replies.npz g68map1 g68reply4/tickets.csv
+h68test4	E4_68H_relations	test	discover
+h68selected1	E4_68H_relations	selected	OUT f68prep1/public.npz f68targ1/targets.npz h68tiles1 h68joint1 g68labels1/replies.npz g68map1 h68second1
+h68test5	E4_68H_relations	test	discover

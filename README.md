@@ -18,6 +18,8 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
+[**E4.68-H · 补查之后，风险判断为什么没变？**](docs/goal/E4_68H/README.md)　比较相对安全关系、逐来源撤销与单动作检索。保留局部物理核验，尚未验证执行收益。[逐例反证](docs/goal/E4_68H/cases.md) · [复现与审查](docs/goal/E4_68H/reproduce.md)
+
 [**E4.68-G · 跨时对应和复核能否改变风险判断**](docs/goal/E4_68G/final/README.md)　54 个任务已核验。保留跨时对应与物证复用，暂停替换风险头。[逐例证据](docs/goal/E4_68G/final/cases.md) · [复核与复现](docs/goal/E4_68G/final/review.md)
 
 [**E4.68-G · 历史物证怎样参与动作风险判断**](docs/goal/E4_68G/README.md)　[本轮 Goal](docs/goal/E4_68G/GOAL.md)　动作条件选择、跨时对应、集合风险读出与真实深度复核。首轮 18 项开发快照，后续结果见上方报告。
