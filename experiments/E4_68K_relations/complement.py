@@ -54,7 +54,7 @@ def design(ref, pre, post, mode):
     return np.stack(terms, -1)
 
 
-def fold_predictions(public, book, signals, localized, base_risk, outer, labels, at_train):
+def build_bank(public, book, signals, localized, base_risk, outer, labels, at_train):
     """Reassemble inner predictions. No marginal or H5 coefficient sees its target parent.
 
     G4 itself was fitted on all the outer training parents, also those in an inner split.
@@ -104,6 +104,12 @@ def fold_predictions(public, book, signals, localized, base_risk, outer, labels,
         fits.append(record)
     e.check(all(np.isfinite(x).all() for x in design_bank.values()), 'unfilled row')
     tx = np.flatnonzero(rows == -1)
+    return design_bank, offset, probs, fits, tx, source_y
+
+
+def fold_predictions(public, book, signals, localized, base_risk, outer, labels, at_train):
+    design_bank, offset, probs, fits, tx, source_y = build_bank(
+        public, book, signals, localized, base_risk, outer, labels, at_train)
     coef, pred = {}, {}
     for key in ARMS:
         x = design_bank[key]
@@ -116,7 +122,7 @@ def fold_predictions(public, book, signals, localized, base_risk, outer, labels,
     return pred, dict(coef=coef, nested=fits)
 
 
-def main(out, folder, target, owners, h5, fit):
+def train(out, folder, target, owners, h5, fit, learner):
     e.check(e.digest(folder/'done.json') == FIELD and e.digest(fit/'done.json') == FIT,
             'K1/K2 receipts')
     device = setup()
@@ -141,7 +147,7 @@ def main(out, folder, target, owners, h5, fit):
             x = local_features(gpu, edges, valid)
             data = {k:summarize(gpu['site'], x, k) for k in ('source','roll','sever')}
             data['geo'] = np.zeros_like(data['source'])
-            pred, record = fold_predictions(pub, book, signals, data, fields['risk'], fold, labels, train)
+            pred, record = learner(pub, book, signals, data, fields['risk'], fold, labels, train)
             expected = e.update(fields['risk'][test], delta['paid'][test])
             diff = float(np.max(np.abs(pred['prior']-expected)))
             drift = float(np.max(np.abs(pred['partner']-orig[i,test])))
@@ -158,6 +164,11 @@ def main(out, folder, target, owners, h5, fit):
     with (out/'fits.json').open('x') as fp:
         json.dump(logs, fp, allow_nan=False)
     files['fits.json'] = e.digest(out/'fits.json')
+    return records, files, logs
+
+
+def main(out, folder, target, owners, h5, fit):
+    _, files, _ = train(out, folder, target, owners, h5, fit, fold_predictions)
     e.seal(out, files=files, fields=FIELD, fit=FIT, h5=e.UPDATE, arms=ARMS, seeds=f.SEEDS,
            peak=torch.cuda.max_memory_allocated(), reserved=torch.cuda.max_memory_reserved())
 
