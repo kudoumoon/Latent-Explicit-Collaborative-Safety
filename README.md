@@ -18,9 +18,9 @@
 
 [**项目全景与验证路线**](docs/goal/PROJECT_MAP.md)　·　[阶段验收记录](GOAL_STATUS.md)　·　[证据矩阵](EVIDENCE_MATRIX.md)　·　[选型规范](LECS_Codex_Goal.md)
 
-[**E4.68-G · 跨时对应和复核能否改变风险判断**](docs/goal/E4_68G/final/README.md)　续研报告与可复核的增量记录。
+[**E4.68-G · 跨时对应和复核能否改变风险判断**](docs/goal/E4_68G/final/README.md)　54 个任务已核验。保留跨时对应与物证复用，暂停替换风险头。[逐例证据](docs/goal/E4_68G/final/cases.md) · [复核与复现](docs/goal/E4_68G/final/review.md)
 
-[**E4.68-G · 历史物证怎样参与动作风险判断**](docs/goal/E4_68G/README.md)　[本轮 Goal](docs/goal/E4_68G/GOAL.md)　动作条件选择、跨时对应、集合风险读出与真实深度复核。首轮开发结果及未核验事项。
+[**E4.68-G · 历史物证怎样参与动作风险判断**](docs/goal/E4_68G/README.md)　[本轮 Goal](docs/goal/E4_68G/GOAL.md)　动作条件选择、跨时对应、集合风险读出与真实深度复核。首轮 18 项开发快照，后续结果见上方报告。
 
 [**E4.68-F · 找到的物证，风险判断真的用上了吗？**](docs/goal/E4_68F/README.md)　F3 多层 HY 训练、局部物证干预、跨动作深度回看与独立审查。
 
