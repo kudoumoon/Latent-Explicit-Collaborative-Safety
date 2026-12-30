@@ -2,10 +2,19 @@ import unittest
 
 import numpy as np
 
-from experiments.E4_68H_relations.bridge import choose, extract, MODES
+from experiments.E4_68H_relations.bridge import choose, extract, MODES, pool_union
 
 
 class MixedRetrieval(unittest.TestCase):
+    def test_reference_union_with_overlap(self):
+        ids = np.tile([0, 1, 2, 3, 0, 3, 4, 1], (39, 1))
+        bank = np.zeros((39, 34, 6), bool)
+        bank[0, :4, [0, 2, 4, 5]] = np.eye(4, dtype=bool)
+        self.assertTrue(np.array_equal(pool_union(bank, ids), bank[:, :, :5].any(-1)))
+        ids[0, 2] = ids[0, 1]
+        with self.assertRaises(ValueError):
+            pool_union(bank, ids)
+
     def test_repeated_proposal(self):
         ids = np.tile([0, 1, 2, 3, 0, 3, 4, 1], (39, 1))
         pending = np.zeros((39, 34), bool)

@@ -48,6 +48,12 @@ def extract(array, choice):
     return array[np.arange(39)[:, None], :, choice].swapaxes(1, 2)
 
 
+def pool_union(bank, ids):
+    """Validate the two slates separately. A shared location contributes only once."""
+    f.check(ids.shape == (39, 8), 'two slates of four')
+    return r.take(bank, ids[:, :4]).any(-1) | r.take(bank, ids[:, 4:]).any(-1)
+
+
 def main(out, public, target, tiles, trained, replies, mapped, tickets):
     meta = json.loads((trained/'done.json').read_bytes())
     f.check(meta['tiles'] == f.sha(tiles/'done.json') and meta['target'] == f.sha(target)
@@ -81,7 +87,7 @@ def main(out, public, target, tiles, trained, replies, mapped, tickets):
     ledger = {k: np.concatenate([p[k] for p in pools], axis=2) for k in pools[0] if k != 'ids'}
     with np.load(target) as data:
         tables = r.r.annotations(data)
-    sync = r.take(tables['sync']['noncenter'], ids)
+    sync = pool_union(tables['sync']['noncenter'], ids)
     results, masks = {}, {}
     for name, plan in plans.items():
         address = np.take_along_axis(ids, plan, 1)
@@ -106,7 +112,7 @@ def main(out, public, target, tiles, trained, replies, mapped, tickets):
     for k, s in results.items():
         s['vs_point'] = compare(masks[k], masks['point'])
         s['vs_geometry'] = compare(masks[k], masks['geometry'])
-    upper = sync.any(-1) & y
+    upper = sync & y
     f.check(np.array_equal(upper, masks['point'] | masks['geometry']), 'pool union')
     r.seal(out, plans=files, trained=f.sha(trained/'done.json'), cost=39*4*143*3, methods=results,
            union=int(upper.sum()), union_residual=int((upper & ~base).sum()),
