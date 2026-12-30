@@ -78,17 +78,22 @@ def main(out, prep, cap, mapper, mapped, tiles):
                                    lambda _: Evidence(ARMS['replay']))
             check(digest(mapped/(name+'.npz')) == meta['files'][name+'.npz'], 'prediction receipt')
             parts = []
-            for start in range(0, 39, 3):
-                sl = slice(start, start+3)
+            chunks = [test, *np.array_split(f.fold_ids(fold)[0], 3)]
+            order = np.argsort(np.concatenate(chunks))
+            check(np.array_equal(np.concatenate(chunks)[order], np.arange(39)), 'partition')
+            for indices in chunks:
+                sl = torch.as_tensor(indices, device=device)
                 fields = records(net, bank[sl], tuple(x[sl] for x in common),
                                  tuple(x[sl] for x in edges), motion[sl])
                 parts.append({k: v.cpu().numpy() for k, v in fields.items()
                               if k not in ('lift', 'mass') or seed == f.SEEDS[0]})
-            rows = {k: np.concatenate([p[k] for p in parts]) for k in parts[0]}
+            rows = {k: np.concatenate([p[k] for p in parts])[order] for k in parts[0]}
             with np.load(mapped/(name+'.npz')) as z:
                 err = float(np.abs(rows['risk'][test]-z['risk'][test]).max())
                 drift = float(np.abs(rows['site'][test]-z['site'][test].reshape(len(test), 34, -1)).max())
-            check(err < 3e-6 and drift < 1e-5, 'G4 replay')
+                alarms = int(np.sum((rows['risk'][test] >= .5) != (z['risk'][test] >= .5)))
+                print('replay', fold, seed, err, drift, alarms, flush=True)
+            check(alarms == 0 and err < 3e-6 and drift < 1e-5, 'G4 replay')
             if seed == f.SEEDS[0]:
                 shared = dict(index=edges[0].cpu().numpy(), weight=edges[1].cpu().numpy(),
                               mass=rows.pop('mass'), lift=rows.pop('lift'))
