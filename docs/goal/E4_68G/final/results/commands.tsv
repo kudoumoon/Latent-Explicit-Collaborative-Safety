@@ -30,3 +30,7 @@ g68reply4	feedback	replay F3 g68map1/learned.npz f68targ1/targets.npz g68labels1
 g68reply5	feedback	replay F3 g68map1/geolink.npz f68targ1/targets.npz g68labels1/replies.npz OUT
 g68reply6	feedback	replay F3 g68map1/placed.npz f68targ1/targets.npz g68labels1/replies.npz OUT
 g68comp2	compare	OUT f68min1/done.json f68score0 f68score1 f68score2 f68score3 g68score1 g68score2 g68score3
+g68atlas1	switches	atlas OUT f68targ1/targets.npz g68labels1/replies.npz
+g68paid1	switches	paid OUT f68targ1/targets.npz g68labels1/replies.npz g68fit1/early.npz g68like1/hy.npz g68post1
+g68paid2	switches	paid OUT f68targ1/targets.npz g68labels1/replies.npz g68fit1/early.npz g68like1/depth.npz g68post2
+g68paid3	switches	paid OUT f68targ1/targets.npz g68labels1/replies.npz g68fit1/early.npz g68like1/table.npz g68post3
