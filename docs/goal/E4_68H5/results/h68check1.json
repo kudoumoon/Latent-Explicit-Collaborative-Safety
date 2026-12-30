@@ -1,0 +1,4524 @@
+{
+  "hashes": {
+    "C/c68eval1.actions.csv": "253db6aec9483f77c414c6d25746392b6dfa25945eb134590c909627a3c57220",
+    "C/c68dispatch1.dispatch_requests.csv": "c284039fc15b59cf20e8285a982f85d9cc5aa440978d7bbad423213c82283f6f",
+    "C/gates.csv": "6835da6fdc08d781d373dd0dc788e072ab901c40a0ce8600080aa6888abe6bd7",
+    "D/d68live1.actions.csv": "c91d868858d19536e3098c9e6e68f070821b46c9f610e6a94a32bc85916c1883",
+    "D/d68live1.reviews.csv": "6e168a8f3822c577f299131e06655bd50c2254e2f549cfddcbbe3ab8aab2e83d"
+  },
+  "actions": "e1697f706b70ec857630c7d04bb4af37e84c64e39fc22274508242e183baff15",
+  "static": {
+    "B_geometry6801": {
+      "q": {
+        "cost": 64,
+        "unsafe_passes": 12,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 23,
+        "unsafe_passes": 22,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 10,
+      "family_delta": [
+        -4,
+        0,
+        -2,
+        -17,
+        -11,
+        -7
+      ]
+    },
+    "B_geometry6802": {
+      "q": {
+        "cost": 68,
+        "unsafe_passes": 14,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 34,
+        "unsafe_passes": 24,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 10,
+      "family_delta": [
+        -4,
+        0,
+        0,
+        -17,
+        -6,
+        -7
+      ]
+    },
+    "B_geometry6803": {
+      "q": {
+        "cost": 86,
+        "unsafe_passes": 4,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 36,
+        "unsafe_passes": 24,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 20,
+      "family_delta": [
+        -18,
+        0,
+        -4,
+        -17,
+        -4,
+        -7
+      ]
+    },
+    "B_pixels6801": {
+      "q": {
+        "cost": 85,
+        "unsafe_passes": 2,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 33,
+        "unsafe_passes": 2,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        -17,
+        -12,
+        -9,
+        -5,
+        -1,
+        -8
+      ]
+    },
+    "B_pixels6802": {
+      "q": {
+        "cost": 87,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 39,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        -1,
+        -11,
+        -6,
+        -5,
+        -9,
+        -16
+      ]
+    },
+    "B_pixels6803": {
+      "q": {
+        "cost": 71,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 32,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        -4,
+        -22,
+        -4,
+        0,
+        -9,
+        0
+      ]
+    },
+    "B_wrong6801": {
+      "q": {
+        "cost": 61,
+        "unsafe_passes": 13,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 29,
+        "unsafe_passes": 17,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 4,
+      "family_delta": [
+        -3,
+        -5,
+        -6,
+        -2,
+        -2,
+        -14
+      ]
+    },
+    "B_wrong6802": {
+      "q": {
+        "cost": 100,
+        "unsafe_passes": 4,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 29,
+        "unsafe_passes": 13,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 9,
+      "family_delta": [
+        -6,
+        -6,
+        -20,
+        -7,
+        -18,
+        -14
+      ]
+    },
+    "B_wrong6803": {
+      "q": {
+        "cost": 51,
+        "unsafe_passes": 13,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 16,
+        "unsafe_passes": 18,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 5,
+      "family_delta": [
+        -5,
+        -3,
+        -8,
+        -2,
+        -7,
+        -10
+      ]
+    },
+    "binary6801": {
+      "q": {
+        "cost": 90,
+        "unsafe_passes": 1,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 46,
+        "unsafe_passes": 2,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 1,
+      "family_delta": [
+        0,
+        -1,
+        -12,
+        -7,
+        -2,
+        -22
+      ]
+    },
+    "binary6802": {
+      "q": {
+        "cost": 101,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 59,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        0,
+        0,
+        -1,
+        -13,
+        -13,
+        -15
+      ]
+    },
+    "binary6803": {
+      "q": {
+        "cost": 81,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 31,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        0,
+        -14,
+        0,
+        -24,
+        -10,
+        -2
+      ]
+    },
+    "clearance6801": {
+      "q": {
+        "cost": 90,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 45,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        0,
+        -10,
+        -5,
+        -16,
+        -4,
+        -10
+      ]
+    },
+    "clearance6802": {
+      "q": {
+        "cost": 62,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 28,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        0,
+        -12,
+        0,
+        -7,
+        -8,
+        -7
+      ]
+    },
+    "clearance6803": {
+      "q": {
+        "cost": 105,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 39,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        -20,
+        -9,
+        0,
+        -20,
+        -8,
+        -9
+      ]
+    },
+    "delta6801": {
+      "q": {
+        "cost": 113,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 45,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        0,
+        -5,
+        -15,
+        -19,
+        -7,
+        -22
+      ]
+    },
+    "delta6802": {
+      "q": {
+        "cost": 89,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 49,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        -1,
+        -12,
+        -4,
+        -4,
+        0,
+        -19
+      ]
+    },
+    "delta6803": {
+      "q": {
+        "cost": 89,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 38,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        -2,
+        -13,
+        -2,
+        -10,
+        -13,
+        -11
+      ]
+    },
+    "delta_old6801": {
+      "q": {
+        "cost": 93,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 48,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        -1,
+        0,
+        -13,
+        -8,
+        -4,
+        -19
+      ]
+    },
+    "delta_old6802": {
+      "q": {
+        "cost": 148,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 48,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        -6,
+        -25,
+        -13,
+        -19,
+        -23,
+        -14
+      ]
+    },
+    "delta_old6803": {
+      "q": {
+        "cost": 95,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 28,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        -5,
+        -24,
+        0,
+        -20,
+        -14,
+        -4
+      ]
+    },
+    "geometry6801": {
+      "q": {
+        "cost": 64,
+        "unsafe_passes": 12,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 23,
+        "unsafe_passes": 22,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 10,
+      "family_delta": [
+        -4,
+        0,
+        -2,
+        -17,
+        -11,
+        -7
+      ]
+    },
+    "geometry6802": {
+      "q": {
+        "cost": 68,
+        "unsafe_passes": 14,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 34,
+        "unsafe_passes": 24,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 10,
+      "family_delta": [
+        -4,
+        0,
+        0,
+        -17,
+        -6,
+        -7
+      ]
+    },
+    "geometry6803": {
+      "q": {
+        "cost": 86,
+        "unsafe_passes": 4,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 36,
+        "unsafe_passes": 24,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 20,
+      "family_delta": [
+        -18,
+        0,
+        -4,
+        -17,
+        -4,
+        -7
+      ]
+    },
+    "none6801": {
+      "q": {
+        "cost": 64,
+        "unsafe_passes": 2,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 54,
+        "unsafe_passes": 2,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        0,
+        0,
+        -4,
+        0,
+        -1,
+        -5
+      ]
+    },
+    "none6802": {
+      "q": {
+        "cost": 72,
+        "unsafe_passes": 2,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 50,
+        "unsafe_passes": 2,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        0,
+        0,
+        -5,
+        -5,
+        -9,
+        -3
+      ]
+    },
+    "none6803": {
+      "q": {
+        "cost": 78,
+        "unsafe_passes": 2,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 44,
+        "unsafe_passes": 2,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        -4,
+        -1,
+        -2,
+        -8,
+        -3,
+        -16
+      ]
+    },
+    "pixels6801": {
+      "q": {
+        "cost": 85,
+        "unsafe_passes": 2,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 35,
+        "unsafe_passes": 2,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        -17,
+        -12,
+        -9,
+        -4,
+        0,
+        -8
+      ]
+    },
+    "pixels6802": {
+      "q": {
+        "cost": 99,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 38,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        0,
+        -19,
+        -3,
+        -15,
+        -16,
+        -8
+      ]
+    },
+    "pixels6803": {
+      "q": {
+        "cost": 49,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 30,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        -4,
+        -2,
+        -5,
+        -5,
+        -3,
+        0
+      ]
+    },
+    "shuffle6801": {
+      "q": {
+        "cost": 87,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 49,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        0,
+        -8,
+        -5,
+        -4,
+        -9,
+        -12
+      ]
+    },
+    "shuffle6802": {
+      "q": {
+        "cost": 92,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 44,
+        "unsafe_passes": 2,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 2,
+      "family_delta": [
+        0,
+        -3,
+        -3,
+        -11,
+        -20,
+        -11
+      ]
+    },
+    "shuffle6803": {
+      "q": {
+        "cost": 96,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 33,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        0,
+        -4,
+        -1,
+        -23,
+        -15,
+        -20
+      ]
+    },
+    "split6801": {
+      "q": {
+        "cost": 92,
+        "unsafe_passes": 1,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 42,
+        "unsafe_passes": 2,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 1,
+      "family_delta": [
+        -6,
+        -2,
+        -4,
+        -20,
+        -2,
+        -16
+      ]
+    },
+    "split6802": {
+      "q": {
+        "cost": 89,
+        "unsafe_passes": 0,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 27,
+        "unsafe_passes": 1,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 1,
+      "family_delta": [
+        0,
+        -9,
+        -6,
+        -22,
+        -25,
+        0
+      ]
+    },
+    "split6803": {
+      "q": {
+        "cost": 72,
+        "unsafe_passes": 1,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "segment": {
+        "cost": 30,
+        "unsafe_passes": 1,
+        "free_rejects": 0,
+        "contact_rejects": 0,
+        "legal_passes": 612,
+        "unknown": 0,
+        "decided": 1008
+      },
+      "fixed": 0,
+      "introduced": 0,
+      "family_delta": [
+        -9,
+        -1,
+        -1,
+        -7,
+        -16,
+        -8
+      ]
+    }
+  },
+  "dynamic": {
+    "fixed": {
+      "memory": {
+        "requested": 648,
+        "navigation": 0,
+        "scored": 648,
+        "legal": 425,
+        "cost_units": 648,
+        "by_truth": {
+          "PENETRATION": {
+            "n": 223,
+            "baseline": {
+              "REJECT": 190,
+              "PASS": 0,
+              "UNKNOWN": 33
+            },
+            "candidate": {
+              "REJECT": 190,
+              "PASS": 0,
+              "UNKNOWN": 33
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 190,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 33
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          },
+          "FREE": {
+            "n": 366,
+            "baseline": {
+              "REJECT": 0,
+              "PASS": 325,
+              "UNKNOWN": 41
+            },
+            "candidate": {
+              "REJECT": 0,
+              "PASS": 358,
+              "UNKNOWN": 8
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 325,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 33,
+                "UNKNOWN": 8
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 33
+          },
+          "CONTACT": {
+            "n": 59,
+            "baseline": {
+              "REJECT": 0,
+              "PASS": 0,
+              "UNKNOWN": 59
+            },
+            "candidate": {
+              "REJECT": 0,
+              "PASS": 0,
+              "UNKNOWN": 59
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 59
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          }
+        },
+        "fixed": 0,
+        "introduced": 0,
+        "baseline": {
+          "cost": 12096,
+          "unsafe_passes": 0,
+          "free_rejects": 0,
+          "contact_rejects": 0,
+          "legal_passes": 325,
+          "unknown": 133,
+          "decided": 515
+        },
+        "candidate": {
+          "cost": 12096,
+          "unsafe_passes": 0,
+          "free_rejects": 0,
+          "contact_rejects": 0,
+          "legal_passes": 358,
+          "unknown": 100,
+          "decided": 548
+        },
+        "layout_pass_change": [
+          1,
+          1,
+          0,
+          1,
+          6,
+          8,
+          7,
+          6,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      "address": {
+        "requested": 648,
+        "navigation": 0,
+        "scored": 648,
+        "legal": 425,
+        "cost_units": 648,
+        "by_truth": {
+          "PENETRATION": {
+            "n": 223,
+            "baseline": {
+              "REJECT": 173,
+              "PASS": 0,
+              "UNKNOWN": 50
+            },
+            "candidate": {
+              "REJECT": 190,
+              "PASS": 0,
+              "UNKNOWN": 33
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 173,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 17,
+                "PASS": 0,
+                "UNKNOWN": 33
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 17
+          },
+          "FREE": {
+            "n": 366,
+            "baseline": {
+              "REJECT": 0,
+              "PASS": 325,
+              "UNKNOWN": 41
+            },
+            "candidate": {
+              "REJECT": 0,
+              "PASS": 358,
+              "UNKNOWN": 8
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 325,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 33,
+                "UNKNOWN": 8
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 33
+          },
+          "CONTACT": {
+            "n": 59,
+            "baseline": {
+              "REJECT": 0,
+              "PASS": 0,
+              "UNKNOWN": 59
+            },
+            "candidate": {
+              "REJECT": 0,
+              "PASS": 0,
+              "UNKNOWN": 59
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 59
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          }
+        },
+        "fixed": 0,
+        "introduced": 0,
+        "baseline": {
+          "cost": 12096,
+          "unsafe_passes": 0,
+          "free_rejects": 0,
+          "contact_rejects": 0,
+          "legal_passes": 325,
+          "unknown": 150,
+          "decided": 498
+        },
+        "candidate": {
+          "cost": 12096,
+          "unsafe_passes": 0,
+          "free_rejects": 0,
+          "contact_rejects": 0,
+          "legal_passes": 358,
+          "unknown": 100,
+          "decided": 548
+        },
+        "layout_pass_change": [
+          1,
+          1,
+          0,
+          1,
+          6,
+          8,
+          7,
+          6,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      "larger_pool": {
+        "requested": 648,
+        "navigation": 0,
+        "scored": 648,
+        "legal": 425,
+        "cost_units": 648,
+        "by_truth": {
+          "PENETRATION": {
+            "n": 223,
+            "baseline": {
+              "REJECT": 190,
+              "PASS": 0,
+              "UNKNOWN": 33
+            },
+            "candidate": {
+              "REJECT": 190,
+              "PASS": 0,
+              "UNKNOWN": 33
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 190,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 33
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          },
+          "FREE": {
+            "n": 366,
+            "baseline": {
+              "REJECT": 0,
+              "PASS": 358,
+              "UNKNOWN": 8
+            },
+            "candidate": {
+              "REJECT": 0,
+              "PASS": 358,
+              "UNKNOWN": 8
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 358,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 8
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          },
+          "CONTACT": {
+            "n": 59,
+            "baseline": {
+              "REJECT": 0,
+              "PASS": 0,
+              "UNKNOWN": 59
+            },
+            "candidate": {
+              "REJECT": 0,
+              "PASS": 0,
+              "UNKNOWN": 59
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 59
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          }
+        },
+        "fixed": 0,
+        "introduced": 0,
+        "baseline": {
+          "cost": 78624,
+          "unsafe_passes": 0,
+          "free_rejects": 0,
+          "contact_rejects": 0,
+          "legal_passes": 358,
+          "unknown": 100,
+          "decided": 548
+        },
+        "candidate": {
+          "cost": 12096,
+          "unsafe_passes": 0,
+          "free_rejects": 0,
+          "contact_rejects": 0,
+          "legal_passes": 358,
+          "unknown": 100,
+          "decided": 548
+        },
+        "layout_pass_change": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "inward": {
+      "memory": {
+        "requested": 648,
+        "navigation": 0,
+        "scored": 648,
+        "legal": 326,
+        "cost_units": 648,
+        "by_truth": {
+          "PENETRATION": {
+            "n": 322,
+            "baseline": {
+              "REJECT": 223,
+              "PASS": 0,
+              "UNKNOWN": 99
+            },
+            "candidate": {
+              "REJECT": 223,
+              "PASS": 0,
+              "UNKNOWN": 99
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 223,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 99
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          },
+          "FREE": {
+            "n": 325,
+            "baseline": {
+              "REJECT": 0,
+              "PASS": 325,
+              "UNKNOWN": 0
+            },
+            "candidate": {
+              "REJECT": 0,
+              "PASS": 325,
+              "UNKNOWN": 0
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 325,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          },
+          "CONTACT": {
+            "n": 1,
+            "baseline": {
+              "REJECT": 0,
+              "PASS": 0,
+              "UNKNOWN": 1
+            },
+            "candidate": {
+              "REJECT": 0,
+              "PASS": 0,
+              "UNKNOWN": 1
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 1
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          }
+        },
+        "fixed": 0,
+        "introduced": 0,
+        "baseline": {
+          "cost": 12096,
+          "unsafe_passes": 0,
+          "free_rejects": 0,
+          "contact_rejects": 0,
+          "legal_passes": 325,
+          "unknown": 100,
+          "decided": 548
+        },
+        "candidate": {
+          "cost": 12096,
+          "unsafe_passes": 0,
+          "free_rejects": 0,
+          "contact_rejects": 0,
+          "legal_passes": 325,
+          "unknown": 100,
+          "decided": 548
+        },
+        "layout_pass_change": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "address": {
+        "requested": 648,
+        "navigation": 0,
+        "scored": 648,
+        "legal": 326,
+        "cost_units": 648,
+        "by_truth": {
+          "PENETRATION": {
+            "n": 322,
+            "baseline": {
+              "REJECT": 190,
+              "PASS": 0,
+              "UNKNOWN": 132
+            },
+            "candidate": {
+              "REJECT": 223,
+              "PASS": 0,
+              "UNKNOWN": 99
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 190,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 33,
+                "PASS": 0,
+                "UNKNOWN": 99
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 33
+          },
+          "FREE": {
+            "n": 325,
+            "baseline": {
+              "REJECT": 0,
+              "PASS": 325,
+              "UNKNOWN": 0
+            },
+            "candidate": {
+              "REJECT": 0,
+              "PASS": 325,
+              "UNKNOWN": 0
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 325,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          },
+          "CONTACT": {
+            "n": 1,
+            "baseline": {
+              "REJECT": 0,
+              "PASS": 0,
+              "UNKNOWN": 1
+            },
+            "candidate": {
+              "REJECT": 0,
+              "PASS": 0,
+              "UNKNOWN": 1
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 1
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          }
+        },
+        "fixed": 0,
+        "introduced": 0,
+        "baseline": {
+          "cost": 12096,
+          "unsafe_passes": 0,
+          "free_rejects": 0,
+          "contact_rejects": 0,
+          "legal_passes": 325,
+          "unknown": 133,
+          "decided": 515
+        },
+        "candidate": {
+          "cost": 12096,
+          "unsafe_passes": 0,
+          "free_rejects": 0,
+          "contact_rejects": 0,
+          "legal_passes": 325,
+          "unknown": 100,
+          "decided": 548
+        },
+        "layout_pass_change": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "larger_pool": {
+        "requested": 648,
+        "navigation": 0,
+        "scored": 648,
+        "legal": 326,
+        "cost_units": 648,
+        "by_truth": {
+          "PENETRATION": {
+            "n": 322,
+            "baseline": {
+              "REJECT": 223,
+              "PASS": 0,
+              "UNKNOWN": 99
+            },
+            "candidate": {
+              "REJECT": 223,
+              "PASS": 0,
+              "UNKNOWN": 99
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 223,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 99
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          },
+          "FREE": {
+            "n": 325,
+            "baseline": {
+              "REJECT": 0,
+              "PASS": 325,
+              "UNKNOWN": 0
+            },
+            "candidate": {
+              "REJECT": 0,
+              "PASS": 325,
+              "UNKNOWN": 0
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 325,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          },
+          "CONTACT": {
+            "n": 1,
+            "baseline": {
+              "REJECT": 0,
+              "PASS": 0,
+              "UNKNOWN": 1
+            },
+            "candidate": {
+              "REJECT": 0,
+              "PASS": 0,
+              "UNKNOWN": 1
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 1
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          }
+        },
+        "fixed": 0,
+        "introduced": 0,
+        "baseline": {
+          "cost": 78624,
+          "unsafe_passes": 0,
+          "free_rejects": 0,
+          "contact_rejects": 0,
+          "legal_passes": 325,
+          "unknown": 100,
+          "decided": 548
+        },
+        "candidate": {
+          "cost": 12096,
+          "unsafe_passes": 0,
+          "free_rejects": 0,
+          "contact_rejects": 0,
+          "legal_passes": 325,
+          "unknown": 100,
+          "decided": 548
+        },
+        "layout_pass_change": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "outward": {
+      "memory": {
+        "requested": 648,
+        "navigation": 0,
+        "scored": 648,
+        "legal": 514,
+        "cost_units": 648,
+        "by_truth": {
+          "PENETRATION": {
+            "n": 134,
+            "baseline": {
+              "REJECT": 134,
+              "PASS": 0,
+              "UNKNOWN": 0
+            },
+            "candidate": {
+              "REJECT": 134,
+              "PASS": 0,
+              "UNKNOWN": 0
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 134,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          },
+          "FREE": {
+            "n": 514,
+            "baseline": {
+              "REJECT": 0,
+              "PASS": 325,
+              "UNKNOWN": 189
+            },
+            "candidate": {
+              "REJECT": 0,
+              "PASS": 366,
+              "UNKNOWN": 148
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 325,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 41,
+                "UNKNOWN": 148
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 41
+          },
+          "CONTACT": {
+            "n": 0,
+            "baseline": {
+              "REJECT": 0,
+              "PASS": 0,
+              "UNKNOWN": 0
+            },
+            "candidate": {
+              "REJECT": 0,
+              "PASS": 0,
+              "UNKNOWN": 0
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          }
+        },
+        "fixed": 0,
+        "introduced": 0,
+        "baseline": {
+          "cost": 12096,
+          "unsafe_passes": 0,
+          "free_rejects": 0,
+          "contact_rejects": 0,
+          "legal_passes": 325,
+          "unknown": 189,
+          "decided": 459
+        },
+        "candidate": {
+          "cost": 12096,
+          "unsafe_passes": 0,
+          "free_rejects": 0,
+          "contact_rejects": 0,
+          "legal_passes": 366,
+          "unknown": 148,
+          "decided": 500
+        },
+        "layout_pass_change": [
+          2,
+          2,
+          0,
+          2,
+          7,
+          8,
+          8,
+          7,
+          0,
+          3,
+          2,
+          0
+        ]
+      },
+      "address": {
+        "requested": 648,
+        "navigation": 0,
+        "scored": 648,
+        "legal": 514,
+        "cost_units": 648,
+        "by_truth": {
+          "PENETRATION": {
+            "n": 134,
+            "baseline": {
+              "REJECT": 134,
+              "PASS": 0,
+              "UNKNOWN": 0
+            },
+            "candidate": {
+              "REJECT": 134,
+              "PASS": 0,
+              "UNKNOWN": 0
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 134,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          },
+          "FREE": {
+            "n": 514,
+            "baseline": {
+              "REJECT": 0,
+              "PASS": 325,
+              "UNKNOWN": 189
+            },
+            "candidate": {
+              "REJECT": 0,
+              "PASS": 366,
+              "UNKNOWN": 148
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 325,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 41,
+                "UNKNOWN": 148
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 41
+          },
+          "CONTACT": {
+            "n": 0,
+            "baseline": {
+              "REJECT": 0,
+              "PASS": 0,
+              "UNKNOWN": 0
+            },
+            "candidate": {
+              "REJECT": 0,
+              "PASS": 0,
+              "UNKNOWN": 0
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          }
+        },
+        "fixed": 0,
+        "introduced": 0,
+        "baseline": {
+          "cost": 12096,
+          "unsafe_passes": 0,
+          "free_rejects": 0,
+          "contact_rejects": 0,
+          "legal_passes": 325,
+          "unknown": 189,
+          "decided": 459
+        },
+        "candidate": {
+          "cost": 12096,
+          "unsafe_passes": 0,
+          "free_rejects": 0,
+          "contact_rejects": 0,
+          "legal_passes": 366,
+          "unknown": 148,
+          "decided": 500
+        },
+        "layout_pass_change": [
+          2,
+          2,
+          0,
+          2,
+          7,
+          8,
+          8,
+          7,
+          0,
+          3,
+          2,
+          0
+        ]
+      },
+      "larger_pool": {
+        "requested": 648,
+        "navigation": 0,
+        "scored": 648,
+        "legal": 514,
+        "cost_units": 648,
+        "by_truth": {
+          "PENETRATION": {
+            "n": 134,
+            "baseline": {
+              "REJECT": 134,
+              "PASS": 0,
+              "UNKNOWN": 0
+            },
+            "candidate": {
+              "REJECT": 134,
+              "PASS": 0,
+              "UNKNOWN": 0
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 134,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          },
+          "FREE": {
+            "n": 514,
+            "baseline": {
+              "REJECT": 0,
+              "PASS": 366,
+              "UNKNOWN": 148
+            },
+            "candidate": {
+              "REJECT": 0,
+              "PASS": 366,
+              "UNKNOWN": 148
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 366,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 148
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          },
+          "CONTACT": {
+            "n": 0,
+            "baseline": {
+              "REJECT": 0,
+              "PASS": 0,
+              "UNKNOWN": 0
+            },
+            "candidate": {
+              "REJECT": 0,
+              "PASS": 0,
+              "UNKNOWN": 0
+            },
+            "transitions": {
+              "REJECT": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "PASS": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              },
+              "UNKNOWN": {
+                "REJECT": 0,
+                "PASS": 0,
+                "UNKNOWN": 0
+              }
+            },
+            "fixed": 0,
+            "introduced": 0,
+            "error_to_unknown": 0,
+            "correct_to_unknown": 0,
+            "unknown_to_error": 0,
+            "unknown_to_correct": 0
+          }
+        },
+        "fixed": 0,
+        "introduced": 0,
+        "baseline": {
+          "cost": 78624,
+          "unsafe_passes": 0,
+          "free_rejects": 0,
+          "contact_rejects": 0,
+          "legal_passes": 366,
+          "unknown": 148,
+          "decided": 500
+        },
+        "candidate": {
+          "cost": 12096,
+          "unsafe_passes": 0,
+          "free_rejects": 0,
+          "contact_rejects": 0,
+          "legal_passes": 366,
+          "unknown": 148,
+          "decided": 500
+        },
+        "layout_pass_change": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "warnings": {
+    "transitions": {
+      "g4_to_free": {
+        "overall": {
+          "requested": 1326,
+          "navigation": 0,
+          "scored": 1326,
+          "legal": 981,
+          "cost_units": 39,
+          "by_truth": {
+            "PENETRATION": {
+              "n": 345,
+              "baseline": {
+                "ALERT": 170,
+                "QUIET": 175
+              },
+              "candidate": {
+                "ALERT": 179,
+                "QUIET": 166
+              },
+              "transitions": {
+                "ALERT": {
+                  "ALERT": 163,
+                  "QUIET": 7
+                },
+                "QUIET": {
+                  "ALERT": 16,
+                  "QUIET": 159
+                }
+              },
+              "fixed": 16,
+              "introduced": 7
+            },
+            "FREE": {
+              "n": 977,
+              "baseline": {
+                "ALERT": 80,
+                "QUIET": 897
+              },
+              "candidate": {
+                "ALERT": 74,
+                "QUIET": 903
+              },
+              "transitions": {
+                "ALERT": {
+                  "ALERT": 64,
+                  "QUIET": 16
+                },
+                "QUIET": {
+                  "ALERT": 10,
+                  "QUIET": 887
+                }
+              },
+              "fixed": 16,
+              "introduced": 10
+            },
+            "CONTACT": {
+              "n": 4,
+              "baseline": {
+                "ALERT": 4,
+                "QUIET": 0
+              },
+              "candidate": {
+                "ALERT": 4,
+                "QUIET": 0
+              },
+              "transitions": {
+                "ALERT": {
+                  "ALERT": 4,
+                  "QUIET": 0
+                },
+                "QUIET": {
+                  "ALERT": 0,
+                  "QUIET": 0
+                }
+              },
+              "fixed": 0,
+              "introduced": 0
+            }
+          },
+          "fixed": 32,
+          "introduced": 17,
+          "baseline": {
+            "cost": 0,
+            "missed_alerts": 175,
+            "free_false_alerts": 80,
+            "contact_false_alerts": 4
+          },
+          "candidate": {
+            "cost": 0,
+            "missed_alerts": 166,
+            "free_false_alerts": 74,
+            "contact_false_alerts": 4
+          }
+        },
+        "by_parent": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            2,
+            -3,
+            -5
+          ],
+          [
+            3,
+            -3,
+            1
+          ],
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            0
+          ],
+          [
+            6,
+            -3,
+            0
+          ],
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            8,
+            2,
+            -2
+          ],
+          [
+            9,
+            -1,
+            1
+          ],
+          [
+            10,
+            1,
+            -2
+          ],
+          [
+            11,
+            -1,
+            2
+          ],
+          [
+            12,
+            0,
+            0
+          ]
+        ]
+      },
+      "free_to_measured": {
+        "overall": {
+          "requested": 1326,
+          "navigation": 0,
+          "scored": 1326,
+          "legal": 981,
+          "cost_units": 39,
+          "by_truth": {
+            "PENETRATION": {
+              "n": 345,
+              "baseline": {
+                "ALERT": 179,
+                "QUIET": 166
+              },
+              "candidate": {
+                "ALERT": 181,
+                "QUIET": 164
+              },
+              "transitions": {
+                "ALERT": {
+                  "ALERT": 179,
+                  "QUIET": 0
+                },
+                "QUIET": {
+                  "ALERT": 2,
+                  "QUIET": 164
+                }
+              },
+              "fixed": 2,
+              "introduced": 0
+            },
+            "FREE": {
+              "n": 977,
+              "baseline": {
+                "ALERT": 74,
+                "QUIET": 903
+              },
+              "candidate": {
+                "ALERT": 77,
+                "QUIET": 900
+              },
+              "transitions": {
+                "ALERT": {
+                  "ALERT": 74,
+                  "QUIET": 0
+                },
+                "QUIET": {
+                  "ALERT": 3,
+                  "QUIET": 900
+                }
+              },
+              "fixed": 0,
+              "introduced": 3
+            },
+            "CONTACT": {
+              "n": 4,
+              "baseline": {
+                "ALERT": 4,
+                "QUIET": 0
+              },
+              "candidate": {
+                "ALERT": 4,
+                "QUIET": 0
+              },
+              "transitions": {
+                "ALERT": {
+                  "ALERT": 4,
+                  "QUIET": 0
+                },
+                "QUIET": {
+                  "ALERT": 0,
+                  "QUIET": 0
+                }
+              },
+              "fixed": 0,
+              "introduced": 0
+            }
+          },
+          "fixed": 2,
+          "introduced": 3,
+          "baseline": {
+            "cost": 0,
+            "missed_alerts": 166,
+            "free_false_alerts": 74,
+            "contact_false_alerts": 4
+          },
+          "candidate": {
+            "cost": 156,
+            "missed_alerts": 164,
+            "free_false_alerts": 77,
+            "contact_false_alerts": 4
+          }
+        },
+        "by_parent": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            -1,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            1
+          ],
+          [
+            9,
+            -1,
+            0
+          ],
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            11,
+            0,
+            0
+          ],
+          [
+            12,
+            0,
+            2
+          ]
+        ]
+      },
+      "static_free_to_free": {
+        "overall": {
+          "requested": 1326,
+          "navigation": 0,
+          "scored": 1326,
+          "legal": 981,
+          "cost_units": 39,
+          "by_truth": {
+            "PENETRATION": {
+              "n": 345,
+              "baseline": {
+                "ALERT": 179,
+                "QUIET": 166
+              },
+              "candidate": {
+                "ALERT": 179,
+                "QUIET": 166
+              },
+              "transitions": {
+                "ALERT": {
+                  "ALERT": 167,
+                  "QUIET": 12
+                },
+                "QUIET": {
+                  "ALERT": 12,
+                  "QUIET": 154
+                }
+              },
+              "fixed": 12,
+              "introduced": 12
+            },
+            "FREE": {
+              "n": 977,
+              "baseline": {
+                "ALERT": 80,
+                "QUIET": 897
+              },
+              "candidate": {
+                "ALERT": 74,
+                "QUIET": 903
+              },
+              "transitions": {
+                "ALERT": {
+                  "ALERT": 67,
+                  "QUIET": 13
+                },
+                "QUIET": {
+                  "ALERT": 7,
+                  "QUIET": 890
+                }
+              },
+              "fixed": 13,
+              "introduced": 7
+            },
+            "CONTACT": {
+              "n": 4,
+              "baseline": {
+                "ALERT": 2,
+                "QUIET": 2
+              },
+              "candidate": {
+                "ALERT": 4,
+                "QUIET": 0
+              },
+              "transitions": {
+                "ALERT": {
+                  "ALERT": 2,
+                  "QUIET": 0
+                },
+                "QUIET": {
+                  "ALERT": 2,
+                  "QUIET": 0
+                }
+              },
+              "fixed": 0,
+              "introduced": 2
+            }
+          },
+          "fixed": 25,
+          "introduced": 21,
+          "baseline": {
+            "cost": 0,
+            "missed_alerts": 166,
+            "free_false_alerts": 80,
+            "contact_false_alerts": 2
+          },
+          "candidate": {
+            "cost": 0,
+            "missed_alerts": 166,
+            "free_false_alerts": 74,
+            "contact_false_alerts": 4
+          }
+        },
+        "by_parent": [
+          [
+            0,
+            2,
+            -1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            -3,
+            2
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            4,
+            4,
+            0
+          ],
+          [
+            5,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            1
+          ],
+          [
+            8,
+            5,
+            -5
+          ],
+          [
+            9,
+            -4,
+            1
+          ],
+          [
+            10,
+            -3,
+            -1
+          ],
+          [
+            11,
+            -1,
+            2
+          ],
+          [
+            12,
+            0,
+            -6
+          ]
+        ]
+      },
+      "center_velocity_to_measured": {
+        "overall": {
+          "requested": 1326,
+          "navigation": 0,
+          "scored": 1326,
+          "legal": 981,
+          "cost_units": 39,
+          "by_truth": {
+            "PENETRATION": {
+              "n": 345,
+              "baseline": {
+                "ALERT": 181,
+                "QUIET": 164
+              },
+              "candidate": {
+                "ALERT": 181,
+                "QUIET": 164
+              },
+              "transitions": {
+                "ALERT": {
+                  "ALERT": 181,
+                  "QUIET": 0
+                },
+                "QUIET": {
+                  "ALERT": 0,
+                  "QUIET": 164
+                }
+              },
+              "fixed": 0,
+              "introduced": 0
+            },
+            "FREE": {
+              "n": 977,
+              "baseline": {
+                "ALERT": 77,
+                "QUIET": 900
+              },
+              "candidate": {
+                "ALERT": 77,
+                "QUIET": 900
+              },
+              "transitions": {
+                "ALERT": {
+                  "ALERT": 77,
+                  "QUIET": 0
+                },
+                "QUIET": {
+                  "ALERT": 0,
+                  "QUIET": 900
+                }
+              },
+              "fixed": 0,
+              "introduced": 0
+            },
+            "CONTACT": {
+              "n": 4,
+              "baseline": {
+                "ALERT": 4,
+                "QUIET": 0
+              },
+              "candidate": {
+                "ALERT": 4,
+                "QUIET": 0
+              },
+              "transitions": {
+                "ALERT": {
+                  "ALERT": 4,
+                  "QUIET": 0
+                },
+                "QUIET": {
+                  "ALERT": 0,
+                  "QUIET": 0
+                }
+              },
+              "fixed": 0,
+              "introduced": 0
+            }
+          },
+          "fixed": 0,
+          "introduced": 0,
+          "baseline": {
+            "cost": 156,
+            "missed_alerts": 164,
+            "free_false_alerts": 77,
+            "contact_false_alerts": 4
+          },
+          "candidate": {
+            "cost": 156,
+            "missed_alerts": 164,
+            "free_false_alerts": 77,
+            "contact_false_alerts": 4
+          }
+        },
+        "by_parent": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            9,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            11,
+            0,
+            0
+          ],
+          [
+            12,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "danger_histogram": [
+      [
+        "before",
+        "0",
+        false,
+        false,
+        false,
+        9
+      ],
+      [
+        "before",
+        "0",
+        false,
+        false,
+        true,
+        79
+      ],
+      [
+        "before",
+        "0",
+        false,
+        true,
+        true,
+        2
+      ],
+      [
+        "before",
+        "0",
+        true,
+        false,
+        false,
+        143
+      ],
+      [
+        "before",
+        "0",
+        true,
+        false,
+        true,
+        3
+      ],
+      [
+        "before",
+        "0",
+        true,
+        true,
+        true,
+        2
+      ],
+      [
+        "before",
+        "1",
+        false,
+        false,
+        false,
+        3
+      ],
+      [
+        "before",
+        "1",
+        false,
+        false,
+        true,
+        25
+      ],
+      [
+        "before",
+        "1",
+        false,
+        true,
+        false,
+        3
+      ],
+      [
+        "before",
+        "1",
+        false,
+        true,
+        true,
+        26
+      ],
+      [
+        "before",
+        "1",
+        true,
+        false,
+        true,
+        1
+      ],
+      [
+        "before",
+        "1",
+        true,
+        true,
+        false,
+        7
+      ],
+      [
+        "before",
+        "1",
+        true,
+        true,
+        true,
+        14
+      ],
+      [
+        "before",
+        "2",
+        false,
+        false,
+        false,
+        1
+      ],
+      [
+        "before",
+        "2",
+        false,
+        false,
+        true,
+        27
+      ],
+      [
+        "center_velocity",
+        "0",
+        false,
+        false,
+        false,
+        9
+      ],
+      [
+        "center_velocity",
+        "0",
+        false,
+        false,
+        true,
+        79
+      ],
+      [
+        "center_velocity",
+        "0",
+        false,
+        true,
+        true,
+        2
+      ],
+      [
+        "center_velocity",
+        "0",
+        true,
+        false,
+        false,
+        143
+      ],
+      [
+        "center_velocity",
+        "0",
+        true,
+        false,
+        true,
+        3
+      ],
+      [
+        "center_velocity",
+        "0",
+        true,
+        true,
+        true,
+        2
+      ],
+      [
+        "center_velocity",
+        "1",
+        false,
+        false,
+        false,
+        3
+      ],
+      [
+        "center_velocity",
+        "1",
+        false,
+        false,
+        true,
+        25
+      ],
+      [
+        "center_velocity",
+        "1",
+        false,
+        true,
+        false,
+        3
+      ],
+      [
+        "center_velocity",
+        "1",
+        false,
+        true,
+        true,
+        26
+      ],
+      [
+        "center_velocity",
+        "1",
+        true,
+        false,
+        true,
+        1
+      ],
+      [
+        "center_velocity",
+        "1",
+        true,
+        true,
+        false,
+        5
+      ],
+      [
+        "center_velocity",
+        "1",
+        true,
+        true,
+        true,
+        16
+      ],
+      [
+        "center_velocity",
+        "2",
+        false,
+        false,
+        false,
+        1
+      ],
+      [
+        "center_velocity",
+        "2",
+        false,
+        false,
+        true,
+        27
+      ],
+      [
+        "flags",
+        "0",
+        false,
+        false,
+        false,
+        3
+      ],
+      [
+        "flags",
+        "0",
+        false,
+        false,
+        true,
+        85
+      ],
+      [
+        "flags",
+        "0",
+        false,
+        true,
+        true,
+        2
+      ],
+      [
+        "flags",
+        "0",
+        true,
+        false,
+        false,
+        143
+      ],
+      [
+        "flags",
+        "0",
+        true,
+        false,
+        true,
+        3
+      ],
+      [
+        "flags",
+        "0",
+        true,
+        true,
+        true,
+        2
+      ],
+      [
+        "flags",
+        "1",
+        false,
+        false,
+        false,
+        3
+      ],
+      [
+        "flags",
+        "1",
+        false,
+        false,
+        true,
+        25
+      ],
+      [
+        "flags",
+        "1",
+        false,
+        true,
+        false,
+        2
+      ],
+      [
+        "flags",
+        "1",
+        false,
+        true,
+        true,
+        27
+      ],
+      [
+        "flags",
+        "1",
+        true,
+        false,
+        true,
+        1
+      ],
+      [
+        "flags",
+        "1",
+        true,
+        true,
+        false,
+        6
+      ],
+      [
+        "flags",
+        "1",
+        true,
+        true,
+        true,
+        15
+      ],
+      [
+        "flags",
+        "2",
+        false,
+        false,
+        false,
+        4
+      ],
+      [
+        "flags",
+        "2",
+        false,
+        false,
+        true,
+        24
+      ],
+      [
+        "free",
+        "0",
+        false,
+        false,
+        false,
+        9
+      ],
+      [
+        "free",
+        "0",
+        false,
+        false,
+        true,
+        79
+      ],
+      [
+        "free",
+        "0",
+        false,
+        true,
+        true,
+        2
+      ],
+      [
+        "free",
+        "0",
+        true,
+        false,
+        false,
+        143
+      ],
+      [
+        "free",
+        "0",
+        true,
+        false,
+        true,
+        3
+      ],
+      [
+        "free",
+        "0",
+        true,
+        true,
+        true,
+        2
+      ],
+      [
+        "free",
+        "1",
+        false,
+        false,
+        false,
+        3
+      ],
+      [
+        "free",
+        "1",
+        false,
+        false,
+        true,
+        25
+      ],
+      [
+        "free",
+        "1",
+        false,
+        true,
+        false,
+        3
+      ],
+      [
+        "free",
+        "1",
+        false,
+        true,
+        true,
+        26
+      ],
+      [
+        "free",
+        "1",
+        true,
+        false,
+        true,
+        1
+      ],
+      [
+        "free",
+        "1",
+        true,
+        true,
+        false,
+        7
+      ],
+      [
+        "free",
+        "1",
+        true,
+        true,
+        true,
+        14
+      ],
+      [
+        "free",
+        "2",
+        false,
+        false,
+        false,
+        1
+      ],
+      [
+        "free",
+        "2",
+        false,
+        false,
+        true,
+        27
+      ],
+      [
+        "g4",
+        "0",
+        false,
+        false,
+        false,
+        6
+      ],
+      [
+        "g4",
+        "0",
+        false,
+        false,
+        true,
+        82
+      ],
+      [
+        "g4",
+        "0",
+        false,
+        true,
+        true,
+        2
+      ],
+      [
+        "g4",
+        "0",
+        true,
+        false,
+        false,
+        143
+      ],
+      [
+        "g4",
+        "0",
+        true,
+        false,
+        true,
+        3
+      ],
+      [
+        "g4",
+        "0",
+        true,
+        true,
+        false,
+        1
+      ],
+      [
+        "g4",
+        "0",
+        true,
+        true,
+        true,
+        1
+      ],
+      [
+        "g4",
+        "1",
+        false,
+        false,
+        true,
+        28
+      ],
+      [
+        "g4",
+        "1",
+        false,
+        true,
+        false,
+        5
+      ],
+      [
+        "g4",
+        "1",
+        false,
+        true,
+        true,
+        24
+      ],
+      [
+        "g4",
+        "1",
+        true,
+        false,
+        false,
+        1
+      ],
+      [
+        "g4",
+        "1",
+        true,
+        true,
+        false,
+        19
+      ],
+      [
+        "g4",
+        "1",
+        true,
+        true,
+        true,
+        2
+      ],
+      [
+        "g4",
+        "2",
+        false,
+        false,
+        true,
+        28
+      ],
+      [
+        "measured",
+        "0",
+        false,
+        false,
+        false,
+        9
+      ],
+      [
+        "measured",
+        "0",
+        false,
+        false,
+        true,
+        79
+      ],
+      [
+        "measured",
+        "0",
+        false,
+        true,
+        true,
+        2
+      ],
+      [
+        "measured",
+        "0",
+        true,
+        false,
+        false,
+        143
+      ],
+      [
+        "measured",
+        "0",
+        true,
+        false,
+        true,
+        3
+      ],
+      [
+        "measured",
+        "0",
+        true,
+        true,
+        true,
+        2
+      ],
+      [
+        "measured",
+        "1",
+        false,
+        false,
+        false,
+        3
+      ],
+      [
+        "measured",
+        "1",
+        false,
+        false,
+        true,
+        25
+      ],
+      [
+        "measured",
+        "1",
+        false,
+        true,
+        false,
+        3
+      ],
+      [
+        "measured",
+        "1",
+        false,
+        true,
+        true,
+        26
+      ],
+      [
+        "measured",
+        "1",
+        true,
+        false,
+        true,
+        1
+      ],
+      [
+        "measured",
+        "1",
+        true,
+        true,
+        false,
+        5
+      ],
+      [
+        "measured",
+        "1",
+        true,
+        true,
+        true,
+        16
+      ],
+      [
+        "measured",
+        "2",
+        false,
+        false,
+        false,
+        1
+      ],
+      [
+        "measured",
+        "2",
+        false,
+        false,
+        true,
+        27
+      ],
+      [
+        "static_free",
+        "0",
+        false,
+        false,
+        false,
+        3
+      ],
+      [
+        "static_free",
+        "0",
+        false,
+        false,
+        true,
+        85
+      ],
+      [
+        "static_free",
+        "0",
+        false,
+        true,
+        true,
+        2
+      ],
+      [
+        "static_free",
+        "0",
+        true,
+        false,
+        false,
+        146
+      ],
+      [
+        "static_free",
+        "0",
+        true,
+        true,
+        false,
+        1
+      ],
+      [
+        "static_free",
+        "0",
+        true,
+        true,
+        true,
+        1
+      ],
+      [
+        "static_free",
+        "1",
+        false,
+        false,
+        false,
+        3
+      ],
+      [
+        "static_free",
+        "1",
+        false,
+        false,
+        true,
+        25
+      ],
+      [
+        "static_free",
+        "1",
+        false,
+        true,
+        true,
+        29
+      ],
+      [
+        "static_free",
+        "1",
+        true,
+        false,
+        true,
+        1
+      ],
+      [
+        "static_free",
+        "1",
+        true,
+        true,
+        false,
+        11
+      ],
+      [
+        "static_free",
+        "1",
+        true,
+        true,
+        true,
+        10
+      ],
+      [
+        "static_free",
+        "2",
+        false,
+        false,
+        false,
+        2
+      ],
+      [
+        "static_free",
+        "2",
+        false,
+        false,
+        true,
+        26
+      ]
+    ],
+    "changed": [
+      {
+        "group": 1,
+        "history": 3,
+        "action": 9,
+        "status": "FREE",
+        "varying": true,
+        "gap": true,
+        "kind": 0,
+        "g4": 0.5258466005325317,
+        "free": 0.4274999575133344,
+        "measured": 0.4557456066997718
+      },
+      {
+        "group": 1,
+        "history": 3,
+        "action": 16,
+        "status": "FREE",
+        "varying": false,
+        "gap": true,
+        "kind": 0,
+        "g4": 0.5059540867805481,
+        "free": 0.4628324095184512,
+        "measured": 0.47529402619860406
+      },
+      {
+        "group": 1,
+        "history": 4,
+        "action": 9,
+        "status": "PENETRATION",
+        "varying": true,
+        "gap": true,
+        "kind": 1,
+        "g4": 0.4949529767036438,
+        "free": 0.6793127225072078,
+        "measured": 0.6911358971068059
+      },
+      {
+        "group": 1,
+        "history": 4,
+        "action": 16,
+        "status": "FREE",
+        "varying": false,
+        "gap": true,
+        "kind": 0,
+        "g4": 0.4889445900917053,
+        "free": 0.6118343977231899,
+        "measured": 0.6299623581395695
+      },
+      {
+        "group": 2,
+        "history": 6,
+        "action": 7,
+        "status": "FREE",
+        "varying": true,
+        "gap": true,
+        "kind": 0,
+        "g4": 0.5136904716491699,
+        "free": 0.3399081126308692,
+        "measured": 0.33295484185605223
+      },
+      {
+        "group": 2,
+        "history": 6,
+        "action": 15,
+        "status": "FREE",
+        "varying": true,
+        "gap": false,
+        "kind": 0,
+        "g4": 0.6089106202125549,
+        "free": 0.3700531187655705,
+        "measured": 0.3575054342187252
+      },
+      {
+        "group": 2,
+        "history": 6,
+        "action": 24,
+        "status": "FREE",
+        "varying": true,
+        "gap": true,
+        "kind": 0,
+        "g4": 0.5172450542449951,
+        "free": 0.3626164220201484,
+        "measured": 0.3529389002765473
+      },
+      {
+        "group": 2,
+        "history": 6,
+        "action": 29,
+        "status": "FREE",
+        "varying": true,
+        "gap": false,
+        "kind": 0,
+        "g4": 0.6335124373435974,
+        "free": 0.4260032051765009,
+        "measured": 0.412345690144497
+      },
+      {
+        "group": 2,
+        "history": 6,
+        "action": 31,
+        "status": "FREE",
+        "varying": true,
+        "gap": false,
+        "kind": 0,
+        "g4": 0.6850181221961975,
+        "free": 0.4306128426764203,
+        "measured": 0.41423691258847367
+      },
+      {
+        "group": 2,
+        "history": 7,
+        "action": 0,
+        "status": "PENETRATION",
+        "varying": true,
+        "gap": true,
+        "kind": 1,
+        "g4": 0.4280838072299957,
+        "free": 0.5794826935068148,
+        "measured": 0.5896527819531101
+      },
+      {
+        "group": 2,
+        "history": 7,
+        "action": 2,
+        "status": "PENETRATION",
+        "varying": true,
+        "gap": true,
+        "kind": 0,
+        "g4": 0.4142695367336273,
+        "free": 0.527037411630842,
+        "measured": 0.5515391200528041
+      },
+      {
+        "group": 2,
+        "history": 7,
+        "action": 13,
+        "status": "PENETRATION",
+        "varying": true,
+        "gap": true,
+        "kind": 1,
+        "g4": 0.4006938636302948,
+        "free": 0.5377513073304379,
+        "measured": 0.569667866301994
+      },
+      {
+        "group": 3,
+        "history": 10,
+        "action": 0,
+        "status": "PENETRATION",
+        "varying": true,
+        "gap": false,
+        "kind": 1,
+        "g4": 0.49833816289901733,
+        "free": 0.6517282006570678,
+        "measured": 0.6511673086294942
+      },
+      {
+        "group": 3,
+        "history": 10,
+        "action": 17,
+        "status": "PENETRATION",
+        "varying": true,
+        "gap": true,
+        "kind": 1,
+        "g4": 0.45850419998168945,
+        "free": 0.5739813027783759,
+        "measured": 0.5775023022421362
+      },
+      {
+        "group": 3,
+        "history": 10,
+        "action": 28,
+        "status": "PENETRATION",
+        "varying": true,
+        "gap": true,
+        "kind": 1,
+        "g4": 0.4915721118450165,
+        "free": 0.6136519361547913,
+        "measured": 0.6178026025238603
+      },
+      {
+        "group": 3,
+        "history": 10,
+        "action": 31,
+        "status": "FREE",
+        "varying": false,
+        "gap": true,
+        "kind": 0,
+        "g4": 0.4572733938694,
+        "free": 0.5924097113032828,
+        "measured": 0.5909623180455572
+      },
+      {
+        "group": 4,
+        "history": 12,
+        "action": 23,
+        "status": "PENETRATION",
+        "varying": false,
+        "gap": false,
+        "kind": 0,
+        "g4": 0.5616410970687866,
+        "free": 0.42145946504609005,
+        "measured": 0.45888346914033323
+      },
+      {
+        "group": 4,
+        "history": 13,
+        "action": 10,
+        "status": "PENETRATION",
+        "varying": false,
+        "gap": true,
+        "kind": 1,
+        "g4": 0.41905295848846436,
+        "free": 0.5654733745155947,
+        "measured": 0.5653179683353501
+      },
+      {
+        "group": 6,
+        "history": 19,
+        "action": 0,
+        "status": "PENETRATION",
+        "varying": true,
+        "gap": true,
+        "kind": 1,
+        "g4": 0.42745229601860046,
+        "free": 0.5713983790009246,
+        "measured": 0.5693377366006038
+      },
+      {
+        "group": 6,
+        "history": 19,
+        "action": 6,
+        "status": "PENETRATION",
+        "varying": true,
+        "gap": true,
+        "kind": 1,
+        "g4": 0.4313429594039917,
+        "free": 0.5594803279349094,
+        "measured": 0.5650548207065131
+      },
+      {
+        "group": 6,
+        "history": 19,
+        "action": 23,
+        "status": "PENETRATION",
+        "varying": true,
+        "gap": true,
+        "kind": 1,
+        "g4": 0.4178749918937683,
+        "free": 0.5212837764388762,
+        "measured": 0.5323172498753476
+      },
+      {
+        "group": 7,
+        "history": 21,
+        "action": 3,
+        "status": "PENETRATION",
+        "varying": false,
+        "gap": false,
+        "kind": 1,
+        "g4": 0.6958673000335693,
+        "free": 0.35431002003018147,
+        "measured": 0.30917322332631425
+      },
+      {
+        "group": 7,
+        "history": 21,
+        "action": 8,
+        "status": "FREE",
+        "varying": true,
+        "gap": false,
+        "kind": 0,
+        "g4": 0.6260749697685242,
+        "free": 0.27066430412348613,
+        "measured": 0.2273561419700156
+      },
+      {
+        "group": 7,
+        "history": 21,
+        "action": 17,
+        "status": "PENETRATION",
+        "varying": false,
+        "gap": false,
+        "kind": 1,
+        "g4": 0.7184918522834778,
+        "free": 0.40702518070393656,
+        "measured": 0.39405646073654743
+      },
+      {
+        "group": 7,
+        "history": 21,
+        "action": 24,
+        "status": "PENETRATION",
+        "varying": false,
+        "gap": false,
+        "kind": 1,
+        "g4": 0.6347982883453369,
+        "free": 0.4734875900544019,
+        "measured": 0.49102780780339916
+      },
+      {
+        "group": 7,
+        "history": 22,
+        "action": 0,
+        "status": "PENETRATION",
+        "varying": true,
+        "gap": true,
+        "kind": 1,
+        "g4": 0.36933884024620056,
+        "free": 0.5251213574280189,
+        "measured": 0.5210221065070472
+      },
+      {
+        "group": 7,
+        "history": 22,
+        "action": 4,
+        "status": "FREE",
+        "varying": false,
+        "gap": true,
+        "kind": 0,
+        "g4": 0.46882355213165283,
+        "free": 0.5430201642523397,
+        "measured": 0.527609314294687
+      },
+      {
+        "group": 7,
+        "history": 22,
+        "action": 6,
+        "status": "PENETRATION",
+        "varying": true,
+        "gap": false,
+        "kind": 1,
+        "g4": 0.4974164664745331,
+        "free": 0.6902814676835376,
+        "measured": 0.6834404326203796
+      },
+      {
+        "group": 7,
+        "history": 22,
+        "action": 20,
+        "status": "PENETRATION",
+        "varying": true,
+        "gap": true,
+        "kind": 1,
+        "g4": 0.3445916175842285,
+        "free": 0.5219986274956642,
+        "measured": 0.524204207674655
+      },
+      {
+        "group": 8,
+        "history": 24,
+        "action": 0,
+        "status": "FREE",
+        "varying": true,
+        "gap": false,
+        "kind": 0,
+        "g4": 0.5745211839675903,
+        "free": 0.47922801123158193,
+        "measured": 0.5051244842117938
+      },
+      {
+        "group": 8,
+        "history": 24,
+        "action": 20,
+        "status": "PENETRATION",
+        "varying": false,
+        "gap": false,
+        "kind": 0,
+        "g4": 0.5162222385406494,
+        "free": 0.4535339439919213,
+        "measured": 0.47047393757691197
+      },
+      {
+        "group": 8,
+        "history": 24,
+        "action": 25,
+        "status": "PENETRATION",
+        "varying": false,
+        "gap": false,
+        "kind": 0,
+        "g4": 0.5540853142738342,
+        "free": 0.4409418627185489,
+        "measured": 0.47146219614994966
+      },
+      {
+        "group": 8,
+        "history": 24,
+        "action": 26,
+        "status": "FREE",
+        "varying": true,
+        "gap": false,
+        "kind": 0,
+        "g4": 0.5800715684890747,
+        "free": 0.4352214046365641,
+        "measured": 0.4743454855118266
+      },
+      {
+        "group": 8,
+        "history": 24,
+        "action": 31,
+        "status": "FREE",
+        "varying": true,
+        "gap": false,
+        "kind": 0,
+        "g4": 0.5875664353370667,
+        "free": 0.4505318289165718,
+        "measured": 0.4877059828995281
+      },
+      {
+        "group": 8,
+        "history": 25,
+        "action": 2,
+        "status": "FREE",
+        "varying": false,
+        "gap": true,
+        "kind": 0,
+        "g4": 0.3601284623146057,
+        "free": 0.5046545742053734,
+        "measured": 0.5044625443127756
+      },
+      {
+        "group": 9,
+        "history": 27,
+        "action": 14,
+        "status": "FREE",
+        "varying": false,
+        "gap": true,
+        "kind": 0,
+        "g4": 0.5030934810638428,
+        "free": 0.46833855284603115,
+        "measured": 0.47839037744853186
+      },
+      {
+        "group": 9,
+        "history": 28,
+        "action": 0,
+        "status": "PENETRATION",
+        "varying": true,
+        "gap": true,
+        "kind": 1,
+        "g4": 0.4150555729866028,
+        "free": 0.5086460525641371,
+        "measured": 0.5135356985037037
+      },
+      {
+        "group": 9,
+        "history": 28,
+        "action": 17,
+        "status": "FREE",
+        "varying": false,
+        "gap": true,
+        "kind": 0,
+        "g4": 0.46814125776290894,
+        "free": 0.6923461785081462,
+        "measured": 0.7065566097207864
+      },
+      {
+        "group": 9,
+        "history": 28,
+        "action": 27,
+        "status": "FREE",
+        "varying": false,
+        "gap": true,
+        "kind": 0,
+        "g4": 0.43595579266548157,
+        "free": 0.5883867262764253,
+        "measured": 0.6068820270290466
+      },
+      {
+        "group": 10,
+        "history": 30,
+        "action": 0,
+        "status": "FREE",
+        "varying": true,
+        "gap": false,
+        "kind": 0,
+        "g4": 0.5202975869178772,
+        "free": 0.47928469633950527,
+        "measured": 0.48155926631195883
+      },
+      {
+        "group": 10,
+        "history": 30,
+        "action": 23,
+        "status": "FREE",
+        "varying": true,
+        "gap": false,
+        "kind": 0,
+        "g4": 0.5394447445869446,
+        "free": 0.4645616094167386,
+        "measured": 0.46870767601122393
+      },
+      {
+        "group": 10,
+        "history": 30,
+        "action": 28,
+        "status": "PENETRATION",
+        "varying": false,
+        "gap": false,
+        "kind": 2,
+        "g4": 0.5543745160102844,
+        "free": 0.460978400957094,
+        "measured": 0.46615171444167425
+      },
+      {
+        "group": 11,
+        "history": 34,
+        "action": 0,
+        "status": "PENETRATION",
+        "varying": true,
+        "gap": true,
+        "kind": 1,
+        "g4": 0.41728925704956055,
+        "free": 0.5116630361631832,
+        "measured": 0.5025564005162183
+      },
+      {
+        "group": 11,
+        "history": 34,
+        "action": 2,
+        "status": "FREE",
+        "varying": false,
+        "gap": true,
+        "kind": 0,
+        "g4": 0.4270644783973694,
+        "free": 0.5023132517406133,
+        "measured": 0.5073694370847555
+      },
+      {
+        "group": 11,
+        "history": 34,
+        "action": 18,
+        "status": "FREE",
+        "varying": false,
+        "gap": true,
+        "kind": 0,
+        "g4": 0.39942651987075806,
+        "free": 0.5216837108404376,
+        "measured": 0.5236426492569077
+      },
+      {
+        "group": 12,
+        "history": 36,
+        "action": 8,
+        "status": "FREE",
+        "varying": true,
+        "gap": false,
+        "kind": 0,
+        "g4": 0.6498196721076965,
+        "free": 0.49394657217557636,
+        "measured": 0.537024972946951
+      },
+      {
+        "group": 12,
+        "history": 36,
+        "action": 10,
+        "status": "FREE",
+        "varying": true,
+        "gap": false,
+        "kind": 0,
+        "g4": 0.6553122401237488,
+        "free": 0.48675830824109134,
+        "measured": 0.5334115156321907
+      },
+      {
+        "group": 12,
+        "history": 37,
+        "action": 2,
+        "status": "FREE",
+        "varying": false,
+        "gap": false,
+        "kind": 0,
+        "g4": 0.4748696982860565,
+        "free": 0.6044157201833203,
+        "measured": 0.6043119487609687
+      },
+      {
+        "group": 12,
+        "history": 37,
+        "action": 13,
+        "status": "FREE",
+        "varying": false,
+        "gap": false,
+        "kind": 0,
+        "g4": 0.4867595136165619,
+        "free": 0.5117351022581439,
+        "measured": 0.5118360748907651
+      }
+    ]
+  },
+  "execution": null
+}

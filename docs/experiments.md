@@ -1,5 +1,7 @@
 # 实验档案
 
+[**E4.68-H5 · 核心机制选型与主实验准备**](goal/E4_68H5/README.md)　保留跨时提名、独立预警与按段核验。补读四址新增两次预警，未通过替换测试。[主实验设计](goal/E4_68H5/main.md) · [复算与审查](goal/E4_68H5/audit.md)
+
 [**E4.68-H · 补查之后，风险判断为什么没变？**](goal/E4_68H/README.md)　比较相对安全关系、逐来源撤销与单动作检索。保留局部物理核验，尚未验证执行收益。[逐例反证](goal/E4_68H/cases.md) · [复现与审查](goal/E4_68H/reproduce.md)
 
 [**E4.68-G · 跨时对应和复核能否改变风险判断**](goal/E4_68G/final/README.md)　54 个任务已核验。保留跨时对应与物证复用，暂停替换风险头。[逐例证据](goal/E4_68G/final/cases.md) · [复核与复现](goal/E4_68G/final/review.md)
