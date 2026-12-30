@@ -37,3 +37,7 @@ g68paid3	switches	paid OUT f68targ1/targets.npz g68labels1/replies.npz g68fit1/e
 g68frozen1	frozen	OUT F3 f68prep1 f68cap2 f68targ1/targets.npz g68align1 g68map1
 g68score4	score	OUT f68prep1/public.npz f68targ1/targets.npz georeset g68frozen1/georeset.npz georeset_6801 g68frozen1/georeset_6801.npz georeset_6802 g68frozen1/georeset_6802.npz georeset_6803 g68frozen1/georeset_6803.npz reset g68frozen1/reset.npz reset_6801 g68frozen1/reset_6801.npz reset_6802 g68frozen1/reset_6802.npz reset_6803 g68frozen1/reset_6803.npz
 g68local4	locality	OUT f68prep1/public.npz f68targ1/targets.npz georeset g68frozen1/georeset.npz georeset_6801 g68frozen1/georeset_6801.npz georeset_6802 g68frozen1/georeset_6802.npz georeset_6803 g68frozen1/georeset_6803.npz reset g68frozen1/reset.npz reset_6801 g68frozen1/reset_6801.npz reset_6802 g68frozen1/reset_6802.npz reset_6803 g68frozen1/reset_6803.npz
+g68cross1	cross	OUT f68targ1/targets.npz g68labels1/replies.npz g68fit1/early.npz g68like1 g68post1 g68post2 g68post3
+g68bank1	bank	OUT f68targ1/targets.npz g68labels1/replies.npz g68fit1/early.npz g68like1/hy.npz g68post1
+g68bank2	bank	OUT f68targ1/targets.npz g68labels1/replies.npz g68fit1/early.npz g68like1/depth.npz g68post2
+g68bank3	bank	OUT f68targ1/targets.npz g68labels1/replies.npz g68fit1/early.npz g68like1/table.npz g68post3
