@@ -28,3 +28,14 @@ class Chain(unittest.TestCase):
         torch.testing.assert_close(old, new)
         new.backward()
         self.assertTrue(torch.isfinite(risk.grad).all())
+
+    def test_frozen_rule_and_paid_guard(self):
+        import numpy as np
+        from experiments.E4_68J_evidence.chain_score import assemble
+        f = np.array([.4, .8, .2])[None, None].repeat(3, 0)
+        x = dict(fixed=f, active=f*.8, risk=f)
+        support = np.array([[True, False, False]])
+        y = assemble(x, np.full((1, 3), -20.), support, True, True)
+        self.assertTrue((y['risk'] > f[0]).all())
+        self.assertTrue((y['paid'][:, 0, 0] < .5).all())
+        self.assertTrue((y['guard'][:, 0, :2]).all())
