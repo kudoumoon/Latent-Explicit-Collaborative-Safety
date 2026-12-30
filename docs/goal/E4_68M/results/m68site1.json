@@ -1,0 +1,304 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "train": "c1cd9036a68c5f9e0e04c16121a91b6e82405ba8b777dfb34219e638ea0dda13",
+  "material": "b32faf7a36faf36a2c1bf83e08256a7bfc237f05d406a70aa7166e788eeaef14",
+  "clock": "22dc0feef9d6538a827186aeaa16c2253d520b47f7477882640a7eb5d0fa4041",
+  "files": {
+    "sites.npz": "9c44395ee82c062cffcd4fa069168323799be3b24b328c7f470de754b8eaa6d9"
+  },
+  "script": "0b5c67599a8d65499c6c9ad1c1bfd693ba548186e0e5ff4a0a3367b0cab6a9b3",
+  "seeds": [
+    6801,
+    6802,
+    6803
+  ],
+  "drift": {
+    "6801_full": 6.925036055704936e-08,
+    "6801_same": 9.081026142165882e-08,
+    "6802_full": 7.437682919553268e-08,
+    "6802_same": 8.508163940046387e-08,
+    "6803_full": 7.237575333496338e-08,
+    "6803_same": 7.237575333496338e-08
+  },
+  "actions": 1326,
+  "opportunities": 3254,
+  "centres": 4065,
+  "matches": 1650,
+  "threshold": 0.5,
+  "methods": {
+    "full": {
+      "miss": 182,
+      "free": 76,
+      "contact": 1,
+      "swap_win": 74,
+      "swap_both": 16,
+      "different": 0
+    },
+    "same": {
+      "miss": 185,
+      "free": 76,
+      "contact": 1,
+      "swap_win": 73,
+      "swap_both": 12,
+      "different": 3
+    },
+    "active": {
+      "miss": 182,
+      "free": 76,
+      "contact": 1,
+      "swap_win": 74,
+      "swap_both": 16,
+      "different": 0
+    },
+    "projected": {
+      "miss": 183,
+      "free": 76,
+      "contact": 1,
+      "swap_win": 73,
+      "swap_both": 16,
+      "different": 1
+    },
+    "sync": {
+      "miss": 183,
+      "free": 76,
+      "contact": 1,
+      "swap_win": 74,
+      "swap_both": 16,
+      "different": 1
+    },
+    "penetrating": {
+      "miss": 183,
+      "free": 76,
+      "contact": 1,
+      "swap_win": 74,
+      "swap_both": 16,
+      "different": 1
+    },
+    "separated": {
+      "miss": 183,
+      "free": 76,
+      "contact": 1,
+      "swap_win": 73,
+      "swap_both": 14,
+      "different": 1
+    },
+    "exclude_active": {
+      "miss": 185,
+      "free": 76,
+      "contact": 1,
+      "swap_win": 73,
+      "swap_both": 12,
+      "different": 3
+    },
+    "exclude_projected": {
+      "miss": 183,
+      "free": 76,
+      "contact": 1,
+      "swap_win": 74,
+      "swap_both": 14,
+      "different": 1
+    },
+    "exclude_sync": {
+      "miss": 183,
+      "free": 76,
+      "contact": 1,
+      "swap_win": 73,
+      "swap_both": 14,
+      "different": 1
+    },
+    "exclude_penetrating": {
+      "miss": 183,
+      "free": 76,
+      "contact": 1,
+      "swap_win": 73,
+      "swap_both": 14,
+      "different": 1
+    },
+    "exclude_separated": {
+      "miss": 183,
+      "free": 76,
+      "contact": 1,
+      "swap_win": 74,
+      "swap_both": 16,
+      "different": 1
+    }
+  },
+  "interventions": {
+    "remove": {
+      "changed_actions": 1,
+      "changes": 1,
+      "other_actions": 0,
+      "single": 1,
+      "multiple": 0,
+      "none": 2
+    },
+    "add": {
+      "changed_actions": 3,
+      "changes": 7,
+      "other_actions": 0,
+      "single": 1,
+      "multiple": 2,
+      "none": 0
+    }
+  },
+  "transitions": [
+    {
+      "history": 10,
+      "action": 28,
+      "component": 3,
+      "code": 2,
+      "full": 0.5004266508544815,
+      "same": 0.49942124536752125,
+      "sites": [
+        {
+          "index": 708,
+          "remove": 0.49942124536752125,
+          "add": 0.5004266508544815,
+          "kinds": [
+            "active",
+            "projected",
+            "sync",
+            "penetrating",
+            "exclude_separated"
+          ],
+          "remove_flips": 1,
+          "add_flips": 1,
+          "clearance_mm": [
+            -160.31717156272836,
+            -139.88283305372002
+          ]
+        }
+      ]
+    },
+    {
+      "history": 31,
+      "action": 0,
+      "component": 2,
+      "code": 2,
+      "full": 0.5242432006108109,
+      "same": 0.4945095792299516,
+      "sites": [
+        {
+          "index": 650,
+          "remove": 0.5242432006108109,
+          "add": 0.5051889591934903,
+          "kinds": [
+            "active",
+            "sync",
+            "penetrating",
+            "exclude_projected",
+            "exclude_separated"
+          ],
+          "remove_flips": 0,
+          "add_flips": 1,
+          "clearance_mm": [
+            -4.683282096520913,
+            -3.088463047034841
+          ]
+        },
+        {
+          "index": 806,
+          "remove": 0.5242432006108109,
+          "add": 0.5112485045859486,
+          "kinds": [
+            "active",
+            "projected",
+            "sync",
+            "penetrating",
+            "exclude_separated"
+          ],
+          "remove_flips": 0,
+          "add_flips": 1,
+          "clearance_mm": [
+            -5.054417508023643,
+            -1.841676823918212
+          ]
+        },
+        {
+          "index": 858,
+          "remove": 0.5115953662639888,
+          "add": 0.5242432006108109,
+          "kinds": [
+            "active",
+            "sync",
+            "separated",
+            "exclude_projected",
+            "exclude_penetrating"
+          ],
+          "remove_flips": 0,
+          "add_flips": 2,
+          "clearance_mm": [
+            5.166752586531493,
+            5.810250025421445
+          ]
+        },
+        {
+          "index": 910,
+          "remove": 0.5242432006108109,
+          "add": 0.5016919918588479,
+          "kinds": [
+            "active",
+            "separated",
+            "exclude_projected",
+            "exclude_sync",
+            "exclude_penetrating"
+          ],
+          "remove_flips": 0,
+          "add_flips": 1,
+          "clearance_mm": [
+            29.15850385911592,
+            30.024761962286192
+          ]
+        }
+      ]
+    },
+    {
+      "history": 31,
+      "action": 8,
+      "component": 2,
+      "code": 1,
+      "full": 0.5025246974356053,
+      "same": 0.4902933222469735,
+      "sites": [
+        {
+          "index": 858,
+          "remove": 0.5012632540712229,
+          "add": 0.5025246974356053,
+          "kinds": [
+            "active",
+            "separated",
+            "exclude_projected",
+            "exclude_sync",
+            "exclude_penetrating"
+          ],
+          "remove_flips": 0,
+          "add_flips": 2,
+          "clearance_mm": [
+            447.3506119294756,
+            451.689587096525
+          ]
+        },
+        {
+          "index": 859,
+          "remove": 0.5025246974356053,
+          "add": 0.5012632540712229,
+          "kinds": [
+            "active",
+            "separated",
+            "exclude_projected",
+            "exclude_sync",
+            "exclude_penetrating"
+          ],
+          "remove_flips": 0,
+          "add_flips": 1,
+          "clearance_mm": [
+            392.39234598911673,
+            404.6519286646447
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "F3 development post hoc only. Frozen path weights from true versus same-cell HY reads, identical membership and fixed logits. Add/remove one centre under all seeds. Projected is an off-site projection match on at least one available path, not visibility. Sync marks a positive tile. Bounds assume rigid co-motion and measured centre depth. Masked edits use privileged labels for attribution only. No recalibration, new perception, execution or decision authority."
+}
