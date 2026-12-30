@@ -1,7 +1,7 @@
 """M7. Exact relative time for a piecewise-linear material path and the F3 capsule.
 
 The clock is common by default. The asynchronous control can choose any command
-position at each time. A change of this variable does not alter either path.
+position at each time, or restrict both clocks to the same segment with within=True. A change of this variable does not alter either path.
 """
 import numpy as np
 
@@ -29,7 +29,7 @@ def postulates(point, old, affine):
     return {key: np.concatenate((current, value), axis=1) for key, value in modes.items()}
 
 
-def _piece(p, q, action, t, stop, sync, want_contact):
+def _piece(p, q, action, t, stop, sync, want_contact, within):
     """Squared distance to a segment in the plan plane times a vertical interval.
 
     Coordinates [point, action], SI. Point and user centre start in the same
@@ -51,7 +51,7 @@ def _piece(p, q, action, t, stop, sync, want_contact):
     def residual(u):
         rx, ry, rz = x+dx*u, y+dy*u, z+dz*u
         if not sync:
-            s = np.clip((a*rx+b*ry)/divisor, 0., 1.)
+            s = np.clip((a*rx+b*ry)/divisor, t if within else 0., stop if within else 1.)
             rx, ry = rx-a*s, ry-b*s
         return rx, ry, rz-np.clip(rz, -.3, .3)
 
@@ -79,7 +79,7 @@ def _piece(p, q, action, t, stop, sync, want_contact):
     return val, first
 
 
-def sweep(track, action, sync=True, contact=False):
+def sweep(track, action, sync=True, contact=False, *, within=False):
     """Per point and command. -1 is no contact, distinct from a zero-time hit."""
     check(track.ndim == 3 and track.shape[1:] == (4, 3)
           and action.ndim == 2 and action.shape[1] == 3
@@ -87,7 +87,7 @@ def sweep(track, action, sync=True, contact=False):
     basis = motion_basis(action)
     frame = np.column_stack((basis, np.cross(basis[:, 0], basis[:, 1])))
     points = track @ frame
-    results = [_piece(points[:, j], points[:, j+1], action @ basis, t, stop, sync, contact)
+    results = [_piece(points[:, j], points[:, j+1], action @ basis, t, stop, sync, contact, within)
                for j, (t, stop) in enumerate(zip(TIMES[:-1], TIMES[1:], strict=True))]
     dist = np.sqrt(np.minimum.reduce([s[0] for s in results])) - RADIUS
     if not contact:

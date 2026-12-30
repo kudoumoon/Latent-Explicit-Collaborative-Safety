@@ -12,7 +12,7 @@ from experiments.E4_68F_relations.score import check, digest, labels
 from . import material_sweep as sweep, material_targets as target, witness_score
 from .train import OWNERS, TARGET, truth, f
 
-ARMS = (*sweep.MODES, 'rigid_async')
+ARMS = (*sweep.MODES, 'rigid_async', 'segment_async')
 TOL = .001
 
 
@@ -108,9 +108,10 @@ def main(out, root, prep, target_file, owners, group, data):
             visible.append(len(p) > 0)
             paths = sweep.postulates(p, old, t['rigid'][h])
             for mode in ARMS:
-                track = paths['rigid'] if mode == 'rigid_async' else paths[mode]
-                clock = view == 'aux' and mode != 'rigid_async'
-                result = sweep.sweep(track, action[h], sync=mode != 'rigid_async', contact=clock)
+                track = paths['rigid'] if mode.endswith('_async') else paths[mode]
+                clock = view == 'aux' and not mode.endswith('_async')
+                result = sweep.sweep(track, action[h], sync=not mode.endswith('_async'), contact=clock,
+                                     within=mode == 'segment_async')
                 if clock:
                     gap, timestamp = result
                     by_point[mode].append(gap)
@@ -137,6 +138,9 @@ def main(out, root, prep, target_file, owners, group, data):
                 row['shared'] = true_pair_coverage(t, code, point < -TOL, gap < -TOL)
                 evidence['points_'+mode], evidence['clock_'+mode] = point, timestamp
         report['async_extra'] = asynchronous(evidence[view+'_rigid'], evidence[view+'_rigid_async'], code)
+        segment = evidence[view+'_segment_async']
+        report['segment_extra'] = asynchronous(evidence[view+'_rigid'], segment, code)
+        check(np.all(evidence[view+'_rigid_async'] <= segment+1.e-7), 'clock order')
     f.write(out, 'oracle', evidence, files)
     seal(out, files=files, public=target.PUBLIC, group=witness_score.wide.GROUP,
          dataset=witness_score.wide.DATA, owners=OWNERS, target=TARGET, manifest=target.MANIFEST,

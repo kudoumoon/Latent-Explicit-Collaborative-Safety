@@ -13,6 +13,8 @@ class MaterialClock(unittest.TestCase):
         p[0, :, 0] = .6+m.TIMES
         d, t = m.sweep(p, self.action, contact=True)
         other = m.sweep(p, self.action, sync=False)
+        bounded = m.sweep(p, self.action, sync=False, within=True)
+        self.assertAlmostEqual(bounded[0, 0], -.1)
         self.assertAlmostEqual(d[0, 0], .4)
         self.assertAlmostEqual(other[0, 0], -.2)
         self.assertTrue((t == -1.).all())
