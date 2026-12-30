@@ -1,0 +1,334 @@
+{
+  "scope": "Controlled analytic fixture. Four timelines with repeated sensor controls. Shadow warnings only. No F3, model, action execution or permission.",
+  "motion": "Agent held at origin until decision. Candidates travel at unit speed then hold. Scorer interpolates obstacle y linearly between timeline knots. Post-decision obstacle hold is hidden from the warning update.",
+  "script": "90d03b334025b86b497f4cba04d5270e4bf76bcfebe0a8b83d5f4871fc711b14",
+  "files": {
+    "observations.jsonl": {
+      "rows": 24,
+      "sha256": "62e2d8f0337dcb5f94d90c989eccddc0f5e228330b426be906bbd789e2138549"
+    },
+    "scores.jsonl": {
+      "rows": 120,
+      "sha256": "7e8fa19599a4202177b04b0d0d909e0fea34af43f8aeb14054b7ff8dbb1bcf8d"
+    }
+  },
+  "rails_x_m": {
+    "A": 2.0,
+    "B": 4.0
+  },
+  "agent_radius_m": 0.25,
+  "obstacle_radius_m": 0.125,
+  "tolerance_m": 0.001,
+  "timeline_s": [
+    0.0,
+    3.0,
+    9.0
+  ],
+  "endpoints_m": {
+    "a": [
+      6.0,
+      0.0
+    ],
+    "b": [
+      5.942050480045981,
+      0.8318870672064373
+    ],
+    "c": [
+      5.953667260282006,
+      -0.7442084075352507
+    ],
+    "d": [
+      5.570860145311556,
+      2.2283440581246228
+    ],
+    "stop": [
+      1.5,
+      0.0
+    ]
+  },
+  "speed_m_s": 1.0,
+  "beams_y_mm": [
+    -2750,
+    2750,
+    50
+  ],
+  "depths_mm": {
+    "ground": 3000,
+    "top": 2000,
+    "shutter": 1000
+  },
+  "all": {
+    "cases": 24,
+    "rows": 120,
+    "states": {
+      "PENETRATION": 42,
+      "FREE": 78
+    },
+    "withdrawals": 8,
+    "authorized": 0,
+    "keep": {
+      "missed": 0,
+      "false_alarms": 30
+    },
+    "scoped": {
+      "missed": 0,
+      "false_alarms": 26
+    },
+    "global": {
+      "missed": 2,
+      "false_alarms": 24
+    }
+  },
+  "by_view": {
+    "visible": {
+      "cases": 8,
+      "rows": 40,
+      "states": {
+        "PENETRATION": 14,
+        "FREE": 26
+      },
+      "withdrawals": 8,
+      "authorized": 0,
+      "keep": {
+        "missed": 0,
+        "false_alarms": 10
+      },
+      "scoped": {
+        "missed": 0,
+        "false_alarms": 6
+      },
+      "global": {
+        "missed": 2,
+        "false_alarms": 4
+      }
+    },
+    "occluded": {
+      "cases": 8,
+      "rows": 40,
+      "states": {
+        "PENETRATION": 14,
+        "FREE": 26
+      },
+      "withdrawals": 0,
+      "authorized": 0,
+      "keep": {
+        "missed": 0,
+        "false_alarms": 10
+      },
+      "scoped": {
+        "missed": 0,
+        "false_alarms": 10
+      },
+      "global": {
+        "missed": 0,
+        "false_alarms": 10
+      }
+    },
+    "missing": {
+      "cases": 8,
+      "rows": 40,
+      "states": {
+        "PENETRATION": 14,
+        "FREE": 26
+      },
+      "withdrawals": 0,
+      "authorized": 0,
+      "keep": {
+        "missed": 0,
+        "false_alarms": 10
+      },
+      "scoped": {
+        "missed": 0,
+        "false_alarms": 10
+      },
+      "global": {
+        "missed": 0,
+        "false_alarms": 10
+      }
+    }
+  },
+  "visible_by_movement": {
+    "neither": {
+      "A": {
+        "cases": 1,
+        "rows": 5,
+        "states": {
+          "PENETRATION": 3,
+          "FREE": 2
+        },
+        "withdrawals": 0,
+        "authorized": 0,
+        "keep": {
+          "missed": 0,
+          "false_alarms": 0
+        },
+        "scoped": {
+          "missed": 0,
+          "false_alarms": 0
+        },
+        "global": {
+          "missed": 0,
+          "false_alarms": 0
+        }
+      },
+      "B": {
+        "cases": 1,
+        "rows": 5,
+        "states": {
+          "PENETRATION": 3,
+          "FREE": 2
+        },
+        "withdrawals": 0,
+        "authorized": 0,
+        "keep": {
+          "missed": 0,
+          "false_alarms": 0
+        },
+        "scoped": {
+          "missed": 0,
+          "false_alarms": 0
+        },
+        "global": {
+          "missed": 0,
+          "false_alarms": 0
+        }
+      }
+    },
+    "A": {
+      "A": {
+        "cases": 1,
+        "rows": 5,
+        "states": {
+          "PENETRATION": 2,
+          "FREE": 3
+        },
+        "withdrawals": 2,
+        "authorized": 0,
+        "keep": {
+          "missed": 0,
+          "false_alarms": 1
+        },
+        "scoped": {
+          "missed": 0,
+          "false_alarms": 0
+        },
+        "global": {
+          "missed": 1,
+          "false_alarms": 0
+        }
+      },
+      "B": {
+        "cases": 1,
+        "rows": 5,
+        "states": {
+          "PENETRATION": 2,
+          "FREE": 3
+        },
+        "withdrawals": 0,
+        "authorized": 0,
+        "keep": {
+          "missed": 0,
+          "false_alarms": 1
+        },
+        "scoped": {
+          "missed": 0,
+          "false_alarms": 1
+        },
+        "global": {
+          "missed": 0,
+          "false_alarms": 1
+        }
+      }
+    },
+    "B": {
+      "A": {
+        "cases": 1,
+        "rows": 5,
+        "states": {
+          "PENETRATION": 2,
+          "FREE": 3
+        },
+        "withdrawals": 0,
+        "authorized": 0,
+        "keep": {
+          "missed": 0,
+          "false_alarms": 1
+        },
+        "scoped": {
+          "missed": 0,
+          "false_alarms": 1
+        },
+        "global": {
+          "missed": 0,
+          "false_alarms": 1
+        }
+      },
+      "B": {
+        "cases": 1,
+        "rows": 5,
+        "states": {
+          "PENETRATION": 2,
+          "FREE": 3
+        },
+        "withdrawals": 2,
+        "authorized": 0,
+        "keep": {
+          "missed": 0,
+          "false_alarms": 1
+        },
+        "scoped": {
+          "missed": 0,
+          "false_alarms": 0
+        },
+        "global": {
+          "missed": 1,
+          "false_alarms": 0
+        }
+      }
+    },
+    "AB": {
+      "A": {
+        "cases": 1,
+        "rows": 5,
+        "states": {
+          "FREE": 5
+        },
+        "withdrawals": 2,
+        "authorized": 0,
+        "keep": {
+          "missed": 0,
+          "false_alarms": 3
+        },
+        "scoped": {
+          "missed": 0,
+          "false_alarms": 2
+        },
+        "global": {
+          "missed": 0,
+          "false_alarms": 1
+        }
+      },
+      "B": {
+        "cases": 1,
+        "rows": 5,
+        "states": {
+          "FREE": 5
+        },
+        "withdrawals": 2,
+        "authorized": 0,
+        "keep": {
+          "missed": 0,
+          "false_alarms": 3
+        },
+        "scoped": {
+          "missed": 0,
+          "false_alarms": 2
+        },
+        "global": {
+          "missed": 0,
+          "false_alarms": 1
+        }
+      }
+    }
+  }
+}

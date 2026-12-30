@@ -1,0 +1,183 @@
+{
+  "pins": {
+    "scoring/membership.csv": "88e9fea0d0df92f9849c0803b902685f714d617665511336cec2663f6d4f00d1",
+    "scoring/actions.csv": "ed6ad38f090e9811d6b16b050e89f8f37fc697d3e2213f632fc3e1fccbc641ed",
+    "scoring/YueTao_targets.npz": "435769cb5f77ea1b8788a00dbb408ec5f95a7aa72ef9906432ceaf7af058e333",
+    "scoring/J/owners.npz": "2c2829d883202cf9dfa9a36ea5c2161eef5e3804f576d5a9695953866ea6329b"
+  },
+  "route": {
+    "p0_io.py": "01a9f961f59f40d36594b43b92ba1ef33d721f0e64d2b7637607fa2daf49d727",
+    "routes.json": "2b9931a5b42089c97cc29074726dbba28a213990be072d418b60132a3e02fac8"
+  },
+  "p0": {
+    "counts": {
+      "F3": [
+        1326,
+        1326
+      ],
+      "A": [
+        400,
+        304
+      ],
+      "B": [
+        28,
+        28
+      ]
+    },
+    "overlap_a_f3": 80,
+    "unique": 1578,
+    "parents": 27,
+    "histories": 98,
+    "classes": {
+      "FREE": 1171,
+      "BLOCK": 403,
+      "CONTACT": 4
+    },
+    "floor": {
+      "OK": 1521,
+      "PREFIX_SUPPORT": 15,
+      "UPWARD_FACE_CHECK": 39,
+      "FULL_SUPPORT": 3
+    }
+  },
+  "alignment": {
+    "f3": 1326,
+    "source_interval_changes": {
+      "fixed": 1326,
+      "active": 1326
+    },
+    "disjoint": 0,
+    "class_changes": 0,
+    "dual": "697c6815a3e27cc3ce29550408b6a383f9538280bfbc34d12a494206392aada0",
+    "slices": {
+      "either": {
+        "n": 34,
+        "supported": 26,
+        "any_original": 16,
+        "support_parents": 4
+      },
+      "reverse": {
+        "n": 13,
+        "supported": 13,
+        "any_original": 5,
+        "support_parents": 1
+      },
+      "same": {
+        "n": 21,
+        "supported": 13,
+        "any_original": 11,
+        "support_parents": 3
+      },
+      "expanded": {
+        "n": 10,
+        "supported": 6,
+        "any_original": 0,
+        "support_parents": 2
+      },
+      "strict": {
+        "n": 0,
+        "supported": 0,
+        "any_original": 0,
+        "support_parents": 0
+      }
+    }
+  },
+  "probes": {
+    "F3-01.0": {
+      "frames": 49,
+      "fields": [
+        "K_rgb",
+        "camera_cv",
+        "command_m",
+        "depth_m",
+        "query_index",
+        "request_cv",
+        "request_index",
+        "rgb",
+        "t_s",
+        "valid"
+      ],
+      "sensor_sha256": "4fc005d03e05c8a6d917e196435bf06ba5da716d453de28d7f3949930cfe35b5"
+    },
+    "A001.0": {
+      "frames": 49,
+      "fields": [
+        "K_rgb",
+        "camera_cv",
+        "command_m",
+        "depth_m",
+        "query_index",
+        "request_cv",
+        "request_index",
+        "rgb",
+        "t_s",
+        "valid"
+      ],
+      "sensor_sha256": "58ba3fa97eaa05a5cfb8256b0c8a2c62b4d14794f76ba015c547ff79572e4d4d"
+    },
+    "B01.0": {
+      "frames": 49,
+      "fields": [
+        "K_rgb",
+        "camera_cv",
+        "command_m",
+        "depth_m",
+        "query_index",
+        "request_cv",
+        "request_index",
+        "rgb",
+        "t_s",
+        "valid"
+      ],
+      "sensor_sha256": "d7ac5356688678b24406b6d4eaa6d8e9fb4a308b6e5619331c4fb9709cbca0fe"
+    },
+    "B01.1": {
+      "frames": 49,
+      "fields": [
+        "K_rgb",
+        "camera_cv",
+        "command_m",
+        "depth_m",
+        "query_index",
+        "request_cv",
+        "request_index",
+        "rgb",
+        "t_s",
+        "valid"
+      ],
+      "sensor_sha256": "d7ac5356688678b24406b6d4eaa6d8e9fb4a308b6e5619331c4fb9709cbca0fe"
+    }
+  },
+  "p1": {
+    "scope": "internal_braking_audit",
+    "registered": 90,
+    "tiers": {
+      "A": 42,
+      "B": 44,
+      "C": 4
+    },
+    "core_cells_checked": 168,
+    "confirmed_before_close": 84,
+    "histories_read": 0,
+    "train": false,
+    "independent_test": false
+  },
+  "p2": {
+    "split": "development",
+    "episodes": 50,
+    "sources": {
+      "RealFun4D": 30,
+      "OmniFun4D": 20
+    },
+    "parents": 17,
+    "registered_frames": 8983,
+    "first_frames_verified": 50,
+    "derived_actions_read": 0
+  },
+  "files": {
+    "p0.jsonl": "92df70f714f8e110f0e8e8029193a8026baee384b900d98137412b9ac4cdafd7",
+    "paired.jsonl": "5bb41d7795dda9eadeb20769f8df9271f90813d6a289f6716143aafe14c574f1",
+    "p1.jsonl": "cd7d949e2a8f2272fee4c64eea31cfd98d7cbb41eaa9597454f4c27cf7665bdb",
+    "p2.jsonl": "ec50bf068bcdc78c12b820f82e514cb6e9ee2ef4d5d84b61641101bdf8547521"
+  }
+}

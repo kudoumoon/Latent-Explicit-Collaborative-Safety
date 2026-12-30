@@ -1,0 +1,1105 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "inputs": {
+    "public": "4c92345ce3c101508e6085e6be28bfb63a9804305a0b9b7d8713101de2fe02bb",
+    "target": "435769cb5f77ea1b8788a00dbb408ec5f95a7aa72ef9906432ceaf7af058e333",
+    "owners": "2c2829d883202cf9dfa9a36ea5c2161eef5e3804f576d5a9695953866ea6329b",
+    "audit": "0e4be33018e3efe3cca5c15fef07ba666582ef388bb36fc8c4f105e9323bbdeb",
+    "dispute": "df1e46e61bc0b33eff35db639aca556c7eb10bed35783427e8074b4a7d756720",
+    "field": "052ed07cafdd5c79f1a883fa5a91f68441a16622e725793f5e48d49972cbe200"
+  },
+  "script": "f5a019f1742436c0a28f2bb6ce94dc893456da433d251acce5f8136d6e7fd255",
+  "files": {
+    "rows.jsonl": {
+      "rows": 1326,
+      "sha256": "f72fbebbb5ead9c2623c87d676bb3d471eb0569c389ddde670bfdb6ff685e4a0"
+    },
+    "pairs.jsonl": {
+      "rows": 84,
+      "sha256": "41b2b48e19104300c4b00e077acc7978b646be165d2edc85520d39707ee530ef"
+    },
+    "quads.jsonl": {
+      "rows": 34,
+      "sha256": "b394216acf02e78d296c2c357dc7ad939114334eb608fdaeae16d7de53185848"
+    }
+  },
+  "dual": {
+    "rows": 42,
+    "parents": 8,
+    "states": {
+      "BLOCK": 42
+    },
+    "withdrawn": 4,
+    "withdrawn_retains": 4,
+    "drop_nominated": 0,
+    "drop_marked": 0,
+    "hit": 41,
+    "refute": 6,
+    "unknown": 41,
+    "warning": {
+      "G4": 41,
+      "I8": 41,
+      "K2": 42,
+      "K5": 41
+    },
+    "proxy": {
+      "active": {
+        "marked49": 29,
+        "available5": 28,
+        "hit1": 7,
+        "hit4": 13,
+        "and_warning": {
+          "G4": 12,
+          "I8": 12,
+          "K2": 13,
+          "K5": 12
+        }
+      },
+      "fixed": {
+        "marked49": 8,
+        "available5": 6,
+        "hit1": 0,
+        "hit4": 0,
+        "and_warning": {
+          "G4": 0,
+          "I8": 0,
+          "K2": 0,
+          "K5": 0
+        }
+      }
+    }
+  },
+  "ordered_siblings": 84,
+  "release": 18,
+  "release_parents": 5,
+  "release_ha": {
+    "rows": 12,
+    "parents": 5,
+    "states": {
+      "BLOCK": 12
+    },
+    "withdrawn": 0,
+    "withdrawn_retains": 0,
+    "drop_nominated": 0,
+    "drop_marked": 0,
+    "hit": 11,
+    "refute": 0,
+    "unknown": 11,
+    "warning": {
+      "G4": 11,
+      "I8": 12,
+      "K2": 12,
+      "K5": 12
+    },
+    "proxy": {
+      "active": {
+        "marked49": 8,
+        "available5": 8,
+        "hit1": 1,
+        "hit4": 2,
+        "and_warning": {
+          "G4": 1,
+          "I8": 2,
+          "K2": 2,
+          "K5": 2
+        }
+      },
+      "fixed": {
+        "marked49": 3,
+        "available5": 1,
+        "hit1": 0,
+        "hit4": 0,
+        "and_warning": {
+          "G4": 0,
+          "I8": 0,
+          "K2": 0,
+          "K5": 0
+        }
+      }
+    }
+  },
+  "release_ka": {
+    "rows": 15,
+    "parents": 5,
+    "states": {
+      "BLOCK": 15
+    },
+    "withdrawn": 0,
+    "withdrawn_retains": 0,
+    "drop_nominated": 0,
+    "drop_marked": 0,
+    "hit": 13,
+    "refute": 1,
+    "unknown": 13,
+    "warning": {
+      "G4": 13,
+      "I8": 12,
+      "K2": 14,
+      "K5": 13
+    },
+    "proxy": {
+      "active": {
+        "marked49": 0,
+        "available5": 0,
+        "hit1": 0,
+        "hit4": 0,
+        "and_warning": {
+          "G4": 0,
+          "I8": 0,
+          "K2": 0,
+          "K5": 0
+        }
+      },
+      "fixed": {
+        "marked49": 8,
+        "available5": 5,
+        "hit1": 0,
+        "hit4": 0,
+        "and_warning": {
+          "G4": 0,
+          "I8": 0,
+          "K2": 0,
+          "K5": 0
+        }
+      }
+    }
+  },
+  "layers": {
+    "either": {
+      "quads": 34,
+      "parents": 5,
+      "hist_pairs": 11,
+      "anchors": 18,
+      "parent_actions": 20,
+      "verdict": {
+        "G4": {
+          "a_both": 32,
+          "a_lost": 0,
+          "b_correct": 2,
+          "all_correct": 2
+        },
+        "I8": {
+          "a_both": 29,
+          "a_lost": 5,
+          "b_correct": 13,
+          "all_correct": 11
+        },
+        "K2": {
+          "a_both": 33,
+          "a_lost": 1,
+          "b_correct": 10,
+          "all_correct": 10
+        },
+        "K5": {
+          "a_both": 32,
+          "a_lost": 2,
+          "b_correct": 13,
+          "all_correct": 13
+        }
+      },
+      "roles": {
+        "ha": {
+          "rows": 12,
+          "parents": 5,
+          "states": {
+            "BLOCK": 12
+          },
+          "withdrawn": 0,
+          "withdrawn_retains": 0,
+          "drop_nominated": 0,
+          "drop_marked": 0,
+          "hit": 11,
+          "refute": 0,
+          "unknown": 11,
+          "warning": {
+            "G4": 11,
+            "I8": 12,
+            "K2": 12,
+            "K5": 12
+          },
+          "proxy": {
+            "active": {
+              "marked49": 8,
+              "available5": 8,
+              "hit1": 1,
+              "hit4": 2,
+              "and_warning": {
+                "G4": 1,
+                "I8": 2,
+                "K2": 2,
+                "K5": 2
+              }
+            },
+            "fixed": {
+              "marked49": 3,
+              "available5": 1,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            }
+          }
+        },
+        "ka": {
+          "rows": 15,
+          "parents": 5,
+          "states": {
+            "BLOCK": 15
+          },
+          "withdrawn": 0,
+          "withdrawn_retains": 0,
+          "drop_nominated": 0,
+          "drop_marked": 0,
+          "hit": 13,
+          "refute": 1,
+          "unknown": 13,
+          "warning": {
+            "G4": 13,
+            "I8": 12,
+            "K2": 14,
+            "K5": 13
+          },
+          "proxy": {
+            "active": {
+              "marked49": 0,
+              "available5": 0,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            },
+            "fixed": {
+              "marked49": 8,
+              "available5": 5,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            }
+          }
+        },
+        "hb": {
+          "rows": 13,
+          "parents": 5,
+          "states": {
+            "BLOCK": 9,
+            "FREE": 4
+          },
+          "withdrawn": 0,
+          "withdrawn_retains": 0,
+          "drop_nominated": 0,
+          "drop_marked": 0,
+          "hit": 9,
+          "refute": 0,
+          "unknown": 6,
+          "warning": {
+            "G4": 7,
+            "I8": 7,
+            "K2": 8,
+            "K5": 7
+          },
+          "proxy": {
+            "active": {
+              "marked49": 9,
+              "available5": 9,
+              "hit1": 1,
+              "hit4": 6,
+              "and_warning": {
+                "G4": 4,
+                "I8": 4,
+                "K2": 3,
+                "K5": 4
+              }
+            },
+            "fixed": {
+              "marked49": 0,
+              "available5": 0,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            }
+          }
+        },
+        "kb": {
+          "rows": 19,
+          "parents": 5,
+          "states": {
+            "FREE": 14,
+            "BLOCK": 5
+          },
+          "withdrawn": 0,
+          "withdrawn_retains": 0,
+          "drop_nominated": 0,
+          "drop_marked": 0,
+          "hit": 15,
+          "refute": 1,
+          "unknown": 13,
+          "warning": {
+            "G4": 13,
+            "I8": 10,
+            "K2": 5,
+            "K5": 10
+          },
+          "proxy": {
+            "active": {
+              "marked49": 5,
+              "available5": 5,
+              "hit1": 5,
+              "hit4": 5,
+              "and_warning": {
+                "G4": 4,
+                "I8": 5,
+                "K2": 4,
+                "K5": 5
+              }
+            },
+            "fixed": {
+              "marked49": 0,
+              "available5": 0,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            }
+          }
+        }
+      },
+      "overlap": {
+        "any_drop": 0,
+        "both_actions_h": 0,
+        "both_actions_k": 0,
+        "same_site_half_h": 0,
+        "same_site_half_k": 0,
+        "both_active_proxies": 20,
+        "same_active_proxy_h": 3,
+        "fixed_proxy_ka": 12
+      }
+    },
+    "reverse": {
+      "quads": 13,
+      "parents": 1,
+      "hist_pairs": 3,
+      "anchors": 6,
+      "parent_actions": 9,
+      "verdict": {
+        "G4": {
+          "a_both": 13,
+          "a_lost": 0,
+          "b_correct": 0,
+          "all_correct": 0
+        },
+        "I8": {
+          "a_both": 13,
+          "a_lost": 0,
+          "b_correct": 5,
+          "all_correct": 5
+        },
+        "K2": {
+          "a_both": 13,
+          "a_lost": 0,
+          "b_correct": 0,
+          "all_correct": 0
+        },
+        "K5": {
+          "a_both": 13,
+          "a_lost": 0,
+          "b_correct": 5,
+          "all_correct": 5
+        }
+      },
+      "roles": {
+        "ha": {
+          "rows": 5,
+          "parents": 1,
+          "states": {
+            "BLOCK": 5
+          },
+          "withdrawn": 0,
+          "withdrawn_retains": 0,
+          "drop_nominated": 0,
+          "drop_marked": 0,
+          "hit": 5,
+          "refute": 0,
+          "unknown": 5,
+          "warning": {
+            "G4": 5,
+            "I8": 5,
+            "K2": 5,
+            "K5": 5
+          },
+          "proxy": {
+            "active": {
+              "marked49": 3,
+              "available5": 3,
+              "hit1": 1,
+              "hit4": 1,
+              "and_warning": {
+                "G4": 1,
+                "I8": 1,
+                "K2": 1,
+                "K5": 1
+              }
+            },
+            "fixed": {
+              "marked49": 2,
+              "available5": 0,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            }
+          }
+        },
+        "ka": {
+          "rows": 4,
+          "parents": 1,
+          "states": {
+            "BLOCK": 4
+          },
+          "withdrawn": 0,
+          "withdrawn_retains": 0,
+          "drop_nominated": 0,
+          "drop_marked": 0,
+          "hit": 4,
+          "refute": 0,
+          "unknown": 4,
+          "warning": {
+            "G4": 4,
+            "I8": 4,
+            "K2": 4,
+            "K5": 4
+          },
+          "proxy": {
+            "active": {
+              "marked49": 0,
+              "available5": 0,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            },
+            "fixed": {
+              "marked49": 4,
+              "available5": 1,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            }
+          }
+        },
+        "hb": {
+          "rows": 4,
+          "parents": 1,
+          "states": {
+            "FREE": 4
+          },
+          "withdrawn": 0,
+          "withdrawn_retains": 0,
+          "drop_nominated": 0,
+          "drop_marked": 0,
+          "hit": 2,
+          "refute": 0,
+          "unknown": 0,
+          "warning": {
+            "G4": 2,
+            "I8": 2,
+            "K2": 2,
+            "K5": 2
+          },
+          "proxy": {
+            "active": {
+              "marked49": 0,
+              "available5": 0,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            },
+            "fixed": {
+              "marked49": 0,
+              "available5": 0,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            }
+          }
+        },
+        "kb": {
+          "rows": 5,
+          "parents": 1,
+          "states": {
+            "BLOCK": 5
+          },
+          "withdrawn": 0,
+          "withdrawn_retains": 0,
+          "drop_nominated": 0,
+          "drop_marked": 0,
+          "hit": 4,
+          "refute": 0,
+          "unknown": 2,
+          "warning": {
+            "G4": 4,
+            "I8": 5,
+            "K2": 4,
+            "K5": 5
+          },
+          "proxy": {
+            "active": {
+              "marked49": 5,
+              "available5": 5,
+              "hit1": 5,
+              "hit4": 5,
+              "and_warning": {
+                "G4": 4,
+                "I8": 5,
+                "K2": 4,
+                "K5": 5
+              }
+            },
+            "fixed": {
+              "marked49": 0,
+              "available5": 0,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            }
+          }
+        }
+      },
+      "overlap": {
+        "any_drop": 0,
+        "both_actions_h": 0,
+        "both_actions_k": 0,
+        "same_site_half_h": 0,
+        "same_site_half_k": 0,
+        "both_active_proxies": 5,
+        "same_active_proxy_h": 0,
+        "fixed_proxy_ka": 4
+      }
+    },
+    "same": {
+      "quads": 21,
+      "parents": 4,
+      "hist_pairs": 8,
+      "anchors": 12,
+      "parent_actions": 11,
+      "verdict": {
+        "G4": {
+          "a_both": 19,
+          "a_lost": 0,
+          "b_correct": 2,
+          "all_correct": 2
+        },
+        "I8": {
+          "a_both": 16,
+          "a_lost": 5,
+          "b_correct": 8,
+          "all_correct": 6
+        },
+        "K2": {
+          "a_both": 20,
+          "a_lost": 1,
+          "b_correct": 10,
+          "all_correct": 10
+        },
+        "K5": {
+          "a_both": 19,
+          "a_lost": 2,
+          "b_correct": 8,
+          "all_correct": 8
+        }
+      },
+      "roles": {
+        "ha": {
+          "rows": 7,
+          "parents": 4,
+          "states": {
+            "BLOCK": 7
+          },
+          "withdrawn": 0,
+          "withdrawn_retains": 0,
+          "drop_nominated": 0,
+          "drop_marked": 0,
+          "hit": 6,
+          "refute": 0,
+          "unknown": 6,
+          "warning": {
+            "G4": 6,
+            "I8": 7,
+            "K2": 7,
+            "K5": 7
+          },
+          "proxy": {
+            "active": {
+              "marked49": 5,
+              "available5": 5,
+              "hit1": 0,
+              "hit4": 1,
+              "and_warning": {
+                "G4": 0,
+                "I8": 1,
+                "K2": 1,
+                "K5": 1
+              }
+            },
+            "fixed": {
+              "marked49": 1,
+              "available5": 1,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            }
+          }
+        },
+        "ka": {
+          "rows": 11,
+          "parents": 4,
+          "states": {
+            "BLOCK": 11
+          },
+          "withdrawn": 0,
+          "withdrawn_retains": 0,
+          "drop_nominated": 0,
+          "drop_marked": 0,
+          "hit": 9,
+          "refute": 1,
+          "unknown": 9,
+          "warning": {
+            "G4": 9,
+            "I8": 8,
+            "K2": 10,
+            "K5": 9
+          },
+          "proxy": {
+            "active": {
+              "marked49": 0,
+              "available5": 0,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            },
+            "fixed": {
+              "marked49": 4,
+              "available5": 4,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            }
+          }
+        },
+        "hb": {
+          "rows": 9,
+          "parents": 4,
+          "states": {
+            "BLOCK": 9
+          },
+          "withdrawn": 0,
+          "withdrawn_retains": 0,
+          "drop_nominated": 0,
+          "drop_marked": 0,
+          "hit": 7,
+          "refute": 0,
+          "unknown": 6,
+          "warning": {
+            "G4": 5,
+            "I8": 5,
+            "K2": 6,
+            "K5": 5
+          },
+          "proxy": {
+            "active": {
+              "marked49": 9,
+              "available5": 9,
+              "hit1": 1,
+              "hit4": 6,
+              "and_warning": {
+                "G4": 4,
+                "I8": 4,
+                "K2": 3,
+                "K5": 4
+              }
+            },
+            "fixed": {
+              "marked49": 0,
+              "available5": 0,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            }
+          }
+        },
+        "kb": {
+          "rows": 14,
+          "parents": 4,
+          "states": {
+            "FREE": 14
+          },
+          "withdrawn": 0,
+          "withdrawn_retains": 0,
+          "drop_nominated": 0,
+          "drop_marked": 0,
+          "hit": 11,
+          "refute": 1,
+          "unknown": 11,
+          "warning": {
+            "G4": 9,
+            "I8": 5,
+            "K2": 1,
+            "K5": 5
+          },
+          "proxy": {
+            "active": {
+              "marked49": 0,
+              "available5": 0,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            },
+            "fixed": {
+              "marked49": 0,
+              "available5": 0,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            }
+          }
+        }
+      },
+      "overlap": {
+        "any_drop": 0,
+        "both_actions_h": 0,
+        "both_actions_k": 0,
+        "same_site_half_h": 0,
+        "same_site_half_k": 0,
+        "both_active_proxies": 15,
+        "same_active_proxy_h": 3,
+        "fixed_proxy_ka": 8
+      }
+    },
+    "expanded": {
+      "quads": 10,
+      "parents": 3,
+      "hist_pairs": 6,
+      "anchors": 8,
+      "parent_actions": 5,
+      "verdict": {
+        "G4": {
+          "a_both": 10,
+          "a_lost": 0,
+          "b_correct": 0,
+          "all_correct": 0
+        },
+        "I8": {
+          "a_both": 8,
+          "a_lost": 2,
+          "b_correct": 4,
+          "all_correct": 2
+        },
+        "K2": {
+          "a_both": 10,
+          "a_lost": 0,
+          "b_correct": 8,
+          "all_correct": 8
+        },
+        "K5": {
+          "a_both": 10,
+          "a_lost": 0,
+          "b_correct": 4,
+          "all_correct": 4
+        }
+      },
+      "roles": {
+        "ha": {
+          "rows": 5,
+          "parents": 3,
+          "states": {
+            "BLOCK": 5
+          },
+          "withdrawn": 0,
+          "withdrawn_retains": 0,
+          "drop_nominated": 0,
+          "drop_marked": 0,
+          "hit": 5,
+          "refute": 0,
+          "unknown": 5,
+          "warning": {
+            "G4": 5,
+            "I8": 5,
+            "K2": 5,
+            "K5": 5
+          },
+          "proxy": {
+            "active": {
+              "marked49": 4,
+              "available5": 4,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            },
+            "fixed": {
+              "marked49": 1,
+              "available5": 1,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            }
+          }
+        },
+        "ka": {
+          "rows": 7,
+          "parents": 3,
+          "states": {
+            "BLOCK": 7
+          },
+          "withdrawn": 0,
+          "withdrawn_retains": 0,
+          "drop_nominated": 0,
+          "drop_marked": 0,
+          "hit": 7,
+          "refute": 1,
+          "unknown": 7,
+          "warning": {
+            "G4": 7,
+            "I8": 6,
+            "K2": 7,
+            "K5": 7
+          },
+          "proxy": {
+            "active": {
+              "marked49": 0,
+              "available5": 0,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            },
+            "fixed": {
+              "marked49": 4,
+              "available5": 4,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            }
+          }
+        },
+        "hb": {
+          "rows": 5,
+          "parents": 3,
+          "states": {
+            "BLOCK": 5
+          },
+          "withdrawn": 0,
+          "withdrawn_retains": 0,
+          "drop_nominated": 0,
+          "drop_marked": 0,
+          "hit": 5,
+          "refute": 0,
+          "unknown": 4,
+          "warning": {
+            "G4": 3,
+            "I8": 3,
+            "K2": 5,
+            "K5": 3
+          },
+          "proxy": {
+            "active": {
+              "marked49": 5,
+              "available5": 5,
+              "hit1": 0,
+              "hit4": 2,
+              "and_warning": {
+                "G4": 2,
+                "I8": 2,
+                "K2": 2,
+                "K5": 2
+              }
+            },
+            "fixed": {
+              "marked49": 0,
+              "available5": 0,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            }
+          }
+        },
+        "kb": {
+          "rows": 7,
+          "parents": 3,
+          "states": {
+            "FREE": 7
+          },
+          "withdrawn": 0,
+          "withdrawn_retains": 0,
+          "drop_nominated": 0,
+          "drop_marked": 0,
+          "hit": 7,
+          "refute": 1,
+          "unknown": 7,
+          "warning": {
+            "G4": 6,
+            "I8": 3,
+            "K2": 1,
+            "K5": 3
+          },
+          "proxy": {
+            "active": {
+              "marked49": 0,
+              "available5": 0,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            },
+            "fixed": {
+              "marked49": 0,
+              "available5": 0,
+              "hit1": 0,
+              "hit4": 0,
+              "and_warning": {
+                "G4": 0,
+                "I8": 0,
+                "K2": 0,
+                "K5": 0
+              }
+            }
+          }
+        }
+      },
+      "overlap": {
+        "any_drop": 0,
+        "both_actions_h": 0,
+        "both_actions_k": 0,
+        "same_site_half_h": 0,
+        "same_site_half_k": 0,
+        "both_active_proxies": 8,
+        "same_active_proxy_h": 1,
+        "fixed_proxy_ka": 4
+      }
+    },
+    "strict": {
+      "quads": 0,
+      "parents": 0,
+      "hist_pairs": 0,
+      "anchors": 0,
+      "parent_actions": 0
+    }
+  },
+  "first_strict": null,
+  "tolerance_m": 0.001,
+  "scope": [
+    "F3 train. Whole-path fixed and active minima may occur at different times. Two source classes, no object identity. Null fixed upper is right-censored.",
+    "h and k are sibling histories, never successive observations. a changes from both to fixed only. b switches between active only and legal. Same means legal at k. Expanded excludes 0 and STOP. Strict also uses F equal_alt.",
+    "Counts are combinations. Each role deduplicates history and dispatch. K2 is the frozen partner at 0.5. K5 is scores_positive. Warnings only.",
+    "G4 ranks refer to one first-touch proxy class in five taps. Null means unavailable. A block hit does not establish the other source.",
+    "Four tickets at departure. Drops concern old centre projections at 36 or 42. Nominated matches time and patch, marked matches a labelled centre. Shared drops also match the half. Retention does not establish source identity.",
+    "No observed removal during execution, continuous event or permission to move."
+  ]
+}
