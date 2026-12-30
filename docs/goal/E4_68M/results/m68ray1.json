@@ -1,0 +1,837 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "clock": "22dc0feef9d6538a827186aeaa16c2253d520b47f7477882640a7eb5d0fa4041",
+  "public": "4c92345ce3c101508e6085e6be28bfb63a9804305a0b9b7d8713101de2fe02bb",
+  "counts": {
+    "active": 4065,
+    "moving": 2708,
+    "changed": 3526,
+    "intersection": 2671,
+    "common": 60840,
+    "valid": 60840,
+    "common_active": 4065
+  },
+  "results": {
+    "static_all": {
+      "covered_histories": 39,
+      "paired": {
+        "total": 90,
+        "usable": 90,
+        "hit": 0,
+        "hit_components": 0,
+        "reversed": 0
+      },
+      "active": {
+        "n": 96,
+        "missing": 0,
+        "alarm": 60
+      },
+      "active_only": {
+        "n": 54,
+        "missing": 0,
+        "alarm": 20
+      },
+      "dual": {
+        "n": 42,
+        "missing": 0,
+        "alarm": 40
+      },
+      "fixed_only": {
+        "n": 249,
+        "missing": 0,
+        "alarm": 92
+      },
+      "free": {
+        "n": 977,
+        "missing": 0,
+        "alarm": 13
+      },
+      "contact": {
+        "n": 4,
+        "missing": 0,
+        "alarm": 0
+      },
+      "original_active": {
+        "n": 13,
+        "missing": 0,
+        "alarm": 0
+      },
+      "original_legal_alarms": 0,
+      "available_centres": 60840,
+      "true_active_available": 4065
+    },
+    "static_common": {
+      "covered_histories": 39,
+      "paired": {
+        "total": 90,
+        "usable": 90,
+        "hit": 0,
+        "hit_components": 0,
+        "reversed": 0
+      },
+      "active": {
+        "n": 96,
+        "missing": 0,
+        "alarm": 60
+      },
+      "active_only": {
+        "n": 54,
+        "missing": 0,
+        "alarm": 20
+      },
+      "dual": {
+        "n": 42,
+        "missing": 0,
+        "alarm": 40
+      },
+      "fixed_only": {
+        "n": 249,
+        "missing": 0,
+        "alarm": 92
+      },
+      "free": {
+        "n": 977,
+        "missing": 0,
+        "alarm": 13
+      },
+      "contact": {
+        "n": 4,
+        "missing": 0,
+        "alarm": 0
+      },
+      "original_active": {
+        "n": 13,
+        "missing": 0,
+        "alarm": 0
+      },
+      "original_legal_alarms": 0,
+      "available_centres": 60840,
+      "true_active_available": 4065
+    },
+    "static_teacher": {
+      "covered_histories": 39,
+      "paired": {
+        "total": 90,
+        "usable": 90,
+        "hit": 0,
+        "hit_components": 0,
+        "reversed": 0
+      },
+      "active": {
+        "n": 96,
+        "missing": 0,
+        "alarm": 53
+      },
+      "active_only": {
+        "n": 54,
+        "missing": 0,
+        "alarm": 20
+      },
+      "dual": {
+        "n": 42,
+        "missing": 0,
+        "alarm": 33
+      },
+      "fixed_only": {
+        "n": 249,
+        "missing": 0,
+        "alarm": 3
+      },
+      "free": {
+        "n": 977,
+        "missing": 0,
+        "alarm": 13
+      },
+      "contact": {
+        "n": 4,
+        "missing": 0,
+        "alarm": 0
+      },
+      "original_active": {
+        "n": 13,
+        "missing": 0,
+        "alarm": 0
+      },
+      "original_legal_alarms": 0,
+      "available_centres": 4065,
+      "true_active_available": 4065,
+      "moving": {
+        "n": 8124,
+        "mae_m": 0.12640094608679814,
+        "by_time_m": [
+          0.1839355759664986,
+          0.1271334259852443,
+          0.0681338363086515
+        ]
+      },
+      "stable": {
+        "n": 4071,
+        "mae_m": 4.250285571031793e-06,
+        "by_time_m": [
+          6.165936293225916e-06,
+          4.282653717595804e-06,
+          2.3022667022736536e-06
+        ]
+      }
+    },
+    "ray_all": {
+      "covered_histories": 39,
+      "paired": {
+        "total": 90,
+        "usable": 90,
+        "hit": 36,
+        "hit_components": 10,
+        "reversed": 1
+      },
+      "active": {
+        "n": 96,
+        "missing": 0,
+        "alarm": 94
+      },
+      "active_only": {
+        "n": 54,
+        "missing": 0,
+        "alarm": 52
+      },
+      "dual": {
+        "n": 42,
+        "missing": 0,
+        "alarm": 42
+      },
+      "fixed_only": {
+        "n": 249,
+        "missing": 0,
+        "alarm": 113
+      },
+      "free": {
+        "n": 977,
+        "missing": 0,
+        "alarm": 203
+      },
+      "contact": {
+        "n": 4,
+        "missing": 0,
+        "alarm": 2
+      },
+      "original_active": {
+        "n": 13,
+        "missing": 0,
+        "alarm": 11
+      },
+      "original_legal_alarms": 9,
+      "available_centres": 60840,
+      "true_active_available": 4065
+    },
+    "ray_common": {
+      "covered_histories": 39,
+      "paired": {
+        "total": 90,
+        "usable": 90,
+        "hit": 36,
+        "hit_components": 10,
+        "reversed": 1
+      },
+      "active": {
+        "n": 96,
+        "missing": 0,
+        "alarm": 94
+      },
+      "active_only": {
+        "n": 54,
+        "missing": 0,
+        "alarm": 52
+      },
+      "dual": {
+        "n": 42,
+        "missing": 0,
+        "alarm": 42
+      },
+      "fixed_only": {
+        "n": 249,
+        "missing": 0,
+        "alarm": 113
+      },
+      "free": {
+        "n": 977,
+        "missing": 0,
+        "alarm": 203
+      },
+      "contact": {
+        "n": 4,
+        "missing": 0,
+        "alarm": 2
+      },
+      "original_active": {
+        "n": 13,
+        "missing": 0,
+        "alarm": 11
+      },
+      "original_legal_alarms": 9,
+      "available_centres": 60840,
+      "true_active_available": 4065
+    },
+    "ray_teacher": {
+      "covered_histories": 39,
+      "paired": {
+        "total": 90,
+        "usable": 90,
+        "hit": 36,
+        "hit_components": 10,
+        "reversed": 1
+      },
+      "active": {
+        "n": 96,
+        "missing": 0,
+        "alarm": 91
+      },
+      "active_only": {
+        "n": 54,
+        "missing": 0,
+        "alarm": 52
+      },
+      "dual": {
+        "n": 42,
+        "missing": 0,
+        "alarm": 39
+      },
+      "fixed_only": {
+        "n": 249,
+        "missing": 0,
+        "alarm": 36
+      },
+      "free": {
+        "n": 977,
+        "missing": 0,
+        "alarm": 203
+      },
+      "contact": {
+        "n": 4,
+        "missing": 0,
+        "alarm": 2
+      },
+      "original_active": {
+        "n": 13,
+        "missing": 0,
+        "alarm": 11
+      },
+      "original_legal_alarms": 9,
+      "available_centres": 4065,
+      "true_active_available": 4065,
+      "moving": {
+        "n": 8124,
+        "mae_m": 0.18969776620161932,
+        "by_time_m": [
+          0.231590385093171,
+          0.20758969859170326,
+          0.12991321491998373
+        ]
+      },
+      "stable": {
+        "n": 4071,
+        "mae_m": 3.215804395910138e-06,
+        "by_time_m": [
+          4.916403361550549e-06,
+          3.128632447861987e-06,
+          1.6023773783178766e-06
+        ]
+      }
+    },
+    "normal_all": {
+      "covered_histories": 39,
+      "paired": {
+        "total": 90,
+        "usable": 90,
+        "hit": 40,
+        "hit_components": 9,
+        "reversed": 2
+      },
+      "active": {
+        "n": 96,
+        "missing": 0,
+        "alarm": 92
+      },
+      "active_only": {
+        "n": 54,
+        "missing": 0,
+        "alarm": 50
+      },
+      "dual": {
+        "n": 42,
+        "missing": 0,
+        "alarm": 42
+      },
+      "fixed_only": {
+        "n": 249,
+        "missing": 0,
+        "alarm": 96
+      },
+      "free": {
+        "n": 977,
+        "missing": 0,
+        "alarm": 105
+      },
+      "contact": {
+        "n": 4,
+        "missing": 0,
+        "alarm": 0
+      },
+      "original_active": {
+        "n": 13,
+        "missing": 0,
+        "alarm": 9
+      },
+      "original_legal_alarms": 7,
+      "available_centres": 60840,
+      "true_active_available": 4065
+    },
+    "normal_common": {
+      "covered_histories": 39,
+      "paired": {
+        "total": 90,
+        "usable": 90,
+        "hit": 40,
+        "hit_components": 9,
+        "reversed": 2
+      },
+      "active": {
+        "n": 96,
+        "missing": 0,
+        "alarm": 92
+      },
+      "active_only": {
+        "n": 54,
+        "missing": 0,
+        "alarm": 50
+      },
+      "dual": {
+        "n": 42,
+        "missing": 0,
+        "alarm": 42
+      },
+      "fixed_only": {
+        "n": 249,
+        "missing": 0,
+        "alarm": 96
+      },
+      "free": {
+        "n": 977,
+        "missing": 0,
+        "alarm": 105
+      },
+      "contact": {
+        "n": 4,
+        "missing": 0,
+        "alarm": 0
+      },
+      "original_active": {
+        "n": 13,
+        "missing": 0,
+        "alarm": 9
+      },
+      "original_legal_alarms": 7,
+      "available_centres": 60840,
+      "true_active_available": 4065
+    },
+    "normal_teacher": {
+      "covered_histories": 39,
+      "paired": {
+        "total": 90,
+        "usable": 90,
+        "hit": 40,
+        "hit_components": 9,
+        "reversed": 2
+      },
+      "active": {
+        "n": 96,
+        "missing": 0,
+        "alarm": 88
+      },
+      "active_only": {
+        "n": 54,
+        "missing": 0,
+        "alarm": 50
+      },
+      "dual": {
+        "n": 42,
+        "missing": 0,
+        "alarm": 38
+      },
+      "fixed_only": {
+        "n": 249,
+        "missing": 0,
+        "alarm": 13
+      },
+      "free": {
+        "n": 977,
+        "missing": 0,
+        "alarm": 105
+      },
+      "contact": {
+        "n": 4,
+        "missing": 0,
+        "alarm": 0
+      },
+      "original_active": {
+        "n": 13,
+        "missing": 0,
+        "alarm": 9
+      },
+      "original_legal_alarms": 7,
+      "available_centres": 4065,
+      "true_active_available": 4065,
+      "moving": {
+        "n": 8124,
+        "mae_m": 0.11020693467970169,
+        "by_time_m": [
+          0.14311538375824015,
+          0.12097542237666893,
+          0.066529997904196
+        ]
+      },
+      "stable": {
+        "n": 4071,
+        "mae_m": 3.360015350152668e-06,
+        "by_time_m": [
+          5.1163197180145234e-06,
+          3.2780547616328337e-06,
+          1.6856715708106465e-06
+        ]
+      }
+    },
+    "late_ray_all": {
+      "covered_histories": 39,
+      "paired": {
+        "total": 90,
+        "usable": 90,
+        "hit": 51,
+        "hit_components": 11,
+        "reversed": 0
+      },
+      "active": {
+        "n": 96,
+        "missing": 0,
+        "alarm": 96
+      },
+      "active_only": {
+        "n": 54,
+        "missing": 0,
+        "alarm": 54
+      },
+      "dual": {
+        "n": 42,
+        "missing": 0,
+        "alarm": 42
+      },
+      "fixed_only": {
+        "n": 249,
+        "missing": 0,
+        "alarm": 122
+      },
+      "free": {
+        "n": 977,
+        "missing": 0,
+        "alarm": 429
+      },
+      "contact": {
+        "n": 4,
+        "missing": 0,
+        "alarm": 2
+      },
+      "original_active": {
+        "n": 13,
+        "missing": 0,
+        "alarm": 13
+      },
+      "original_legal_alarms": 7,
+      "available_centres": 60840,
+      "true_active_available": 4065
+    },
+    "late_ray_common": {
+      "covered_histories": 39,
+      "paired": {
+        "total": 90,
+        "usable": 90,
+        "hit": 51,
+        "hit_components": 11,
+        "reversed": 0
+      },
+      "active": {
+        "n": 96,
+        "missing": 0,
+        "alarm": 96
+      },
+      "active_only": {
+        "n": 54,
+        "missing": 0,
+        "alarm": 54
+      },
+      "dual": {
+        "n": 42,
+        "missing": 0,
+        "alarm": 42
+      },
+      "fixed_only": {
+        "n": 249,
+        "missing": 0,
+        "alarm": 122
+      },
+      "free": {
+        "n": 977,
+        "missing": 0,
+        "alarm": 429
+      },
+      "contact": {
+        "n": 4,
+        "missing": 0,
+        "alarm": 2
+      },
+      "original_active": {
+        "n": 13,
+        "missing": 0,
+        "alarm": 13
+      },
+      "original_legal_alarms": 7,
+      "available_centres": 60840,
+      "true_active_available": 4065
+    },
+    "late_ray_teacher": {
+      "covered_histories": 39,
+      "paired": {
+        "total": 90,
+        "usable": 90,
+        "hit": 51,
+        "hit_components": 11,
+        "reversed": 0
+      },
+      "active": {
+        "n": 96,
+        "missing": 0,
+        "alarm": 94
+      },
+      "active_only": {
+        "n": 54,
+        "missing": 0,
+        "alarm": 54
+      },
+      "dual": {
+        "n": 42,
+        "missing": 0,
+        "alarm": 40
+      },
+      "fixed_only": {
+        "n": 249,
+        "missing": 0,
+        "alarm": 53
+      },
+      "free": {
+        "n": 977,
+        "missing": 0,
+        "alarm": 429
+      },
+      "contact": {
+        "n": 4,
+        "missing": 0,
+        "alarm": 2
+      },
+      "original_active": {
+        "n": 13,
+        "missing": 0,
+        "alarm": 13
+      },
+      "original_legal_alarms": 7,
+      "available_centres": 4065,
+      "true_active_available": 4065,
+      "moving": {
+        "n": 8124,
+        "mae_m": 0.2879990511229793,
+        "by_time_m": [
+          0.5000171437126985,
+          0.2423554035267661,
+          0.12162460612947336
+        ]
+      },
+      "stable": {
+        "n": 4071,
+        "mae_m": 3.025424971013398e-06,
+        "by_time_m": [
+          4.524673642961038e-06,
+          2.9666369925525836e-06,
+          1.5849642775265716e-06
+        ]
+      }
+    },
+    "late_normal_all": {
+      "covered_histories": 39,
+      "paired": {
+        "total": 90,
+        "usable": 90,
+        "hit": 52,
+        "hit_components": 11,
+        "reversed": 0
+      },
+      "active": {
+        "n": 96,
+        "missing": 0,
+        "alarm": 95
+      },
+      "active_only": {
+        "n": 54,
+        "missing": 0,
+        "alarm": 53
+      },
+      "dual": {
+        "n": 42,
+        "missing": 0,
+        "alarm": 42
+      },
+      "fixed_only": {
+        "n": 249,
+        "missing": 0,
+        "alarm": 119
+      },
+      "free": {
+        "n": 977,
+        "missing": 0,
+        "alarm": 190
+      },
+      "contact": {
+        "n": 4,
+        "missing": 0,
+        "alarm": 0
+      },
+      "original_active": {
+        "n": 13,
+        "missing": 0,
+        "alarm": 12
+      },
+      "original_legal_alarms": 7,
+      "available_centres": 60840,
+      "true_active_available": 4065
+    },
+    "late_normal_common": {
+      "covered_histories": 39,
+      "paired": {
+        "total": 90,
+        "usable": 90,
+        "hit": 52,
+        "hit_components": 11,
+        "reversed": 0
+      },
+      "active": {
+        "n": 96,
+        "missing": 0,
+        "alarm": 95
+      },
+      "active_only": {
+        "n": 54,
+        "missing": 0,
+        "alarm": 53
+      },
+      "dual": {
+        "n": 42,
+        "missing": 0,
+        "alarm": 42
+      },
+      "fixed_only": {
+        "n": 249,
+        "missing": 0,
+        "alarm": 119
+      },
+      "free": {
+        "n": 977,
+        "missing": 0,
+        "alarm": 190
+      },
+      "contact": {
+        "n": 4,
+        "missing": 0,
+        "alarm": 0
+      },
+      "original_active": {
+        "n": 13,
+        "missing": 0,
+        "alarm": 12
+      },
+      "original_legal_alarms": 7,
+      "available_centres": 60840,
+      "true_active_available": 4065
+    },
+    "late_normal_teacher": {
+      "covered_histories": 39,
+      "paired": {
+        "total": 90,
+        "usable": 90,
+        "hit": 52,
+        "hit_components": 11,
+        "reversed": 0
+      },
+      "active": {
+        "n": 96,
+        "missing": 0,
+        "alarm": 92
+      },
+      "active_only": {
+        "n": 54,
+        "missing": 0,
+        "alarm": 53
+      },
+      "dual": {
+        "n": 42,
+        "missing": 0,
+        "alarm": 39
+      },
+      "fixed_only": {
+        "n": 249,
+        "missing": 0,
+        "alarm": 46
+      },
+      "free": {
+        "n": 977,
+        "missing": 0,
+        "alarm": 190
+      },
+      "contact": {
+        "n": 4,
+        "missing": 0,
+        "alarm": 0
+      },
+      "original_active": {
+        "n": 13,
+        "missing": 0,
+        "alarm": 12
+      },
+      "original_legal_alarms": 7,
+      "available_centres": 4065,
+      "true_active_available": 4065,
+      "moving": {
+        "n": 8124,
+        "mae_m": 0.15342160891090958,
+        "by_time_m": [
+          0.28336495323563665,
+          0.12026048182067947,
+          0.05663939167641262
+        ]
+      },
+      "stable": {
+        "n": 4071,
+        "mae_m": 3.186065309978378e-06,
+        "by_time_m": [
+          4.7636910906442e-06,
+          3.1249317188358123e-06,
+          1.6695731204551205e-06
+        ]
+      }
+    }
+  },
+  "files": {
+    "cases.npz": "5050d5292d2227afc1db8267d17caed27c9dbb3f57ed69b688eac3bd391c267d"
+  },
+  "scripts": {
+    "ray_score.py": "cd8296498f900acb03776210c24ff6f187eafabcfaba739ce8d35d688f10f0e5",
+    "ray_motion.py": "cc886f100a90467a695af2f24a672b2914d2077e8509a99be3a2d9a623e1ee32",
+    "material_model.py": "77f303d59fa450430dde5c5a9e337a915a30ef64c6bfccf858976f13c911550e",
+    "material_audit.py": "6e09f71cd10b9c75b1c8067813d16c90b010a8da541c7b221ad0928c5f5c842b"
+  },
+  "scope": "F3 train only, geometry hypotheses. All uses each input support. Common uses the same valid centres across methods. Teacher also selects true active centres. No physical pass or execution. Active-only prediction and total alarm differ. Errors in metres on common active centres at 24,36,42. Moving iff the measured material displacement exceeds 5 mm at frame 24. A ray change is not a correspondence."
+}
