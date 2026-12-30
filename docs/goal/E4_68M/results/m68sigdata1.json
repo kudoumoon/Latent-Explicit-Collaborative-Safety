@@ -1,0 +1,185 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "files": {
+    "cases.npz": "d6a58209766eae18121f237aea4c6a5f97f36124114a0f99435c66fdfa29e214",
+    "train_0.npz": "aa6c6bd51d220e279eb996563508f4fd92a41e23a2f6192d3d256eb6887afcbd",
+    "train_1.npz": "ed8456e99784a50a31701a63b17b78e22adc1a84902345b4630e4d7268835e85",
+    "train_2.npz": "db8c3ddf882312f4ad48ff7fcffaf18daaf0d5abbc8fced450a25cfbcbeee6a3",
+    "train_3.npz": "48b99bdba444745184cc4867193ded8c29212e3b36ba540f1676556f8607aa3a"
+  },
+  "groups": {
+    "active": {
+      "sites": 4065,
+      "known_centres": 4065,
+      "jointly_reachable": 3736,
+      "all_individually": 3946,
+      "inconsistent": 210,
+      "multiple_signatures": 111,
+      "positive": 4702,
+      "negative": 133137,
+      "unresolved": 371,
+      "impossible_positive": 54,
+      "impossible_negative": 135,
+      "disputed_positive": 2032,
+      "disputed_negative": 11838,
+      "static": {
+        "available": 4065,
+        "matched": 2920,
+        "miss": 1618,
+        "false": 1076
+      },
+      "ray": {
+        "available": 4065,
+        "matched": 2781,
+        "miss": 408,
+        "false": 6056
+      },
+      "normal": {
+        "available": 4065,
+        "matched": 3459,
+        "miss": 318,
+        "false": 2137
+      },
+      "late_ray": {
+        "available": 4065,
+        "matched": 2696,
+        "miss": 581,
+        "false": 8249
+      },
+      "late_normal": {
+        "available": 4065,
+        "matched": 3041,
+        "miss": 594,
+        "false": 2299
+      }
+    },
+    "positive": {
+      "sites": 1425,
+      "known_centres": 1425,
+      "jointly_reachable": 1131,
+      "all_individually": 1339,
+      "inconsistent": 208,
+      "multiple_signatures": 64,
+      "positive": 4702,
+      "negative": 43483,
+      "unresolved": 265,
+      "impossible_positive": 54,
+      "impossible_negative": 74,
+      "disputed_positive": 2032,
+      "disputed_negative": 5457,
+      "static": {
+        "available": 1425,
+        "matched": 425,
+        "miss": 1618,
+        "false": 741
+      },
+      "ray": {
+        "available": 1425,
+        "matched": 706,
+        "miss": 408,
+        "false": 2552
+      },
+      "normal": {
+        "available": 1425,
+        "matched": 1061,
+        "miss": 318,
+        "false": 1398
+      },
+      "late_ray": {
+        "available": 1425,
+        "matched": 549,
+        "miss": 581,
+        "false": 3779
+      },
+      "late_normal": {
+        "available": 1425,
+        "matched": 596,
+        "miss": 594,
+        "false": 1478
+      }
+    },
+    "other": {
+      "sites": 2640,
+      "known_centres": 2640,
+      "jointly_reachable": 2605,
+      "all_individually": 2607,
+      "inconsistent": 2,
+      "multiple_signatures": 47,
+      "positive": 0,
+      "negative": 89654,
+      "unresolved": 106,
+      "impossible_positive": 0,
+      "impossible_negative": 61,
+      "disputed_positive": 0,
+      "disputed_negative": 6381,
+      "static": {
+        "available": 2640,
+        "matched": 2495,
+        "miss": 0,
+        "false": 335
+      },
+      "ray": {
+        "available": 2640,
+        "matched": 2075,
+        "miss": 0,
+        "false": 3504
+      },
+      "normal": {
+        "available": 2640,
+        "matched": 2398,
+        "miss": 0,
+        "false": 739
+      },
+      "late_ray": {
+        "available": 2640,
+        "matched": 2147,
+        "miss": 0,
+        "false": 4470
+      },
+      "late_normal": {
+        "available": 2640,
+        "matched": 2445,
+        "miss": 0,
+        "false": 821
+      }
+    }
+  },
+  "swaps": {
+    "physical": {
+      "pairs": 88,
+      "centres": 3538,
+      "originals": 26,
+      "components": 11
+    },
+    "individual": {
+      "pairs": 88,
+      "centres": 3398,
+      "originals": 26,
+      "components": 11
+    },
+    "joint": {
+      "pairs": 66,
+      "centres": 2436,
+      "originals": 16,
+      "components": 10
+    },
+    "joint_with_disagreement": {
+      "pairs": 66,
+      "centres": 2436,
+      "originals": 16,
+      "components": 10
+    }
+  },
+  "site": "ab7b162755b56ecdeb1a19a40a439448bd43851217f53d9bee6a0f6506913812",
+  "public": "4c92345ce3c101508e6085e6be28bfb63a9804305a0b9b7d8713101de2fe02bb",
+  "paths": [
+    "static",
+    "ray",
+    "normal",
+    "late_ray",
+    "late_normal"
+  ],
+  "script": "d0d335f61b8e115406b5dd678ce15b2139bf7374d32dfb79a9ca1a49fb9dddc0",
+  "scope": "F3 development. Same-part interval labels only. A match is existential. The missing-centre and boundary bands have no label. Multiple counts centres with distinct feasible vectors differing on unknown actions. Only per-fold train files may be used as new M11 supervision."
+}
