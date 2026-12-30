@@ -1,0 +1,200 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "clock": "22dc0feef9d6538a827186aeaa16c2253d520b47f7477882640a7eb5d0fa4041",
+  "public": "4c92345ce3c101508e6085e6be28bfb63a9804305a0b9b7d8713101de2fe02bb",
+  "scores": {
+    "metres": {
+      "summary": {
+        "all": {
+          "n": 138210,
+          "no_choice": 52126,
+          "outside": 6297,
+          "rmse": {
+            "static": 0.10215324832168489,
+            "single": 0.05029569399406821,
+            "individual": 0.027109890318646832,
+            "shared": 0.03419032269977792
+          }
+        },
+        "near": {
+          "n": 17411,
+          "no_choice": 5377,
+          "outside": 991,
+          "rmse": {
+            "static": 0.1143059025042068,
+            "single": 0.045834170726184884,
+            "individual": 0.019909173719428824,
+            "shared": 0.032825848170568134
+          }
+        },
+        "crossing": {
+          "n": 2909,
+          "no_choice": 4,
+          "outside": 368,
+          "rmse": {
+            "static": 0.1564181470021502,
+            "single": 0.06650948914547583,
+            "individual": 0.036577710615666385,
+            "shared": 0.05541200288202428
+          }
+        },
+        "onset": {
+          "n": 1816,
+          "no_choice": 0,
+          "outside": 208,
+          "rmse": {
+            "static": 0.1674751472602559,
+            "single": 0.06800208995122414,
+            "individual": 0.025544254627842003,
+            "shared": 0.0523529253551221
+          }
+        },
+        "release": {
+          "n": 1093,
+          "no_choice": 4,
+          "outside": 160,
+          "rmse": {
+            "static": 0.13607494330987596,
+            "single": 0.0639525832047685,
+            "individual": 0.04976687617867081,
+            "shared": 0.06015161163546084
+          }
+        }
+      },
+      "violation": 6.231126725708691e-15,
+      "disagreement": {
+        "static": {
+          "all": 2909,
+          "near": 2902,
+          "crossing": 2909,
+          "onset": 1816,
+          "release": 1093
+        },
+        "single": {
+          "all": 855,
+          "near": 841,
+          "crossing": 492,
+          "onset": 316,
+          "release": 176
+        },
+        "individual": {
+          "all": 174,
+          "near": 167,
+          "crossing": 174,
+          "onset": 53,
+          "release": 121
+        },
+        "shared": {
+          "all": 557,
+          "near": 550,
+          "crossing": 488,
+          "onset": 338,
+          "release": 150
+        }
+      }
+    },
+    "proximity": {
+      "summary": {
+        "all": {
+          "n": 138210,
+          "no_choice": 52128,
+          "outside": 6294,
+          "rmse": {
+            "static": 0.05542737924084844,
+            "single": 0.02469846469396667,
+            "individual": 0.012962673716813497,
+            "shared": 0.01887115317986397
+          }
+        },
+        "near": {
+          "n": 17411,
+          "no_choice": 5377,
+          "outside": 991,
+          "rmse": {
+            "static": 0.12184694159801665,
+            "single": 0.049094741724134514,
+            "individual": 0.022880255641569164,
+            "shared": 0.036927742900478185
+          }
+        },
+        "crossing": {
+          "n": 2909,
+          "no_choice": 4,
+          "outside": 368,
+          "rmse": {
+            "static": 0.18781828728250513,
+            "single": 0.07590669460769334,
+            "individual": 0.04376765501920435,
+            "shared": 0.06523868770886766
+          }
+        },
+        "onset": {
+          "n": 1816,
+          "no_choice": 0,
+          "outside": 208,
+          "rmse": {
+            "static": 0.20000528219183258,
+            "single": 0.07565835338934229,
+            "individual": 0.030631103583856935,
+            "shared": 0.06288035249322527
+          }
+        },
+        "release": {
+          "n": 1093,
+          "no_choice": 4,
+          "outside": 160,
+          "rmse": {
+            "static": 0.16559853059652438,
+            "single": 0.0763175223871989,
+            "individual": 0.05949324147919419,
+            "shared": 0.06897897719180233
+          }
+        }
+      },
+      "violation": 2.6365984554503668e-15,
+      "disagreement": {
+        "static": {
+          "all": 2909,
+          "near": 2902,
+          "crossing": 2909,
+          "onset": 1816,
+          "release": 1093
+        },
+        "single": {
+          "all": 793,
+          "near": 779,
+          "crossing": 473,
+          "onset": 296,
+          "release": 177
+        },
+        "individual": {
+          "all": 174,
+          "near": 167,
+          "crossing": 174,
+          "onset": 53,
+          "release": 121
+        },
+        "shared": {
+          "all": 537,
+          "near": 530,
+          "crossing": 470,
+          "onset": 321,
+          "release": 149
+        }
+      }
+    }
+  },
+  "paths": [
+    "static",
+    "ray",
+    "normal",
+    "late_ray",
+    "late_normal"
+  ],
+  "files": {
+    "cases.npz": "e65529d68051afd97948c8511ae7fd042e5fbef43cd310d7791c2a36196323fe"
+  },
+  "centres": 4065,
+  "scope": "F3 privileged teacher. Fits use all 34 actions on a true active point. Individual clips each action independently. Shared fits one simplex. Single uses one path. Teacher is mirrored history, not future truth. No learned predictions, global decisions or independent validation."
+}
