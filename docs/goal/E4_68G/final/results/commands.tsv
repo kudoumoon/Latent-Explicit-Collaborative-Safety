@@ -49,3 +49,5 @@ g68point1	surface_points	OUT F3 f68prep1/public.npz g68surface1
 g68risk1	surface_risk	OUT f68prep1/public.npz f68targ1/targets.npz g68surface1 g68observe1 g68map1 g68fit1 g68labels1/replies.npz
 g68access1	surface_access	OUT f68prep1/public.npz f68targ1/targets.npz g68surface1 g68observe1 g68map1 g68labels1/replies.npz
 g68bound1	surface_limit	OUT f68prep1/public.npz g68surface1 g68access1
+g68normalize1	surface_local	OUT f68prep1/public.npz g68surface1 g68observe1 g68access1
+g68test3	test	discover
