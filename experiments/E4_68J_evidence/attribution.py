@@ -75,14 +75,21 @@ def summarize(x, truth, action):
     rows = {}
     for arm, name in enumerate(('selected', 'matched')):
         z = edits[..., arm, :]
-        base = z[:, 0].diagonal(axis1=2, axis2=3)
-        row = dict(mass=detail(base[:, :, 0].mean(0).ravel()))
+        mass = z[..., 0].diagonal(axis1=3, axis2=4).mean(0)
+        row = dict(mass=detail(mass.ravel()), by_donor=[detail(q.ravel()) for q in mass])
         for c, key in enumerate(('vote', 'site', 'both'), 1):
             row[key] = report(z[..., c])
             shifted = logits[:, None] + z[..., c].diagonal(axis1=3, axis2=4)
             prob = lambda l: np.exp(-np.logaddexp(0., -l)).mean(0)
             toggled = (prob(shifted) >= .5) != (prob(logits)[None] >= .5)
             row[key]['warning_changes_2652'] = int(toggled.sum())
+            new = prob(shifted) >= .5
+            for owner, truth_at in [('receiver', np.broadcast_to(y, new.shape)), ('donor', y[donor])]:
+                row[key][owner] = dict(
+                    correct_warning_added=int((toggled & new & truth_at).sum()),
+                    warning_lost=int((toggled & ~new & truth_at).sum()),
+                    legal_warning_added=int((toggled & new & ~truth_at).sum()),
+                    legal_warning_cleared=int((toggled & ~new & ~truth_at).sum()))
         rows[name] = row
     q = x['quality'].reshape(-1, 4)
     rows['balance'] = dict(zip(('selected_rms', 'control_rms', 'penalty_gap', 'validity_mismatch'),

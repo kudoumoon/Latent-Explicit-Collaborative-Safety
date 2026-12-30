@@ -53,13 +53,18 @@ def association(site, votes, motion):
     the marginal motion peaks, and the marginal hidden votes are unchanged.
     """
     q = site.softmax(-1)
-    support = q.unsqueeze(-2) * motion
+    # The ratio is invariant to a common scale per channel. Remove tiny
+    # positive motion peaks BEFORE normalization to avoid overflow in backward.
+    peak = motion.amax(-1)
+    scale = torch.where(peak > 0, peak, torch.ones_like(peak))
+    shape = (motion.double()/scale.double().unsqueeze(-1)).to(q.dtype)
+    support = q.unsqueeze(-2) * shape
     value = votes.tanh()
     marginal = (q*value).sum(-1, keepdim=True)
     numerator = (support*value.unsqueeze(-2)).sum(-1)
     denom = support.sum(-1)
     local = numerator / torch.where(denom > 0, denom, torch.ones_like(denom))
-    return motion.amax(-1), local, marginal
+    return peak, local, marginal
 
 
 class Competition(Evidence):

@@ -38,3 +38,12 @@ class Rival(unittest.TestCase):
             value, _ = objective(out, labels, arm)
             value.backward()
             self.assertTrue(torch.isfinite(model.fields.weight.grad).all())
+
+    def test_subnormal_nonzero_motion(self):
+        m = torch.tensor([1e-39] + [0.]*7).view(1, 1, 1, 8)
+        s = torch.ones(1, 1, 8, requires_grad=True)
+        peak, local, _ = association(s, s.clone(), m)
+        self.assertTrue(peak.item() > 0.)
+        torch.testing.assert_close(local, torch.ones_like(local).tanh())
+        (peak * local).sum().backward()
+        self.assertTrue(torch.isfinite(s.grad).all())
