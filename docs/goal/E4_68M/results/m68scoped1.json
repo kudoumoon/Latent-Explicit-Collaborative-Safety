@@ -1,0 +1,6966 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "script": "859fa23e140ade07ec9bb2fb702d6f69ce4fcf72dd7e4eee9304e73154d9994b",
+  "files": {
+    "cases.npz": "3092200460d42c61cfb94aa02845bc43aad0130b19f25a85ee91cfd763d4585b"
+  },
+  "plan": "748fbfee8c981acf092f92fc154c7cfce55a55d035847de3828ececf2dc422a5",
+  "update": "4e773c3d9e0d01a83ee0062e6c04ee4324f376e877db023a868228561c6ec48f",
+  "read": "5fbf40d64cab4c6721d36ca3c236b986e38ecc7d09a163f7e0c2ccd7381db06c",
+  "owner": "21a66224681def5910f9a2bfe0397d7feb46261805984b81d244a0d58f57aec2",
+  "frozen": "52ca9ac5872e624a56eea1560c3e52a7f5d4b4d77e85fdb423df049c9750cbaa",
+  "model": "dd01e5d75bc233ec4560b8bb926d195b9e98fc0a4c2985d73cb702e27056c234",
+  "fit": "8226ef753a8de75a442bdc932466c67faa510b2ba6f788d87140085489ce7037",
+  "density": "ed2c299d5998f8f4759c2204a9b85e2faecdf17c4729dcf7ed3f73df0d0f28d1",
+  "summary": {
+    "hy": {
+      "cost": {
+        "sync": {
+          "eager": [
+            38,
+            152,
+            146,
+            146,
+            124
+          ],
+          "lazy": [
+            38,
+            152,
+            146,
+            146,
+            124
+          ],
+          "challenged": 12,
+          "excluded_agreement": 2
+        },
+        "roll1": {
+          "eager": [
+            38,
+            152,
+            146,
+            146,
+            123
+          ],
+          "lazy": [
+            37,
+            148,
+            142,
+            142,
+            119
+          ],
+          "challenged": 10,
+          "excluded_agreement": 1
+        },
+        "roll2": {
+          "eager": [
+            38,
+            152,
+            150,
+            150,
+            126
+          ],
+          "lazy": [
+            37,
+            148,
+            146,
+            146,
+            126
+          ],
+          "challenged": 14,
+          "excluded_agreement": 1
+        },
+        "latest": {
+          "eager": [
+            38,
+            152,
+            146,
+            146,
+            124
+          ],
+          "lazy": [
+            38,
+            152,
+            146,
+            146,
+            124
+          ],
+          "challenged": 12,
+          "excluded_agreement": 2
+        },
+        "last": {
+          "eager": [
+            142,
+            568,
+            549,
+            549,
+            453
+          ],
+          "lazy": [
+            142,
+            568,
+            549,
+            549,
+            453
+          ],
+          "challenged": 23,
+          "excluded_agreement": 3
+        },
+        "unanimous": {
+          "eager": [
+            426,
+            1704,
+            1663,
+            1661,
+            1369
+          ],
+          "lazy": [
+            183,
+            732,
+            712,
+            710,
+            579
+          ],
+          "challenged": 13,
+          "excluded_agreement": 0
+        },
+        "reverse": {
+          "eager": [
+            38,
+            152,
+            146,
+            146,
+            124
+          ],
+          "lazy": [
+            38,
+            152,
+            146,
+            146,
+            124
+          ],
+          "challenged": 6,
+          "excluded_agreement": 0
+        },
+        "coarse": {
+          "eager": [
+            38,
+            152,
+            0,
+            0,
+            0
+          ],
+          "lazy": [
+            28,
+            112,
+            0,
+            0,
+            0
+          ],
+          "challenged": 0,
+          "excluded_agreement": 0
+        }
+      },
+      "hits": [
+        114,
+        18,
+        10,
+        0
+      ],
+      "middle": 10,
+      "endpoints_only": 18,
+      "overlap": {
+        "distinct": 117,
+        "reused": 23,
+        "time_changes": 7,
+        "challenged_changes": 0
+      }
+    },
+    "geometry": {
+      "cost": {
+        "sync": {
+          "eager": [
+            27,
+            108,
+            105,
+            105,
+            82
+          ],
+          "lazy": [
+            25,
+            100,
+            97,
+            97,
+            78
+          ],
+          "challenged": 8,
+          "excluded_agreement": 0
+        },
+        "roll1": {
+          "eager": [
+            27,
+            108,
+            106,
+            106,
+            82
+          ],
+          "lazy": [
+            25,
+            100,
+            98,
+            98,
+            78
+          ],
+          "challenged": 8,
+          "excluded_agreement": 1
+        },
+        "roll2": {
+          "eager": [
+            27,
+            108,
+            105,
+            105,
+            82
+          ],
+          "lazy": [
+            25,
+            100,
+            99,
+            99,
+            79
+          ],
+          "challenged": 12,
+          "excluded_agreement": 2
+        },
+        "latest": {
+          "eager": [
+            27,
+            108,
+            105,
+            105,
+            82
+          ],
+          "lazy": [
+            25,
+            100,
+            97,
+            97,
+            78
+          ],
+          "challenged": 8,
+          "excluded_agreement": 0
+        },
+        "last": {
+          "eager": [
+            140,
+            560,
+            545,
+            543,
+            457
+          ],
+          "lazy": [
+            140,
+            560,
+            545,
+            543,
+            457
+          ],
+          "challenged": 18,
+          "excluded_agreement": 0
+        },
+        "unanimous": {
+          "eager": [
+            420,
+            1680,
+            1625,
+            1623,
+            1368
+          ],
+          "lazy": [
+            171,
+            684,
+            660,
+            660,
+            544
+          ],
+          "challenged": 11,
+          "excluded_agreement": 0
+        },
+        "reverse": {
+          "eager": [
+            27,
+            108,
+            105,
+            105,
+            82
+          ],
+          "lazy": [
+            25,
+            100,
+            97,
+            97,
+            78
+          ],
+          "challenged": 3,
+          "excluded_agreement": 0
+        },
+        "coarse": {
+          "eager": [
+            27,
+            108,
+            0,
+            0,
+            0
+          ],
+          "lazy": [
+            21,
+            84,
+            0,
+            0,
+            0
+          ],
+          "challenged": 2,
+          "excluded_agreement": 0
+        }
+      },
+      "hits": [
+        119,
+        15,
+        6,
+        0
+      ],
+      "middle": 6,
+      "endpoints_only": 15,
+      "overlap": {
+        "distinct": 118,
+        "reused": 21,
+        "time_changes": 5,
+        "challenged_changes": 0
+      }
+    },
+    "shifted": {
+      "cost": {
+        "sync": {
+          "eager": [
+            28,
+            112,
+            111,
+            111,
+            87
+          ],
+          "lazy": [
+            28,
+            112,
+            111,
+            111,
+            87
+          ],
+          "challenged": 9,
+          "excluded_agreement": 0
+        },
+        "roll1": {
+          "eager": [
+            28,
+            112,
+            110,
+            110,
+            86
+          ],
+          "lazy": [
+            28,
+            112,
+            110,
+            110,
+            86
+          ],
+          "challenged": 10,
+          "excluded_agreement": 3
+        },
+        "roll2": {
+          "eager": [
+            28,
+            112,
+            111,
+            111,
+            87
+          ],
+          "lazy": [
+            28,
+            112,
+            111,
+            111,
+            87
+          ],
+          "challenged": 15,
+          "excluded_agreement": 4
+        },
+        "latest": {
+          "eager": [
+            28,
+            112,
+            111,
+            111,
+            87
+          ],
+          "lazy": [
+            28,
+            112,
+            111,
+            111,
+            87
+          ],
+          "challenged": 9,
+          "excluded_agreement": 0
+        },
+        "last": {
+          "eager": [
+            133,
+            532,
+            513,
+            509,
+            417
+          ],
+          "lazy": [
+            133,
+            532,
+            513,
+            509,
+            417
+          ],
+          "challenged": 21,
+          "excluded_agreement": 0
+        },
+        "unanimous": {
+          "eager": [
+            399,
+            1596,
+            1534,
+            1528,
+            1253
+          ],
+          "lazy": [
+            175,
+            700,
+            673,
+            673,
+            535
+          ],
+          "challenged": 13,
+          "excluded_agreement": 0
+        },
+        "reverse": {
+          "eager": [
+            28,
+            112,
+            111,
+            111,
+            87
+          ],
+          "lazy": [
+            28,
+            112,
+            111,
+            111,
+            87
+          ],
+          "challenged": 6,
+          "excluded_agreement": 0
+        },
+        "coarse": {
+          "eager": [
+            28,
+            112,
+            0,
+            0,
+            0
+          ],
+          "lazy": [
+            22,
+            88,
+            0,
+            0,
+            0
+          ],
+          "challenged": 2,
+          "excluded_agreement": 0
+        }
+      },
+      "hits": [
+        111,
+        16,
+        6,
+        0
+      ],
+      "middle": 6,
+      "endpoints_only": 16,
+      "overlap": {
+        "distinct": 109,
+        "reused": 22,
+        "time_changes": 5,
+        "challenged_changes": 0
+      }
+    }
+  },
+  "results": {
+    "hy": {
+      "original": {
+        "total": {
+          "danger": 37,
+          "contact": 12,
+          "free": 113
+        },
+        "eligible": {
+          "danger": 6,
+          "contact": 5,
+          "free": 0
+        },
+        "m23": {
+          "danger": 36,
+          "contact": 5,
+          "free": 5
+        },
+        "methods": {
+          "any": {
+            "after": {
+              "danger": 34,
+              "contact": 4,
+              "free": 5
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [
+              [
+                13,
+                0,
+                4
+              ],
+              [
+                105,
+                0,
+                19
+              ]
+            ],
+            "changed_components": [
+              [
+                4,
+                1,
+                0,
+                0
+              ],
+              [
+                19,
+                1,
+                1,
+                0
+              ]
+            ]
+          },
+          "sync": {
+            "after": {
+              "danger": 36,
+              "contact": 5,
+              "free": 5
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "roll1": {
+            "after": {
+              "danger": 36,
+              "contact": 5,
+              "free": 5
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "roll2": {
+            "after": {
+              "danger": 36,
+              "contact": 5,
+              "free": 5
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "latest": {
+            "after": {
+              "danger": 36,
+              "contact": 5,
+              "free": 5
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "last": {
+            "after": {
+              "danger": 36,
+              "contact": 4,
+              "free": 5
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "unanimous": {
+            "after": {
+              "danger": 36,
+              "contact": 5,
+              "free": 5
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "reverse": {
+            "after": {
+              "danger": 36,
+              "contact": 5,
+              "free": 5
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "coarse": {
+            "after": {
+              "danger": 36,
+              "contact": 5,
+              "free": 5
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "m29c": {
+            "after": {
+              "danger": 36,
+              "contact": 4,
+              "free": 5
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "extended": {
+        "total": {
+          "danger": 1046,
+          "contact": 9,
+          "free": 4291
+        },
+        "eligible": {
+          "danger": 20,
+          "contact": 0,
+          "free": 29
+        },
+        "m23": {
+          "danger": 574,
+          "contact": 1,
+          "free": 127
+        },
+        "methods": {
+          "any": {
+            "after": {
+              "danger": 572,
+              "contact": 1,
+              "free": 115
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 0,
+              "free": 12
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                21,
+                8,
+                6
+              ],
+              [
+                33,
+                29,
+                9
+              ],
+              [
+                79,
+                30,
+                16
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                110,
+                28,
+                20
+              ],
+              [
+                112,
+                8,
+                21
+              ],
+              [
+                124,
+                22,
+                21
+              ],
+              [
+                124,
+                32,
+                21
+              ],
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                130,
+                14,
+                25
+              ],
+              [
+                154,
+                33,
+                17
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [
+              [
+                105,
+                2,
+                19
+              ],
+              [
+                105,
+                30,
+                19
+              ]
+            ],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                6,
+                0,
+                0,
+                1
+              ],
+              [
+                9,
+                0,
+                0,
+                1
+              ],
+              [
+                16,
+                0,
+                0,
+                1
+              ],
+              [
+                17,
+                0,
+                0,
+                1
+              ],
+              [
+                19,
+                2,
+                0,
+                0
+              ],
+              [
+                20,
+                0,
+                0,
+                1
+              ],
+              [
+                21,
+                0,
+                0,
+                3
+              ],
+              [
+                25,
+                0,
+                0,
+                2
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "sync": {
+            "after": {
+              "danger": 574,
+              "contact": 1,
+              "free": 124
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 3
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                154,
+                33,
+                17
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                17,
+                0,
+                0,
+                1
+              ],
+              [
+                25,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "roll1": {
+            "after": {
+              "danger": 574,
+              "contact": 1,
+              "free": 126
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "roll2": {
+            "after": {
+              "danger": 574,
+              "contact": 1,
+              "free": 123
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 4
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                124,
+                22,
+                21
+              ],
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                154,
+                33,
+                17
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                17,
+                0,
+                0,
+                1
+              ],
+              [
+                21,
+                0,
+                0,
+                1
+              ],
+              [
+                25,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "latest": {
+            "after": {
+              "danger": 574,
+              "contact": 1,
+              "free": 124
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 3
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                154,
+                33,
+                17
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                17,
+                0,
+                0,
+                1
+              ],
+              [
+                25,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "last": {
+            "after": {
+              "danger": 574,
+              "contact": 1,
+              "free": 121
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 6
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                21,
+                8,
+                6
+              ],
+              [
+                33,
+                29,
+                9
+              ],
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                130,
+                14,
+                25
+              ],
+              [
+                154,
+                33,
+                17
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                6,
+                0,
+                0,
+                1
+              ],
+              [
+                9,
+                0,
+                0,
+                1
+              ],
+              [
+                17,
+                0,
+                0,
+                1
+              ],
+              [
+                25,
+                0,
+                0,
+                2
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "unanimous": {
+            "after": {
+              "danger": 574,
+              "contact": 1,
+              "free": 123
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 4
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                21,
+                8,
+                6
+              ],
+              [
+                33,
+                29,
+                9
+              ],
+              [
+                130,
+                14,
+                25
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                6,
+                0,
+                0,
+                1
+              ],
+              [
+                9,
+                0,
+                0,
+                1
+              ],
+              [
+                25,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "reverse": {
+            "after": {
+              "danger": 574,
+              "contact": 1,
+              "free": 126
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "coarse": {
+            "after": {
+              "danger": 574,
+              "contact": 1,
+              "free": 127
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "m29c": {
+            "after": {
+              "danger": 574,
+              "contact": 1,
+              "free": 118
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 9
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                21,
+                8,
+                6
+              ],
+              [
+                33,
+                29,
+                9
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                110,
+                28,
+                20
+              ],
+              [
+                112,
+                8,
+                21
+              ],
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                130,
+                14,
+                25
+              ],
+              [
+                154,
+                33,
+                17
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                6,
+                0,
+                0,
+                1
+              ],
+              [
+                9,
+                0,
+                0,
+                1
+              ],
+              [
+                17,
+                0,
+                0,
+                1
+              ],
+              [
+                20,
+                0,
+                0,
+                1
+              ],
+              [
+                21,
+                0,
+                0,
+                1
+              ],
+              [
+                25,
+                0,
+                0,
+                2
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "common_original": {
+        "total": {
+          "danger": 5,
+          "contact": 4,
+          "free": 0
+        },
+        "eligible": {
+          "danger": 5,
+          "contact": 4,
+          "free": 0
+        },
+        "m23": {
+          "danger": 4,
+          "contact": 3,
+          "free": 0
+        },
+        "methods": {
+          "any": {
+            "after": {
+              "danger": 2,
+              "contact": 2,
+              "free": 0
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [
+              [
+                13,
+                0,
+                4
+              ],
+              [
+                105,
+                0,
+                19
+              ]
+            ],
+            "changed_components": [
+              [
+                4,
+                1,
+                0,
+                0
+              ],
+              [
+                19,
+                1,
+                1,
+                0
+              ]
+            ]
+          },
+          "sync": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "roll1": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "roll2": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "latest": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "last": {
+            "after": {
+              "danger": 4,
+              "contact": 2,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "unanimous": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "reverse": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "coarse": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "m29c": {
+            "after": {
+              "danger": 4,
+              "contact": 2,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "common_extended": {
+        "total": {
+          "danger": 17,
+          "contact": 0,
+          "free": 16
+        },
+        "eligible": {
+          "danger": 17,
+          "contact": 0,
+          "free": 16
+        },
+        "m23": {
+          "danger": 14,
+          "contact": 0,
+          "free": 12
+        },
+        "methods": {
+          "any": {
+            "after": {
+              "danger": 12,
+              "contact": 0,
+              "free": 6
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 0,
+              "free": 6
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                110,
+                28,
+                20
+              ],
+              [
+                112,
+                8,
+                21
+              ],
+              [
+                124,
+                22,
+                21
+              ],
+              [
+                124,
+                32,
+                21
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [
+              [
+                105,
+                2,
+                19
+              ],
+              [
+                105,
+                30,
+                19
+              ]
+            ],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                19,
+                2,
+                0,
+                0
+              ],
+              [
+                20,
+                0,
+                0,
+                1
+              ],
+              [
+                21,
+                0,
+                0,
+                3
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "sync": {
+            "after": {
+              "danger": 14,
+              "contact": 0,
+              "free": 11
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "roll1": {
+            "after": {
+              "danger": 14,
+              "contact": 0,
+              "free": 11
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "roll2": {
+            "after": {
+              "danger": 14,
+              "contact": 0,
+              "free": 10
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 2
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                124,
+                22,
+                21
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                21,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "latest": {
+            "after": {
+              "danger": 14,
+              "contact": 0,
+              "free": 11
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "last": {
+            "after": {
+              "danger": 14,
+              "contact": 0,
+              "free": 11
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "unanimous": {
+            "after": {
+              "danger": 14,
+              "contact": 0,
+              "free": 11
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "reverse": {
+            "after": {
+              "danger": 14,
+              "contact": 0,
+              "free": 11
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "coarse": {
+            "after": {
+              "danger": 14,
+              "contact": 0,
+              "free": 12
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "m29c": {
+            "after": {
+              "danger": 14,
+              "contact": 0,
+              "free": 8
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 4
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                110,
+                28,
+                20
+              ],
+              [
+                112,
+                8,
+                21
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                20,
+                0,
+                0,
+                1
+              ],
+              [
+                21,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "geometry": {
+      "original": {
+        "total": {
+          "danger": 37,
+          "contact": 12,
+          "free": 113
+        },
+        "eligible": {
+          "danger": 5,
+          "contact": 4,
+          "free": 0
+        },
+        "m23": {
+          "danger": 35,
+          "contact": 4,
+          "free": 4
+        },
+        "methods": {
+          "any": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "sync": {
+            "after": {
+              "danger": 35,
+              "contact": 4,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "roll1": {
+            "after": {
+              "danger": 35,
+              "contact": 4,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "roll2": {
+            "after": {
+              "danger": 35,
+              "contact": 4,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "latest": {
+            "after": {
+              "danger": 35,
+              "contact": 4,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "last": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "unanimous": {
+            "after": {
+              "danger": 35,
+              "contact": 4,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "reverse": {
+            "after": {
+              "danger": 35,
+              "contact": 4,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "coarse": {
+            "after": {
+              "danger": 35,
+              "contact": 4,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "m29c": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "extended": {
+        "total": {
+          "danger": 1046,
+          "contact": 9,
+          "free": 4291
+        },
+        "eligible": {
+          "danger": 18,
+          "contact": 0,
+          "free": 23
+        },
+        "m23": {
+          "danger": 574,
+          "contact": 4,
+          "free": 121
+        },
+        "methods": {
+          "any": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 115
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 6
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "sync": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 119
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 2
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "roll1": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 120
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                8,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "roll2": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 119
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 2
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "latest": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 119
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 2
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "last": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 115
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 6
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "unanimous": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 118
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 3
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "reverse": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 121
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "coarse": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 120
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "m29c": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 115
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 6
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "common_original": {
+        "total": {
+          "danger": 5,
+          "contact": 4,
+          "free": 0
+        },
+        "eligible": {
+          "danger": 5,
+          "contact": 4,
+          "free": 0
+        },
+        "m23": {
+          "danger": 4,
+          "contact": 3,
+          "free": 0
+        },
+        "methods": {
+          "any": {
+            "after": {
+              "danger": 4,
+              "contact": 2,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "sync": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "roll1": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "roll2": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "latest": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "last": {
+            "after": {
+              "danger": 4,
+              "contact": 2,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "unanimous": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "reverse": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "coarse": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "m29c": {
+            "after": {
+              "danger": 4,
+              "contact": 2,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "common_extended": {
+        "total": {
+          "danger": 17,
+          "contact": 0,
+          "free": 16
+        },
+        "eligible": {
+          "danger": 17,
+          "contact": 0,
+          "free": 16
+        },
+        "m23": {
+          "danger": 15,
+          "contact": 0,
+          "free": 14
+        },
+        "methods": {
+          "any": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 11
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 3
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "sync": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 13
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "roll1": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 14
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "roll2": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 13
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "latest": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 13
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "last": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 11
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 3
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "unanimous": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 13
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                103,
+                33,
+                5
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "reverse": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 14
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "coarse": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 13
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "m29c": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 11
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 3
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "shifted": {
+      "original": {
+        "total": {
+          "danger": 37,
+          "contact": 12,
+          "free": 113
+        },
+        "eligible": {
+          "danger": 5,
+          "contact": 4,
+          "free": 0
+        },
+        "m23": {
+          "danger": 35,
+          "contact": 4,
+          "free": 4
+        },
+        "methods": {
+          "any": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "sync": {
+            "after": {
+              "danger": 35,
+              "contact": 4,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "roll1": {
+            "after": {
+              "danger": 35,
+              "contact": 4,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "roll2": {
+            "after": {
+              "danger": 35,
+              "contact": 4,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "latest": {
+            "after": {
+              "danger": 35,
+              "contact": 4,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "last": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "unanimous": {
+            "after": {
+              "danger": 35,
+              "contact": 4,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "reverse": {
+            "after": {
+              "danger": 35,
+              "contact": 4,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "coarse": {
+            "after": {
+              "danger": 35,
+              "contact": 4,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "m29c": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "extended": {
+        "total": {
+          "danger": 1046,
+          "contact": 9,
+          "free": 4291
+        },
+        "eligible": {
+          "danger": 18,
+          "contact": 0,
+          "free": 21
+        },
+        "m23": {
+          "danger": 574,
+          "contact": 4,
+          "free": 123
+        },
+        "methods": {
+          "any": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 112
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 11
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                124,
+                22,
+                21
+              ],
+              [
+                124,
+                32,
+                21
+              ],
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                165,
+                2,
+                30
+              ],
+              [
+                190,
+                14,
+                33
+              ],
+              [
+                190,
+                18,
+                33
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                21,
+                0,
+                0,
+                2
+              ],
+              [
+                25,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ],
+              [
+                33,
+                0,
+                0,
+                2
+              ]
+            ]
+          },
+          "sync": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 121
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 2
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "roll1": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 121
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 2
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                124,
+                22,
+                21
+              ],
+              [
+                130,
+                3,
+                25
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                21,
+                0,
+                0,
+                1
+              ],
+              [
+                25,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "roll2": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 118
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 5
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                124,
+                22,
+                21
+              ],
+              [
+                124,
+                32,
+                21
+              ],
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                21,
+                0,
+                0,
+                2
+              ],
+              [
+                25,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "latest": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 121
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 2
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "last": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 116
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 7
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ],
+              [
+                190,
+                18,
+                33
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ],
+              [
+                33,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "unanimous": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 120
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 3
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                190,
+                18,
+                33
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                33,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "reverse": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 122
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "coarse": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 122
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "m29c": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 115
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 8
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ],
+              [
+                190,
+                14,
+                33
+              ],
+              [
+                190,
+                18,
+                33
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ],
+              [
+                33,
+                0,
+                0,
+                2
+              ]
+            ]
+          }
+        }
+      },
+      "common_original": {
+        "total": {
+          "danger": 5,
+          "contact": 4,
+          "free": 0
+        },
+        "eligible": {
+          "danger": 5,
+          "contact": 4,
+          "free": 0
+        },
+        "m23": {
+          "danger": 4,
+          "contact": 3,
+          "free": 0
+        },
+        "methods": {
+          "any": {
+            "after": {
+              "danger": 4,
+              "contact": 2,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "sync": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "roll1": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "roll2": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "latest": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "last": {
+            "after": {
+              "danger": 4,
+              "contact": 2,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "unanimous": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "reverse": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "coarse": {
+            "after": {
+              "danger": 4,
+              "contact": 3,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 0
+            },
+            "gain_contact": [],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": []
+          },
+          "m29c": {
+            "after": {
+              "danger": 4,
+              "contact": 2,
+              "free": 0
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "common_extended": {
+        "total": {
+          "danger": 17,
+          "contact": 0,
+          "free": 16
+        },
+        "eligible": {
+          "danger": 17,
+          "contact": 0,
+          "free": 16
+        },
+        "m23": {
+          "danger": 15,
+          "contact": 0,
+          "free": 15
+        },
+        "methods": {
+          "any": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 8
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 7
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                124,
+                22,
+                21
+              ],
+              [
+                124,
+                32,
+                21
+              ],
+              [
+                165,
+                2,
+                30
+              ],
+              [
+                190,
+                14,
+                33
+              ],
+              [
+                190,
+                18,
+                33
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                21,
+                0,
+                0,
+                2
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ],
+              [
+                33,
+                0,
+                0,
+                2
+              ]
+            ]
+          },
+          "sync": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 14
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "roll1": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 14
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                124,
+                22,
+                21
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                21,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "roll2": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 12
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 3
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                124,
+                22,
+                21
+              ],
+              [
+                124,
+                32,
+                21
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                21,
+                0,
+                0,
+                2
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "latest": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 14
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "last": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 11
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 4
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ],
+              [
+                190,
+                18,
+                33
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ],
+              [
+                33,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "unanimous": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 13
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 2
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                190,
+                18,
+                33
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                33,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "reverse": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 14
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "coarse": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 14
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 1
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "m29c": {
+            "after": {
+              "danger": 15,
+              "contact": 0,
+              "free": 10
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 5
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ],
+              [
+                190,
+                14,
+                33
+              ],
+              [
+                190,
+                18,
+                33
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ],
+              [
+                33,
+                0,
+                0,
+                2
+              ]
+            ]
+          }
+        }
+      }
+    }
+  },
+  "traces": {
+    "hy": [
+      {
+        "history": 13,
+        "action": 0,
+        "danger": true,
+        "contact": false,
+        "prior": 0.6174228425363167,
+        "sync": 0.6174228425363167,
+        "records": [
+          {
+            "site": 806,
+            "interval": 2,
+            "path": 13,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              349.560702514245,
+              213.63115647733954,
+              77.9216666659549
+            ],
+            "state": [
+              3,
+              4,
+              1
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 21,
+        "action": 8,
+        "danger": false,
+        "contact": false,
+        "prior": 0.6842504374716616,
+        "sync": 0.6842504374716616,
+        "records": [
+          {
+            "site": 702,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              354.4690333273322,
+              208.84320066361616,
+              64.10653896278646
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 33,
+        "action": 29,
+        "danger": false,
+        "contact": false,
+        "prior": 0.702495451113945,
+        "sync": 0.702495451113945,
+        "records": [
+          {
+            "site": 602,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              82.4102188421692,
+              11.944854195218374,
+              5.846517754608261
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 79,
+        "action": 30,
+        "danger": false,
+        "contact": false,
+        "prior": 0.7235916362443278,
+        "sync": 0.7235916362443278,
+        "records": [
+          {
+            "site": 444,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              422.5661267501129,
+              274.9496663718625,
+              127.35997963698631
+            ],
+            "state": [
+              3,
+              4,
+              1
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 103,
+        "action": 33,
+        "danger": false,
+        "contact": false,
+        "prior": 0.7592252855630988,
+        "sync": 0.7592139133300417,
+        "records": [
+          {
+            "site": 593,
+            "interval": 2,
+            "path": 13,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              344.67385324154236,
+              203.2656528833896,
+              65.77320772519052
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": false
+          },
+          {
+            "site": 1164,
+            "interval": 2,
+            "path": 5,
+            "inside": [
+              false,
+              true,
+              true
+            ],
+            "mm": [
+              185.31911746108736,
+              -61.072003717660444,
+              -27.417946086068095
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": true
+          },
+          {
+            "site": 1216,
+            "interval": 2,
+            "path": 13,
+            "inside": [
+              false,
+              true,
+              true
+            ],
+            "mm": [
+              184.61089370722488,
+              -60.32433799388523,
+              -25.964640323083987
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": true
+          },
+          {
+            "site": 1268,
+            "interval": 2,
+            "path": 13,
+            "inside": [
+              false,
+              true,
+              true
+            ],
+            "mm": [
+              190.08828976351404,
+              -53.972764757631964,
+              -29.06357571627388
+            ],
+            "state": [
+              4,
+              4,
+              1
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 105,
+        "action": 0,
+        "danger": true,
+        "contact": false,
+        "prior": 0.6834075194179144,
+        "sync": 0.6834075194179144,
+        "records": [
+          {
+            "site": 754,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              291.9288456118309,
+              155.11982872912438,
+              35.181367945225276
+            ],
+            "state": [
+              4,
+              3,
+              3
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 105,
+        "action": 2,
+        "danger": true,
+        "contact": false,
+        "prior": 0.6906212582081774,
+        "sync": 0.6906212582081774,
+        "records": [
+          {
+            "site": 754,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              295.99961983219305,
+              157.16340254412026,
+              30.383151400221962
+            ],
+            "state": [
+              4,
+              3,
+              3
+            ],
+            "challenged": false
+          },
+          {
+            "site": 755,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              287.0940002457105,
+              151.34830244283154,
+              21.551512914641137
+            ],
+            "state": [
+              4,
+              1,
+              3
+            ],
+            "challenged": false
+          },
+          {
+            "site": 757,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              327.3178710485067,
+              191.3402949015843,
+              56.057944053111875
+            ],
+            "state": [
+              1,
+              1,
+              3
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 105,
+        "action": 30,
+        "danger": true,
+        "contact": false,
+        "prior": 0.6828454715947312,
+        "sync": 0.6828454715947312,
+        "records": [
+          {
+            "site": 754,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              276.5116686122961,
+              127.10939839846912,
+              -22.167975434380953
+            ],
+            "state": [
+              4,
+              3,
+              3
+            ],
+            "challenged": false
+          },
+          {
+            "site": 755,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              280.55878571627875,
+              141.21350097121928,
+              3.8646788334892324
+            ],
+            "state": [
+              4,
+              1,
+              3
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 107,
+        "action": 0,
+        "danger": false,
+        "contact": true,
+        "prior": 0.6838233954897734,
+        "sync": 0.6838233954897734,
+        "records": [
+          {
+            "site": 754,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              341.3558440957372,
+              210.69455277104493,
+              87.19507293036082
+            ],
+            "state": [
+              1,
+              4,
+              4
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 110,
+        "action": 28,
+        "danger": false,
+        "contact": false,
+        "prior": 0.7281689426923237,
+        "sync": 0.7281689426923237,
+        "records": [
+          {
+            "site": 694,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              299.7559227064818,
+              168.29437244228745,
+              45.12554174503661
+            ],
+            "state": [
+              4,
+              4,
+              1
+            ],
+            "challenged": false
+          },
+          {
+            "site": 695,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              327.9616749494992,
+              193.39581728209347,
+              60.50233818900003
+            ],
+            "state": [
+              2,
+              1,
+              4
+            ],
+            "challenged": false
+          },
+          {
+            "site": 696,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              365.9222197799304,
+              237.5680263790878,
+              110.27125730920501
+            ],
+            "state": [
+              2,
+              2,
+              2
+            ],
+            "challenged": false
+          },
+          {
+            "site": 746,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              251.6942391671635,
+              130.92017785162002,
+              18.867758250426387
+            ],
+            "state": [
+              3,
+              3,
+              3
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 112,
+        "action": 8,
+        "danger": false,
+        "contact": false,
+        "prior": 0.6683713936188288,
+        "sync": 0.6683713936188288,
+        "records": [
+          {
+            "site": 712,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              444.6643719765578,
+              275.28246955499435,
+              113.85216219088696
+            ],
+            "state": [
+              2,
+              1,
+              4
+            ],
+            "challenged": false
+          },
+          {
+            "site": 713,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              427.9671444535312,
+              257.2292941919604,
+              93.95928370914586
+            ],
+            "state": [
+              1,
+              1,
+              4
+            ],
+            "challenged": false
+          },
+          {
+            "site": 714,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              303.75335844490206,
+              162.24845347835537,
+              24.02129666820593
+            ],
+            "state": [
+              4,
+              4,
+              1
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 124,
+        "action": 22,
+        "danger": false,
+        "contact": false,
+        "prior": 0.6904567720320699,
+        "sync": 0.6886324206623055,
+        "records": [
+          {
+            "site": 698,
+            "interval": 2,
+            "path": 7,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              199.03723817488768,
+              47.81684238448758,
+              -29.710250770767082
+            ],
+            "state": [
+              4,
+              4,
+              1
+            ],
+            "challenged": false
+          },
+          {
+            "site": 750,
+            "interval": 2,
+            "path": 15,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              196.68414499362763,
+              43.865731020933715,
+              -25.63330831925592
+            ],
+            "state": [
+              1,
+              4,
+              3
+            ],
+            "challenged": false
+          },
+          {
+            "site": 802,
+            "interval": 2,
+            "path": 15,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              182.1894880820672,
+              10.744160924277296,
+              -51.021965805906206
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": true
+          },
+          {
+            "site": 854,
+            "interval": 2,
+            "path": 15,
+            "inside": [
+              false,
+              true,
+              true
+            ],
+            "mm": [
+              122.6857688650656,
+              -53.870041671905014,
+              -57.54803612052745
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": true
+          }
+        ]
+      },
+      {
+        "history": 124,
+        "action": 32,
+        "danger": false,
+        "contact": false,
+        "prior": 0.6964271075094192,
+        "sync": 0.6946379434373307,
+        "records": [
+          {
+            "site": 698,
+            "interval": 2,
+            "path": 7,
+            "inside": [
+              false,
+              true,
+              true
+            ],
+            "mm": [
+              155.33572003439699,
+              -24.31348912398232,
+              -137.74740167844777
+            ],
+            "state": [
+              4,
+              4,
+              1
+            ],
+            "challenged": false
+          },
+          {
+            "site": 750,
+            "interval": 2,
+            "path": 15,
+            "inside": [
+              false,
+              true,
+              true
+            ],
+            "mm": [
+              152.04814036608872,
+              -30.900632706643922,
+              -128.24650336331374
+            ],
+            "state": [
+              1,
+              4,
+              3
+            ],
+            "challenged": false
+          },
+          {
+            "site": 802,
+            "interval": 2,
+            "path": 15,
+            "inside": [
+              false,
+              true,
+              true
+            ],
+            "mm": [
+              138.37637271011093,
+              -63.0424847366933,
+              -119.19536072048648
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": true
+          },
+          {
+            "site": 854,
+            "interval": 2,
+            "path": 15,
+            "inside": [
+              false,
+              true,
+              true
+            ],
+            "mm": [
+              82.2301906550112,
+              -126.09854475529225,
+              -67.82177028820472
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": true
+          }
+        ]
+      },
+      {
+        "history": 130,
+        "action": 3,
+        "danger": false,
+        "contact": false,
+        "prior": 0.794220081671269,
+        "sync": 0.06586460213790453,
+        "records": [
+          {
+            "site": 1423,
+            "interval": 2,
+            "path": 13,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              237.3163317707335,
+              82.839572175625,
+              -24.94214326416211
+            ],
+            "state": [
+              1,
+              4,
+              4
+            ],
+            "challenged": true
+          }
+        ]
+      },
+      {
+        "history": 130,
+        "action": 14,
+        "danger": false,
+        "contact": false,
+        "prior": 0.8025469776345245,
+        "sync": 0.8025469776345245,
+        "records": [
+          {
+            "site": 1475,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              315.11584533139666,
+              206.01076686438273,
+              99.09842601994384
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": false
+          },
+          {
+            "site": 1527,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              313.8128343880536,
+              204.38572225453672,
+              96.71428981889879
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 154,
+        "action": 33,
+        "danger": false,
+        "contact": false,
+        "prior": 0.7240357280894941,
+        "sync": 0.07580713056060448,
+        "records": [
+          {
+            "site": 437,
+            "interval": 2,
+            "path": 7,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              178.27475660180798,
+              66.24269775150199,
+              -3.0795651648550804
+            ],
+            "state": [
+              1,
+              4,
+              4
+            ],
+            "challenged": true
+          }
+        ]
+      },
+      {
+        "history": 165,
+        "action": 2,
+        "danger": false,
+        "contact": false,
+        "prior": 0.71707937677573,
+        "sync": 0.041512549195798394,
+        "records": [
+          {
+            "site": 752,
+            "interval": 2,
+            "path": 0,
+            "inside": [
+              false,
+              true,
+              true
+            ],
+            "mm": [
+              198.44612444774,
+              -18.96572358227089,
+              -26.5596351320542
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": true
+          },
+          {
+            "site": 960,
+            "interval": 2,
+            "path": 8,
+            "inside": [
+              false,
+              true,
+              true
+            ],
+            "mm": [
+              203.69543213101286,
+              -13.499285048171188,
+              -31.107615716106956
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": true
+          }
+        ]
+      }
+    ],
+    "geometry": [
+      {
+        "history": 28,
+        "action": 27,
+        "danger": false,
+        "contact": false,
+        "prior": 0.8178408340758833,
+        "sync": 0.11403301551379484,
+        "records": [
+          {
+            "site": 696,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              188.336612616848,
+              67.08489873475543,
+              -1.344094730090506
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": true
+          },
+          {
+            "site": 748,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              182.00700646500025,
+              62.11899082499206,
+              -2.7816723167326805
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": true
+          },
+          {
+            "site": 800,
+            "interval": 2,
+            "path": 3,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              175.04183815152925,
+              53.32553620409802,
+              -12.671478350157528
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": true
+          },
+          {
+            "site": 852,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              169.71838842709315,
+              53.99877989048163,
+              -1.0874893921698214
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": true
+          }
+        ]
+      },
+      {
+        "history": 85,
+        "action": 22,
+        "danger": false,
+        "contact": false,
+        "prior": 0.6064966000078388,
+        "sync": 0.6064966000078388,
+        "records": [
+          {
+            "site": 757,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              392.5732659566826,
+              260.6602392932362,
+              128.77550612413248
+            ],
+            "state": [
+              2,
+              4,
+              4
+            ],
+            "challenged": false
+          },
+          {
+            "site": 811,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              298.5409720243326,
+              174.45213010766287,
+              53.446603079128465
+            ],
+            "state": [
+              3,
+              3,
+              3
+            ],
+            "challenged": false
+          },
+          {
+            "site": 863,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              299.6901918546187,
+              176.84152080158321,
+              57.46291917246149
+            ],
+            "state": [
+              3,
+              3,
+              3
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 94,
+        "action": 20,
+        "danger": false,
+        "contact": false,
+        "prior": 0.6876101663847288,
+        "sync": 0.6876101663847288,
+        "records": [
+          {
+            "site": 857,
+            "interval": 2,
+            "path": 4,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              474.42558868700394,
+              243.58498574746685,
+              12.752077747211793
+            ],
+            "state": [
+              1,
+              4,
+              4
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 103,
+        "action": 14,
+        "danger": false,
+        "contact": false,
+        "prior": 0.7282440614259572,
+        "sync": 0.7282440614259572,
+        "records": [
+          {
+            "site": 593,
+            "interval": 2,
+            "path": 13,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              324.72927376717735,
+              194.77288211166976,
+              67.45837356578599
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": false
+          },
+          {
+            "site": 645,
+            "interval": 2,
+            "path": 13,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              328.09481562856564,
+              196.87714933147439,
+              67.40917709327022
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": false
+          },
+          {
+            "site": 697,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              310.05974199399503,
+              173.53796894799194,
+              37.82736164867961
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": false
+          },
+          {
+            "site": 749,
+            "interval": 2,
+            "path": 1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              358.0295445237608,
+              237.2818335762465,
+              116.78256686253202
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 103,
+        "action": 33,
+        "danger": false,
+        "contact": false,
+        "prior": 0.7439054298718912,
+        "sync": 0.7439054298718912,
+        "records": [
+          {
+            "site": 697,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              352.39491246397233,
+              226.35166756049347,
+              103.58350729909411
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 107,
+        "action": 0,
+        "danger": false,
+        "contact": true,
+        "prior": 0.6471465470530211,
+        "sync": 0.6471465470530211,
+        "records": [
+          {
+            "site": 754,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              338.4784473524375,
+              206.20817636750084,
+              81.51933102144804
+            ],
+            "state": [
+              1,
+              1,
+              4
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 165,
+        "action": 2,
+        "danger": false,
+        "contact": false,
+        "prior": 0.6993605527598962,
+        "sync": 0.04366163335919754,
+        "records": [
+          {
+            "site": 648,
+            "interval": 2,
+            "path": 6,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              278.393139813321,
+              42.955115496851995,
+              -24.669365690033306
+            ],
+            "state": [
+              2,
+              4,
+              4
+            ],
+            "challenged": true
+          },
+          {
+            "site": 804,
+            "interval": 2,
+            "path": 10,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              226.7953194244267,
+              5.926156471827038,
+              -21.335466799888014
+            ],
+            "state": [
+              2,
+              4,
+              4
+            ],
+            "challenged": true
+          }
+        ]
+      }
+    ],
+    "shifted": [
+      {
+        "history": 28,
+        "action": 27,
+        "danger": false,
+        "contact": false,
+        "prior": 0.8173699641766644,
+        "sync": 0.11325455182591375,
+        "records": [
+          {
+            "site": 696,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              188.16101295207983,
+              66.94236806998194,
+              -1.4092257930141128
+            ],
+            "state": [
+              1,
+              4,
+              4
+            ],
+            "challenged": true
+          },
+          {
+            "site": 748,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              181.8773606720534,
+              61.923481178739415,
+              -3.067170656036039
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": true
+          },
+          {
+            "site": 800,
+            "interval": 2,
+            "path": 11,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              175.04183815152925,
+              53.32553620409802,
+              -12.671478350157528
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": true
+          }
+        ]
+      },
+      {
+        "history": 85,
+        "action": 22,
+        "danger": false,
+        "contact": false,
+        "prior": 0.6065508958003425,
+        "sync": 0.6065508958003425,
+        "records": [
+          {
+            "site": 757,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              392.25029744304777,
+              260.29754660621427,
+              128.3659214116803
+            ],
+            "state": [
+              2,
+              4,
+              4
+            ],
+            "challenged": false
+          },
+          {
+            "site": 811,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              298.36779172367034,
+              174.30774851799873,
+              53.352156718998515
+            ],
+            "state": [
+              3,
+              3,
+              3
+            ],
+            "challenged": false
+          },
+          {
+            "site": 863,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              299.178575949657,
+              176.30434761312418,
+              56.96040752473092
+            ],
+            "state": [
+              3,
+              3,
+              3
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 94,
+        "action": 20,
+        "danger": false,
+        "contact": false,
+        "prior": 0.688247169322874,
+        "sync": 0.688247169322874,
+        "records": [
+          {
+            "site": 857,
+            "interval": 2,
+            "path": 4,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              474.42558868700394,
+              243.58498574746685,
+              12.752077747211793
+            ],
+            "state": [
+              1,
+              4,
+              4
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 103,
+        "action": 14,
+        "danger": false,
+        "contact": false,
+        "prior": 0.7282623892062966,
+        "sync": 0.7282623892062966,
+        "records": [
+          {
+            "site": 593,
+            "interval": 2,
+            "path": 13,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              324.72927376717735,
+              194.77288211166976,
+              67.45837356578599
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": false
+          },
+          {
+            "site": 645,
+            "interval": 2,
+            "path": 13,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              328.09481562856564,
+              196.87714933147439,
+              67.40917709327022
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": false
+          },
+          {
+            "site": 697,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              310.95150284544485,
+              174.105746590545,
+              38.052532596185934
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": false
+          },
+          {
+            "site": 749,
+            "interval": 2,
+            "path": 1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              358.0295445237608,
+              237.2818335762465,
+              116.78256686253202
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 103,
+        "action": 33,
+        "danger": false,
+        "contact": false,
+        "prior": 0.7439227012636723,
+        "sync": 0.7439227012636723,
+        "records": [
+          {
+            "site": 697,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              353.2874550260969,
+              226.9539908371137,
+              103.9275335784638
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 107,
+        "action": 0,
+        "danger": false,
+        "contact": true,
+        "prior": 0.6477844045781589,
+        "sync": 0.6477844045781589,
+        "records": [
+          {
+            "site": 754,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              340.69700445149823,
+              206.6617721397185,
+              80.63125276947552
+            ],
+            "state": [
+              1,
+              4,
+              4
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 124,
+        "action": 22,
+        "danger": false,
+        "contact": false,
+        "prior": 0.6917051373570655,
+        "sync": 0.6899401365289309,
+        "records": [
+          {
+            "site": 698,
+            "interval": 2,
+            "path": 15,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              155.37470392772562,
+              19.496329835013483,
+              -36.46438954460341
+            ],
+            "state": [
+              4,
+              4,
+              1
+            ],
+            "challenged": false
+          },
+          {
+            "site": 750,
+            "interval": 2,
+            "path": 15,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              152.5975603800685,
+              15.554059136543092,
+              -31.453593197590337
+            ],
+            "state": [
+              4,
+              4,
+              3
+            ],
+            "challenged": false
+          },
+          {
+            "site": 802,
+            "interval": 2,
+            "path": 15,
+            "inside": [
+              false,
+              true,
+              true
+            ],
+            "mm": [
+              75.89391757669661,
+              -52.49849483691893,
+              -49.33733138800714
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": true
+          },
+          {
+            "site": 854,
+            "interval": 2,
+            "path": 15,
+            "inside": [
+              false,
+              true,
+              true
+            ],
+            "mm": [
+              76.38114886994713,
+              -52.045367181215134,
+              -46.98623920257375
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": true
+          }
+        ]
+      },
+      {
+        "history": 124,
+        "action": 32,
+        "danger": false,
+        "contact": false,
+        "prior": 0.6976513949056633,
+        "sync": 0.6959204366477085,
+        "records": [
+          {
+            "site": 698,
+            "interval": 2,
+            "path": 15,
+            "inside": [
+              false,
+              true,
+              true
+            ],
+            "mm": [
+              113.29805247739722,
+              -53.38285245154945,
+              -137.74655084802637
+            ],
+            "state": [
+              4,
+              4,
+              1
+            ],
+            "challenged": false
+          },
+          {
+            "site": 750,
+            "interval": 2,
+            "path": 15,
+            "inside": [
+              false,
+              true,
+              true
+            ],
+            "mm": [
+              109.52488093519902,
+              -60.32724771187117,
+              -126.24459523933629
+            ],
+            "state": [
+              4,
+              4,
+              3
+            ],
+            "challenged": false
+          },
+          {
+            "site": 802,
+            "interval": 2,
+            "path": 15,
+            "inside": [
+              false,
+              true,
+              true
+            ],
+            "mm": [
+              34.413594312041106,
+              -133.49462159825984,
+              -90.96476899893936
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": true
+          },
+          {
+            "site": 854,
+            "interval": 2,
+            "path": 15,
+            "inside": [
+              false,
+              true,
+              true
+            ],
+            "mm": [
+              34.25520461879472,
+              -134.57402137723406,
+              -88.47139070444474
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": true
+          }
+        ]
+      },
+      {
+        "history": 130,
+        "action": 3,
+        "danger": false,
+        "contact": false,
+        "prior": 0.8147952212938617,
+        "sync": 0.8147952212938617,
+        "records": [
+          {
+            "site": 1111,
+            "interval": 2,
+            "path": 1,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              185.09673453282676,
+              9.259126499050364,
+              -13.110464662260013
+            ],
+            "state": [
+              4,
+              4,
+              3
+            ],
+            "challenged": false
+          },
+          {
+            "site": 1163,
+            "interval": 2,
+            "path": 1,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              183.29180594880324,
+              7.071053607513006,
+              -15.435550592963532
+            ],
+            "state": [
+              4,
+              4,
+              3
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 165,
+        "action": 2,
+        "danger": false,
+        "contact": false,
+        "prior": 0.6993808125428114,
+        "sync": 0.04366107402053137,
+        "records": [
+          {
+            "site": 752,
+            "interval": 2,
+            "path": 0,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              226.65087813118635,
+              5.76529060297265,
+              -21.42148364524621
+            ],
+            "state": [
+              2,
+              4,
+              4
+            ],
+            "challenged": true
+          },
+          {
+            "site": 804,
+            "interval": 2,
+            "path": 10,
+            "inside": [
+              false,
+              false,
+              true
+            ],
+            "mm": [
+              226.7953194244267,
+              5.926156471827038,
+              -21.335466799888014
+            ],
+            "state": [
+              2,
+              4,
+              4
+            ],
+            "challenged": true
+          }
+        ]
+      },
+      {
+        "history": 190,
+        "action": 14,
+        "danger": false,
+        "contact": false,
+        "prior": 0.8076056823657677,
+        "sync": 0.8076056823657677,
+        "records": [
+          {
+            "site": 749,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              333.722720504876,
+              203.4008884349736,
+              73.8195477079882
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": false
+          },
+          {
+            "site": 801,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              317.4377514736282,
+              190.04716248112362,
+              63.135616234877624
+            ],
+            "state": [
+              3,
+              3,
+              3
+            ],
+            "challenged": false
+          },
+          {
+            "site": 802,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              380.44983501918654,
+              250.45845396592807,
+              120.85862884638298
+            ],
+            "state": [
+              4,
+              1,
+              2
+            ],
+            "challenged": false
+          },
+          {
+            "site": 853,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              327.43577886472434,
+              199.78135589965206,
+              72.85408502069224
+            ],
+            "state": [
+              1,
+              3,
+              3
+            ],
+            "challenged": false
+          }
+        ]
+      },
+      {
+        "history": 190,
+        "action": 18,
+        "danger": false,
+        "contact": false,
+        "prior": 0.8072157615234292,
+        "sync": 0.8072157615234292,
+        "records": [
+          {
+            "site": 749,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              337.56177861347396,
+              210.68118709058254,
+              88.18126248401154
+            ],
+            "state": [
+              4,
+              4,
+              4
+            ],
+            "challenged": false
+          },
+          {
+            "site": 801,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              328.6589409839112,
+              206.92088308243078,
+              90.14610326637023
+            ],
+            "state": [
+              3,
+              3,
+              3
+            ],
+            "challenged": false
+          },
+          {
+            "site": 853,
+            "interval": 2,
+            "path": -1,
+            "inside": [
+              false,
+              false,
+              false
+            ],
+            "mm": [
+              336.30143486676997,
+              213.6082734488899,
+              95.78466042236067
+            ],
+            "state": [
+              1,
+              3,
+              3
+            ],
+            "challenged": false
+          }
+        ]
+      }
+    ]
+  },
+  "costs": [
+    "stamps",
+    "valid_addresses",
+    "new",
+    "per_action",
+    "per_history"
+  ],
+  "scope": "M29 replies. Only logical queries; no new actions or permissions."
+}
