@@ -1,0 +1,4602 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "script": "9e1ba0e370d5d569e374aa625435d1e150f7ba226f7c0cb04e2a1ba697a3c769",
+  "update": "4e773c3d9e0d01a83ee0062e6c04ee4324f376e877db023a868228561c6ec48f",
+  "owner": "21a66224681def5910f9a2bfe0397d7feb46261805984b81d244a0d58f57aec2",
+  "modes": [
+    "fine",
+    "reverse",
+    "coarse"
+  ],
+  "support": [
+    "removed_sites",
+    "aligned_without_conflict",
+    "mixed"
+  ],
+  "case_columns": [
+    "history",
+    "action",
+    "component"
+  ],
+  "changed_components": [
+    "component",
+    "loss_danger",
+    "gain_contact",
+    "gain_free"
+  ],
+  "reference": "Own M23 alarms. Omitted components have zero changes.",
+  "rules": {
+    "mixed": "Protect if any one interval has both aligned and farther returns.",
+    "any": "Protect if any selected interval has any aligned return.",
+    "fine_coarse": "Remove only if fine and coarse both remove the alarm."
+  },
+  "results": {
+    "hy": {
+      "original": {
+        "total": {
+          "danger": 37,
+          "contact": 12,
+          "free": 113
+        },
+        "eligible": {
+          "danger": 6,
+          "contact": 5,
+          "free": 0
+        },
+        "m23": {
+          "danger": 36,
+          "contact": 5,
+          "free": 5
+        },
+        "methods": {
+          "fine": {
+            "after": {
+              "danger": 34,
+              "contact": 4,
+              "free": 5
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [
+              [
+                13,
+                0,
+                4
+              ],
+              [
+                105,
+                0,
+                19
+              ]
+            ],
+            "changed_components": [
+              [
+                4,
+                1,
+                0,
+                0
+              ],
+              [
+                19,
+                1,
+                1,
+                0
+              ]
+            ]
+          },
+          "fine_mixed": {
+            "after": {
+              "danger": 36,
+              "contact": 4,
+              "free": 5
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "fine_any": {
+            "after": {
+              "danger": 36,
+              "contact": 4,
+              "free": 5
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "reverse": {
+            "after": {
+              "danger": 32,
+              "contact": 1,
+              "free": 5
+            },
+            "removed": {
+              "danger": 4,
+              "contact": 4,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                72,
+                0,
+                6
+              ],
+              [
+                86,
+                0,
+                13
+              ],
+              [
+                101,
+                0,
+                5
+              ],
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [
+              [
+                13,
+                0,
+                4
+              ],
+              [
+                90,
+                0,
+                17
+              ],
+              [
+                105,
+                0,
+                19
+              ],
+              [
+                114,
+                0,
+                21
+              ]
+            ],
+            "changed_components": [
+              [
+                4,
+                1,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                1,
+                0
+              ],
+              [
+                6,
+                0,
+                1,
+                0
+              ],
+              [
+                13,
+                0,
+                1,
+                0
+              ],
+              [
+                17,
+                1,
+                0,
+                0
+              ],
+              [
+                19,
+                1,
+                1,
+                0
+              ],
+              [
+                21,
+                1,
+                0,
+                0
+              ]
+            ]
+          },
+          "reverse_mixed": {
+            "after": {
+              "danger": 35,
+              "contact": 4,
+              "free": 5
+            },
+            "removed": {
+              "danger": 1,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [
+              [
+                13,
+                0,
+                4
+              ]
+            ],
+            "changed_components": [
+              [
+                4,
+                1,
+                0,
+                0
+              ],
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "reverse_any": {
+            "after": {
+              "danger": 35,
+              "contact": 4,
+              "free": 5
+            },
+            "removed": {
+              "danger": 1,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [
+              [
+                13,
+                0,
+                4
+              ]
+            ],
+            "changed_components": [
+              [
+                4,
+                1,
+                0,
+                0
+              ],
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "coarse": {
+            "after": {
+              "danger": 36,
+              "contact": 4,
+              "free": 5
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "coarse_mixed": {
+            "after": {
+              "danger": 36,
+              "contact": 4,
+              "free": 5
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "coarse_any": {
+            "after": {
+              "danger": 36,
+              "contact": 4,
+              "free": 5
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "fine_coarse": {
+            "after": {
+              "danger": 36,
+              "contact": 4,
+              "free": 5
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "expanded": {
+        "total": {
+          "danger": 1046,
+          "contact": 9,
+          "free": 4291
+        },
+        "eligible": {
+          "danger": 20,
+          "contact": 0,
+          "free": 29
+        },
+        "m23": {
+          "danger": 574,
+          "contact": 1,
+          "free": 127
+        },
+        "methods": {
+          "fine": {
+            "after": {
+              "danger": 572,
+              "contact": 1,
+              "free": 115
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 0,
+              "free": 12
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                21,
+                8,
+                6
+              ],
+              [
+                33,
+                29,
+                9
+              ],
+              [
+                79,
+                30,
+                16
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                110,
+                28,
+                20
+              ],
+              [
+                112,
+                8,
+                21
+              ],
+              [
+                124,
+                22,
+                21
+              ],
+              [
+                124,
+                32,
+                21
+              ],
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                130,
+                14,
+                25
+              ],
+              [
+                154,
+                33,
+                17
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [
+              [
+                105,
+                2,
+                19
+              ],
+              [
+                105,
+                30,
+                19
+              ]
+            ],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                6,
+                0,
+                0,
+                1
+              ],
+              [
+                9,
+                0,
+                0,
+                1
+              ],
+              [
+                16,
+                0,
+                0,
+                1
+              ],
+              [
+                17,
+                0,
+                0,
+                1
+              ],
+              [
+                19,
+                2,
+                0,
+                0
+              ],
+              [
+                20,
+                0,
+                0,
+                1
+              ],
+              [
+                21,
+                0,
+                0,
+                3
+              ],
+              [
+                25,
+                0,
+                0,
+                2
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "fine_mixed": {
+            "after": {
+              "danger": 574,
+              "contact": 1,
+              "free": 118
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 9
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                21,
+                8,
+                6
+              ],
+              [
+                33,
+                29,
+                9
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                110,
+                28,
+                20
+              ],
+              [
+                112,
+                8,
+                21
+              ],
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                130,
+                14,
+                25
+              ],
+              [
+                154,
+                33,
+                17
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                6,
+                0,
+                0,
+                1
+              ],
+              [
+                9,
+                0,
+                0,
+                1
+              ],
+              [
+                17,
+                0,
+                0,
+                1
+              ],
+              [
+                20,
+                0,
+                0,
+                1
+              ],
+              [
+                21,
+                0,
+                0,
+                1
+              ],
+              [
+                25,
+                0,
+                0,
+                2
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "fine_any": {
+            "after": {
+              "danger": 574,
+              "contact": 1,
+              "free": 119
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 8
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                21,
+                8,
+                6
+              ],
+              [
+                33,
+                29,
+                9
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                112,
+                8,
+                21
+              ],
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                130,
+                14,
+                25
+              ],
+              [
+                154,
+                33,
+                17
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                6,
+                0,
+                0,
+                1
+              ],
+              [
+                9,
+                0,
+                0,
+                1
+              ],
+              [
+                17,
+                0,
+                0,
+                1
+              ],
+              [
+                21,
+                0,
+                0,
+                1
+              ],
+              [
+                25,
+                0,
+                0,
+                2
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "reverse": {
+            "after": {
+              "danger": 565,
+              "contact": 1,
+              "free": 109
+            },
+            "removed": {
+              "danger": 9,
+              "contact": 0,
+              "free": 18
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                21,
+                8,
+                6
+              ],
+              [
+                31,
+                31,
+                2
+              ],
+              [
+                33,
+                29,
+                9
+              ],
+              [
+                37,
+                27,
+                10
+              ],
+              [
+                72,
+                3,
+                6
+              ],
+              [
+                73,
+                3,
+                6
+              ],
+              [
+                79,
+                30,
+                16
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                110,
+                28,
+                20
+              ],
+              [
+                124,
+                22,
+                21
+              ],
+              [
+                124,
+                32,
+                21
+              ],
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                130,
+                14,
+                25
+              ],
+              [
+                154,
+                33,
+                17
+              ],
+              [
+                165,
+                2,
+                30
+              ],
+              [
+                168,
+                19,
+                6
+              ],
+              [
+                176,
+                14,
+                31
+              ],
+              [
+                183,
+                30,
+                12
+              ]
+            ],
+            "loss_danger": [
+              [
+                10,
+                11,
+                3
+              ],
+              [
+                10,
+                28,
+                3
+              ],
+              [
+                90,
+                19,
+                17
+              ],
+              [
+                105,
+                2,
+                19
+              ],
+              [
+                105,
+                30,
+                19
+              ],
+              [
+                107,
+                2,
+                19
+              ],
+              [
+                107,
+                30,
+                19
+              ],
+              [
+                114,
+                25,
+                21
+              ],
+              [
+                143,
+                29,
+                3
+              ]
+            ],
+            "changed_components": [
+              [
+                2,
+                0,
+                0,
+                1
+              ],
+              [
+                3,
+                3,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                6,
+                0,
+                0,
+                4
+              ],
+              [
+                9,
+                0,
+                0,
+                1
+              ],
+              [
+                10,
+                0,
+                0,
+                1
+              ],
+              [
+                12,
+                0,
+                0,
+                1
+              ],
+              [
+                16,
+                0,
+                0,
+                1
+              ],
+              [
+                17,
+                1,
+                0,
+                1
+              ],
+              [
+                19,
+                4,
+                0,
+                0
+              ],
+              [
+                20,
+                0,
+                0,
+                1
+              ],
+              [
+                21,
+                1,
+                0,
+                2
+              ],
+              [
+                25,
+                0,
+                0,
+                2
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ],
+              [
+                31,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "reverse_mixed": {
+            "after": {
+              "danger": 572,
+              "contact": 1,
+              "free": 122
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 0,
+              "free": 5
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                21,
+                8,
+                6
+              ],
+              [
+                79,
+                30,
+                16
+              ],
+              [
+                110,
+                28,
+                20
+              ],
+              [
+                130,
+                14,
+                25
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [
+              [
+                107,
+                2,
+                19
+              ],
+              [
+                107,
+                30,
+                19
+              ]
+            ],
+            "changed_components": [
+              [
+                6,
+                0,
+                0,
+                1
+              ],
+              [
+                16,
+                0,
+                0,
+                1
+              ],
+              [
+                19,
+                2,
+                0,
+                0
+              ],
+              [
+                20,
+                0,
+                0,
+                1
+              ],
+              [
+                25,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "reverse_any": {
+            "after": {
+              "danger": 572,
+              "contact": 1,
+              "free": 123
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 0,
+              "free": 4
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                21,
+                8,
+                6
+              ],
+              [
+                79,
+                30,
+                16
+              ],
+              [
+                130,
+                14,
+                25
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [
+              [
+                107,
+                2,
+                19
+              ],
+              [
+                107,
+                30,
+                19
+              ]
+            ],
+            "changed_components": [
+              [
+                6,
+                0,
+                0,
+                1
+              ],
+              [
+                16,
+                0,
+                0,
+                1
+              ],
+              [
+                19,
+                2,
+                0,
+                0
+              ],
+              [
+                25,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "coarse": {
+            "after": {
+              "danger": 574,
+              "contact": 1,
+              "free": 124
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 3
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                33,
+                29,
+                9
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                9,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "coarse_mixed": {
+            "after": {
+              "danger": 574,
+              "contact": 1,
+              "free": 124
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 3
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                33,
+                29,
+                9
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                9,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "coarse_any": {
+            "after": {
+              "danger": 574,
+              "contact": 1,
+              "free": 124
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 3
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                33,
+                29,
+                9
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                9,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "fine_coarse": {
+            "after": {
+              "danger": 574,
+              "contact": 1,
+              "free": 124
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 3
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                33,
+                29,
+                9
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                9,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "watch": [
+        {
+          "history": 13,
+          "action": 0,
+          "component": 4,
+          "label": "danger",
+          "m23": true,
+          "eligible": true,
+          "support": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "after": {
+            "fine": false,
+            "fine_mixed": true,
+            "fine_any": true,
+            "reverse": false,
+            "reverse_mixed": false,
+            "reverse_any": false,
+            "coarse": true,
+            "coarse_mixed": true,
+            "coarse_any": true,
+            "fine_coarse": true
+          }
+        },
+        {
+          "history": 105,
+          "action": 0,
+          "component": 19,
+          "label": "danger",
+          "m23": true,
+          "eligible": true,
+          "support": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "after": {
+            "fine": false,
+            "fine_mixed": true,
+            "fine_any": true,
+            "reverse": false,
+            "reverse_mixed": true,
+            "reverse_any": true,
+            "coarse": true,
+            "coarse_mixed": true,
+            "coarse_any": true,
+            "fine_coarse": true
+          }
+        },
+        {
+          "history": 107,
+          "action": 0,
+          "component": 19,
+          "label": "contact",
+          "m23": true,
+          "eligible": true,
+          "support": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "after": {
+            "fine": false,
+            "fine_mixed": false,
+            "fine_any": false,
+            "reverse": false,
+            "reverse_mixed": false,
+            "reverse_any": false,
+            "coarse": false,
+            "coarse_mixed": false,
+            "coarse_any": false,
+            "fine_coarse": false
+          }
+        },
+        {
+          "history": 10,
+          "action": 0,
+          "component": 3,
+          "label": "danger",
+          "m23": false,
+          "eligible": true,
+          "support": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              4,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "after": {
+            "fine": false,
+            "fine_mixed": false,
+            "fine_any": false,
+            "reverse": false,
+            "reverse_mixed": false,
+            "reverse_any": false,
+            "coarse": false,
+            "coarse_mixed": false,
+            "coarse_any": false,
+            "fine_coarse": false
+          }
+        },
+        {
+          "history": 115,
+          "action": 0,
+          "component": 21,
+          "label": "contact",
+          "m23": false,
+          "eligible": true,
+          "support": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "after": {
+            "fine": false,
+            "fine_mixed": false,
+            "fine_any": false,
+            "reverse": false,
+            "reverse_mixed": false,
+            "reverse_any": false,
+            "coarse": false,
+            "coarse_mixed": false,
+            "coarse_any": false,
+            "fine_coarse": false
+          }
+        }
+      ]
+    },
+    "geometry": {
+      "original": {
+        "total": {
+          "danger": 37,
+          "contact": 12,
+          "free": 113
+        },
+        "eligible": {
+          "danger": 5,
+          "contact": 4,
+          "free": 0
+        },
+        "m23": {
+          "danger": 35,
+          "contact": 4,
+          "free": 4
+        },
+        "methods": {
+          "fine": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "fine_mixed": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "fine_any": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "reverse": {
+            "after": {
+              "danger": 33,
+              "contact": 1,
+              "free": 4
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 3,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                72,
+                0,
+                6
+              ],
+              [
+                86,
+                0,
+                13
+              ],
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [
+              [
+                13,
+                0,
+                4
+              ],
+              [
+                114,
+                0,
+                21
+              ]
+            ],
+            "changed_components": [
+              [
+                4,
+                1,
+                0,
+                0
+              ],
+              [
+                6,
+                0,
+                1,
+                0
+              ],
+              [
+                13,
+                0,
+                1,
+                0
+              ],
+              [
+                19,
+                0,
+                1,
+                0
+              ],
+              [
+                21,
+                1,
+                0,
+                0
+              ]
+            ]
+          },
+          "reverse_mixed": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "reverse_any": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "coarse": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "coarse_mixed": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "coarse_any": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "fine_coarse": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "expanded": {
+        "total": {
+          "danger": 1046,
+          "contact": 9,
+          "free": 4291
+        },
+        "eligible": {
+          "danger": 18,
+          "contact": 0,
+          "free": 23
+        },
+        "m23": {
+          "danger": 574,
+          "contact": 4,
+          "free": 121
+        },
+        "methods": {
+          "fine": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 115
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 6
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "fine_mixed": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 115
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 6
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "fine_any": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 116
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 5
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "reverse": {
+            "after": {
+              "danger": 568,
+              "contact": 4,
+              "free": 110
+            },
+            "removed": {
+              "danger": 6,
+              "contact": 0,
+              "free": 11
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                37,
+                27,
+                10
+              ],
+              [
+                72,
+                3,
+                6
+              ],
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                124,
+                22,
+                21
+              ],
+              [
+                124,
+                32,
+                21
+              ],
+              [
+                165,
+                2,
+                30
+              ],
+              [
+                183,
+                30,
+                12
+              ]
+            ],
+            "loss_danger": [
+              [
+                10,
+                22,
+                3
+              ],
+              [
+                10,
+                28,
+                3
+              ],
+              [
+                90,
+                19,
+                17
+              ],
+              [
+                107,
+                2,
+                19
+              ],
+              [
+                107,
+                30,
+                19
+              ],
+              [
+                114,
+                25,
+                21
+              ]
+            ],
+            "changed_components": [
+              [
+                3,
+                2,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                6,
+                0,
+                0,
+                1
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                10,
+                0,
+                0,
+                1
+              ],
+              [
+                12,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                17,
+                1,
+                0,
+                0
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                19,
+                2,
+                0,
+                0
+              ],
+              [
+                21,
+                1,
+                0,
+                2
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "reverse_mixed": {
+            "after": {
+              "danger": 572,
+              "contact": 4,
+              "free": 115
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 0,
+              "free": 6
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [
+              [
+                107,
+                2,
+                19
+              ],
+              [
+                107,
+                30,
+                19
+              ]
+            ],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                19,
+                2,
+                0,
+                0
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "reverse_any": {
+            "after": {
+              "danger": 572,
+              "contact": 4,
+              "free": 116
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 0,
+              "free": 5
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [
+              [
+                107,
+                2,
+                19
+              ],
+              [
+                107,
+                30,
+                19
+              ]
+            ],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                19,
+                2,
+                0,
+                0
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "coarse": {
+            "after": {
+              "danger": 572,
+              "contact": 4,
+              "free": 118
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 0,
+              "free": 3
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [
+              [
+                107,
+                2,
+                19
+              ],
+              [
+                107,
+                30,
+                19
+              ]
+            ],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                19,
+                2,
+                0,
+                0
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "coarse_mixed": {
+            "after": {
+              "danger": 572,
+              "contact": 4,
+              "free": 118
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 0,
+              "free": 3
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [
+              [
+                107,
+                2,
+                19
+              ],
+              [
+                107,
+                30,
+                19
+              ]
+            ],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                19,
+                2,
+                0,
+                0
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "coarse_any": {
+            "after": {
+              "danger": 572,
+              "contact": 4,
+              "free": 118
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 0,
+              "free": 3
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [
+              [
+                107,
+                2,
+                19
+              ],
+              [
+                107,
+                30,
+                19
+              ]
+            ],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                19,
+                2,
+                0,
+                0
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "fine_coarse": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 118
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 3
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "watch": [
+        {
+          "history": 13,
+          "action": 0,
+          "component": 4,
+          "label": "danger",
+          "m23": true,
+          "eligible": true,
+          "support": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              4,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "after": {
+            "fine": true,
+            "fine_mixed": true,
+            "fine_any": true,
+            "reverse": false,
+            "reverse_mixed": true,
+            "reverse_any": true,
+            "coarse": true,
+            "coarse_mixed": true,
+            "coarse_any": true,
+            "fine_coarse": true
+          }
+        },
+        {
+          "history": 105,
+          "action": 0,
+          "component": 19,
+          "label": "danger",
+          "m23": true,
+          "eligible": true,
+          "support": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "after": {
+            "fine": true,
+            "fine_mixed": true,
+            "fine_any": true,
+            "reverse": true,
+            "reverse_mixed": true,
+            "reverse_any": true,
+            "coarse": true,
+            "coarse_mixed": true,
+            "coarse_any": true,
+            "fine_coarse": true
+          }
+        },
+        {
+          "history": 107,
+          "action": 0,
+          "component": 19,
+          "label": "contact",
+          "m23": true,
+          "eligible": true,
+          "support": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "after": {
+            "fine": false,
+            "fine_mixed": false,
+            "fine_any": false,
+            "reverse": false,
+            "reverse_mixed": false,
+            "reverse_any": false,
+            "coarse": false,
+            "coarse_mixed": false,
+            "coarse_any": false,
+            "fine_coarse": false
+          }
+        },
+        {
+          "history": 10,
+          "action": 0,
+          "component": 3,
+          "label": "danger",
+          "m23": false,
+          "eligible": true,
+          "support": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              4,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "after": {
+            "fine": false,
+            "fine_mixed": false,
+            "fine_any": false,
+            "reverse": false,
+            "reverse_mixed": false,
+            "reverse_any": false,
+            "coarse": false,
+            "coarse_mixed": false,
+            "coarse_any": false,
+            "fine_coarse": false
+          }
+        },
+        {
+          "history": 115,
+          "action": 0,
+          "component": 21,
+          "label": "contact",
+          "m23": false,
+          "eligible": true,
+          "support": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "after": {
+            "fine": false,
+            "fine_mixed": false,
+            "fine_any": false,
+            "reverse": false,
+            "reverse_mixed": false,
+            "reverse_any": false,
+            "coarse": false,
+            "coarse_mixed": false,
+            "coarse_any": false,
+            "fine_coarse": false
+          }
+        }
+      ]
+    },
+    "shifted": {
+      "original": {
+        "total": {
+          "danger": 37,
+          "contact": 12,
+          "free": 113
+        },
+        "eligible": {
+          "danger": 5,
+          "contact": 4,
+          "free": 0
+        },
+        "m23": {
+          "danger": 35,
+          "contact": 4,
+          "free": 4
+        },
+        "methods": {
+          "fine": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "fine_mixed": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "fine_any": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "reverse": {
+            "after": {
+              "danger": 33,
+              "contact": 1,
+              "free": 4
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 3,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                72,
+                0,
+                6
+              ],
+              [
+                86,
+                0,
+                13
+              ],
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [
+              [
+                13,
+                0,
+                4
+              ],
+              [
+                114,
+                0,
+                21
+              ]
+            ],
+            "changed_components": [
+              [
+                4,
+                1,
+                0,
+                0
+              ],
+              [
+                6,
+                0,
+                1,
+                0
+              ],
+              [
+                13,
+                0,
+                1,
+                0
+              ],
+              [
+                19,
+                0,
+                1,
+                0
+              ],
+              [
+                21,
+                1,
+                0,
+                0
+              ]
+            ]
+          },
+          "reverse_mixed": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "reverse_any": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "coarse": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "coarse_mixed": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "coarse_any": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "fine_coarse": {
+            "after": {
+              "danger": 35,
+              "contact": 3,
+              "free": 4
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 1,
+              "free": 0
+            },
+            "gain_contact": [
+              [
+                107,
+                0,
+                19
+              ]
+            ],
+            "gain_free": [],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                19,
+                0,
+                1,
+                0
+              ]
+            ]
+          }
+        }
+      },
+      "expanded": {
+        "total": {
+          "danger": 1046,
+          "contact": 9,
+          "free": 4291
+        },
+        "eligible": {
+          "danger": 18,
+          "contact": 0,
+          "free": 21
+        },
+        "m23": {
+          "danger": 574,
+          "contact": 4,
+          "free": 123
+        },
+        "methods": {
+          "fine": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 112
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 11
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                124,
+                22,
+                21
+              ],
+              [
+                124,
+                32,
+                21
+              ],
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                165,
+                2,
+                30
+              ],
+              [
+                190,
+                14,
+                33
+              ],
+              [
+                190,
+                18,
+                33
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                21,
+                0,
+                0,
+                2
+              ],
+              [
+                25,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ],
+              [
+                33,
+                0,
+                0,
+                2
+              ]
+            ]
+          },
+          "fine_mixed": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 115
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 8
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ],
+              [
+                190,
+                14,
+                33
+              ],
+              [
+                190,
+                18,
+                33
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ],
+              [
+                33,
+                0,
+                0,
+                2
+              ]
+            ]
+          },
+          "fine_any": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 118
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 5
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "reverse": {
+            "after": {
+              "danger": 568,
+              "contact": 4,
+              "free": 109
+            },
+            "removed": {
+              "danger": 6,
+              "contact": 0,
+              "free": 14
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                37,
+                27,
+                10
+              ],
+              [
+                72,
+                3,
+                6
+              ],
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                124,
+                22,
+                21
+              ],
+              [
+                124,
+                32,
+                21
+              ],
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                165,
+                2,
+                30
+              ],
+              [
+                183,
+                30,
+                12
+              ],
+              [
+                190,
+                14,
+                33
+              ],
+              [
+                190,
+                18,
+                33
+              ]
+            ],
+            "loss_danger": [
+              [
+                10,
+                22,
+                3
+              ],
+              [
+                10,
+                28,
+                3
+              ],
+              [
+                90,
+                19,
+                17
+              ],
+              [
+                107,
+                2,
+                19
+              ],
+              [
+                107,
+                30,
+                19
+              ],
+              [
+                114,
+                25,
+                21
+              ]
+            ],
+            "changed_components": [
+              [
+                3,
+                2,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                6,
+                0,
+                0,
+                1
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                10,
+                0,
+                0,
+                1
+              ],
+              [
+                12,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                17,
+                1,
+                0,
+                0
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                19,
+                2,
+                0,
+                0
+              ],
+              [
+                21,
+                1,
+                0,
+                2
+              ],
+              [
+                25,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ],
+              [
+                33,
+                0,
+                0,
+                2
+              ]
+            ]
+          },
+          "reverse_mixed": {
+            "after": {
+              "danger": 572,
+              "contact": 4,
+              "free": 114
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 0,
+              "free": 9
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                85,
+                22,
+                13
+              ],
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                165,
+                2,
+                30
+              ],
+              [
+                190,
+                14,
+                33
+              ],
+              [
+                190,
+                18,
+                33
+              ]
+            ],
+            "loss_danger": [
+              [
+                107,
+                2,
+                19
+              ],
+              [
+                107,
+                30,
+                19
+              ]
+            ],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                13,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                19,
+                2,
+                0,
+                0
+              ],
+              [
+                25,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ],
+              [
+                33,
+                0,
+                0,
+                2
+              ]
+            ]
+          },
+          "reverse_any": {
+            "after": {
+              "danger": 572,
+              "contact": 4,
+              "free": 117
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 0,
+              "free": 6
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                28,
+                27,
+                8
+              ],
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                14,
+                5
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [
+              [
+                107,
+                2,
+                19
+              ],
+              [
+                107,
+                30,
+                19
+              ]
+            ],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                2
+              ],
+              [
+                8,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                19,
+                2,
+                0,
+                0
+              ],
+              [
+                25,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "coarse": {
+            "after": {
+              "danger": 572,
+              "contact": 4,
+              "free": 119
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 0,
+              "free": 4
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [
+              [
+                107,
+                2,
+                19
+              ],
+              [
+                107,
+                30,
+                19
+              ]
+            ],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                19,
+                2,
+                0,
+                0
+              ],
+              [
+                25,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "coarse_mixed": {
+            "after": {
+              "danger": 572,
+              "contact": 4,
+              "free": 119
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 0,
+              "free": 4
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [
+              [
+                107,
+                2,
+                19
+              ],
+              [
+                107,
+                30,
+                19
+              ]
+            ],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                19,
+                2,
+                0,
+                0
+              ],
+              [
+                25,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "coarse_any": {
+            "after": {
+              "danger": 572,
+              "contact": 4,
+              "free": 119
+            },
+            "removed": {
+              "danger": 2,
+              "contact": 0,
+              "free": 4
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [
+              [
+                107,
+                2,
+                19
+              ],
+              [
+                107,
+                30,
+                19
+              ]
+            ],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                19,
+                2,
+                0,
+                0
+              ],
+              [
+                25,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "fine_coarse": {
+            "after": {
+              "danger": 574,
+              "contact": 4,
+              "free": 119
+            },
+            "removed": {
+              "danger": 0,
+              "contact": 0,
+              "free": 4
+            },
+            "gain_contact": [],
+            "gain_free": [
+              [
+                94,
+                20,
+                18
+              ],
+              [
+                103,
+                33,
+                5
+              ],
+              [
+                130,
+                3,
+                25
+              ],
+              [
+                165,
+                2,
+                30
+              ]
+            ],
+            "loss_danger": [],
+            "changed_components": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                18,
+                0,
+                0,
+                1
+              ],
+              [
+                25,
+                0,
+                0,
+                1
+              ],
+              [
+                30,
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "watch": [
+        {
+          "history": 13,
+          "action": 0,
+          "component": 4,
+          "label": "danger",
+          "m23": true,
+          "eligible": true,
+          "support": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              3,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "after": {
+            "fine": true,
+            "fine_mixed": true,
+            "fine_any": true,
+            "reverse": false,
+            "reverse_mixed": true,
+            "reverse_any": true,
+            "coarse": true,
+            "coarse_mixed": true,
+            "coarse_any": true,
+            "fine_coarse": true
+          }
+        },
+        {
+          "history": 105,
+          "action": 0,
+          "component": 19,
+          "label": "danger",
+          "m23": true,
+          "eligible": true,
+          "support": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "after": {
+            "fine": true,
+            "fine_mixed": true,
+            "fine_any": true,
+            "reverse": true,
+            "reverse_mixed": true,
+            "reverse_any": true,
+            "coarse": true,
+            "coarse_mixed": true,
+            "coarse_any": true,
+            "fine_coarse": true
+          }
+        },
+        {
+          "history": 107,
+          "action": 0,
+          "component": 19,
+          "label": "contact",
+          "m23": true,
+          "eligible": true,
+          "support": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "after": {
+            "fine": false,
+            "fine_mixed": false,
+            "fine_any": false,
+            "reverse": false,
+            "reverse_mixed": false,
+            "reverse_any": false,
+            "coarse": false,
+            "coarse_mixed": false,
+            "coarse_any": false,
+            "fine_coarse": false
+          }
+        },
+        {
+          "history": 10,
+          "action": 0,
+          "component": 3,
+          "label": "danger",
+          "m23": false,
+          "eligible": true,
+          "support": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              4,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "after": {
+            "fine": false,
+            "fine_mixed": false,
+            "fine_any": false,
+            "reverse": false,
+            "reverse_mixed": false,
+            "reverse_any": false,
+            "coarse": false,
+            "coarse_mixed": false,
+            "coarse_any": false,
+            "fine_coarse": false
+          }
+        },
+        {
+          "history": 115,
+          "action": 0,
+          "component": 21,
+          "label": "contact",
+          "m23": false,
+          "eligible": true,
+          "support": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "after": {
+            "fine": false,
+            "fine_mixed": false,
+            "fine_any": false,
+            "reverse": false,
+            "reverse_mixed": false,
+            "reverse_any": false,
+            "coarse": false,
+            "coarse_mixed": false,
+            "coarse_any": false,
+            "fine_coarse": false
+          }
+        }
+      ]
+    }
+  },
+  "scope": "Post-hoc candidate-level alarm guards on all three time samples. No local path update, rescoring, new alarms, clearance, or execution."
+}
