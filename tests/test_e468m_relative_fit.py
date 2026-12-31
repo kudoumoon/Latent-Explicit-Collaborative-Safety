@@ -1,4 +1,7 @@
 import unittest
+import inspect
+import ast
+from experiments.E4_68M_relations import relative_fit
 
 import numpy as np
 
@@ -6,6 +9,15 @@ from experiments.E4_68M_relations.relative_fit import contrast, event_inverse, d
 
 
 class RelativeTest(unittest.TestCase):
+    def test_seal_reserved_keys(self):
+        tree = ast.parse(inspect.getsource(relative_fit.main))
+        calls = [node for node in ast.walk(tree) if isinstance(node,ast.Call)
+                 and getattr(node.func,'id',None)=='seal']
+        self.assertEqual(len(calls),1)
+        keys = {kw.arg for kw in calls[0].keywords} | set(relative_fit.PINS)
+        self.assertFalse(keys & {'pin','order'})
+        self.assertIn('target_order',keys)
+
     def test_exact_contrast_inverse(self):
         p = np.kron(np.eye(3),contrast(np.array([-1.,-2.,1.,1.,2.])))
         q = np.kron(contrast(np.zeros(3)),np.eye(5))

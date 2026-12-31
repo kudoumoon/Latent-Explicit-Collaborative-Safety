@@ -123,7 +123,7 @@ def main(out,previous,features,owners,panel,prior):
             np.load(owners/'cases.npz') as o, np.load(panel/'cases.npz') as p:
         files,replay,methods = run(out,m,x,o,p['group'][o['ids']])
     seal(out,**pins,data=base.reader.tr.wide.DATA,files=files,methods=methods,script=digest(Path(__file__)),
-         replay=replay,order=LABELS,scope='Three independent train-side targets. No inference with peers.')
+         replay=replay,target_order=LABELS,scope='Three independent train-side targets. No inference with peers.')
 
 
 if __name__ == '__main__':
