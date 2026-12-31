@@ -1,0 +1,649 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "fit": "985ed6d8d82d0350b576db0aef4f0f19c7bacfcc12da66ef15269cd3bb9f12a2",
+  "score": "d07b6f608c8b7de99970f8f728b0a8583723a6a1db86ff33055c1414370d0a25",
+  "oracle": "4fa6ee813edcf315d421ff5596ed68ee8e4c14dc13abf57357dcb42ca27cbedf",
+  "public": "4c92345ce3c101508e6085e6be28bfb63a9804305a0b9b7d8713101de2fe02bb",
+  "seeds": [
+    6801,
+    6802,
+    6803
+  ],
+  "files": {
+    "cases.npz": "7e3be1e1427b3459a5c7a42cbf3ae64b6e50e7f021ed0994cf46bf8dbb628985"
+  },
+  "script": "a40f651a38ec988eaf727550c5a7bafde1a0a5b1a5df00da3e0b95ddc4e63128",
+  "methods": {
+    "learned": {
+      "raw": {
+        "active_miss": 28,
+        "original_miss": 12,
+        "swap": 26,
+        "free_false": 11,
+        "contact_false": 0,
+        "active_decisive": 18,
+        "original_decisive": 1,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "keep_activity": {
+        "active_miss": 50,
+        "original_miss": 13,
+        "swap": 4,
+        "free_false": 6,
+        "contact_false": 0,
+        "active_decisive": 3,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "keep_stable": {
+        "active_miss": 30,
+        "original_miss": 13,
+        "swap": 20,
+        "free_false": 29,
+        "contact_false": 0,
+        "active_decisive": 8,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "member_activity": {
+        "active_miss": 50,
+        "original_miss": 13,
+        "swap": 4,
+        "free_false": 6,
+        "contact_false": 0,
+        "active_decisive": 3,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "member_stable": {
+        "active_miss": 30,
+        "original_miss": 13,
+        "swap": 20,
+        "free_false": 27,
+        "contact_false": 0,
+        "active_decisive": 8,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "unit_activity": {
+        "active_miss": 43,
+        "original_miss": 13,
+        "swap": 10,
+        "free_false": 7,
+        "contact_false": 0,
+        "active_decisive": 9,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "unit_stable": {
+        "active_miss": 29,
+        "original_miss": 13,
+        "swap": 20,
+        "free_false": 28,
+        "contact_false": 0,
+        "active_decisive": 9,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "uniform_all": {
+      "raw": {
+        "active_miss": 43,
+        "original_miss": 13,
+        "swap": 8,
+        "free_false": 2,
+        "contact_false": 0,
+        "active_decisive": 10,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "keep_activity": {
+        "active_miss": 53,
+        "original_miss": 13,
+        "swap": 0,
+        "free_false": 1,
+        "contact_false": 0,
+        "active_decisive": 1,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "keep_stable": {
+        "active_miss": 37,
+        "original_miss": 13,
+        "swap": 12,
+        "free_false": 23,
+        "contact_false": 0,
+        "active_decisive": 6,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "member_activity": {
+        "active_miss": 53,
+        "original_miss": 13,
+        "swap": 0,
+        "free_false": 1,
+        "contact_false": 0,
+        "active_decisive": 1,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "member_stable": {
+        "active_miss": 37,
+        "original_miss": 13,
+        "swap": 12,
+        "free_false": 21,
+        "contact_false": 0,
+        "active_decisive": 7,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "unit_activity": {
+        "active_miss": 52,
+        "original_miss": 13,
+        "swap": 0,
+        "free_false": 1,
+        "contact_false": 0,
+        "active_decisive": 2,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "unit_stable": {
+        "active_miss": 36,
+        "original_miss": 13,
+        "swap": 11,
+        "free_false": 22,
+        "contact_false": 0,
+        "active_decisive": 8,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "uniform_member": {
+      "raw": {
+        "active_miss": 7,
+        "original_miss": 2,
+        "swap": 28,
+        "free_false": 71,
+        "contact_false": 2,
+        "active_decisive": 6,
+        "original_decisive": 3,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "keep_activity": {
+        "active_miss": 39,
+        "original_miss": 8,
+        "swap": 18,
+        "free_false": 22,
+        "contact_false": 1,
+        "active_decisive": 2,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "keep_stable": {
+        "active_miss": 9,
+        "original_miss": 6,
+        "swap": 52,
+        "free_false": 52,
+        "contact_false": 1,
+        "active_decisive": 8,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "member_activity": {
+        "active_miss": 39,
+        "original_miss": 8,
+        "swap": 18,
+        "free_false": 22,
+        "contact_false": 1,
+        "active_decisive": 2,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "member_stable": {
+        "active_miss": 9,
+        "original_miss": 6,
+        "swap": 52,
+        "free_false": 50,
+        "contact_false": 1,
+        "active_decisive": 8,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "unit_activity": {
+        "active_miss": 30,
+        "original_miss": 7,
+        "swap": 11,
+        "free_false": 47,
+        "contact_false": 2,
+        "active_decisive": 1,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "unit_stable": {
+        "active_miss": 7,
+        "original_miss": 5,
+        "swap": 31,
+        "free_false": 81,
+        "contact_false": 3,
+        "active_decisive": 4,
+        "original_decisive": 0,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "nearest": {
+      "raw": {
+        "active_miss": 3,
+        "original_miss": 1,
+        "swap": 80,
+        "free_false": 3,
+        "contact_false": 0,
+        "active_decisive": 27,
+        "original_decisive": 8,
+        "unavailable": [
+          2,
+          1,
+          4,
+          48,
+          0
+        ]
+      },
+      "keep_activity": {
+        "active_miss": 38,
+        "original_miss": 6,
+        "swap": 26,
+        "free_false": 3,
+        "contact_false": 0,
+        "active_decisive": 9,
+        "original_decisive": 4,
+        "unavailable": [
+          2,
+          1,
+          4,
+          48,
+          0
+        ]
+      },
+      "keep_stable": {
+        "active_miss": 6,
+        "original_miss": 3,
+        "swap": 67,
+        "free_false": 23,
+        "contact_false": 0,
+        "active_decisive": 25,
+        "original_decisive": 7,
+        "unavailable": [
+          2,
+          1,
+          4,
+          48,
+          0
+        ]
+      },
+      "member_activity": {
+        "active_miss": 38,
+        "original_miss": 6,
+        "swap": 26,
+        "free_false": 3,
+        "contact_false": 0,
+        "active_decisive": 9,
+        "original_decisive": 4,
+        "unavailable": [
+          2,
+          1,
+          4,
+          48,
+          0
+        ]
+      },
+      "member_stable": {
+        "active_miss": 6,
+        "original_miss": 3,
+        "swap": 67,
+        "free_false": 21,
+        "contact_false": 0,
+        "active_decisive": 26,
+        "original_decisive": 7,
+        "unavailable": [
+          2,
+          1,
+          4,
+          48,
+          0
+        ]
+      },
+      "unit_activity": {
+        "active_miss": 24,
+        "original_miss": 5,
+        "swap": 46,
+        "free_false": 3,
+        "contact_false": 0,
+        "active_decisive": 15,
+        "original_decisive": 4,
+        "unavailable": [
+          2,
+          1,
+          4,
+          48,
+          0
+        ]
+      },
+      "unit_stable": {
+        "active_miss": 3,
+        "original_miss": 1,
+        "swap": 73,
+        "free_false": 21,
+        "contact_false": 0,
+        "active_decisive": 24,
+        "original_decisive": 8,
+        "unavailable": [
+          2,
+          1,
+          4,
+          48,
+          0
+        ]
+      }
+    },
+    "truth": {
+      "raw": {
+        "active_miss": 0,
+        "original_miss": 0,
+        "swap": 90,
+        "free_false": 0,
+        "contact_false": 0,
+        "active_decisive": 33,
+        "original_decisive": 10,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "keep_activity": {
+        "active_miss": 35,
+        "original_miss": 5,
+        "swap": 33,
+        "free_false": 0,
+        "contact_false": 0,
+        "active_decisive": 15,
+        "original_decisive": 6,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "keep_stable": {
+        "active_miss": 3,
+        "original_miss": 2,
+        "swap": 77,
+        "free_false": 22,
+        "contact_false": 0,
+        "active_decisive": 31,
+        "original_decisive": 9,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "member_activity": {
+        "active_miss": 35,
+        "original_miss": 5,
+        "swap": 33,
+        "free_false": 0,
+        "contact_false": 0,
+        "active_decisive": 15,
+        "original_decisive": 6,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "member_stable": {
+        "active_miss": 3,
+        "original_miss": 2,
+        "swap": 77,
+        "free_false": 20,
+        "contact_false": 0,
+        "active_decisive": 32,
+        "original_decisive": 9,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "unit_activity": {
+        "active_miss": 21,
+        "original_miss": 4,
+        "swap": 56,
+        "free_false": 0,
+        "contact_false": 0,
+        "active_decisive": 22,
+        "original_decisive": 6,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "unit_stable": {
+        "active_miss": 0,
+        "original_miss": 0,
+        "swap": 83,
+        "free_false": 20,
+        "contact_false": 0,
+        "active_decisive": 30,
+        "original_decisive": 10,
+        "unavailable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "local": {
+    "learned": {
+      "missed": 4992,
+      "false": 1742,
+      "unavailable": 0,
+      "mae_m": [
+        0.12704519760725805,
+        0.09679040777496668,
+        0.06544731980142858
+      ]
+    },
+    "uniform_all": {
+      "missed": 7080,
+      "false": 551,
+      "unavailable": 0,
+      "mae_m": [
+        0.17358734399365353,
+        0.1438856055457187,
+        0.12386760623116634
+      ]
+    },
+    "uniform_member": {
+      "missed": 3102,
+      "false": 10007,
+      "unavailable": 0,
+      "mae_m": [
+        0.18462063822023977,
+        0.17670673655201688,
+        0.17011308576266757
+      ]
+    },
+    "nearest": {
+      "missed": 531,
+      "false": 411,
+      "unavailable": 1017,
+      "mae_m": [
+        0.009500974549427676,
+        0.006219234087666799,
+        0.005215280212217681
+      ]
+    },
+    "truth": {
+      "missed": 48,
+      "false": 3,
+      "unavailable": 0,
+      "mae_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "denominators": [
+    54,
+    13,
+    90,
+    977,
+    4
+  ],
+  "scope": "Privileged F3 development attribution only. Frozen HY rigid forecasts. Uniform refits use available learned matches on all centres or true members. Only member sweeps change. Keep preserves background, member drops it, unit also forces member identity to one. Raw uses uncalibrated unit peaks. Activity uses original law, stable combines fixed per seed. NaN forecasts and -1 bits mark unavailable fits, never imputed. Mean before .5. Counts and unavailable order active, original active, swap, free, contact. Cases axes seed, full/only/removed, history, action for forecasts. Decisive requires full and only alarms, removed quiet. Local counts pool three seeds, omit unknown labels. Position errors use truth-fitted poses at 24/36/42."
+}
