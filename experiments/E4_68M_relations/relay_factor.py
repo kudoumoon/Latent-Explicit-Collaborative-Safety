@@ -31,12 +31,12 @@ def mix(edge, valid, delta, prob, rate, prior, member=None):
         return np.divide(v, total[..., None], where=ok[..., None], out=delta.copy()), ok
 
     def blend(w, vals):
-        return delta+(1.-w[..., None])*(vals-delta)
+        return w[..., None]*delta+(1.-w[..., None])*vals
 
     if member is not None:
         oracle, ok = pool(prob[:, j]*(member[i] == member[j]))
         return blend(prob, oracle), int((valid & ~ok).sum())
-    mean, _ = pool(valid[:, j])
+    mean, _ = pool(rate[:, None]*valid[:, j])
     custom, ok = pool(prob[:, j])
     bound, _ = pool(prob[:, j]*prior[j])
     r = rate[:, None]*valid
@@ -51,7 +51,7 @@ def fields(xyz, delta, prob, rate, prior, member=None):
     j = addr[i, a]
     u = xyz.astype(np.float32)
     d = (u[i]-u[j]).astype(float)
-    kernel = np.exp(-np.square(d).sum(-1)/.02)
+    kernel = np.exp(-np.square(d).sum(-1)/(2*(os.op.al.c.R/2)**2))
     return mix((i, j, kernel), prob > 0, delta.astype(float), prob.astype(float),
                rate, prior, member)
 
@@ -139,6 +139,13 @@ def main(out, fit, score, data, ref, density, owner, site):
         rates = np.stack(coef)[z['fold']]
         valid = parent['valid_site'][ids]
         est, empty = assemble(ids, z, v, parent, ctx, rates)
+        for mode, name in REPLAY.items():
+            initial = z['hy_'+name]
+            err = np.abs(est[mode]-initial).max(-1)
+            i, t, j = np.unravel_index(err.argmax(), err.shape)
+            print('max', mode, err.max(), 'n_gt_tol', (err > 1.e-6).sum(),
+                  'index', ids[i], t, j, 'replay', est[mode][i, t, j],
+                  'stored', initial[i, t, j], flush=True)
         pred, errors, saved = {}, {}, dict(ids=ids)
         for key in MODES:
             row = compute(v, est[key], valid, ctx, len(ids))
