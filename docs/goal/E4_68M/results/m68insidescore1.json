@@ -1,0 +1,2500 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "files": {
+    "cases.npz": "070f2559002eea0940c4bc10fea11aa32cff7436adc5a27a8ccea15a2439422f"
+  },
+  "script": "5e90747c779a39720f76326d7d56a68082d4b3589073aae422c3d780cb6dcd3f",
+  "experiment": "8c5893d974247f44f4347e45ab57df591e9a62b6ec0eff345acaa8228515a6a9",
+  "owner": "21a66224681def5910f9a2bfe0397d7feb46261805984b81d244a0d58f57aec2",
+  "arm": "57c08e5bf7c77a2377df0564323b7c222be1cb083adbaec2453c0dfdb8752ac4",
+  "components": [
+    4,
+    5,
+    6,
+    13,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "methods": {
+    "old": {
+      "all_original": {
+        "flip": {
+          "n": 36,
+          "correct": 31,
+          "post": 30,
+          "upper": 30,
+          "uncertain": 0,
+          "broke": 1,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 1
+        },
+        "stable_danger": {
+          "n": 0,
+          "correct": 0,
+          "post": 0,
+          "upper": 0,
+          "uncertain": 0,
+          "broke": 0,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 0
+        },
+        "stable_legal": {
+          "n": 36,
+          "correct": 26,
+          "post": 22,
+          "upper": 22,
+          "uncertain": 0,
+          "broke": 7,
+          "repaired": 3,
+          "loss": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 10
+        },
+        "danger": {
+          "ends": 36,
+          "errors": 0,
+          "definite_errors": 1,
+          "unknown": 0
+        },
+        "contact": {
+          "ends": 36,
+          "errors": 15,
+          "definite_errors": 13,
+          "unknown": 0
+        },
+        "free": {
+          "ends": 72,
+          "errors": 0,
+          "definite_errors": 6,
+          "unknown": 0
+        }
+      },
+      "all_full": {
+        "flip": {
+          "n": 131,
+          "correct": 87,
+          "post": 76,
+          "upper": 76,
+          "uncertain": 0,
+          "broke": 11,
+          "repaired": 0,
+          "loss": [
+            0,
+            2,
+            3,
+            5,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 12
+        },
+        "stable_danger": {
+          "n": 461,
+          "correct": 252,
+          "post": 252,
+          "upper": 252,
+          "uncertain": 0,
+          "broke": 0,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 0
+        },
+        "stable_legal": {
+          "n": 1856,
+          "correct": 1781,
+          "post": 1765,
+          "upper": 1765,
+          "uncertain": 0,
+          "broke": 23,
+          "repaired": 7,
+          "loss": [
+            3,
+            2,
+            3,
+            1,
+            1,
+            2,
+            9,
+            0,
+            0,
+            0,
+            2
+          ],
+          "gain": [
+            0,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 30
+        },
+        "danger": {
+          "ends": 1053,
+          "errors": 423,
+          "definite_errors": 424,
+          "unknown": 0
+        },
+        "contact": {
+          "ends": 39,
+          "errors": 15,
+          "definite_errors": 13,
+          "unknown": 0
+        },
+        "free": {
+          "ends": 3804,
+          "errors": 120,
+          "definite_errors": 149,
+          "unknown": 0
+        }
+      },
+      "remote_original": {
+        "flip": {
+          "n": 24,
+          "correct": 21,
+          "post": 20,
+          "upper": 20,
+          "uncertain": 0,
+          "broke": 1,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 1
+        },
+        "stable_danger": {
+          "n": 0,
+          "correct": 0,
+          "post": 0,
+          "upper": 0,
+          "uncertain": 0,
+          "broke": 0,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 0
+        },
+        "stable_legal": {
+          "n": 24,
+          "correct": 18,
+          "post": 15,
+          "upper": 15,
+          "uncertain": 0,
+          "broke": 4,
+          "repaired": 1,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 5
+        },
+        "danger": {
+          "ends": 24,
+          "errors": 0,
+          "definite_errors": 1,
+          "unknown": 0
+        },
+        "contact": {
+          "ends": 24,
+          "errors": 9,
+          "definite_errors": 9,
+          "unknown": 0
+        },
+        "free": {
+          "ends": 48,
+          "errors": 0,
+          "definite_errors": 3,
+          "unknown": 0
+        }
+      },
+      "remote_full": {
+        "flip": {
+          "n": 84,
+          "correct": 58,
+          "post": 52,
+          "upper": 52,
+          "uncertain": 0,
+          "broke": 6,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 6
+        },
+        "stable_danger": {
+          "n": 378,
+          "correct": 194,
+          "post": 194,
+          "upper": 194,
+          "uncertain": 0,
+          "broke": 0,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 0
+        },
+        "stable_legal": {
+          "n": 1170,
+          "correct": 1143,
+          "post": 1129,
+          "upper": 1129,
+          "uncertain": 0,
+          "broke": 15,
+          "repaired": 1,
+          "loss": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            2,
+            9,
+            0,
+            0,
+            0,
+            2
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 16
+        },
+        "danger": {
+          "ends": 840,
+          "errors": 369,
+          "definite_errors": 370,
+          "unknown": 0
+        },
+        "contact": {
+          "ends": 24,
+          "errors": 9,
+          "definite_errors": 9,
+          "unknown": 0
+        },
+        "free": {
+          "ends": 2400,
+          "errors": 36,
+          "definite_errors": 55,
+          "unknown": 0
+        }
+      }
+    },
+    "current": {
+      "all_original": {
+        "flip": {
+          "n": 36,
+          "correct": 31,
+          "post": 31,
+          "upper": 31,
+          "uncertain": 0,
+          "broke": 1,
+          "repaired": 1,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 2
+        },
+        "stable_danger": {
+          "n": 0,
+          "correct": 0,
+          "post": 0,
+          "upper": 0,
+          "uncertain": 0,
+          "broke": 0,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 0
+        },
+        "stable_legal": {
+          "n": 36,
+          "correct": 26,
+          "post": 26,
+          "upper": 26,
+          "uncertain": 0,
+          "broke": 1,
+          "repaired": 1,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "gain": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 2
+        },
+        "danger": {
+          "ends": 36,
+          "errors": 0,
+          "definite_errors": 1,
+          "unknown": 0
+        },
+        "contact": {
+          "ends": 36,
+          "errors": 15,
+          "definite_errors": 14,
+          "unknown": 0
+        },
+        "free": {
+          "ends": 72,
+          "errors": 0,
+          "definite_errors": 0,
+          "unknown": 0
+        }
+      },
+      "all_full": {
+        "flip": {
+          "n": 131,
+          "correct": 87,
+          "post": 86,
+          "upper": 86,
+          "uncertain": 0,
+          "broke": 2,
+          "repaired": 1,
+          "loss": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 3
+        },
+        "stable_danger": {
+          "n": 461,
+          "correct": 252,
+          "post": 252,
+          "upper": 252,
+          "uncertain": 0,
+          "broke": 0,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 0
+        },
+        "stable_legal": {
+          "n": 1856,
+          "correct": 1781,
+          "post": 1781,
+          "upper": 1781,
+          "uncertain": 0,
+          "broke": 1,
+          "repaired": 1,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "gain": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 3
+        },
+        "danger": {
+          "ends": 1053,
+          "errors": 423,
+          "definite_errors": 424,
+          "unknown": 0
+        },
+        "contact": {
+          "ends": 39,
+          "errors": 15,
+          "definite_errors": 14,
+          "unknown": 0
+        },
+        "free": {
+          "ends": 3804,
+          "errors": 120,
+          "definite_errors": 122,
+          "unknown": 0
+        }
+      },
+      "remote_original": {
+        "flip": {
+          "n": 24,
+          "correct": 21,
+          "post": 20,
+          "upper": 20,
+          "uncertain": 0,
+          "broke": 1,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 1
+        },
+        "stable_danger": {
+          "n": 0,
+          "correct": 0,
+          "post": 0,
+          "upper": 0,
+          "uncertain": 0,
+          "broke": 0,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 0
+        },
+        "stable_legal": {
+          "n": 24,
+          "correct": 18,
+          "post": 17,
+          "upper": 17,
+          "uncertain": 0,
+          "broke": 1,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 1
+        },
+        "danger": {
+          "ends": 24,
+          "errors": 0,
+          "definite_errors": 1,
+          "unknown": 0
+        },
+        "contact": {
+          "ends": 24,
+          "errors": 9,
+          "definite_errors": 10,
+          "unknown": 0
+        },
+        "free": {
+          "ends": 48,
+          "errors": 0,
+          "definite_errors": 0,
+          "unknown": 0
+        }
+      },
+      "remote_full": {
+        "flip": {
+          "n": 84,
+          "correct": 58,
+          "post": 57,
+          "upper": 57,
+          "uncertain": 0,
+          "broke": 1,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 1
+        },
+        "stable_danger": {
+          "n": 378,
+          "correct": 194,
+          "post": 194,
+          "upper": 194,
+          "uncertain": 0,
+          "broke": 0,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 0
+        },
+        "stable_legal": {
+          "n": 1170,
+          "correct": 1143,
+          "post": 1142,
+          "upper": 1142,
+          "uncertain": 0,
+          "broke": 1,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 1
+        },
+        "danger": {
+          "ends": 840,
+          "errors": 369,
+          "definite_errors": 370,
+          "unknown": 0
+        },
+        "contact": {
+          "ends": 24,
+          "errors": 9,
+          "definite_errors": 10,
+          "unknown": 0
+        },
+        "free": {
+          "ends": 2400,
+          "errors": 36,
+          "definite_errors": 36,
+          "unknown": 0
+        }
+      }
+    },
+    "both": {
+      "all_original": {
+        "flip": {
+          "n": 36,
+          "correct": 31,
+          "post": 31,
+          "upper": 31,
+          "uncertain": 0,
+          "broke": 0,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 0
+        },
+        "stable_danger": {
+          "n": 0,
+          "correct": 0,
+          "post": 0,
+          "upper": 0,
+          "uncertain": 0,
+          "broke": 0,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 0
+        },
+        "stable_legal": {
+          "n": 36,
+          "correct": 26,
+          "post": 18,
+          "upper": 18,
+          "uncertain": 0,
+          "broke": 10,
+          "repaired": 2,
+          "loss": [
+            2,
+            2,
+            1,
+            0,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            2
+          ],
+          "gain": [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 13
+        },
+        "danger": {
+          "ends": 36,
+          "errors": 0,
+          "definite_errors": 0,
+          "unknown": 0
+        },
+        "contact": {
+          "ends": 36,
+          "errors": 15,
+          "definite_errors": 17,
+          "unknown": 0
+        },
+        "free": {
+          "ends": 72,
+          "errors": 0,
+          "definite_errors": 7,
+          "unknown": 0
+        }
+      },
+      "all_full": {
+        "flip": {
+          "n": 131,
+          "correct": 87,
+          "post": 76,
+          "upper": 76,
+          "uncertain": 0,
+          "broke": 11,
+          "repaired": 0,
+          "loss": [
+            0,
+            2,
+            4,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 14
+        },
+        "stable_danger": {
+          "n": 461,
+          "correct": 252,
+          "post": 252,
+          "upper": 252,
+          "uncertain": 0,
+          "broke": 0,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 0
+        },
+        "stable_legal": {
+          "n": 1856,
+          "correct": 1781,
+          "post": 1756,
+          "upper": 1756,
+          "uncertain": 0,
+          "broke": 31,
+          "repaired": 6,
+          "loss": [
+            6,
+            3,
+            3,
+            1,
+            0,
+            2,
+            13,
+            0,
+            0,
+            0,
+            3
+          ],
+          "gain": [
+            0,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 40
+        },
+        "danger": {
+          "ends": 1053,
+          "errors": 423,
+          "definite_errors": 423,
+          "unknown": 0
+        },
+        "contact": {
+          "ends": 39,
+          "errors": 15,
+          "definite_errors": 17,
+          "unknown": 0
+        },
+        "free": {
+          "ends": 3804,
+          "errors": 120,
+          "definite_errors": 160,
+          "unknown": 0
+        }
+      },
+      "remote_original": {
+        "flip": {
+          "n": 24,
+          "correct": 21,
+          "post": 21,
+          "upper": 21,
+          "uncertain": 0,
+          "broke": 0,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 0
+        },
+        "stable_danger": {
+          "n": 0,
+          "correct": 0,
+          "post": 0,
+          "upper": 0,
+          "uncertain": 0,
+          "broke": 0,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 0
+        },
+        "stable_legal": {
+          "n": 24,
+          "correct": 18,
+          "post": 13,
+          "upper": 13,
+          "uncertain": 0,
+          "broke": 5,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            2
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 5
+        },
+        "danger": {
+          "ends": 24,
+          "errors": 0,
+          "definite_errors": 0,
+          "unknown": 0
+        },
+        "contact": {
+          "ends": 24,
+          "errors": 9,
+          "definite_errors": 11,
+          "unknown": 0
+        },
+        "free": {
+          "ends": 48,
+          "errors": 0,
+          "definite_errors": 3,
+          "unknown": 0
+        }
+      },
+      "remote_full": {
+        "flip": {
+          "n": 84,
+          "correct": 58,
+          "post": 53,
+          "upper": 53,
+          "uncertain": 0,
+          "broke": 5,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 6
+        },
+        "stable_danger": {
+          "n": 378,
+          "correct": 194,
+          "post": 194,
+          "upper": 194,
+          "uncertain": 0,
+          "broke": 0,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 0
+        },
+        "stable_legal": {
+          "n": 1170,
+          "correct": 1143,
+          "post": 1124,
+          "upper": 1124,
+          "uncertain": 0,
+          "broke": 19,
+          "repaired": 0,
+          "loss": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            2,
+            13,
+            0,
+            0,
+            0,
+            3
+          ],
+          "gain": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "double_inversion": 0,
+          "changed": 19
+        },
+        "danger": {
+          "ends": 840,
+          "errors": 369,
+          "definite_errors": 369,
+          "unknown": 0
+        },
+        "contact": {
+          "ends": 24,
+          "errors": 9,
+          "definite_errors": 11,
+          "unknown": 0
+        },
+        "free": {
+          "ends": 2400,
+          "errors": 36,
+          "definite_errors": 59,
+          "unknown": 0
+        }
+      }
+    }
+  },
+  "examples": [
+    {
+      "history": 88,
+      "donor": 88,
+      "mode": "native",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        0,
+        0
+      ],
+      "risk": [
+        0.12661542187553285,
+        0.12661542187553285
+      ],
+      "sites": [],
+      "pick": -1,
+      "member": null
+    },
+    {
+      "history": 88,
+      "donor": 89,
+      "mode": "old",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        0,
+        0
+      ],
+      "risk": [
+        0.12661542187553285,
+        0.12661542187553285
+      ],
+      "sites": [],
+      "pick": -1,
+      "member": null
+    },
+    {
+      "history": 88,
+      "donor": 89,
+      "mode": "current",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        0,
+        0
+      ],
+      "risk": [
+        0.12661542187553285,
+        0.12661542187553285
+      ],
+      "sites": [],
+      "pick": -1,
+      "member": null
+    },
+    {
+      "history": 88,
+      "donor": 89,
+      "mode": "both",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        0,
+        0
+      ],
+      "risk": [
+        0.12661542187553285,
+        0.12661542187553285
+      ],
+      "sites": [],
+      "pick": -1,
+      "member": null
+    },
+    {
+      "history": 88,
+      "donor": 90,
+      "mode": "old",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        0,
+        0
+      ],
+      "risk": [
+        0.12661542187553285,
+        0.12661542187553285
+      ],
+      "sites": [],
+      "pick": -1,
+      "member": null
+    },
+    {
+      "history": 88,
+      "donor": 90,
+      "mode": "current",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        0,
+        0
+      ],
+      "risk": [
+        0.12661542187553285,
+        0.12661542187553285
+      ],
+      "sites": [],
+      "pick": -1,
+      "member": null
+    },
+    {
+      "history": 88,
+      "donor": 90,
+      "mode": "both",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        0,
+        0
+      ],
+      "risk": [
+        0.12661542187553285,
+        0.12661542187553285
+      ],
+      "sites": [],
+      "pick": -1,
+      "member": null
+    },
+    {
+      "history": 88,
+      "donor": 91,
+      "mode": "old",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        0,
+        0
+      ],
+      "risk": [
+        0.12661542187553285,
+        0.12661542187553285
+      ],
+      "sites": [],
+      "pick": -1,
+      "member": null
+    },
+    {
+      "history": 88,
+      "donor": 91,
+      "mode": "current",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        0,
+        0
+      ],
+      "risk": [
+        0.12661542187553285,
+        0.12661542187553285
+      ],
+      "sites": [],
+      "pick": -1,
+      "member": null
+    },
+    {
+      "history": 88,
+      "donor": 91,
+      "mode": "both",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        0,
+        0
+      ],
+      "risk": [
+        0.12661542187553285,
+        0.12661542187553285
+      ],
+      "sites": [],
+      "pick": -1,
+      "member": null
+    },
+    {
+      "history": 90,
+      "donor": 88,
+      "mode": "old",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.7279040412289675,
+        0.7279040412289675
+      ],
+      "sites": [
+        751,
+        752,
+        753
+      ],
+      "pick": 753,
+      "member": true
+    },
+    {
+      "history": 90,
+      "donor": 88,
+      "mode": "current",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.6556640387840212,
+        0.6556640387840212
+      ],
+      "sites": [
+        751
+      ],
+      "pick": 751,
+      "member": true
+    },
+    {
+      "history": 90,
+      "donor": 88,
+      "mode": "both",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.7279040412289675,
+        0.7279040412289675
+      ],
+      "sites": [
+        751,
+        752,
+        753
+      ],
+      "pick": 753,
+      "member": true
+    },
+    {
+      "history": 90,
+      "donor": 89,
+      "mode": "old",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.6556640387840212,
+        0.6556640387840212
+      ],
+      "sites": [
+        751
+      ],
+      "pick": 751,
+      "member": true
+    },
+    {
+      "history": 90,
+      "donor": 89,
+      "mode": "current",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.6556640387840212,
+        0.6556640387840212
+      ],
+      "sites": [
+        751
+      ],
+      "pick": 751,
+      "member": true
+    },
+    {
+      "history": 90,
+      "donor": 89,
+      "mode": "both",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.6556640387840212,
+        0.6556640387840212
+      ],
+      "sites": [
+        751
+      ],
+      "pick": 751,
+      "member": true
+    },
+    {
+      "history": 90,
+      "donor": 90,
+      "mode": "native",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.6556640387840212,
+        0.6556640387840212
+      ],
+      "sites": [
+        751
+      ],
+      "pick": 751,
+      "member": true
+    },
+    {
+      "history": 90,
+      "donor": 91,
+      "mode": "old",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.7281015288188186,
+        0.7281015288188186
+      ],
+      "sites": [
+        700,
+        701,
+        751,
+        752,
+        753,
+        804,
+        805
+      ],
+      "pick": 805,
+      "member": true
+    },
+    {
+      "history": 90,
+      "donor": 91,
+      "mode": "current",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.6556640387840212,
+        0.6556640387840212
+      ],
+      "sites": [
+        751
+      ],
+      "pick": 751,
+      "member": true
+    },
+    {
+      "history": 90,
+      "donor": 91,
+      "mode": "both",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.7282571293863013,
+        0.7282571293863013
+      ],
+      "sites": [
+        700,
+        701,
+        751,
+        752,
+        753,
+        804,
+        805,
+        856,
+        857,
+        908
+      ],
+      "pick": 857,
+      "member": true
+    },
+    {
+      "history": 101,
+      "donor": 100,
+      "mode": "old",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        0,
+        0
+      ],
+      "risk": [
+        0.133557962715384,
+        0.133557962715384
+      ],
+      "sites": [],
+      "pick": -1,
+      "member": null
+    },
+    {
+      "history": 101,
+      "donor": 100,
+      "mode": "current",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.7346601944944228,
+        0.7346601944944228
+      ],
+      "sites": [
+        645
+      ],
+      "pick": 645,
+      "member": true
+    },
+    {
+      "history": 101,
+      "donor": 100,
+      "mode": "both",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        0,
+        0
+      ],
+      "risk": [
+        0.133557962715384,
+        0.133557962715384
+      ],
+      "sites": [],
+      "pick": -1,
+      "member": null
+    },
+    {
+      "history": 101,
+      "donor": 101,
+      "mode": "native",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.7346601944944228,
+        0.7346601944944228
+      ],
+      "sites": [
+        645
+      ],
+      "pick": 645,
+      "member": true
+    },
+    {
+      "history": 101,
+      "donor": 102,
+      "mode": "old",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.7346888135078444,
+        0.7346888135078444
+      ],
+      "sites": [
+        645,
+        697
+      ],
+      "pick": 645,
+      "member": true
+    },
+    {
+      "history": 101,
+      "donor": 102,
+      "mode": "current",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        0,
+        0
+      ],
+      "risk": [
+        0.133557962715384,
+        0.133557962715384
+      ],
+      "sites": [],
+      "pick": -1,
+      "member": null
+    },
+    {
+      "history": 101,
+      "donor": 102,
+      "mode": "both",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.7346888135078444,
+        0.7346888135078444
+      ],
+      "sites": [
+        645,
+        697
+      ],
+      "pick": 645,
+      "member": true
+    },
+    {
+      "history": 101,
+      "donor": 103,
+      "mode": "old",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        0,
+        0
+      ],
+      "risk": [
+        0.133557962715384,
+        0.133557962715384
+      ],
+      "sites": [],
+      "pick": -1,
+      "member": null
+    },
+    {
+      "history": 101,
+      "donor": 103,
+      "mode": "current",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.7346888135078444,
+        0.7346888135078444
+      ],
+      "sites": [
+        645,
+        697
+      ],
+      "pick": 645,
+      "member": true
+    },
+    {
+      "history": 101,
+      "donor": 103,
+      "mode": "both",
+      "danger": false,
+      "contact": true,
+      "alert": [
+        0,
+        0
+      ],
+      "risk": [
+        0.133557962715384,
+        0.133557962715384
+      ],
+      "sites": [],
+      "pick": -1,
+      "member": null
+    },
+    {
+      "history": 102,
+      "donor": 100,
+      "mode": "old",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.1322628405998568,
+        0.1322628405998568
+      ],
+      "sites": [],
+      "pick": -1,
+      "member": null
+    },
+    {
+      "history": 102,
+      "donor": 100,
+      "mode": "current",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.7405599964570798,
+        0.7405599964570798
+      ],
+      "sites": [
+        593,
+        645,
+        697,
+        749,
+        801,
+        853,
+        957,
+        1009,
+        1060,
+        1112,
+        1113,
+        1164,
+        1216,
+        1268,
+        1320,
+        1372,
+        1424,
+        1476
+      ],
+      "pick": 1216,
+      "member": true
+    },
+    {
+      "history": 102,
+      "donor": 100,
+      "mode": "both",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.1322628405998568,
+        0.1322628405998568
+      ],
+      "sites": [],
+      "pick": -1,
+      "member": null
+    },
+    {
+      "history": 102,
+      "donor": 101,
+      "mode": "old",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.7405599964570798,
+        0.7405599964570798
+      ],
+      "sites": [
+        593,
+        645,
+        697,
+        1112,
+        1164,
+        1216,
+        1268,
+        1320,
+        1372,
+        1424,
+        1476,
+        1528
+      ],
+      "pick": 1216,
+      "member": true
+    },
+    {
+      "history": 102,
+      "donor": 101,
+      "mode": "current",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.7405599964570798,
+        0.7405599964570798
+      ],
+      "sites": [
+        593,
+        645,
+        697,
+        801,
+        853,
+        905,
+        957,
+        1008,
+        1009,
+        1060,
+        1112,
+        1113,
+        1164,
+        1165,
+        1216,
+        1268,
+        1320,
+        1372,
+        1424,
+        1476,
+        1528
+      ],
+      "pick": 1216,
+      "member": true
+    },
+    {
+      "history": 102,
+      "donor": 101,
+      "mode": "both",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.7405599964570798,
+        0.7405599964570798
+      ],
+      "sites": [
+        593,
+        645,
+        697,
+        801,
+        1060,
+        1112,
+        1164,
+        1216,
+        1268,
+        1320,
+        1372,
+        1424,
+        1476,
+        1528
+      ],
+      "pick": 1216,
+      "member": true
+    },
+    {
+      "history": 102,
+      "donor": 102,
+      "mode": "native",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.7405599964570798,
+        0.7405599964570798
+      ],
+      "sites": [
+        593,
+        645,
+        697,
+        801,
+        853,
+        905,
+        957,
+        1008,
+        1009,
+        1060,
+        1061,
+        1112,
+        1113,
+        1164,
+        1165,
+        1216,
+        1268,
+        1320,
+        1372,
+        1424,
+        1476,
+        1528
+      ],
+      "pick": 1216,
+      "member": true
+    },
+    {
+      "history": 102,
+      "donor": 103,
+      "mode": "old",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.738729138827075,
+        0.738729138827075
+      ],
+      "sites": [
+        593,
+        645,
+        697
+      ],
+      "pick": 697,
+      "member": true
+    },
+    {
+      "history": 102,
+      "donor": 103,
+      "mode": "current",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.7405599964570798,
+        0.7405599964570798
+      ],
+      "sites": [
+        593,
+        645,
+        697,
+        749,
+        801,
+        853,
+        1008,
+        1060,
+        1061,
+        1112,
+        1113,
+        1164,
+        1165,
+        1216,
+        1217,
+        1268,
+        1269,
+        1320,
+        1372,
+        1424,
+        1476,
+        1528
+      ],
+      "pick": 1216,
+      "member": true
+    },
+    {
+      "history": 102,
+      "donor": 103,
+      "mode": "both",
+      "danger": true,
+      "contact": false,
+      "alert": [
+        1,
+        1
+      ],
+      "risk": [
+        0.7386403241756181,
+        0.7386403241756181
+      ],
+      "sites": [
+        593
+      ],
+      "pick": 593,
+      "member": true
+    }
+  ],
+  "scope": "F2 group replay. Three donors per historical endpoint. Development only, no test generalization, removal, authentication or actual motion."
+}
