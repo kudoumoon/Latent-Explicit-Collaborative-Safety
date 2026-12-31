@@ -20,3 +20,9 @@ class NearAxis(unittest.TestCase):
         self.assertGreater(loss, 0.)
         self.assertNotEqual(float(part[0, 1]), 0.)
         self.assertAlmostEqual(float(grad[0, 1]), float(part[0, 1]), places=10)
+
+    def test_saved_support_replay(self):
+        point = np.array([[[.6, 0., 0.], [2., 0., 0.]]])
+        action = np.array([[[1., 0., 0.]]])
+        gap = pa.action_gap(point, np.zeros((1, 2)), action, np.zeros_like(point))
+        np.testing.assert_allclose(gap, [[[-.2, .8]]], atol=1.e-12)

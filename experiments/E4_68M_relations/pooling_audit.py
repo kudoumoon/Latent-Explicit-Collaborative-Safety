@@ -7,6 +7,7 @@ import numpy as np
 import torch
 
 from . import consequence as c, consequence_swap as parent, binding_swap as b
+from .consequence_score import action_gap
 from .leverage import check, digest, load, pinned, seal
 from .signature_targets import save
 
@@ -73,7 +74,7 @@ def main(out, train, score, data, site, cache):
             else:
                 vel = c.design([geom[i], a], params) @ theta @ plane[i]*c.R
                 drift = max(drift, float(np.max(np.abs(vel-old[i]))))
-                fresh = parent.cs.action_gap(p[i:i+1], height[i:i+1], action[i:i+1], vel[None])[0]
+                fresh = action_gap(p[i:i+1], height[i:i+1], action[i:i+1], vel[None])[0]
                 flips += int(np.sum(((fresh < -.001) != (prior[i] < -.001)) & valid[i, None]))
         design = c.design([geom[h, j], block], params)
         for compute in ('cpu', 'cuda'):
