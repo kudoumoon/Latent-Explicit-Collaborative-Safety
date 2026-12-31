@@ -96,7 +96,7 @@ def action_groups(rows, challenges, inside):
                 challenged_changes=varying(challenges))
 
 
-def reaggregate(arm, rows, z, model, frozen, old, density, versions):
+def reaggregate(arm, rows, z, model, frozen, old, density, versions, *, other_clocks=frozenset()):
     ids = model['ids']
     hit = z[arm+'_6801_hit'][ids].copy()
     address = model[arm+'_rows'][:, :3].astype(int)
@@ -131,7 +131,9 @@ def reaggregate(arm, rows, z, model, frozen, old, density, versions):
           'new alert')
     for name, value in risk.items():
         which = dict(reverse=1, coarse=2).get(name, 0)
-        check((value >= old[arm+'_risk'][which, 0]-1.e-12).all()
+        # A different time grid may challenge a different subset of the four points.
+        lower = frozen[arm+'_lo4'] if name in other_clocks else old[arm+'_risk'][which, 0]
+        check((value >= lower-1.e-12).all()
               and (value <= base+1.e-12).all() and
               (np.abs(value[value != base]-.5) > 1.e-6).all(), 'outside scope or unstable')
     mixed = old[arm+'_support'][0, 0, ..., 2].astype(bool)
