@@ -1,0 +1,4995 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "base": "3753f3050f60469096e8d3f559da7468c639827725c78cd10bf5433e0afa2c3b",
+  "score": "0640d9d69aef3468607fe3b2b8d659ac0546aa50998fa83d87e9f165d847dc37",
+  "trace": "073055ad36f846c82cb01ab7afae00c143d1e4f1ca322cfc5a6210520af106dd",
+  "public": "4c92345ce3c101508e6085e6be28bfb63a9804305a0b9b7d8713101de2fe02bb",
+  "target": "435769cb5f77ea1b8788a00dbb408ec5f95a7aa72ef9906432ceaf7af058e333",
+  "owners": "2c2829d883202cf9dfa9a36ea5c2161eef5e3804f576d5a9695953866ea6329b",
+  "group": "e4231e5c1e9172f13d7a9bc8e2f1b9fc41a1f12647f564170949dde0598a00ec",
+  "data": "344195ac317ed5209e3b100030a339b5828d47a7de1e9019ee0c0f4f67910249",
+  "names": {
+    "action": [
+      "unit_x",
+      "unit_y",
+      "unit_z",
+      "length_m"
+    ],
+    "single": [
+      "gap_m",
+      "penetration",
+      "penetration_fraction",
+      "near_fraction",
+      "first_gap_m",
+      "second_gap_m",
+      "first_penetration",
+      "second_penetration",
+      "retained_fraction",
+      "missing"
+    ],
+    "stable": [
+      "gap_m",
+      "penetration",
+      "penetration_fraction",
+      "near_fraction",
+      "first_gap_m",
+      "second_gap_m",
+      "first_penetration",
+      "second_penetration",
+      "retained_fraction",
+      "missing"
+    ],
+    "coverage": [
+      "axis_in_view",
+      "axis_return",
+      "axis_before_return",
+      "axis_behind_return",
+      "front_in_view",
+      "front_return",
+      "front_before_return",
+      "front_behind_return",
+      "sides_in_view",
+      "sides_return",
+      "sides_before_return",
+      "sides_behind_return",
+      "caps_in_view",
+      "caps_return",
+      "caps_before_return",
+      "caps_behind_return"
+    ]
+  },
+  "script": "a7b7b667182a984ce6b642f5234914e1e9cdf23872f724167c23ea27d9cd9f5f",
+  "field": "2ce5ec1363c8e6fd262c3673db7f4feb83e6bee6f4dba2e9601d41b0ac3b897c",
+  "files": {
+    "cases.npz": "b775f62fd08b7974d5b5bde573124bab86b4c7295ac886beb12342bf53f7bdfe"
+  },
+  "fixed": {
+    "m4": {
+      "source_brier": 0.14989842533107092,
+      "miss": 183,
+      "false": 69,
+      "original_false": 6,
+      "flips": 0,
+      "drift": 0.0,
+      "max_drift": 0.0,
+      "net": {
+        "gain": 0,
+        "loss": 0,
+        "by": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "without_best": 0
+      },
+      "blind_hit": 0
+    },
+    "protected": {
+      "source_brier": 0.13836449735175915,
+      "miss": 165,
+      "false": 72,
+      "original_false": 6,
+      "flips": 3,
+      "drift": 0.010623983075246164,
+      "max_drift": 0.6008025230630001,
+      "net": {
+        "gain": 18,
+        "loss": 0,
+        "by": [
+          0,
+          0,
+          6,
+          0,
+          6,
+          0,
+          0,
+          3,
+          3,
+          0,
+          0
+        ],
+        "without_best": 12
+      },
+      "blind_hit": 0
+    },
+    "action": {
+      "source_brier": 0.1623276404479701,
+      "miss": 270,
+      "false": 51,
+      "original_false": 3,
+      "flips": 0,
+      "drift": 0.0,
+      "max_drift": 0.0,
+      "net": {
+        "gain": 15,
+        "loss": 102,
+        "by": [
+          -3,
+          0,
+          -21,
+          0,
+          -21,
+          -6,
+          -15,
+          -9,
+          0,
+          -12,
+          0
+        ],
+        "without_best": -87
+      },
+      "blind_hit": 12
+    },
+    "layout": {
+      "source_brier": 0.1565055001286478,
+      "miss": 243,
+      "false": 54,
+      "original_false": 0,
+      "flips": 0,
+      "drift": 0.0,
+      "max_drift": 0.0,
+      "net": {
+        "gain": 42,
+        "loss": 102,
+        "by": [
+          -3,
+          0,
+          -12,
+          0,
+          -21,
+          3,
+          -6,
+          -9,
+          -6,
+          -12,
+          6
+        ],
+        "without_best": -66
+      },
+      "blind_hit": 33
+    },
+    "single": {
+      "source_brier": 0.10478851058623928,
+      "miss": 153,
+      "false": 39,
+      "original_false": 0,
+      "flips": 0,
+      "drift": 0.0,
+      "max_drift": 0.0,
+      "net": {
+        "gain": 45,
+        "loss": 15,
+        "by": [
+          -3,
+          0,
+          15,
+          0,
+          9,
+          -3,
+          6,
+          3,
+          6,
+          -3,
+          0
+        ],
+        "without_best": 15
+      },
+      "blind_hit": 12
+    },
+    "stable": {
+      "source_brier": 0.0939709179571837,
+      "miss": 141,
+      "false": 28,
+      "original_false": 0,
+      "flips": 11,
+      "drift": 0.03305317070746286,
+      "max_drift": 0.7601904126789623,
+      "net": {
+        "gain": 48,
+        "loss": 6,
+        "by": [
+          0,
+          0,
+          18,
+          0,
+          9,
+          0,
+          6,
+          3,
+          6,
+          0,
+          0
+        ],
+        "without_best": 24
+      },
+      "blind_hit": 12
+    },
+    "both": {
+      "source_brier": 0.097025648227307,
+      "miss": 141,
+      "false": 28,
+      "original_false": 0,
+      "flips": 9,
+      "drift": 0.02644376825822177,
+      "max_drift": 0.5016622169670523,
+      "net": {
+        "gain": 48,
+        "loss": 6,
+        "by": [
+          0,
+          0,
+          18,
+          0,
+          9,
+          0,
+          6,
+          3,
+          6,
+          0,
+          0
+        ],
+        "without_best": 24
+      },
+      "blind_hit": 12
+    }
+  },
+  "combined": {
+    "m4": {
+      "alone": {
+        "miss": 220,
+        "fixed_miss": 181,
+        "active_miss": 37,
+        "dual_miss": 2,
+        "false_free": 51,
+        "false_contact": 1,
+        "original_miss": 11,
+        "original_false_free": 4,
+        "swap_both": 0,
+        "alt_both": 49,
+        "swap_win": 0,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.15535626831853205,
+        "blind_alarm": 0,
+        "danger": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "fixed_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "legal": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        }
+      },
+      "geometry_rank": {
+        "miss": 160,
+        "fixed_miss": 150,
+        "active_miss": 9,
+        "dual_miss": 1,
+        "false_free": 93,
+        "false_contact": 1,
+        "original_miss": 5,
+        "original_false_free": 7,
+        "swap_both": 39,
+        "alt_both": 68,
+        "swap_win": 74,
+        "release_keep": 16,
+        "release_lose": 0,
+        "brier": 0.1526478106112716,
+        "blind_alarm": 2,
+        "danger": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "fixed_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "legal": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        }
+      },
+      "hy_rank": {
+        "miss": 160,
+        "fixed_miss": 150,
+        "active_miss": 9,
+        "dual_miss": 1,
+        "false_free": 90,
+        "false_contact": 1,
+        "original_miss": 6,
+        "original_false_free": 7,
+        "swap_both": 41,
+        "alt_both": 70,
+        "swap_win": 74,
+        "release_keep": 16,
+        "release_lose": 0,
+        "brier": 0.1524928711286556,
+        "blind_alarm": 2,
+        "danger": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "fixed_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "legal": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        }
+      },
+      "shifted_rank": {
+        "miss": 160,
+        "fixed_miss": 150,
+        "active_miss": 9,
+        "dual_miss": 1,
+        "false_free": 93,
+        "false_contact": 1,
+        "original_miss": 5,
+        "original_false_free": 7,
+        "swap_both": 39,
+        "alt_both": 68,
+        "swap_win": 74,
+        "release_keep": 16,
+        "release_lose": 0,
+        "brier": 0.15263446152310947,
+        "blind_alarm": 2,
+        "danger": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "fixed_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "legal": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        }
+      },
+      "hy_compact": {
+        "miss": 158,
+        "fixed_miss": 152,
+        "active_miss": 6,
+        "dual_miss": 0,
+        "false_free": 82,
+        "false_contact": 4,
+        "original_miss": 5,
+        "original_false_free": 7,
+        "swap_both": 35,
+        "alt_both": 80,
+        "swap_win": 81,
+        "release_keep": 16,
+        "release_lose": 2,
+        "brier": 0.14402517287111855,
+        "blind_alarm": 0,
+        "danger": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "fixed_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "legal": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        }
+      },
+      "hy_content": {
+        "miss": 161,
+        "fixed_miss": 152,
+        "active_miss": 9,
+        "dual_miss": 0,
+        "false_free": 73,
+        "false_contact": 4,
+        "original_miss": 7,
+        "original_false_free": 6,
+        "swap_both": 27,
+        "alt_both": 84,
+        "swap_win": 81,
+        "release_keep": 16,
+        "release_lose": 2,
+        "brier": 0.13604536605237333,
+        "blind_alarm": 0,
+        "danger": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "fixed_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "legal": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        }
+      },
+      "hy_binary": {
+        "miss": 161,
+        "fixed_miss": 152,
+        "active_miss": 9,
+        "dual_miss": 0,
+        "false_free": 70,
+        "false_contact": 4,
+        "original_miss": 7,
+        "original_false_free": 6,
+        "swap_both": 30,
+        "alt_both": 84,
+        "swap_win": 81,
+        "release_keep": 16,
+        "release_lose": 2,
+        "brier": 0.13516378862248804,
+        "blind_alarm": 0,
+        "danger": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "fixed_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "legal": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        }
+      }
+    },
+    "protected": {
+      "alone": {
+        "miss": 199,
+        "fixed_miss": 164,
+        "active_miss": 34,
+        "dual_miss": 1,
+        "false_free": 51,
+        "false_contact": 1,
+        "original_miss": 11,
+        "original_false_free": 4,
+        "swap_both": 4,
+        "alt_both": 61,
+        "swap_win": 9,
+        "release_keep": 16,
+        "release_lose": 0,
+        "brier": 0.13800903928711983,
+        "blind_alarm": 0,
+        "danger": {
+          "gain": 21,
+          "loss": 0,
+          "by": [
+            0,
+            1,
+            7,
+            0,
+            6,
+            0,
+            0,
+            3,
+            3,
+            1,
+            0
+          ],
+          "without_best": 14
+        },
+        "fixed_only": {
+          "gain": 17,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            5,
+            0,
+            6,
+            0,
+            0,
+            3,
+            3,
+            0,
+            0
+          ],
+          "without_best": 11
+        },
+        "active_only": {
+          "gain": 3,
+          "loss": 0,
+          "by": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "without_best": 2
+        },
+        "legal": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        }
+      },
+      "geometry_rank": {
+        "miss": 159,
+        "fixed_miss": 150,
+        "active_miss": 8,
+        "dual_miss": 1,
+        "false_free": 93,
+        "false_contact": 1,
+        "original_miss": 5,
+        "original_false_free": 7,
+        "swap_both": 40,
+        "alt_both": 69,
+        "swap_win": 80,
+        "release_keep": 16,
+        "release_lose": 0,
+        "brier": 0.1426164844977777,
+        "blind_alarm": 2,
+        "danger": {
+          "gain": 1,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "without_best": 0
+        },
+        "fixed_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "active_only": {
+          "gain": 1,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "without_best": 0
+        },
+        "legal": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        }
+      },
+      "hy_rank": {
+        "miss": 159,
+        "fixed_miss": 150,
+        "active_miss": 8,
+        "dual_miss": 1,
+        "false_free": 90,
+        "false_contact": 1,
+        "original_miss": 6,
+        "original_false_free": 7,
+        "swap_both": 42,
+        "alt_both": 71,
+        "swap_win": 80,
+        "release_keep": 16,
+        "release_lose": 0,
+        "brier": 0.14253454352174333,
+        "blind_alarm": 2,
+        "danger": {
+          "gain": 1,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "without_best": 0
+        },
+        "fixed_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "active_only": {
+          "gain": 1,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "without_best": 0
+        },
+        "legal": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        }
+      },
+      "shifted_rank": {
+        "miss": 159,
+        "fixed_miss": 150,
+        "active_miss": 8,
+        "dual_miss": 1,
+        "false_free": 93,
+        "false_contact": 1,
+        "original_miss": 5,
+        "original_false_free": 7,
+        "swap_both": 40,
+        "alt_both": 69,
+        "swap_win": 80,
+        "release_keep": 16,
+        "release_lose": 0,
+        "brier": 0.14261497839207637,
+        "blind_alarm": 2,
+        "danger": {
+          "gain": 1,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "without_best": 0
+        },
+        "fixed_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "active_only": {
+          "gain": 1,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "without_best": 0
+        },
+        "legal": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        }
+      },
+      "hy_compact": {
+        "miss": 158,
+        "fixed_miss": 152,
+        "active_miss": 6,
+        "dual_miss": 0,
+        "false_free": 82,
+        "false_contact": 4,
+        "original_miss": 5,
+        "original_false_free": 7,
+        "swap_both": 35,
+        "alt_both": 80,
+        "swap_win": 82,
+        "release_keep": 16,
+        "release_lose": 2,
+        "brier": 0.13939130993012025,
+        "blind_alarm": 0,
+        "danger": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "fixed_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "legal": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        }
+      },
+      "hy_content": {
+        "miss": 161,
+        "fixed_miss": 152,
+        "active_miss": 9,
+        "dual_miss": 0,
+        "false_free": 73,
+        "false_contact": 4,
+        "original_miss": 7,
+        "original_false_free": 6,
+        "swap_both": 27,
+        "alt_both": 84,
+        "swap_win": 83,
+        "release_keep": 16,
+        "release_lose": 2,
+        "brier": 0.1339553746359394,
+        "blind_alarm": 0,
+        "danger": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "fixed_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "legal": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        }
+      },
+      "hy_binary": {
+        "miss": 161,
+        "fixed_miss": 152,
+        "active_miss": 9,
+        "dual_miss": 0,
+        "false_free": 70,
+        "false_contact": 4,
+        "original_miss": 7,
+        "original_false_free": 6,
+        "swap_both": 30,
+        "alt_both": 84,
+        "swap_win": 83,
+        "release_keep": 16,
+        "release_lose": 2,
+        "brier": 0.13358242555137673,
+        "blind_alarm": 0,
+        "danger": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "fixed_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "legal": {
+          "gain": 0,
+          "loss": 0,
+          "by": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        }
+      }
+    },
+    "action": {
+      "alone": {
+        "miss": 322,
+        "fixed_miss": 228,
+        "active_miss": 52,
+        "dual_miss": 42,
+        "false_free": 49,
+        "false_contact": 0,
+        "original_miss": 12,
+        "original_false_free": 2,
+        "swap_both": 0,
+        "alt_both": 12,
+        "swap_win": 0,
+        "release_keep": 0,
+        "release_lose": 0,
+        "brier": 0.18218530738183225,
+        "blind_alarm": 12,
+        "danger": {
+          "gain": 17,
+          "loss": 119,
+          "by": [
+            -3,
+            0,
+            -27,
+            0,
+            -21,
+            -8,
+            -17,
+            -11,
+            2,
+            -14,
+            -3
+          ],
+          "without_best": -104
+        },
+        "fixed_only": {
+          "gain": 15,
+          "loss": 62,
+          "by": [
+            5,
+            0,
+            -11,
+            0,
+            -20,
+            -3,
+            -3,
+            -8,
+            0,
+            -7,
+            0
+          ],
+          "without_best": -52
+        },
+        "active_only": {
+          "gain": 2,
+          "loss": 17,
+          "by": [
+            0,
+            0,
+            -6,
+            0,
+            0,
+            -2,
+            -2,
+            -2,
+            2,
+            -2,
+            -3
+          ],
+          "without_best": -17
+        },
+        "legal": {
+          "gain": 49,
+          "loss": 52,
+          "by": [
+            9,
+            21,
+            -3,
+            0,
+            0,
+            -22,
+            -1,
+            -4,
+            19,
+            -1,
+            -21
+          ],
+          "without_best": -24
+        }
+      },
+      "geometry_rank": {
+        "miss": 246,
+        "fixed_miss": 201,
+        "active_miss": 25,
+        "dual_miss": 20,
+        "false_free": 103,
+        "false_contact": 0,
+        "original_miss": 7,
+        "original_false_free": 4,
+        "swap_both": 34,
+        "alt_both": 20,
+        "swap_win": 74,
+        "release_keep": 2,
+        "release_lose": 0,
+        "brier": 0.16061098672596105,
+        "blind_alarm": 17,
+        "danger": {
+          "gain": 26,
+          "loss": 112,
+          "by": [
+            10,
+            1,
+            -21,
+            -3,
+            -30,
+            -7,
+            -4,
+            -18,
+            2,
+            -15,
+            -1
+          ],
+          "without_best": -96
+        },
+        "fixed_only": {
+          "gain": 21,
+          "loss": 72,
+          "by": [
+            9,
+            0,
+            -7,
+            0,
+            -29,
+            -3,
+            0,
+            -14,
+            0,
+            -7,
+            0
+          ],
+          "without_best": -60
+        },
+        "active_only": {
+          "gain": 5,
+          "loss": 21,
+          "by": [
+            1,
+            1,
+            -6,
+            -3,
+            0,
+            -1,
+            -3,
+            -3,
+            2,
+            -3,
+            -1
+          ],
+          "without_best": -18
+        },
+        "legal": {
+          "gain": 64,
+          "loss": 55,
+          "by": [
+            10,
+            27,
+            -4,
+            0,
+            0,
+            -22,
+            -1,
+            -7,
+            26,
+            -1,
+            -19
+          ],
+          "without_best": -18
+        }
+      },
+      "hy_rank": {
+        "miss": 242,
+        "fixed_miss": 198,
+        "active_miss": 25,
+        "dual_miss": 19,
+        "false_free": 101,
+        "false_contact": 0,
+        "original_miss": 7,
+        "original_false_free": 3,
+        "swap_both": 36,
+        "alt_both": 21,
+        "swap_win": 74,
+        "release_keep": 2,
+        "release_lose": 0,
+        "brier": 0.1602139199001823,
+        "blind_alarm": 17,
+        "danger": {
+          "gain": 25,
+          "loss": 107,
+          "by": [
+            10,
+            1,
+            -19,
+            -3,
+            -30,
+            -7,
+            -1,
+            -18,
+            1,
+            -15,
+            -1
+          ],
+          "without_best": -92
+        },
+        "fixed_only": {
+          "gain": 21,
+          "loss": 69,
+          "by": [
+            9,
+            0,
+            -7,
+            0,
+            -29,
+            -3,
+            3,
+            -14,
+            0,
+            -7,
+            0
+          ],
+          "without_best": -57
+        },
+        "active_only": {
+          "gain": 4,
+          "loss": 20,
+          "by": [
+            1,
+            1,
+            -5,
+            -3,
+            0,
+            -1,
+            -3,
+            -3,
+            1,
+            -3,
+            -1
+          ],
+          "without_best": -17
+        },
+        "legal": {
+          "gain": 64,
+          "loss": 54,
+          "by": [
+            10,
+            27,
+            -4,
+            0,
+            0,
+            -22,
+            1,
+            -7,
+            26,
+            -1,
+            -20
+          ],
+          "without_best": -17
+        }
+      },
+      "shifted_rank": {
+        "miss": 246,
+        "fixed_miss": 201,
+        "active_miss": 25,
+        "dual_miss": 20,
+        "false_free": 103,
+        "false_contact": 0,
+        "original_miss": 7,
+        "original_false_free": 4,
+        "swap_both": 34,
+        "alt_both": 20,
+        "swap_win": 74,
+        "release_keep": 2,
+        "release_lose": 0,
+        "brier": 0.16054780601868154,
+        "blind_alarm": 17,
+        "danger": {
+          "gain": 26,
+          "loss": 112,
+          "by": [
+            10,
+            1,
+            -21,
+            -3,
+            -30,
+            -7,
+            -4,
+            -18,
+            2,
+            -15,
+            -1
+          ],
+          "without_best": -96
+        },
+        "fixed_only": {
+          "gain": 21,
+          "loss": 72,
+          "by": [
+            9,
+            0,
+            -7,
+            0,
+            -29,
+            -3,
+            0,
+            -14,
+            0,
+            -7,
+            0
+          ],
+          "without_best": -60
+        },
+        "active_only": {
+          "gain": 5,
+          "loss": 21,
+          "by": [
+            1,
+            1,
+            -6,
+            -3,
+            0,
+            -1,
+            -3,
+            -3,
+            2,
+            -3,
+            -1
+          ],
+          "without_best": -18
+        },
+        "legal": {
+          "gain": 64,
+          "loss": 55,
+          "by": [
+            10,
+            27,
+            -4,
+            0,
+            0,
+            -22,
+            -1,
+            -7,
+            26,
+            -1,
+            -19
+          ],
+          "without_best": -18
+        }
+      },
+      "hy_compact": {
+        "miss": 192,
+        "fixed_miss": 166,
+        "active_miss": 22,
+        "dual_miss": 4,
+        "false_free": 91,
+        "false_contact": 0,
+        "original_miss": 9,
+        "original_false_free": 4,
+        "swap_both": 25,
+        "alt_both": 47,
+        "swap_win": 81,
+        "release_keep": 10,
+        "release_lose": 5,
+        "brier": 0.1438257650031462,
+        "blind_alarm": 15,
+        "danger": {
+          "gain": 17,
+          "loss": 51,
+          "by": [
+            9,
+            0,
+            -15,
+            -1,
+            -11,
+            -2,
+            0,
+            -12,
+            1,
+            -3,
+            0
+          ],
+          "without_best": -43
+        },
+        "fixed_only": {
+          "gain": 16,
+          "loss": 30,
+          "by": [
+            9,
+            0,
+            -3,
+            0,
+            -11,
+            -1,
+            1,
+            -8,
+            0,
+            -1,
+            0
+          ],
+          "without_best": -23
+        },
+        "active_only": {
+          "gain": 1,
+          "loss": 17,
+          "by": [
+            0,
+            0,
+            -10,
+            -1,
+            0,
+            -1,
+            -1,
+            -3,
+            1,
+            -1,
+            0
+          ],
+          "without_best": -17
+        },
+        "legal": {
+          "gain": 63,
+          "loss": 58,
+          "by": [
+            12,
+            25,
+            -6,
+            0,
+            0,
+            -22,
+            0,
+            -6,
+            23,
+            -5,
+            -16
+          ],
+          "without_best": -20
+        }
+      },
+      "hy_content": {
+        "miss": 168,
+        "fixed_miss": 147,
+        "active_miss": 18,
+        "dual_miss": 3,
+        "false_free": 86,
+        "false_contact": 0,
+        "original_miss": 7,
+        "original_false_free": 4,
+        "swap_both": 32,
+        "alt_both": 64,
+        "swap_win": 81,
+        "release_keep": 14,
+        "release_lose": 2,
+        "brier": 0.13220462699517369,
+        "blind_alarm": 15,
+        "danger": {
+          "gain": 17,
+          "loss": 24,
+          "by": [
+            9,
+            0,
+            -6,
+            0,
+            0,
+            0,
+            1,
+            -11,
+            1,
+            -1,
+            0
+          ],
+          "without_best": -16
+        },
+        "fixed_only": {
+          "gain": 16,
+          "loss": 11,
+          "by": [
+            9,
+            0,
+            3,
+            0,
+            0,
+            0,
+            1,
+            -8,
+            0,
+            0,
+            0
+          ],
+          "without_best": -4
+        },
+        "active_only": {
+          "gain": 1,
+          "loss": 10,
+          "by": [
+            0,
+            0,
+            -7,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            1,
+            -1,
+            0
+          ],
+          "without_best": -10
+        },
+        "legal": {
+          "gain": 61,
+          "loss": 52,
+          "by": [
+            12,
+            27,
+            -3,
+            0,
+            0,
+            -22,
+            -1,
+            -6,
+            22,
+            -4,
+            -16
+          ],
+          "without_best": -18
+        }
+      },
+      "hy_binary": {
+        "miss": 161,
+        "fixed_miss": 141,
+        "active_miss": 18,
+        "dual_miss": 2,
+        "false_free": 82,
+        "false_contact": 3,
+        "original_miss": 7,
+        "original_false_free": 4,
+        "swap_both": 36,
+        "alt_both": 68,
+        "swap_win": 81,
+        "release_keep": 14,
+        "release_lose": 2,
+        "brier": 0.13043711154461604,
+        "blind_alarm": 15,
+        "danger": {
+          "gain": 17,
+          "loss": 17,
+          "by": [
+            9,
+            0,
+            -5,
+            0,
+            0,
+            0,
+            1,
+            -5,
+            1,
+            -1,
+            0
+          ],
+          "without_best": -9
+        },
+        "fixed_only": {
+          "gain": 16,
+          "loss": 5,
+          "by": [
+            9,
+            0,
+            3,
+            0,
+            0,
+            0,
+            1,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 2
+        },
+        "active_only": {
+          "gain": 1,
+          "loss": 10,
+          "by": [
+            0,
+            0,
+            -7,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            1,
+            -1,
+            0
+          ],
+          "without_best": -10
+        },
+        "legal": {
+          "gain": 61,
+          "loss": 50,
+          "by": [
+            12,
+            27,
+            -3,
+            0,
+            0,
+            -22,
+            -1,
+            -6,
+            22,
+            -2,
+            -16
+          ],
+          "without_best": -16
+        }
+      }
+    },
+    "layout": {
+      "alone": {
+        "miss": 297,
+        "fixed_miss": 201,
+        "active_miss": 54,
+        "dual_miss": 42,
+        "false_free": 54,
+        "false_contact": 0,
+        "original_miss": 13,
+        "original_false_free": 0,
+        "swap_both": 0,
+        "alt_both": 27,
+        "swap_win": 0,
+        "release_keep": 0,
+        "release_lose": 0,
+        "brier": 0.18030803814611865,
+        "blind_alarm": 33,
+        "danger": {
+          "gain": 42,
+          "loss": 119,
+          "by": [
+            -3,
+            0,
+            -18,
+            0,
+            -21,
+            1,
+            -8,
+            -11,
+            -6,
+            -14,
+            3
+          ],
+          "without_best": -80
+        },
+        "fixed_only": {
+          "gain": 42,
+          "loss": 62,
+          "by": [
+            5,
+            0,
+            -2,
+            0,
+            -20,
+            6,
+            6,
+            -8,
+            -6,
+            -7,
+            6
+          ],
+          "without_best": -26
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 17,
+          "by": [
+            0,
+            0,
+            -6,
+            0,
+            0,
+            -2,
+            -2,
+            -2,
+            0,
+            -2,
+            -3
+          ],
+          "without_best": -17
+        },
+        "legal": {
+          "gain": 54,
+          "loss": 52,
+          "by": [
+            12,
+            24,
+            -3,
+            0,
+            0,
+            -22,
+            5,
+            -4,
+            12,
+            -1,
+            -21
+          ],
+          "without_best": -22
+        }
+      },
+      "geometry_rank": {
+        "miss": 233,
+        "fixed_miss": 178,
+        "active_miss": 34,
+        "dual_miss": 21,
+        "false_free": 88,
+        "false_contact": 0,
+        "original_miss": 10,
+        "original_false_free": 1,
+        "swap_both": 30,
+        "alt_both": 44,
+        "swap_win": 74,
+        "release_keep": 0,
+        "release_lose": 1,
+        "brier": 0.15696730294420036,
+        "blind_alarm": 35,
+        "danger": {
+          "gain": 41,
+          "loss": 114,
+          "by": [
+            4,
+            -1,
+            -17,
+            -4,
+            -24,
+            1,
+            0,
+            -18,
+            -2,
+            -15,
+            3
+          ],
+          "without_best": -77
+        },
+        "fixed_only": {
+          "gain": 39,
+          "loss": 67,
+          "by": [
+            8,
+            0,
+            -7,
+            0,
+            -23,
+            6,
+            6,
+            -14,
+            -3,
+            -7,
+            6
+          ],
+          "without_best": -36
+        },
+        "active_only": {
+          "gain": 2,
+          "loss": 27,
+          "by": [
+            -1,
+            -1,
+            -6,
+            -4,
+            0,
+            -2,
+            -3,
+            -3,
+            1,
+            -3,
+            -3
+          ],
+          "without_best": -26
+        },
+        "legal": {
+          "gain": 51,
+          "loss": 57,
+          "by": [
+            12,
+            21,
+            -3,
+            0,
+            0,
+            -22,
+            3,
+            -7,
+            12,
+            -1,
+            -21
+          ],
+          "without_best": -27
+        }
+      },
+      "hy_rank": {
+        "miss": 228,
+        "fixed_miss": 175,
+        "active_miss": 32,
+        "dual_miss": 21,
+        "false_free": 88,
+        "false_contact": 0,
+        "original_miss": 10,
+        "original_false_free": 1,
+        "swap_both": 33,
+        "alt_both": 45,
+        "swap_win": 74,
+        "release_keep": 0,
+        "release_lose": 1,
+        "brier": 0.15655038209792857,
+        "blind_alarm": 35,
+        "danger": {
+          "gain": 40,
+          "loss": 108,
+          "by": [
+            4,
+            -1,
+            -15,
+            -4,
+            -24,
+            2,
+            0,
+            -18,
+            0,
+            -15,
+            3
+          ],
+          "without_best": -72
+        },
+        "fixed_only": {
+          "gain": 39,
+          "loss": 64,
+          "by": [
+            8,
+            0,
+            -7,
+            0,
+            -23,
+            6,
+            6,
+            -14,
+            0,
+            -7,
+            6
+          ],
+          "without_best": -33
+        },
+        "active_only": {
+          "gain": 1,
+          "loss": 24,
+          "by": [
+            -1,
+            -1,
+            -4,
+            -4,
+            0,
+            -1,
+            -3,
+            -3,
+            0,
+            -3,
+            -3
+          ],
+          "without_best": -23
+        },
+        "legal": {
+          "gain": 51,
+          "loss": 54,
+          "by": [
+            12,
+            21,
+            -3,
+            0,
+            0,
+            -22,
+            6,
+            -7,
+            12,
+            -1,
+            -21
+          ],
+          "without_best": -24
+        }
+      },
+      "shifted_rank": {
+        "miss": 233,
+        "fixed_miss": 178,
+        "active_miss": 34,
+        "dual_miss": 21,
+        "false_free": 88,
+        "false_contact": 0,
+        "original_miss": 10,
+        "original_false_free": 1,
+        "swap_both": 30,
+        "alt_both": 44,
+        "swap_win": 74,
+        "release_keep": 0,
+        "release_lose": 1,
+        "brier": 0.15689510601464854,
+        "blind_alarm": 35,
+        "danger": {
+          "gain": 41,
+          "loss": 114,
+          "by": [
+            4,
+            -1,
+            -17,
+            -4,
+            -24,
+            1,
+            0,
+            -18,
+            -2,
+            -15,
+            3
+          ],
+          "without_best": -77
+        },
+        "fixed_only": {
+          "gain": 39,
+          "loss": 67,
+          "by": [
+            8,
+            0,
+            -7,
+            0,
+            -23,
+            6,
+            6,
+            -14,
+            -3,
+            -7,
+            6
+          ],
+          "without_best": -36
+        },
+        "active_only": {
+          "gain": 2,
+          "loss": 27,
+          "by": [
+            -1,
+            -1,
+            -6,
+            -4,
+            0,
+            -2,
+            -3,
+            -3,
+            1,
+            -3,
+            -3
+          ],
+          "without_best": -26
+        },
+        "legal": {
+          "gain": 51,
+          "loss": 57,
+          "by": [
+            12,
+            21,
+            -3,
+            0,
+            0,
+            -22,
+            3,
+            -7,
+            12,
+            -1,
+            -21
+          ],
+          "without_best": -27
+        }
+      },
+      "hy_compact": {
+        "miss": 172,
+        "fixed_miss": 143,
+        "active_miss": 24,
+        "dual_miss": 5,
+        "false_free": 82,
+        "false_contact": 0,
+        "original_miss": 10,
+        "original_false_free": 2,
+        "swap_both": 31,
+        "alt_both": 75,
+        "swap_win": 81,
+        "release_keep": 12,
+        "release_lose": 0,
+        "brier": 0.13809156823200286,
+        "blind_alarm": 33,
+        "danger": {
+          "gain": 39,
+          "loss": 53,
+          "by": [
+            9,
+            0,
+            -12,
+            -2,
+            -13,
+            6,
+            5,
+            -12,
+            0,
+            -1,
+            6
+          ],
+          "without_best": -23
+        },
+        "fixed_only": {
+          "gain": 39,
+          "loss": 30,
+          "by": [
+            9,
+            0,
+            0,
+            0,
+            -11,
+            7,
+            6,
+            -8,
+            0,
+            0,
+            6
+          ],
+          "without_best": 0
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 18,
+          "by": [
+            0,
+            0,
+            -10,
+            -2,
+            0,
+            -1,
+            -1,
+            -3,
+            0,
+            -1,
+            0
+          ],
+          "without_best": -18
+        },
+        "legal": {
+          "gain": 59,
+          "loss": 63,
+          "by": [
+            11,
+            25,
+            -7,
+            -1,
+            0,
+            -22,
+            6,
+            -6,
+            12,
+            -5,
+            -17
+          ],
+          "without_best": -29
+        }
+      },
+      "hy_content": {
+        "miss": 144,
+        "fixed_miss": 121,
+        "active_miss": 20,
+        "dual_miss": 3,
+        "false_free": 73,
+        "false_contact": 3,
+        "original_miss": 8,
+        "original_false_free": 1,
+        "swap_both": 40,
+        "alt_both": 89,
+        "swap_win": 81,
+        "release_keep": 14,
+        "release_lose": 2,
+        "brier": 0.12531625461487497,
+        "blind_alarm": 33,
+        "danger": {
+          "gain": 39,
+          "loss": 22,
+          "by": [
+            9,
+            0,
+            -4,
+            0,
+            0,
+            9,
+            6,
+            -8,
+            0,
+            -1,
+            6
+          ],
+          "without_best": 8
+        },
+        "fixed_only": {
+          "gain": 39,
+          "loss": 8,
+          "by": [
+            9,
+            0,
+            6,
+            0,
+            0,
+            9,
+            6,
+            -5,
+            0,
+            0,
+            6
+          ],
+          "without_best": 22
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 11,
+          "by": [
+            0,
+            0,
+            -8,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0,
+            -1,
+            0
+          ],
+          "without_best": -11
+        },
+        "legal": {
+          "gain": 55,
+          "loss": 56,
+          "by": [
+            12,
+            23,
+            -3,
+            -1,
+            0,
+            -22,
+            2,
+            -6,
+            12,
+            -1,
+            -17
+          ],
+          "without_best": -24
+        }
+      },
+      "hy_binary": {
+        "miss": 139,
+        "fixed_miss": 118,
+        "active_miss": 19,
+        "dual_miss": 2,
+        "false_free": 70,
+        "false_contact": 3,
+        "original_miss": 8,
+        "original_false_free": 1,
+        "swap_both": 44,
+        "alt_both": 94,
+        "swap_win": 81,
+        "release_keep": 14,
+        "release_lose": 2,
+        "brier": 0.12341105319593461,
+        "blind_alarm": 33,
+        "danger": {
+          "gain": 39,
+          "loss": 17,
+          "by": [
+            9,
+            0,
+            -2,
+            0,
+            0,
+            9,
+            6,
+            -5,
+            0,
+            -1,
+            6
+          ],
+          "without_best": 13
+        },
+        "fixed_only": {
+          "gain": 39,
+          "loss": 5,
+          "by": [
+            9,
+            0,
+            6,
+            0,
+            0,
+            9,
+            6,
+            -2,
+            0,
+            0,
+            6
+          ],
+          "without_best": 25
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 10,
+          "by": [
+            0,
+            0,
+            -7,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0,
+            -1,
+            0
+          ],
+          "without_best": -10
+        },
+        "legal": {
+          "gain": 54,
+          "loss": 55,
+          "by": [
+            12,
+            22,
+            -3,
+            0,
+            0,
+            -22,
+            3,
+            -6,
+            12,
+            -2,
+            -17
+          ],
+          "without_best": -23
+        }
+      }
+    },
+    "single": {
+      "alone": {
+        "miss": 192,
+        "fixed_miss": 146,
+        "active_miss": 39,
+        "dual_miss": 7,
+        "false_free": 24,
+        "false_contact": 0,
+        "original_miss": 13,
+        "original_false_free": 0,
+        "swap_both": 0,
+        "alt_both": 60,
+        "swap_win": 0,
+        "release_keep": 8,
+        "release_lose": 0,
+        "brier": 0.11975062272795524,
+        "blind_alarm": 12,
+        "danger": {
+          "gain": 51,
+          "loss": 23,
+          "by": [
+            -3,
+            1,
+            18,
+            0,
+            9,
+            -5,
+            6,
+            1,
+            6,
+            -3,
+            -2
+          ],
+          "without_best": 10
+        },
+        "fixed_only": {
+          "gain": 45,
+          "loss": 10,
+          "by": [
+            -1,
+            0,
+            15,
+            0,
+            9,
+            -3,
+            6,
+            4,
+            6,
+            -1,
+            0
+          ],
+          "without_best": 20
+        },
+        "active_only": {
+          "gain": 6,
+          "loss": 8,
+          "by": [
+            0,
+            1,
+            3,
+            0,
+            0,
+            -2,
+            0,
+            -2,
+            0,
+            0,
+            -2
+          ],
+          "without_best": -5
+        },
+        "legal": {
+          "gain": 18,
+          "loss": 46,
+          "by": [
+            0,
+            2,
+            6,
+            0,
+            0,
+            -22,
+            0,
+            -4,
+            9,
+            0,
+            -19
+          ],
+          "without_best": -37
+        }
+      },
+      "geometry_rank": {
+        "miss": 170,
+        "fixed_miss": 138,
+        "active_miss": 29,
+        "dual_miss": 3,
+        "false_free": 57,
+        "false_contact": 0,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 11,
+        "alt_both": 68,
+        "swap_win": 74,
+        "release_keep": 13,
+        "release_lose": 0,
+        "brier": 0.11658468411835693,
+        "blind_alarm": 14,
+        "danger": {
+          "gain": 19,
+          "loss": 29,
+          "by": [
+            -2,
+            0,
+            7,
+            -5,
+            0,
+            -3,
+            0,
+            -6,
+            0,
+            1,
+            -2
+          ],
+          "without_best": -17
+        },
+        "fixed_only": {
+          "gain": 18,
+          "loss": 6,
+          "by": [
+            0,
+            0,
+            9,
+            0,
+            0,
+            -1,
+            6,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 3
+        },
+        "active_only": {
+          "gain": 1,
+          "loss": 21,
+          "by": [
+            -1,
+            0,
+            -2,
+            -5,
+            0,
+            -2,
+            -6,
+            -3,
+            0,
+            1,
+            -2
+          ],
+          "without_best": -21
+        },
+        "legal": {
+          "gain": 15,
+          "loss": 52,
+          "by": [
+            0,
+            0,
+            5,
+            0,
+            0,
+            -22,
+            -3,
+            -7,
+            8,
+            1,
+            -19
+          ],
+          "without_best": -45
+        }
+      },
+      "hy_rank": {
+        "miss": 169,
+        "fixed_miss": 139,
+        "active_miss": 27,
+        "dual_miss": 3,
+        "false_free": 57,
+        "false_contact": 0,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 14,
+        "alt_both": 69,
+        "swap_win": 74,
+        "release_keep": 12,
+        "release_lose": 1,
+        "brier": 0.11644508514444127,
+        "blind_alarm": 14,
+        "danger": {
+          "gain": 19,
+          "loss": 28,
+          "by": [
+            -2,
+            0,
+            8,
+            -5,
+            0,
+            -2,
+            0,
+            -6,
+            -1,
+            1,
+            -2
+          ],
+          "without_best": -17
+        },
+        "fixed_only": {
+          "gain": 18,
+          "loss": 7,
+          "by": [
+            -1,
+            0,
+            9,
+            0,
+            0,
+            -1,
+            6,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 2
+        },
+        "active_only": {
+          "gain": 1,
+          "loss": 19,
+          "by": [
+            0,
+            0,
+            -1,
+            -5,
+            0,
+            -1,
+            -6,
+            -3,
+            -1,
+            1,
+            -2
+          ],
+          "without_best": -19
+        },
+        "legal": {
+          "gain": 15,
+          "loss": 49,
+          "by": [
+            0,
+            0,
+            5,
+            0,
+            0,
+            -22,
+            0,
+            -7,
+            8,
+            1,
+            -19
+          ],
+          "without_best": -42
+        }
+      },
+      "shifted_rank": {
+        "miss": 170,
+        "fixed_miss": 138,
+        "active_miss": 29,
+        "dual_miss": 3,
+        "false_free": 57,
+        "false_contact": 0,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 11,
+        "alt_both": 68,
+        "swap_win": 74,
+        "release_keep": 13,
+        "release_lose": 0,
+        "brier": 0.11653308840893205,
+        "blind_alarm": 14,
+        "danger": {
+          "gain": 19,
+          "loss": 29,
+          "by": [
+            -2,
+            0,
+            7,
+            -5,
+            0,
+            -3,
+            0,
+            -6,
+            0,
+            1,
+            -2
+          ],
+          "without_best": -17
+        },
+        "fixed_only": {
+          "gain": 18,
+          "loss": 6,
+          "by": [
+            0,
+            0,
+            9,
+            0,
+            0,
+            -1,
+            6,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 3
+        },
+        "active_only": {
+          "gain": 1,
+          "loss": 21,
+          "by": [
+            -1,
+            0,
+            -2,
+            -5,
+            0,
+            -2,
+            -6,
+            -3,
+            0,
+            1,
+            -2
+          ],
+          "without_best": -21
+        },
+        "legal": {
+          "gain": 15,
+          "loss": 52,
+          "by": [
+            0,
+            0,
+            5,
+            0,
+            0,
+            -22,
+            -3,
+            -7,
+            8,
+            1,
+            -19
+          ],
+          "without_best": -45
+        }
+      },
+      "hy_compact": {
+        "miss": 161,
+        "fixed_miss": 137,
+        "active_miss": 22,
+        "dual_miss": 2,
+        "false_free": 47,
+        "false_contact": 3,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 23,
+        "alt_both": 80,
+        "swap_win": 81,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.11016512910743562,
+        "blind_alarm": 14,
+        "danger": {
+          "gain": 20,
+          "loss": 23,
+          "by": [
+            0,
+            -1,
+            7,
+            -2,
+            -1,
+            -1,
+            1,
+            -6,
+            0,
+            0,
+            0
+          ],
+          "without_best": -10
+        },
+        "fixed_only": {
+          "gain": 20,
+          "loss": 5,
+          "by": [
+            0,
+            0,
+            11,
+            0,
+            0,
+            0,
+            6,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 4
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 16,
+          "by": [
+            0,
+            -1,
+            -4,
+            -2,
+            0,
+            -1,
+            -5,
+            -3,
+            0,
+            0,
+            0
+          ],
+          "without_best": -16
+        },
+        "legal": {
+          "gain": 21,
+          "loss": 57,
+          "by": [
+            -1,
+            -1,
+            7,
+            -1,
+            0,
+            -22,
+            -1,
+            -6,
+            7,
+            0,
+            -18
+          ],
+          "without_best": -43
+        }
+      },
+      "hy_content": {
+        "miss": 153,
+        "fixed_miss": 139,
+        "active_miss": 13,
+        "dual_miss": 1,
+        "false_free": 34,
+        "false_contact": 3,
+        "original_miss": 8,
+        "original_false_free": 1,
+        "swap_both": 36,
+        "alt_both": 92,
+        "swap_win": 81,
+        "release_keep": 14,
+        "release_lose": 2,
+        "brier": 0.10285152022115963,
+        "blind_alarm": 12,
+        "danger": {
+          "gain": 18,
+          "loss": 10,
+          "by": [
+            0,
+            0,
+            7,
+            0,
+            0,
+            0,
+            6,
+            -5,
+            0,
+            0,
+            0
+          ],
+          "without_best": 1
+        },
+        "fixed_only": {
+          "gain": 18,
+          "loss": 5,
+          "by": [
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            6,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 4
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 4,
+          "by": [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": -4
+        },
+        "legal": {
+          "gain": 15,
+          "loss": 55,
+          "by": [
+            0,
+            -4,
+            5,
+            -3,
+            0,
+            -22,
+            -2,
+            -6,
+            9,
+            0,
+            -17
+          ],
+          "without_best": -49
+        }
+      },
+      "hy_binary": {
+        "miss": 153,
+        "fixed_miss": 139,
+        "active_miss": 13,
+        "dual_miss": 1,
+        "false_free": 35,
+        "false_contact": 3,
+        "original_miss": 8,
+        "original_false_free": 1,
+        "swap_both": 35,
+        "alt_both": 93,
+        "swap_win": 81,
+        "release_keep": 14,
+        "release_lose": 2,
+        "brier": 0.10249896194069459,
+        "blind_alarm": 12,
+        "danger": {
+          "gain": 18,
+          "loss": 10,
+          "by": [
+            0,
+            0,
+            7,
+            0,
+            0,
+            0,
+            6,
+            -5,
+            0,
+            0,
+            0
+          ],
+          "without_best": 1
+        },
+        "fixed_only": {
+          "gain": 18,
+          "loss": 5,
+          "by": [
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            6,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 4
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 4,
+          "by": [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": -4
+        },
+        "legal": {
+          "gain": 14,
+          "loss": 50,
+          "by": [
+            0,
+            -3,
+            5,
+            -1,
+            0,
+            -22,
+            -1,
+            -6,
+            9,
+            0,
+            -17
+          ],
+          "without_best": -45
+        }
+      }
+    },
+    "stable": {
+      "alone": {
+        "miss": 185,
+        "fixed_miss": 139,
+        "active_miss": 44,
+        "dual_miss": 2,
+        "false_free": 18,
+        "false_contact": 0,
+        "original_miss": 13,
+        "original_false_free": 0,
+        "swap_both": 10,
+        "alt_both": 66,
+        "swap_win": 28,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.11654616492592951,
+        "blind_alarm": 12,
+        "danger": {
+          "gain": 52,
+          "loss": 17,
+          "by": [
+            0,
+            1,
+            16,
+            0,
+            9,
+            -2,
+            6,
+            1,
+            6,
+            0,
+            -2
+          ],
+          "without_best": 19
+        },
+        "fixed_only": {
+          "gain": 47,
+          "loss": 5,
+          "by": [
+            0,
+            0,
+            17,
+            0,
+            9,
+            0,
+            6,
+            4,
+            6,
+            0,
+            0
+          ],
+          "without_best": 25
+        },
+        "active_only": {
+          "gain": 4,
+          "loss": 11,
+          "by": [
+            0,
+            1,
+            -2,
+            0,
+            0,
+            -2,
+            0,
+            -2,
+            0,
+            0,
+            -2
+          ],
+          "without_best": -8
+        },
+        "legal": {
+          "gain": 16,
+          "loss": 50,
+          "by": [
+            3,
+            0,
+            3,
+            0,
+            0,
+            -22,
+            -1,
+            -4,
+            9,
+            -1,
+            -21
+          ],
+          "without_best": -43
+        }
+      },
+      "geometry_rank": {
+        "miss": 168,
+        "fixed_miss": 134,
+        "active_miss": 32,
+        "dual_miss": 2,
+        "false_free": 53,
+        "false_contact": 0,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 21,
+        "alt_both": 63,
+        "swap_win": 81,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.11098397065346625,
+        "blind_alarm": 17,
+        "danger": {
+          "gain": 23,
+          "loss": 31,
+          "by": [
+            0,
+            0,
+            7,
+            -5,
+            3,
+            -2,
+            -2,
+            -6,
+            0,
+            -1,
+            -2
+          ],
+          "without_best": -15
+        },
+        "fixed_only": {
+          "gain": 21,
+          "loss": 5,
+          "by": [
+            0,
+            0,
+            9,
+            0,
+            3,
+            0,
+            6,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 7
+        },
+        "active_only": {
+          "gain": 2,
+          "loss": 25,
+          "by": [
+            0,
+            0,
+            -2,
+            -5,
+            0,
+            -2,
+            -8,
+            -3,
+            0,
+            -1,
+            -2
+          ],
+          "without_best": -23
+        },
+        "legal": {
+          "gain": 17,
+          "loss": 58,
+          "by": [
+            3,
+            0,
+            3,
+            0,
+            0,
+            -22,
+            -4,
+            -7,
+            8,
+            -1,
+            -21
+          ],
+          "without_best": -49
+        }
+      },
+      "hy_rank": {
+        "miss": 167,
+        "fixed_miss": 134,
+        "active_miss": 31,
+        "dual_miss": 2,
+        "false_free": 53,
+        "false_contact": 0,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 23,
+        "alt_both": 64,
+        "swap_win": 81,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.11079772824448597,
+        "blind_alarm": 17,
+        "danger": {
+          "gain": 23,
+          "loss": 30,
+          "by": [
+            0,
+            0,
+            8,
+            -5,
+            3,
+            -1,
+            -2,
+            -6,
+            -1,
+            -1,
+            -2
+          ],
+          "without_best": -15
+        },
+        "fixed_only": {
+          "gain": 21,
+          "loss": 5,
+          "by": [
+            0,
+            0,
+            9,
+            0,
+            3,
+            0,
+            6,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 7
+        },
+        "active_only": {
+          "gain": 2,
+          "loss": 24,
+          "by": [
+            0,
+            0,
+            -1,
+            -5,
+            0,
+            -1,
+            -8,
+            -3,
+            -1,
+            -1,
+            -2
+          ],
+          "without_best": -22
+        },
+        "legal": {
+          "gain": 17,
+          "loss": 55,
+          "by": [
+            3,
+            0,
+            3,
+            0,
+            0,
+            -22,
+            -1,
+            -7,
+            8,
+            -1,
+            -21
+          ],
+          "without_best": -46
+        }
+      },
+      "shifted_rank": {
+        "miss": 168,
+        "fixed_miss": 134,
+        "active_miss": 32,
+        "dual_miss": 2,
+        "false_free": 53,
+        "false_contact": 0,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 21,
+        "alt_both": 63,
+        "swap_win": 80,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.11092581277288001,
+        "blind_alarm": 17,
+        "danger": {
+          "gain": 23,
+          "loss": 31,
+          "by": [
+            0,
+            0,
+            7,
+            -5,
+            3,
+            -2,
+            -2,
+            -6,
+            0,
+            -1,
+            -2
+          ],
+          "without_best": -15
+        },
+        "fixed_only": {
+          "gain": 21,
+          "loss": 5,
+          "by": [
+            0,
+            0,
+            9,
+            0,
+            3,
+            0,
+            6,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 7
+        },
+        "active_only": {
+          "gain": 2,
+          "loss": 25,
+          "by": [
+            0,
+            0,
+            -2,
+            -5,
+            0,
+            -2,
+            -8,
+            -3,
+            0,
+            -1,
+            -2
+          ],
+          "without_best": -23
+        },
+        "legal": {
+          "gain": 17,
+          "loss": 58,
+          "by": [
+            3,
+            0,
+            3,
+            0,
+            0,
+            -22,
+            -4,
+            -7,
+            8,
+            -1,
+            -21
+          ],
+          "without_best": -49
+        }
+      },
+      "hy_compact": {
+        "miss": 165,
+        "fixed_miss": 138,
+        "active_miss": 25,
+        "dual_miss": 2,
+        "false_free": 39,
+        "false_contact": 3,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 30,
+        "alt_both": 74,
+        "swap_win": 77,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.10581319322467775,
+        "blind_alarm": 13,
+        "danger": {
+          "gain": 19,
+          "loss": 26,
+          "by": [
+            -1,
+            -1,
+            4,
+            -2,
+            -1,
+            -1,
+            1,
+            -6,
+            0,
+            0,
+            0
+          ],
+          "without_best": -11
+        },
+        "fixed_only": {
+          "gain": 19,
+          "loss": 5,
+          "by": [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            6,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 4
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 19,
+          "by": [
+            -1,
+            -1,
+            -6,
+            -2,
+            0,
+            -1,
+            -5,
+            -3,
+            0,
+            0,
+            0
+          ],
+          "without_best": -19
+        },
+        "legal": {
+          "gain": 21,
+          "loss": 65,
+          "by": [
+            2,
+            -2,
+            1,
+            -1,
+            0,
+            -22,
+            -2,
+            -6,
+            7,
+            -2,
+            -19
+          ],
+          "without_best": -51
+        }
+      },
+      "hy_content": {
+        "miss": 156,
+        "fixed_miss": 139,
+        "active_miss": 16,
+        "dual_miss": 1,
+        "false_free": 30,
+        "false_contact": 3,
+        "original_miss": 8,
+        "original_false_free": 1,
+        "swap_both": 45,
+        "alt_both": 87,
+        "swap_win": 79,
+        "release_keep": 14,
+        "release_lose": 2,
+        "brier": 0.09920733233176852,
+        "blind_alarm": 12,
+        "danger": {
+          "gain": 18,
+          "loss": 13,
+          "by": [
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            6,
+            -5,
+            0,
+            0,
+            0
+          ],
+          "without_best": -1
+        },
+        "fixed_only": {
+          "gain": 18,
+          "loss": 5,
+          "by": [
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            6,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 4
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 7,
+          "by": [
+            0,
+            0,
+            -5,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": -7
+        },
+        "legal": {
+          "gain": 17,
+          "loss": 61,
+          "by": [
+            2,
+            -4,
+            3,
+            -3,
+            0,
+            -22,
+            -4,
+            -6,
+            9,
+            -1,
+            -18
+          ],
+          "without_best": -53
+        }
+      },
+      "hy_binary": {
+        "miss": 156,
+        "fixed_miss": 139,
+        "active_miss": 16,
+        "dual_miss": 1,
+        "false_free": 29,
+        "false_contact": 3,
+        "original_miss": 8,
+        "original_false_free": 1,
+        "swap_both": 48,
+        "alt_both": 87,
+        "swap_win": 78,
+        "release_keep": 14,
+        "release_lose": 2,
+        "brier": 0.09914444421829632,
+        "blind_alarm": 12,
+        "danger": {
+          "gain": 18,
+          "loss": 13,
+          "by": [
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            6,
+            -5,
+            0,
+            0,
+            0
+          ],
+          "without_best": -1
+        },
+        "fixed_only": {
+          "gain": 18,
+          "loss": 5,
+          "by": [
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            6,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 4
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 7,
+          "by": [
+            0,
+            0,
+            -5,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": -7
+        },
+        "legal": {
+          "gain": 17,
+          "loss": 59,
+          "by": [
+            2,
+            -4,
+            3,
+            -2,
+            0,
+            -22,
+            -2,
+            -6,
+            9,
+            -2,
+            -18
+          ],
+          "without_best": -51
+        }
+      }
+    },
+    "both": {
+      "alone": {
+        "miss": 182,
+        "fixed_miss": 139,
+        "active_miss": 41,
+        "dual_miss": 2,
+        "false_free": 15,
+        "false_contact": 0,
+        "original_miss": 13,
+        "original_false_free": 0,
+        "swap_both": 9,
+        "alt_both": 71,
+        "swap_win": 27,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.11553801898894601,
+        "blind_alarm": 12,
+        "danger": {
+          "gain": 52,
+          "loss": 14,
+          "by": [
+            0,
+            1,
+            19,
+            0,
+            9,
+            -2,
+            6,
+            1,
+            6,
+            0,
+            -2
+          ],
+          "without_best": 19
+        },
+        "fixed_only": {
+          "gain": 47,
+          "loss": 5,
+          "by": [
+            0,
+            0,
+            17,
+            0,
+            9,
+            0,
+            6,
+            4,
+            6,
+            0,
+            0
+          ],
+          "without_best": 25
+        },
+        "active_only": {
+          "gain": 4,
+          "loss": 8,
+          "by": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            -2,
+            0,
+            -2,
+            0,
+            0,
+            -2
+          ],
+          "without_best": -5
+        },
+        "legal": {
+          "gain": 12,
+          "loss": 49,
+          "by": [
+            0,
+            0,
+            3,
+            0,
+            0,
+            -22,
+            -1,
+            -4,
+            9,
+            -1,
+            -21
+          ],
+          "without_best": -46
+        }
+      },
+      "geometry_rank": {
+        "miss": 167,
+        "fixed_miss": 136,
+        "active_miss": 29,
+        "dual_miss": 2,
+        "false_free": 52,
+        "false_contact": 0,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 18,
+        "alt_both": 70,
+        "swap_win": 81,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.11205234474051903,
+        "blind_alarm": 15,
+        "danger": {
+          "gain": 21,
+          "loss": 28,
+          "by": [
+            0,
+            0,
+            7,
+            -5,
+            1,
+            -2,
+            0,
+            -6,
+            0,
+            0,
+            -2
+          ],
+          "without_best": -14
+        },
+        "fixed_only": {
+          "gain": 19,
+          "loss": 5,
+          "by": [
+            0,
+            0,
+            9,
+            0,
+            1,
+            0,
+            6,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 5
+        },
+        "active_only": {
+          "gain": 2,
+          "loss": 22,
+          "by": [
+            0,
+            0,
+            -2,
+            -5,
+            0,
+            -2,
+            -6,
+            -3,
+            0,
+            0,
+            -2
+          ],
+          "without_best": -20
+        },
+        "legal": {
+          "gain": 13,
+          "loss": 55,
+          "by": [
+            0,
+            0,
+            4,
+            0,
+            0,
+            -22,
+            -3,
+            -7,
+            8,
+            -1,
+            -21
+          ],
+          "without_best": -50
+        }
+      },
+      "hy_rank": {
+        "miss": 166,
+        "fixed_miss": 136,
+        "active_miss": 28,
+        "dual_miss": 2,
+        "false_free": 53,
+        "false_contact": 0,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 20,
+        "alt_both": 71,
+        "swap_win": 81,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.11189777404982668,
+        "blind_alarm": 15,
+        "danger": {
+          "gain": 21,
+          "loss": 27,
+          "by": [
+            0,
+            0,
+            8,
+            -5,
+            1,
+            -1,
+            0,
+            -6,
+            -1,
+            0,
+            -2
+          ],
+          "without_best": -14
+        },
+        "fixed_only": {
+          "gain": 19,
+          "loss": 5,
+          "by": [
+            0,
+            0,
+            9,
+            0,
+            1,
+            0,
+            6,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 5
+        },
+        "active_only": {
+          "gain": 2,
+          "loss": 21,
+          "by": [
+            0,
+            0,
+            -1,
+            -5,
+            0,
+            -1,
+            -6,
+            -3,
+            -1,
+            0,
+            -2
+          ],
+          "without_best": -19
+        },
+        "legal": {
+          "gain": 14,
+          "loss": 52,
+          "by": [
+            0,
+            0,
+            5,
+            0,
+            0,
+            -22,
+            0,
+            -7,
+            8,
+            -1,
+            -21
+          ],
+          "without_best": -46
+        }
+      },
+      "shifted_rank": {
+        "miss": 167,
+        "fixed_miss": 136,
+        "active_miss": 29,
+        "dual_miss": 2,
+        "false_free": 52,
+        "false_contact": 0,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 18,
+        "alt_both": 70,
+        "swap_win": 81,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.11199659104656058,
+        "blind_alarm": 15,
+        "danger": {
+          "gain": 21,
+          "loss": 28,
+          "by": [
+            0,
+            0,
+            7,
+            -5,
+            1,
+            -2,
+            0,
+            -6,
+            0,
+            0,
+            -2
+          ],
+          "without_best": -14
+        },
+        "fixed_only": {
+          "gain": 19,
+          "loss": 5,
+          "by": [
+            0,
+            0,
+            9,
+            0,
+            1,
+            0,
+            6,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 5
+        },
+        "active_only": {
+          "gain": 2,
+          "loss": 22,
+          "by": [
+            0,
+            0,
+            -2,
+            -5,
+            0,
+            -2,
+            -6,
+            -3,
+            0,
+            0,
+            -2
+          ],
+          "without_best": -20
+        },
+        "legal": {
+          "gain": 13,
+          "loss": 55,
+          "by": [
+            0,
+            0,
+            4,
+            0,
+            0,
+            -22,
+            -3,
+            -7,
+            8,
+            -1,
+            -21
+          ],
+          "without_best": -50
+        }
+      },
+      "hy_compact": {
+        "miss": 163,
+        "fixed_miss": 137,
+        "active_miss": 24,
+        "dual_miss": 2,
+        "false_free": 41,
+        "false_contact": 3,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 26,
+        "alt_both": 79,
+        "swap_win": 77,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.10697520848809472,
+        "blind_alarm": 14,
+        "danger": {
+          "gain": 20,
+          "loss": 25,
+          "by": [
+            -1,
+            -1,
+            6,
+            -2,
+            -1,
+            -1,
+            1,
+            -6,
+            0,
+            0,
+            0
+          ],
+          "without_best": -11
+        },
+        "fixed_only": {
+          "gain": 20,
+          "loss": 5,
+          "by": [
+            0,
+            0,
+            11,
+            0,
+            0,
+            0,
+            6,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 4
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 18,
+          "by": [
+            -1,
+            -1,
+            -5,
+            -2,
+            0,
+            -1,
+            -5,
+            -3,
+            0,
+            0,
+            0
+          ],
+          "without_best": -18
+        },
+        "legal": {
+          "gain": 18,
+          "loss": 60,
+          "by": [
+            -1,
+            -2,
+            5,
+            -1,
+            0,
+            -22,
+            -2,
+            -6,
+            7,
+            -1,
+            -19
+          ],
+          "without_best": -49
+        }
+      },
+      "hy_content": {
+        "miss": 155,
+        "fixed_miss": 139,
+        "active_miss": 15,
+        "dual_miss": 1,
+        "false_free": 27,
+        "false_contact": 3,
+        "original_miss": 8,
+        "original_false_free": 1,
+        "swap_both": 43,
+        "alt_both": 92,
+        "swap_win": 79,
+        "release_keep": 14,
+        "release_lose": 2,
+        "brier": 0.10022433525751313,
+        "blind_alarm": 12,
+        "danger": {
+          "gain": 18,
+          "loss": 12,
+          "by": [
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            6,
+            -5,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "fixed_only": {
+          "gain": 18,
+          "loss": 5,
+          "by": [
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            6,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 4
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 6,
+          "by": [
+            0,
+            0,
+            -4,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": -6
+        },
+        "legal": {
+          "gain": 13,
+          "loss": 60,
+          "by": [
+            -1,
+            -4,
+            3,
+            -3,
+            0,
+            -22,
+            -5,
+            -6,
+            9,
+            0,
+            -18
+          ],
+          "without_best": -56
+        }
+      },
+      "hy_binary": {
+        "miss": 155,
+        "fixed_miss": 139,
+        "active_miss": 15,
+        "dual_miss": 1,
+        "false_free": 27,
+        "false_contact": 3,
+        "original_miss": 8,
+        "original_false_free": 1,
+        "swap_both": 44,
+        "alt_both": 92,
+        "swap_win": 79,
+        "release_keep": 14,
+        "release_lose": 2,
+        "brier": 0.10005717418018786,
+        "blind_alarm": 12,
+        "danger": {
+          "gain": 18,
+          "loss": 12,
+          "by": [
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            6,
+            -5,
+            0,
+            0,
+            0
+          ],
+          "without_best": 0
+        },
+        "fixed_only": {
+          "gain": 18,
+          "loss": 5,
+          "by": [
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            6,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": 4
+        },
+        "active_only": {
+          "gain": 0,
+          "loss": 6,
+          "by": [
+            0,
+            0,
+            -4,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "without_best": -6
+        },
+        "legal": {
+          "gain": 13,
+          "loss": 57,
+          "by": [
+            0,
+            -4,
+            3,
+            -2,
+            0,
+            -22,
+            -3,
+            -6,
+            9,
+            -1,
+            -18
+          ],
+          "without_best": -53
+        }
+      }
+    }
+  },
+  "seeds": {
+    "m4": [
+      {
+        "miss": 161,
+        "fixed_miss": 150,
+        "active_miss": 10,
+        "dual_miss": 1,
+        "false_free": 92,
+        "false_contact": 1,
+        "original_miss": 6,
+        "original_false_free": 6,
+        "swap_both": 39,
+        "alt_both": 70,
+        "swap_win": 74,
+        "release_keep": 16,
+        "release_lose": 0,
+        "brier": 0.15151463319716466
+      },
+      {
+        "miss": 157,
+        "fixed_miss": 150,
+        "active_miss": 6,
+        "dual_miss": 1,
+        "false_free": 106,
+        "false_contact": 4,
+        "original_miss": 5,
+        "original_false_free": 7,
+        "swap_both": 40,
+        "alt_both": 70,
+        "swap_win": 75,
+        "release_keep": 16,
+        "release_lose": 0,
+        "brier": 0.15368355876207063
+      },
+      {
+        "miss": 163,
+        "fixed_miss": 150,
+        "active_miss": 12,
+        "dual_miss": 1,
+        "false_free": 90,
+        "false_contact": 1,
+        "original_miss": 6,
+        "original_false_free": 7,
+        "swap_both": 39,
+        "alt_both": 68,
+        "swap_win": 74,
+        "release_keep": 16,
+        "release_lose": 0,
+        "brier": 0.15285258120450765
+      }
+    ],
+    "protected": [
+      {
+        "miss": 160,
+        "fixed_miss": 150,
+        "active_miss": 9,
+        "dual_miss": 1,
+        "false_free": 92,
+        "false_contact": 1,
+        "original_miss": 6,
+        "original_false_free": 6,
+        "swap_both": 40,
+        "alt_both": 71,
+        "swap_win": 80,
+        "release_keep": 16,
+        "release_lose": 0,
+        "brier": 0.14187462171187362
+      },
+      {
+        "miss": 157,
+        "fixed_miss": 150,
+        "active_miss": 6,
+        "dual_miss": 1,
+        "false_free": 106,
+        "false_contact": 4,
+        "original_miss": 5,
+        "original_false_free": 7,
+        "swap_both": 40,
+        "alt_both": 70,
+        "swap_win": 81,
+        "release_keep": 16,
+        "release_lose": 0,
+        "brier": 0.14521016450561577
+      },
+      {
+        "miss": 161,
+        "fixed_miss": 150,
+        "active_miss": 10,
+        "dual_miss": 1,
+        "false_free": 90,
+        "false_contact": 1,
+        "original_miss": 6,
+        "original_false_free": 7,
+        "swap_both": 40,
+        "alt_both": 70,
+        "swap_win": 80,
+        "release_keep": 16,
+        "release_lose": 0,
+        "brier": 0.14088899284327777
+      }
+    ],
+    "action": [
+      {
+        "miss": 232,
+        "fixed_miss": 195,
+        "active_miss": 23,
+        "dual_miss": 14,
+        "false_free": 100,
+        "false_contact": 0,
+        "original_miss": 7,
+        "original_false_free": 3,
+        "swap_both": 40,
+        "alt_both": 27,
+        "swap_win": 74,
+        "release_keep": 2,
+        "release_lose": 0,
+        "brier": 0.15828637744011662
+      },
+      {
+        "miss": 239,
+        "fixed_miss": 195,
+        "active_miss": 24,
+        "dual_miss": 20,
+        "false_free": 101,
+        "false_contact": 0,
+        "original_miss": 7,
+        "original_false_free": 3,
+        "swap_both": 38,
+        "alt_both": 21,
+        "swap_win": 75,
+        "release_keep": 2,
+        "release_lose": 0,
+        "brier": 0.16116093130355902
+      },
+      {
+        "miss": 247,
+        "fixed_miss": 201,
+        "active_miss": 26,
+        "dual_miss": 20,
+        "false_free": 101,
+        "false_contact": 0,
+        "original_miss": 7,
+        "original_false_free": 4,
+        "swap_both": 32,
+        "alt_both": 20,
+        "swap_win": 74,
+        "release_keep": 2,
+        "release_lose": 0,
+        "brier": 0.16147224732972895
+      }
+    ],
+    "layout": [
+      {
+        "miss": 221,
+        "fixed_miss": 172,
+        "active_miss": 27,
+        "dual_miss": 22,
+        "false_free": 91,
+        "false_contact": 0,
+        "original_miss": 9,
+        "original_false_free": 1,
+        "swap_both": 39,
+        "alt_both": 51,
+        "swap_win": 74,
+        "release_keep": 0,
+        "release_lose": 1,
+        "brier": 0.15460412508996768
+      },
+      {
+        "miss": 239,
+        "fixed_miss": 181,
+        "active_miss": 34,
+        "dual_miss": 24,
+        "false_free": 90,
+        "false_contact": 0,
+        "original_miss": 10,
+        "original_false_free": 1,
+        "swap_both": 31,
+        "alt_both": 41,
+        "swap_win": 75,
+        "release_keep": 0,
+        "release_lose": 1,
+        "brier": 0.15744808450336115
+      },
+      {
+        "miss": 244,
+        "fixed_miss": 187,
+        "active_miss": 33,
+        "dual_miss": 24,
+        "false_free": 86,
+        "false_contact": 0,
+        "original_miss": 10,
+        "original_false_free": 1,
+        "swap_both": 33,
+        "alt_both": 43,
+        "swap_win": 74,
+        "release_keep": 0,
+        "release_lose": 1,
+        "brier": 0.15790440297276262
+      }
+    ],
+    "single": [
+      {
+        "miss": 170,
+        "fixed_miss": 139,
+        "active_miss": 28,
+        "dual_miss": 3,
+        "false_free": 57,
+        "false_contact": 0,
+        "original_miss": 11,
+        "original_false_free": 1,
+        "swap_both": 13,
+        "alt_both": 67,
+        "swap_win": 74,
+        "release_keep": 12,
+        "release_lose": 1,
+        "brier": 0.11620627584450068
+      },
+      {
+        "miss": 167,
+        "fixed_miss": 137,
+        "active_miss": 28,
+        "dual_miss": 2,
+        "false_free": 57,
+        "false_contact": 0,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 12,
+        "alt_both": 71,
+        "swap_win": 75,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.11698518413888015
+      },
+      {
+        "miss": 170,
+        "fixed_miss": 139,
+        "active_miss": 28,
+        "dual_miss": 3,
+        "false_free": 57,
+        "false_contact": 0,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 14,
+        "alt_both": 68,
+        "swap_win": 74,
+        "release_keep": 12,
+        "release_lose": 1,
+        "brier": 0.11629299353178493
+      }
+    ],
+    "stable": [
+      {
+        "miss": 168,
+        "fixed_miss": 134,
+        "active_miss": 32,
+        "dual_miss": 2,
+        "false_free": 54,
+        "false_contact": 0,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 20,
+        "alt_both": 63,
+        "swap_win": 81,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.1106701940552793
+      },
+      {
+        "miss": 168,
+        "fixed_miss": 134,
+        "active_miss": 32,
+        "dual_miss": 2,
+        "false_free": 53,
+        "false_contact": 0,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 21,
+        "alt_both": 63,
+        "swap_win": 81,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.11129619431546266
+      },
+      {
+        "miss": 167,
+        "fixed_miss": 134,
+        "active_miss": 31,
+        "dual_miss": 2,
+        "false_free": 53,
+        "false_contact": 0,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 23,
+        "alt_both": 64,
+        "swap_win": 81,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.11057641699205545
+      }
+    ],
+    "both": [
+      {
+        "miss": 168,
+        "fixed_miss": 137,
+        "active_miss": 29,
+        "dual_miss": 2,
+        "false_free": 53,
+        "false_contact": 0,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 18,
+        "alt_both": 70,
+        "swap_win": 81,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.11176736571645844
+      },
+      {
+        "miss": 168,
+        "fixed_miss": 137,
+        "active_miss": 29,
+        "dual_miss": 2,
+        "false_free": 53,
+        "false_contact": 0,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 18,
+        "alt_both": 70,
+        "swap_win": 81,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.11243713237698143
+      },
+      {
+        "miss": 166,
+        "fixed_miss": 136,
+        "active_miss": 28,
+        "dual_miss": 2,
+        "false_free": 53,
+        "false_contact": 0,
+        "original_miss": 12,
+        "original_false_free": 1,
+        "swap_both": 20,
+        "alt_both": 71,
+        "swap_win": 81,
+        "release_keep": 14,
+        "release_lose": 0,
+        "brier": 0.11163206575054074
+      }
+    ]
+  },
+  "scope": "F3 OOF offline warnings. Predicted fixed support, not a permission to execute. Protected is an alarm union; do not treat its score as a forecast. Balance reports gains and losses of alarms, including extra alarms on legal actions. Blind labels are offline only. Active-only gains from fixed updates are not activity attribution."
+}
