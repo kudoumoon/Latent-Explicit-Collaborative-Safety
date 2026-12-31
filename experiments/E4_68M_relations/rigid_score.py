@@ -30,6 +30,7 @@ def inputs(out, fit, claims, static, pairs):
               for d, m in ((claims, labels), (static, fixed), (pairs, old))), 'M15 cases')
     check(train['architecture'] == 'RigidField' and train['arms'] == list(ARMS)
           and train['seeds'] == list(SEEDS) and train['modes'] == list(MODES)
+          and train['identity'] == prior.sf.PARENT and train['clock'] == labels['clock']
           and train['cache'] == prior.sf.CACHE and train['labels'] == prior.sf.LABELS
           and all(train[k] == fixed[k] == labels[k] for k in ('public', 'target'))
           and all(train[k] == fixed[k] for k in ('data', 'group', 'owners'))
@@ -104,20 +105,29 @@ def intervene(row, panel):
 def read_arm(fit, train, arm, panel):
     fold = panel['fold']
     predictions = {m: [] for m in MODES}
+    sources = []
     errors = {m: [] for m in MODES}
     for seed in SEEDS:
+        laws = []
         for k in range(4):
             tr, te = np.flatnonzero(fold != k), np.flatnonzero(fold == k)
             ck = cs.witness_edit.checkpoint(fit, train, f'{arm}_{seed}_{k}', tr, te)
             check((ck['arm'], ck['seed'], ck['fold']) == (arm, seed, k), 'checkpoint split')
+            laws.append(ck['laws'])
         with cs.ws.draw.check_npz(fit, train, arm, seed) as z:
-            field(z['source'], 'source', (SHAPE[0], SIZE))
+            sources.append(z['source'])
+            field(sources[-1], 'source', (SHAPE[0], SIZE))
             for mode in MODES:
                 row = {k: z[mode+'_'+k] for k in ('support', 'activity', 'motion', 'weight', 'bias')}
                 errors[mode].append(validate(row, fold))
+                for k, calibration in enumerate(laws):
+                    law = calibration[mode]
+                    check((row['weight'][fold == k] == float(law['weight'][0, 0])).all()
+                          and (row['bias'][fold == k] == float(law['bias'][0])).all(),
+                          'changed checkpoint calibration')
                 row.pop('motion')
                 predictions[mode].append(row)
-    return predictions, errors
+    return predictions, errors, np.stack(sources)
 
 
 def ranks(rows, name, panel, cases):
@@ -184,7 +194,8 @@ def main(out, fit, claims, static, pairs):
     counts, errors = {}, {}
     methods, paired = ({law: {} for law in LAWS} for _ in range(2))
     for arm in ARMS:
-        predictions, errors[arm] = read_arm(fit, train, arm, panel)
+        predictions, errors[arm], sources = read_arm(fit, train, arm, panel)
+        check(np.array_equal(cases.setdefault('source', sources), sources), 'changed source prior')
         for mode, rows in predictions.items():
             name = f'{arm}_{mode}'
             rank = ranks(rows, name, panel, cases)

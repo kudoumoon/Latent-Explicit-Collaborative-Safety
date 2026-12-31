@@ -109,7 +109,9 @@ class RigidScore(unittest.TestCase):
                     train['files'][path.name] = score.digest(path)
                     for k in range(4):
                         path = root/f'{arm}_{seed}_{k}.pt'
-                        torch.save(dict(arm=arm, seed=seed, fold=k, test=[k],
+                        laws = {m: dict(weight=torch.tensor([[6.]]), bias=torch.tensor([-2.]))
+                                for m in score.MODES}
+                        torch.save(dict(arm=arm, seed=seed, fold=k, test=[k], laws=laws,
                                         train=np.flatnonzero(panel['fold'] != k).tolist()), path)
                         train['files'][path.name] = score.digest(path)
             args = ('fit', train, panel, refs, old)
@@ -175,8 +177,8 @@ class RigidScore(unittest.TestCase):
             data = dict(group='folds', data='input', owners='owners')
             receipt(fit, architecture='RigidField', arms=score.ARMS, modes=score.MODES,
                     seeds=score.SEEDS, cache=score.prior.sf.CACHE, labels=score.prior.sf.LABELS,
-                    **shared, **data)
-            a = receipt(claims, **shared)
+                    identity=score.prior.sf.PARENT, clock='clock', **shared, **data)
+            a = receipt(claims, clock='clock', **shared)
             b = receipt(static, score=a, **shared, **data)
             c = receipt(pairs, claims=a, static=b, components=list(range(11)))
             (out/'dependencies').write_text(''.join(
