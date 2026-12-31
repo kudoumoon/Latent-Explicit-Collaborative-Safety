@@ -1,0 +1,88 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "features": "4fbe7f171d326fb90493474e0569af8a1bf6a1a4cac958cd059837673128a275",
+  "owners": "21a66224681def5910f9a2bfe0397d7feb46261805984b81d244a0d58f57aec2",
+  "methods": [
+    "vector",
+    "geometry",
+    "rgbd",
+    "hy",
+    "shifted",
+    "global_hy",
+    "together"
+  ],
+  "blocks": {
+    "vector": [
+      "movement"
+    ],
+    "geometry": [
+      "movement",
+      "spatial"
+    ],
+    "rgbd": [
+      "movement",
+      "spatial",
+      "rgbd"
+    ],
+    "hy": [
+      "movement",
+      "spatial",
+      "local"
+    ],
+    "shifted": [
+      "movement",
+      "spatial",
+      "shifted"
+    ],
+    "global_hy": [
+      "movement",
+      "spatial",
+      "scene"
+    ],
+    "together": [
+      "movement",
+      "spatial",
+      "rgbd",
+      "local"
+    ]
+  },
+  "geometry_columns": [
+    "length",
+    "right",
+    "forward",
+    "all_sweep",
+    "all_endpoint",
+    "all_approach",
+    "current_sweep",
+    "current_endpoint",
+    "current_approach",
+    "stable_sweep",
+    "stable_endpoint",
+    "stable_approach",
+    "extend_1r_sweep",
+    "extend_1r_endpoint",
+    "extend_1r_approach",
+    "extend_3r_sweep",
+    "extend_3r_endpoint",
+    "extend_3r_approach",
+    "current_in_view",
+    "current_measured",
+    "current_foreground",
+    "current_near_depth",
+    "ever_in_view",
+    "ever_measured",
+    "ever_foreground",
+    "ever_near_depth"
+  ],
+  "data": "344195ac317ed5209e3b100030a339b5828d47a7de1e9019ee0c0f4f67910249",
+  "files": {
+    "weights_0.npz": "2b18605cd35084052379c1a5d062167e7616d2517f30c26c1f640021bbd27d4c",
+    "weights_1.npz": "3a6e76f493ec8bcce81accc022195aecbb74362ee6c78fef677ba8d733985685",
+    "weights_2.npz": "9bc30d10ad8535524fca7e2a47d06e825b640d1ee2586740aec02482ed2378db",
+    "weights_3.npz": "000b5cb63990655cb5ac568f8603208dfdb86e61e2ef922b81e98505ba42d082",
+    "cases.npz": "2e0bb5acb185db756c7d35b3343fe685b85a86976cf1a49d3c3bffe9181d8483"
+  },
+  "script": "238382ae98f9ee9d5284d85b119f9816d69b2227cb5839c733cb5c0cbea21587",
+  "scope": "Development OOF kernel scores of fixed hazard. Not probability or policy."
+}

@@ -1,0 +1,43 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "previous": "7b06ac77950532557635bb453b282b651b4b84c8c839816bb9805994893439e0",
+  "features": "4fbe7f171d326fb90493474e0569af8a1bf6a1a4cac958cd059837673128a275",
+  "owners": "21a66224681def5910f9a2bfe0397d7feb46261805984b81d244a0d58f57aec2",
+  "panel": "658e5a8f764fe755801b4f7d6d9fb16154054acb090fe7a378714a71ac0056ec",
+  "prior": "7f6f18b41037c4af1b67f417e1936c18576ccdacdcdea95300d5e45c98b92710",
+  "data": "344195ac317ed5209e3b100030a339b5828d47a7de1e9019ee0c0f4f67910249",
+  "files": {
+    "weights_0.npz": "b1a4cb7a50de027e04eab924914c8cc98d1e79c1b571f5dded0031ea59326542",
+    "weights_1.npz": "57fe171d7d1699fdb18297dfe10ed537b0deaacb20ffbab15c8fe6c20f03ffbd",
+    "weights_2.npz": "4149012838912d603c8b7e5b2a626807be33e8ade2ad595d4fd64303e67143a1",
+    "weights_3.npz": "e0e310f61a5488e554727c938f970bbabdc3a6b93d2a38fac9b017ac7f122dde",
+    "cases.npz": "3705ac6b66d39cd3c7197aa463673bedfb5212c95934b97b71f13d41584d79e5"
+  },
+  "methods": [
+    "rgbd",
+    "hy",
+    "shifted",
+    "global_hy",
+    "together",
+    "rel_rgbd",
+    "rel_hy",
+    "rel_shifted",
+    "rel_global_hy",
+    "rel_together"
+  ],
+  "script": "0526fd0441ea3f92991bff1ccf426db6418f42a9eb3678b2a79848d69f122ce8",
+  "replay": {
+    "rgbd": 7.133182933216631e-14,
+    "hy": 2.853273173286652e-14,
+    "shifted": 2.67841304690819e-14,
+    "global_hy": 2.7755575615628914e-14,
+    "together": 3.735900477863652e-14
+  },
+  "target_order": [
+    "",
+    "active_",
+    "any_"
+  ],
+  "scope": "Three independent train-side targets. No inference with peers."
+}

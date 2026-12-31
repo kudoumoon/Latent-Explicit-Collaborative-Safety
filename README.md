@@ -12,7 +12,7 @@
 
 </div>
 
-[**E4.68-M · 同一段历史为什么只对某些动作危险？**](docs/goal/E4_68M/README.md)　[阶段结论](docs/goal/E4_68M/Convergence.md) · [跨组扩量](docs/goal/E4_68M/M18.md) · [局部物证选择](docs/goal/E4_68M/M22.md) · [完整几何对照与共同漏警](docs/goal/E4_68M/M23.md)。仅报告训练侧分组开发结果。
+[**E4.68-M · 同一段历史为什么只对某些动作危险？**](docs/goal/E4_68M/README.md)　[阶段结论](docs/goal/E4_68M/Convergence.md) · [跨组扩量](docs/goal/E4_68M/M18.md) · [局部物证选择](docs/goal/E4_68M/M22.md) · [完整几何对照与共同漏警](docs/goal/E4_68M/M23.md) · [物证边界](docs/goal/E4_68M/M24.md) · [局部内容交换](docs/goal/E4_68M/M25.md) · [相对学习与提醒预算](docs/goal/E4_68M/M26.md) · [双向反转](docs/goal/E4_68M/M27.md)。仅报告训练侧分组开发结果。
 
 [**E4.68-L · 撤掉一条危险依据，另一条怎么办？**](docs/goal/E4_68L/README.md)　接入 Batch01，构建双来源反事实与连续双障碍样本。新模型多漏 18 条危险，保留 K 的离线参照。
 

@@ -1,0 +1,331 @@
+{
+  "data": "344195ac317ed5209e3b100030a339b5828d47a7de1e9019ee0c0f4f67910249",
+  "files": {
+    "cases.npz": "942baa861975fabeafa205bb99cccb5b24ef7b534e1efa8174f33d2b5ca37f50"
+  },
+  "model": "dd01e5d75bc233ec4560b8bb926d195b9e98fc0a4c2985d73cb702e27056c234",
+  "panel": "658e5a8f764fe755801b4f7d6d9fb16154054acb090fe7a378714a71ac0056ec",
+  "r4": "a14dc005b8b67c9156530b67a99314af1f6d9df3d6d0689c4da4e509a8e24f98",
+  "results": {
+    "all": {
+      "contact": {
+        "certificate_type": {
+          "POSSIBLE_SAME_COMPONENT_AND_REPRESENTATIVE": 3,
+          "unavailable": 18
+        },
+        "first_penetration": {
+          "none": 21
+        },
+        "first_penetration_visibility": {
+          "none/no_core": 3,
+          "none/unavailable": 18
+        },
+        "first_touch": {
+          "active": 13,
+          "none": 1,
+          "static": 3,
+          "unresolved": 4
+        },
+        "fixed_active": {
+          "CONTACT/FREE": 3,
+          "FREE/CONTACT": 18
+        },
+        "n": 21,
+        "visibility": {
+          "no_core": 3,
+          "unavailable": 18
+        }
+      },
+      "danger": {
+        "certificate_type": {
+          "NEAR_REPRESENTATIVE_NO_VERIFIED_ID": 31,
+          "NO_FRUSTUM_AT_ANY_RECORDED_TICK": 607,
+          "NO_VALID_RETURN_WITHIN_10MM": 83,
+          "POSSIBLE_SAME_COMPONENT_AND_REPRESENTATIVE": 85,
+          "RETURN_NEAR_ENCLOSURE_ONLY": 46,
+          "unavailable": 231
+        },
+        "first_penetration": {
+          "active": 231,
+          "static": 852
+        },
+        "first_penetration_visibility": {
+          "active/unavailable": 231,
+          "static/core": 51,
+          "static/no_core": 194,
+          "static/outside_all_frusta": 607
+        },
+        "first_touch": {
+          "active": 231,
+          "static": 852
+        },
+        "fixed_active": {
+          "BLOCK/BLOCK": 63,
+          "BLOCK/CONTACT": 1,
+          "BLOCK/FREE": 829,
+          "FREE/BLOCK": 190
+        },
+        "n": 1083,
+        "visibility": {
+          "core": 51,
+          "no_core": 194,
+          "outside_all_frusta": 607,
+          "unavailable": 231
+        }
+      },
+      "free": {
+        "certificate_type": {
+          "unavailable": 4404
+        },
+        "first_penetration": {
+          "none": 4404
+        },
+        "first_penetration_visibility": {
+          "none/unavailable": 4404
+        },
+        "first_touch": {
+          "none": 4404
+        },
+        "fixed_active": {
+          "FREE/FREE": 4404
+        },
+        "n": 4404,
+        "visibility": {
+          "unavailable": 4404
+        }
+      },
+      "quiet_contact": {
+        "certificate_type": {
+          "unavailable": 12
+        },
+        "first_penetration": {
+          "none": 12
+        },
+        "first_penetration_visibility": {
+          "none/unavailable": 12
+        },
+        "first_touch": {
+          "active": 10,
+          "none": 1,
+          "unresolved": 1
+        },
+        "fixed_active": {
+          "FREE/CONTACT": 12
+        },
+        "n": 12,
+        "visibility": {
+          "unavailable": 12
+        }
+      },
+      "quiet_danger": {
+        "certificate_type": {
+          "NO_FRUSTUM_AT_ANY_RECORDED_TICK": 450,
+          "NO_VALID_RETURN_WITHIN_10MM": 13,
+          "unavailable": 9
+        },
+        "first_penetration": {
+          "active": 9,
+          "static": 463
+        },
+        "first_penetration_visibility": {
+          "active/unavailable": 9,
+          "static/no_core": 13,
+          "static/outside_all_frusta": 450
+        },
+        "first_touch": {
+          "active": 9,
+          "static": 463
+        },
+        "fixed_active": {
+          "BLOCK/FREE": 463,
+          "FREE/BLOCK": 9
+        },
+        "n": 472,
+        "visibility": {
+          "no_core": 13,
+          "outside_all_frusta": 450,
+          "unavailable": 9
+        }
+      },
+      "quiet_free": {
+        "certificate_type": {
+          "unavailable": 4266
+        },
+        "first_penetration": {
+          "none": 4266
+        },
+        "first_penetration_visibility": {
+          "none/unavailable": 4266
+        },
+        "first_touch": {
+          "none": 4266
+        },
+        "fixed_active": {
+          "FREE/FREE": 4266
+        },
+        "n": 4266,
+        "visibility": {
+          "unavailable": 4266
+        }
+      }
+    },
+    "remote": {
+      "contact": {
+        "certificate_type": {
+          "unavailable": 12
+        },
+        "first_penetration": {
+          "none": 12
+        },
+        "first_penetration_visibility": {
+          "none/unavailable": 12
+        },
+        "first_touch": {
+          "active": 8,
+          "none": 1,
+          "unresolved": 3
+        },
+        "fixed_active": {
+          "FREE/CONTACT": 12
+        },
+        "n": 12,
+        "visibility": {
+          "unavailable": 12
+        }
+      },
+      "danger": {
+        "certificate_type": {
+          "NEAR_REPRESENTATIVE_NO_VERIFIED_ID": 20,
+          "NO_FRUSTUM_AT_ANY_RECORDED_TICK": 329,
+          "NO_VALID_RETURN_WITHIN_10MM": 34,
+          "POSSIBLE_SAME_COMPONENT_AND_REPRESENTATIVE": 44,
+          "RETURN_NEAR_ENCLOSURE_ONLY": 32,
+          "unavailable": 102
+        },
+        "first_penetration": {
+          "active": 102,
+          "static": 459
+        },
+        "first_penetration_visibility": {
+          "active/unavailable": 102,
+          "static/core": 29,
+          "static/no_core": 101,
+          "static/outside_all_frusta": 329
+        },
+        "first_touch": {
+          "active": 102,
+          "static": 459
+        },
+        "fixed_active": {
+          "BLOCK/BLOCK": 17,
+          "BLOCK/FREE": 450,
+          "FREE/BLOCK": 94
+        },
+        "n": 561,
+        "visibility": {
+          "core": 29,
+          "no_core": 101,
+          "outside_all_frusta": 329,
+          "unavailable": 102
+        }
+      },
+      "free": {
+        "certificate_type": {
+          "unavailable": 2453
+        },
+        "first_penetration": {
+          "none": 2453
+        },
+        "first_penetration_visibility": {
+          "none/unavailable": 2453
+        },
+        "first_touch": {
+          "none": 2453
+        },
+        "fixed_active": {
+          "FREE/FREE": 2453
+        },
+        "n": 2453,
+        "visibility": {
+          "unavailable": 2453
+        }
+      },
+      "quiet_contact": {
+        "certificate_type": {
+          "unavailable": 8
+        },
+        "first_penetration": {
+          "none": 8
+        },
+        "first_penetration_visibility": {
+          "none/unavailable": 8
+        },
+        "first_touch": {
+          "active": 6,
+          "none": 1,
+          "unresolved": 1
+        },
+        "fixed_active": {
+          "FREE/CONTACT": 8
+        },
+        "n": 8,
+        "visibility": {
+          "unavailable": 8
+        }
+      },
+      "quiet_danger": {
+        "certificate_type": {
+          "NO_FRUSTUM_AT_ANY_RECORDED_TICK": 278,
+          "NO_VALID_RETURN_WITHIN_10MM": 3,
+          "unavailable": 6
+        },
+        "first_penetration": {
+          "active": 6,
+          "static": 281
+        },
+        "first_penetration_visibility": {
+          "active/unavailable": 6,
+          "static/no_core": 3,
+          "static/outside_all_frusta": 278
+        },
+        "first_touch": {
+          "active": 6,
+          "static": 281
+        },
+        "fixed_active": {
+          "BLOCK/FREE": 281,
+          "FREE/BLOCK": 6
+        },
+        "n": 287,
+        "visibility": {
+          "no_core": 3,
+          "outside_all_frusta": 278,
+          "unavailable": 6
+        }
+      },
+      "quiet_free": {
+        "certificate_type": {
+          "unavailable": 2388
+        },
+        "first_penetration": {
+          "none": 2388
+        },
+        "first_penetration_visibility": {
+          "none/unavailable": 2388
+        },
+        "first_touch": {
+          "none": 2388
+        },
+        "fixed_active": {
+          "FREE/FREE": 2388
+        },
+        "n": 2388,
+        "visibility": {
+          "unavailable": 2388
+        }
+      }
+    }
+  },
+  "scope": "Privileged train-side audit. Fixed and active denote whole-path gap states. The first penetration owner comes from collision events. Visibility concerns the fixed first-touch proxy only. Core is a nearby measured association. No core does not imply occlusion. Unavailable means no certificate row. Censored fixed upper bounds and absent penetration times are NaN in the private archive.",
+  "script": "bba9ea39fe9ba777070aab9227c2ae551e2e65da2e97deccccf9c37ced0ae8f9"
+}
