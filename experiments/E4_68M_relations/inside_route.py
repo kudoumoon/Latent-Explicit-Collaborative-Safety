@@ -112,7 +112,9 @@ def run(x, folders, density, parent, model, dev):
     face = parent['hy__hit'].any(-1)
     available = parent['hy__available']
     laws = [ch.sh.read_law(density, meta, f'hy_{s}', fold) for s in SEEDS]
-    x0 = op.al.c.ray.estimate(dict(x, valid=x['z'] > 0)).point
+    view = {k: v[IDS] for k, v in x.items()}
+    points = op.al.c.ray.estimate(dict(view, valid=view['z'] > 0)).point
+    x0 = dict(zip(IDS, points, strict=True))
     addr = op.al.transfer.rf.me.align.window(dev)[0].cpu().numpy()
     rows, arrays = [], {}
     coef = {}
