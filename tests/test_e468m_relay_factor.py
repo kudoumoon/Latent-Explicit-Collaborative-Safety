@@ -21,6 +21,14 @@ class Factors(unittest.TestCase):
         same, _ = rf.mix(*inp, np.array([True, True, False]))
         self.assertEqual(same[0, 0, 0], .75)
 
+    def test_time_is_not_channel(self):
+        e = (np.array([0, 1]), np.array([1, 0]), np.ones(2))
+        d = np.arange(18, dtype=float).reshape(3, 2, 3)
+        p = np.array([[.2, .8], [.3, .7], [.4, .6]])
+        v, _ = rf.mix(e, p > 0, d, p, np.full(3, .5), np.ones(2))
+        np.testing.assert_allclose(v['neighbour'], d[:, ::-1])
+        np.testing.assert_allclose(v['pp'], d*p[..., None]+d[:, ::-1]*(1-p[..., None]))
+
     def test_table(self):
         x = np.arange(8)
         self.assertEqual(rf.table(x > 3, x % 4 > 1, x % 2 == 1), [1]*8)

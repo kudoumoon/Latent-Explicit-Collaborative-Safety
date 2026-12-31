@@ -25,8 +25,9 @@ def mix(edge, valid, delta, prob, rate, prior, member=None):
     def pool(q):
         w = k[None]*q
         total = np.stack([np.bincount(i, weights=u, minlength=n) for u in w])
-        v = np.stack([[np.bincount(i, weights=d[:, l]*u, minlength=n)
-                       for l in range(3)] for d, u in zip(delta[:, j], w, strict=True)], -1)
+        v = np.stack([np.stack([np.bincount(i, weights=d[:, l]*u, minlength=n)
+                                for l in range(3)], axis=-1)
+                      for d, u in zip(delta[:, j], w, strict=True)], axis=0)
         ok = valid & (total > 0)
         return np.divide(v, total[..., None], where=ok[..., None], out=delta.copy()), ok
 
