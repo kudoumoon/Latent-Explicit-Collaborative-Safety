@@ -1,0 +1,98 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "script": "866d2ed0c0303a094edb8fb87dac9f0087172641877cf4a0fc70c9b5a91d56fc",
+  "files": {
+    "cases.npz": "44c9b00b4a3423cb32e67e173b98774d60cc19fe8112dfdf41d70be9e85e61e4"
+  },
+  "fit": "31fa2ed515e737f2b7f03d33efb3cc2e38b2ec2490d960d555ed25d9074646d0",
+  "scoring": "6807c74a40f27f77a648ad0854a9f8a04942ea28e89a4abb7d648b401768664a",
+  "site": "ab7b162755b56ecdeb1a19a40a439448bd43851217f53d9bee6a0f6506913812",
+  "cache": "3ce25c98c4c05bcaa8229feeeeee0cbc105e2c0033b57def4b5095c6cdb3ce4d",
+  "results": {
+    "cpu_cpu": {
+      "objective": 0.027491895517402963,
+      "norm": 0.00028316008917135207,
+      "part": 0.00014662214761736566,
+      "sites": [
+        [
+          1,
+          756,
+          12
+        ]
+      ],
+      "distances_m": [
+        3.5021182898109515e-09
+      ],
+      "oof_max_motion_error": 3.414166595272494e-08,
+      "oof_support_flips": 0,
+      "gradient_delta": 0.00029324488084213243,
+      "remaining_delta": 2.3991662786093374e-09
+    },
+    "cpu_cuda": {
+      "objective": 0.02749189551740295,
+      "norm": 0.0002831600891713676,
+      "part": 0.00014662214761736566,
+      "sites": [
+        [
+          1,
+          756,
+          12
+        ]
+      ],
+      "distances_m": [
+        3.502118262055376e-09
+      ],
+      "oof_max_motion_error": 3.414166595272494e-08,
+      "oof_support_flips": 0,
+      "gradient_delta": 0.00029324488084214793,
+      "remaining_delta": 2.3991662951299677e-09
+    },
+    "cuda_cpu": {
+      "objective": 0.027491895595273395,
+      "norm": 1.0116848946054152e-05,
+      "part": 0.00014662213949075752,
+      "sites": [
+        [
+          1,
+          756,
+          12
+        ]
+      ],
+      "distances_m": [
+        1.2816803174331426e-11
+      ],
+      "oof_max_motion_error": 1.609823385706477e-15,
+      "oof_support_flips": 0,
+      "gradient_delta": 1.8500932535357487e-14,
+      "remaining_delta": 3.091323885293917e-17
+    },
+    "cuda_cuda": {
+      "objective": 0.027491895595273395,
+      "norm": 1.0116848927610159e-05,
+      "part": 0.00014662213947225957,
+      "sites": [
+        [
+          1,
+          756,
+          12
+        ]
+      ],
+      "distances_m": [
+        1.281677541875581e-11
+      ],
+      "oof_max_motion_error": 1.609823385706477e-15,
+      "oof_support_flips": 0,
+      "gradient_delta": 0.0,
+      "remaining_delta": 0.0
+    }
+  },
+  "archived": [
+    0.027491895595273402,
+    1.0116848927603705e-05
+  ],
+  "histories": 27,
+  "checked_oof": 12,
+  "training_centres": 1866,
+  "scope": "F3 pooled fold 1, fixed averaging loss and final weights. Keys norm and gradient device. OOF support uses CPU FP64 projection after either normalization. Near-axis terms are decomposed, never omitted from the objective."
+}
