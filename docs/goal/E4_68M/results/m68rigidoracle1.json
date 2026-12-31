@@ -1,0 +1,153 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "clock": "22dc0feef9d6538a827186aeaa16c2253d520b47f7477882640a7eb5d0fa4041",
+  "site": "ab7b162755b56ecdeb1a19a40a439448bd43851217f53d9bee6a0f6506913812",
+  "public": "4c92345ce3c101508e6085e6be28bfb63a9804305a0b9b7d8713101de2fe02bb",
+  "frames": [
+    24,
+    36,
+    42
+  ],
+  "methods": {
+    "truth": {
+      "ranks": [
+        0,
+        0,
+        18,
+        99
+      ],
+      "missing_matches": 0,
+      "unavailable_histories": 0,
+      "past_mae_m": [
+        6.542982880507095e-09,
+        9.688001999171586e-09,
+        6.466455667593716e-09
+      ],
+      "positive": 4702,
+      "negative": 133137,
+      "unknown": 371,
+      "unscored_known": 0,
+      "missed": 16,
+      "false": 1,
+      "centres": 4065,
+      "matched": 4048,
+      "positive_centres": 1425,
+      "positive_matched": 1408,
+      "swap_total": 90,
+      "swap": 90,
+      "swap_unavailable": 0,
+      "original_swap_total": 26,
+      "original_swap": 26,
+      "actions": {
+        "active_only": {
+          "total": 54,
+          "alarms": 54,
+          "unavailable": 0,
+          "original_total": 13,
+          "original_alarms": 13
+        },
+        "dual": {
+          "total": 42,
+          "alarms": 37,
+          "unavailable": 0,
+          "original_total": 0,
+          "original_alarms": 0
+        },
+        "fixed_only": {
+          "total": 249,
+          "alarms": 0,
+          "unavailable": 0,
+          "original_total": 0,
+          "original_alarms": 0
+        },
+        "free": {
+          "total": 977,
+          "alarms": 0,
+          "unavailable": 0,
+          "original_total": 26,
+          "original_alarms": 0
+        },
+        "contact": {
+          "total": 4,
+          "alarms": 0,
+          "unavailable": 0,
+          "original_total": 0,
+          "original_alarms": 0
+        }
+      }
+    },
+    "nearest": {
+      "ranks": [
+        0,
+        2,
+        16,
+        99
+      ],
+      "missing_matches": 0,
+      "unavailable_histories": 2,
+      "past_mae_m": [
+        0.00950097449535688,
+        0.006219234242825331,
+        0.005215280347249039
+      ],
+      "positive": 4702,
+      "negative": 133137,
+      "unknown": 371,
+      "unscored_known": 339,
+      "missed": 177,
+      "false": 137,
+      "centres": 4065,
+      "matched": 3942,
+      "positive_centres": 1425,
+      "positive_matched": 1310,
+      "swap_total": 90,
+      "swap": 80,
+      "swap_unavailable": 4,
+      "original_swap_total": 26,
+      "original_swap": 22,
+      "actions": {
+        "active_only": {
+          "total": 54,
+          "alarms": 49,
+          "unavailable": 2,
+          "original_total": 13,
+          "original_alarms": 11
+        },
+        "dual": {
+          "total": 42,
+          "alarms": 32,
+          "unavailable": 5,
+          "original_total": 0,
+          "original_alarms": 0
+        },
+        "fixed_only": {
+          "total": 249,
+          "alarms": 5,
+          "unavailable": 13,
+          "original_total": 0,
+          "original_alarms": 0
+        },
+        "free": {
+          "total": 977,
+          "alarms": 3,
+          "unavailable": 48,
+          "original_total": 26,
+          "original_alarms": 1
+        },
+        "contact": {
+          "total": 4,
+          "alarms": 0,
+          "unavailable": 0,
+          "original_total": 0,
+          "original_alarms": 0
+        }
+      }
+    }
+  },
+  "files": {
+    "cases.npz": "14155eeff6ac1f087f6de8d4f0dbd8e2f9d3aa081930e1c598b3ae60d2098cb8"
+  },
+  "script": "6eeaf4b25c15c322265e3c411e62d6921fb099c2b02b25af632bfe21df968da1",
+  "scope": "Privileged F3 development. True active centres. True past positions or nearest measured centre within +/-7 cells using true 3D positions, not verified matches. One transform per timestamp. Inverse poses at .25/.5/1 s, linear point segments. Unidentifiable fits leave NaN fields and -1 alarms. Unknown local bits excluded from agreement. Any predicted active centre may trigger a whole-action alarm. No deployment, decision, execution or guarantee of optimal collision accuracy."
+}
