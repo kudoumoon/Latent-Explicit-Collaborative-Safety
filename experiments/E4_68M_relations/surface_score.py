@@ -18,10 +18,10 @@ PAIRED = ('miss', 'active_miss', 'original_miss', 'false_free', 'false_contact',
           'alt_both', 'mixed_exact', 'original_exact', 'mixed_decisive')
 
 
-def archived(z, law, mode):
+def archived(z, law, mode, *, arm='hy'):
     rows = {}
     for key in READS:
-        p = z[f'{law}_hy_{mode}_{key}']
+        p = z[f'{law}_{arm}_{mode}_{key}']
         check(p.shape == (len(rs.SEEDS), *SHAPE) and ((p >= 0.) & (p <= 1.)).all(),
               'archived forecast')
         rows[key] = (p.mean(0) >= .5).astype(np.int8)

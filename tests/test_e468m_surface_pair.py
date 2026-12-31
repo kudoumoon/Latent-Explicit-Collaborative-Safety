@@ -6,6 +6,13 @@ from experiments.E4_68M_relations import surface_pair as s
 
 
 class TestPair(unittest.TestCase):
+    def test_point_archive_has_exactly_one_arm(self):
+        archive = {f'stable_{arm}_point_{k}': np.full((3, 39, 34), float(arm == 'hy'))
+                   for arm in s.sc.rs.ARMS for k in s.sc.READS}
+        for arm in s.sc.rs.ARMS:
+            row = s.sc.archived(archive, 'stable', 'point', arm=arm)
+            self.assertTrue((row['risk'] == int(arm == 'hy')).all())
+
     def test_truth_table(self):
         a, b = np.array([0, 1]*3), np.repeat([-1, 0, 1], 2)
         y, code = s.combine(a, b)

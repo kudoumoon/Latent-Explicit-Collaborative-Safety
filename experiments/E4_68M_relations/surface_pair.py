@@ -65,7 +65,7 @@ def inputs(out, surface, score):
         check(all(np.array_equal(a, p[k]) for k, a in panel.items()), 'alignment')
         old = {law: {m: {k: z[f'{law}_{m}_{k}'] for k in sc.READS}
                      for m in (*TRACKERS, *sc.CONTROLS)} for law in sc.rs.LAWS}
-        forecasts = {law: {m: sc.archived(p, law, m+'_point') for m in sc.rs.ARMS}
+        forecasts = {law: {m: sc.archived(p, law, 'point', arm=m) for m in sc.rs.ARMS}
                      for law in sc.rs.LAWS}
         for law in sc.rs.LAWS:
             check(all(np.array_equal(forecasts[law]['hy'][k], old[law]['m16c_point'][k])
