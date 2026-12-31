@@ -1,0 +1,649 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "files": {
+    "weights_0.npz": "f7bcba09aa9e1a9661f0442f4153ebdc65d485b8f525f4f2552bef2cfa0c5a52",
+    "weights_1.npz": "8ad5709cef2b9c3c867813d185c8e61456a0a2ec2917ea335988a65bed2a18b6",
+    "weights_2.npz": "4109b9f8d4a5ebeabb38b87c2ea34fae8498c73e5c915e8a0f1e7e798aee8329",
+    "weights_3.npz": "c90d469999164dc6124ace8bff02e982609adea06090d970c82a84586367e2b5",
+    "cases.npz": "26ee3bb4f471ae91c3f9be911e607a31f9d9c80e798ccd72cd24dd77bcb0ff68"
+  },
+  "records": {
+    "movement_0": {
+      "loss": 2135.9180092009237,
+      "steps": 68,
+      "evaluations": 78,
+      "max_gradient": 0.00012331809678167716,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3184,
+        12,
+        73,
+        519,
+        0,
+        5,
+        151
+      ],
+      "ambiguous": 0
+    },
+    "geometry_0": {
+      "loss": 1691.0314415295593,
+      "steps": 99,
+      "evaluations": 107,
+      "max_gradient": 0.0005524283604323443,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3184,
+        12,
+        73,
+        519,
+        0,
+        5,
+        151
+      ],
+      "ambiguous": 0
+    },
+    "rgbd_0": {
+      "loss": 1635.4557005793115,
+      "steps": 107,
+      "evaluations": 114,
+      "max_gradient": 0.00020821021943721874,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3184,
+        12,
+        73,
+        519,
+        0,
+        5,
+        151
+      ],
+      "ambiguous": 0
+    },
+    "hy_0": {
+      "loss": 1452.2131414603134,
+      "steps": 112,
+      "evaluations": 121,
+      "max_gradient": 0.0001810209916297545,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3184,
+        12,
+        73,
+        519,
+        0,
+        5,
+        151
+      ],
+      "ambiguous": 0
+    },
+    "shifted_0": {
+      "loss": 1507.7339426067358,
+      "steps": 105,
+      "evaluations": 119,
+      "max_gradient": 0.00013618383276559065,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3184,
+        12,
+        73,
+        519,
+        0,
+        5,
+        151
+      ],
+      "ambiguous": 0
+    },
+    "wrong_time_0": {
+      "loss": 1486.9718721941992,
+      "steps": 106,
+      "evaluations": 115,
+      "max_gradient": 0.0007958351879464587,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3184,
+        12,
+        73,
+        519,
+        0,
+        5,
+        151
+      ],
+      "ambiguous": 0
+    },
+    "current_0": {
+      "loss": 1489.582516567957,
+      "steps": 104,
+      "evaluations": 116,
+      "max_gradient": 0.0002861229467390203,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3184,
+        12,
+        73,
+        519,
+        0,
+        5,
+        151
+      ],
+      "ambiguous": 0
+    },
+    "global_hy_0": {
+      "loss": 1578.9110686934844,
+      "steps": 118,
+      "evaluations": 126,
+      "max_gradient": 0.0003777267821032382,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3184,
+        12,
+        73,
+        519,
+        0,
+        5,
+        151
+      ],
+      "ambiguous": 0
+    },
+    "movement_1": {
+      "loss": 2328.0101417933497,
+      "steps": 87,
+      "evaluations": 91,
+      "max_gradient": 0.00022580663837079573,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3290,
+        12,
+        103,
+        566,
+        0,
+        3,
+        175
+      ],
+      "ambiguous": 1
+    },
+    "geometry_1": {
+      "loss": 1782.4538299288956,
+      "steps": 94,
+      "evaluations": 104,
+      "max_gradient": 0.0006467069636899581,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3290,
+        12,
+        103,
+        566,
+        0,
+        3,
+        175
+      ],
+      "ambiguous": 1
+    },
+    "rgbd_1": {
+      "loss": 1736.6923455987242,
+      "steps": 108,
+      "evaluations": 113,
+      "max_gradient": 0.00019621268282843385,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3290,
+        12,
+        103,
+        566,
+        0,
+        3,
+        175
+      ],
+      "ambiguous": 1
+    },
+    "hy_1": {
+      "loss": 1556.023736533598,
+      "steps": 111,
+      "evaluations": 121,
+      "max_gradient": 9.032495196770185e-05,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3290,
+        12,
+        103,
+        566,
+        0,
+        3,
+        175
+      ],
+      "ambiguous": 1
+    },
+    "shifted_1": {
+      "loss": 1595.8457111706018,
+      "steps": 116,
+      "evaluations": 126,
+      "max_gradient": 0.0001307258380391918,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3290,
+        12,
+        103,
+        566,
+        0,
+        3,
+        175
+      ],
+      "ambiguous": 1
+    },
+    "wrong_time_1": {
+      "loss": 1580.5035892060962,
+      "steps": 110,
+      "evaluations": 123,
+      "max_gradient": 9.099466132145295e-05,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3290,
+        12,
+        103,
+        566,
+        0,
+        3,
+        175
+      ],
+      "ambiguous": 1
+    },
+    "current_1": {
+      "loss": 1600.4522620574826,
+      "steps": 111,
+      "evaluations": 118,
+      "max_gradient": 0.00011123980225741237,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3290,
+        12,
+        103,
+        566,
+        0,
+        3,
+        175
+      ],
+      "ambiguous": 1
+    },
+    "global_hy_1": {
+      "loss": 1684.0251283489886,
+      "steps": 110,
+      "evaluations": 117,
+      "max_gradient": 0.0002916625622955138,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3290,
+        12,
+        103,
+        566,
+        0,
+        3,
+        175
+      ],
+      "ambiguous": 1
+    },
+    "movement_2": {
+      "loss": 2348.68169860265,
+      "steps": 72,
+      "evaluations": 79,
+      "max_gradient": 0.00018174147036692512,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3209,
+        12,
+        99,
+        555,
+        0,
+        8,
+        164
+      ],
+      "ambiguous": 1
+    },
+    "geometry_2": {
+      "loss": 1805.895659129868,
+      "steps": 105,
+      "evaluations": 115,
+      "max_gradient": 7.390009077881676e-05,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3209,
+        12,
+        99,
+        555,
+        0,
+        8,
+        164
+      ],
+      "ambiguous": 1
+    },
+    "rgbd_2": {
+      "loss": 1754.3245910568335,
+      "steps": 108,
+      "evaluations": 118,
+      "max_gradient": 0.0005119340846295728,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3209,
+        12,
+        99,
+        555,
+        0,
+        8,
+        164
+      ],
+      "ambiguous": 1
+    },
+    "hy_2": {
+      "loss": 1552.2558294475448,
+      "steps": 114,
+      "evaluations": 122,
+      "max_gradient": 9.261478910449483e-05,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3209,
+        12,
+        99,
+        555,
+        0,
+        8,
+        164
+      ],
+      "ambiguous": 1
+    },
+    "shifted_2": {
+      "loss": 1588.1146377008074,
+      "steps": 102,
+      "evaluations": 113,
+      "max_gradient": 0.00012549006844242427,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3209,
+        12,
+        99,
+        555,
+        0,
+        8,
+        164
+      ],
+      "ambiguous": 1
+    },
+    "wrong_time_2": {
+      "loss": 1583.1720849785015,
+      "steps": 102,
+      "evaluations": 109,
+      "max_gradient": 0.0004465332896569363,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3209,
+        12,
+        99,
+        555,
+        0,
+        8,
+        164
+      ],
+      "ambiguous": 1
+    },
+    "current_2": {
+      "loss": 1584.1687588198556,
+      "steps": 105,
+      "evaluations": 115,
+      "max_gradient": 0.000378975901948575,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3209,
+        12,
+        99,
+        555,
+        0,
+        8,
+        164
+      ],
+      "ambiguous": 1
+    },
+    "global_hy_2": {
+      "loss": 1680.6645579506135,
+      "steps": 117,
+      "evaluations": 130,
+      "max_gradient": 6.906548744658363e-05,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3209,
+        12,
+        99,
+        555,
+        0,
+        8,
+        164
+      ],
+      "ambiguous": 1
+    },
+    "movement_3": {
+      "loss": 2203.0551185003633,
+      "steps": 84,
+      "evaluations": 90,
+      "max_gradient": 0.00017812905358161046,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3592,
+        0,
+        70,
+        535,
+        0,
+        8,
+        182
+      ],
+      "ambiguous": 1
+    },
+    "geometry_3": {
+      "loss": 1719.9411349205623,
+      "steps": 102,
+      "evaluations": 109,
+      "max_gradient": 0.00043178202677474076,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3592,
+        0,
+        70,
+        535,
+        0,
+        8,
+        182
+      ],
+      "ambiguous": 1
+    },
+    "rgbd_3": {
+      "loss": 1661.6801095112087,
+      "steps": 115,
+      "evaluations": 118,
+      "max_gradient": 0.0003239762385435774,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3592,
+        0,
+        70,
+        535,
+        0,
+        8,
+        182
+      ],
+      "ambiguous": 1
+    },
+    "hy_3": {
+      "loss": 1453.8290015209318,
+      "steps": 105,
+      "evaluations": 116,
+      "max_gradient": 0.0002237134467564239,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3592,
+        0,
+        70,
+        535,
+        0,
+        8,
+        182
+      ],
+      "ambiguous": 1
+    },
+    "shifted_3": {
+      "loss": 1520.9943300805917,
+      "steps": 112,
+      "evaluations": 125,
+      "max_gradient": 0.00032827097651999537,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3592,
+        0,
+        70,
+        535,
+        0,
+        8,
+        182
+      ],
+      "ambiguous": 1
+    },
+    "wrong_time_3": {
+      "loss": 1491.1661031073602,
+      "steps": 99,
+      "evaluations": 105,
+      "max_gradient": 0.0006135188084060994,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3592,
+        0,
+        70,
+        535,
+        0,
+        8,
+        182
+      ],
+      "ambiguous": 1
+    },
+    "current_3": {
+      "loss": 1489.4348238242872,
+      "steps": 93,
+      "evaluations": 102,
+      "max_gradient": 0.0008259165501893762,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3592,
+        0,
+        70,
+        535,
+        0,
+        8,
+        182
+      ],
+      "ambiguous": 1
+    },
+    "global_hy_3": {
+      "loss": 1593.1166218238818,
+      "steps": 117,
+      "evaluations": 131,
+      "max_gradient": 0.0001757397934640803,
+      "success": true,
+      "reason": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "support": [
+        3592,
+        0,
+        70,
+        535,
+        0,
+        8,
+        182
+      ],
+      "ambiguous": 1
+    }
+  },
+  "script": "e553d67bfe3429d33855e84f6a230ef7e118987c81ed757faef19e5f6b76659a",
+  "features": "244527c0f6447f37941f023b527c8eb945723aa241e8ee76ec317b7ae9a95487",
+  "owner": "21a66224681def5910f9a2bfe0397d7feb46261805984b81d244a0d58f57aec2",
+  "panel": "658e5a8f764fe755801b4f7d6d9fb16154054acb090fe7a378714a71ac0056ec",
+  "methods": [
+    "movement",
+    "geometry",
+    "rgbd",
+    "hy",
+    "shifted",
+    "wrong_time",
+    "current",
+    "global_hy",
+    "edit_time",
+    "edit_space"
+  ],
+  "blocks": {
+    "movement": [],
+    "geometry": [
+      "geom"
+    ],
+    "rgbd": [
+      "geom",
+      "rgbd"
+    ],
+    "hy": [
+      "geom",
+      "local"
+    ],
+    "shifted": [
+      "geom",
+      "shifted"
+    ],
+    "wrong_time": [
+      "geom",
+      "wrong_time"
+    ],
+    "current": [
+      "geom",
+      "current"
+    ],
+    "global_hy": [
+      "geom",
+      "scene"
+    ]
+  },
+  "substitutions": {
+    "edit_time": "wrong_time",
+    "edit_space": "shifted"
+  },
+  "solver": {
+    "maxiter": 600,
+    "maxls": 50,
+    "ftol": 1e-12,
+    "gtol": 1e-06,
+    "maxcor": 20
+  },
+  "max_allocated": 1976410112,
+  "converged": true,
+  "scope": "Train-only asset-component folds. Source type and first interval, not identity."
+}
