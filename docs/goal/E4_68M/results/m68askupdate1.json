@@ -1,0 +1,207 @@
+{
+  "pin": "a02d239cd309140d9d1120d7196e18537b7b3547a11836c84b34219b0789171c",
+  "order": "8ed2ffef422b99c2bc444781fa64a89512279e07f64c64bed3dc87149d6f23bf",
+  "script": "3cc03c506fd0be5318efd1f0b03eb31e9a1158df68fb922223b2919c94c68b4a",
+  "plan": "748fbfee8c981acf092f92fc154c7cfce55a55d035847de3828ececf2dc422a5",
+  "replies": "5fbf40d64cab4c6721d36ca3c236b986e38ecc7d09a163f7e0c2ccd7381db06c",
+  "files": {
+    "cases.npz": "169f0fbab03c02aa150bc693497097e4a3e0fc9499d6223bce89005d506b225e"
+  },
+  "costs": {
+    "hy_original": {
+      "fine": [
+        216,
+        216,
+        5,
+        211,
+        211,
+        216,
+        211
+      ],
+      "reverse": [
+        216,
+        216,
+        5,
+        211,
+        211,
+        216,
+        211
+      ],
+      "coarse": [
+        216,
+        216,
+        216,
+        0,
+        0,
+        216,
+        0
+      ]
+    },
+    "hy_expanded": {
+      "fine": [
+        1488,
+        1488,
+        36,
+        1452,
+        1226,
+        1488,
+        1452
+      ],
+      "reverse": [
+        1488,
+        1488,
+        36,
+        1452,
+        1226,
+        1488,
+        1452
+      ],
+      "coarse": [
+        1488,
+        1488,
+        1488,
+        0,
+        0,
+        1488,
+        0
+      ]
+    },
+    "geometry_original": {
+      "fine": [
+        264,
+        264,
+        13,
+        251,
+        251,
+        264,
+        251
+      ],
+      "reverse": [
+        264,
+        264,
+        13,
+        251,
+        251,
+        264,
+        251
+      ],
+      "coarse": [
+        264,
+        264,
+        264,
+        0,
+        0,
+        264,
+        0
+      ]
+    },
+    "geometry_expanded": {
+      "fine": [
+        1416,
+        1416,
+        42,
+        1374,
+        1173,
+        1416,
+        1374
+      ],
+      "reverse": [
+        1416,
+        1416,
+        42,
+        1374,
+        1173,
+        1416,
+        1374
+      ],
+      "coarse": [
+        1416,
+        1416,
+        1416,
+        0,
+        0,
+        1416,
+        0
+      ]
+    },
+    "shifted_original": {
+      "fine": [
+        252,
+        252,
+        13,
+        239,
+        239,
+        252,
+        239
+      ],
+      "reverse": [
+        252,
+        252,
+        13,
+        239,
+        239,
+        252,
+        239
+      ],
+      "coarse": [
+        252,
+        252,
+        252,
+        0,
+        0,
+        252,
+        0
+      ]
+    },
+    "shifted_expanded": {
+      "fine": [
+        1344,
+        1344,
+        49,
+        1295,
+        1070,
+        1344,
+        1295
+      ],
+      "reverse": [
+        1344,
+        1344,
+        49,
+        1295,
+        1070,
+        1344,
+        1295
+      ],
+      "coarse": [
+        1344,
+        1344,
+        1344,
+        0,
+        0,
+        1344,
+        0
+      ]
+    }
+  },
+  "cost_fields": [
+    "slots",
+    "in_frame",
+    "cached",
+    "new",
+    "distinct_new",
+    "valid",
+    "valid_new"
+  ],
+  "modes": [
+    "fine",
+    "reverse",
+    "coarse"
+  ],
+  "arms": [
+    "hy",
+    "geometry",
+    "shifted"
+  ],
+  "changed_clocks": 3320,
+  "scope": "Local diagnostic intervention. Fixed branch and shared surface protected."
+}
