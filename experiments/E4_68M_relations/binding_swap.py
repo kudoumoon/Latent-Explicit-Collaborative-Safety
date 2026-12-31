@@ -138,6 +138,7 @@ def project(out, cache, train, x, fold, raw):
     taps = list(fit.read.ir.wb.TAPS)
     check(taps == meta['frame_ids'] and T[:, 1].tolist() == fit.read.HISTORY, 'taps')
     err = 0.
+    calc64 = raw.copy()
     for f in range(4):
         name = f'weights_{f}.npz'
         check(digest(train/name) == pins[name], 'weight digest')
@@ -153,6 +154,7 @@ def project(out, cache, train, x, fold, raw):
                 buffer = core_taps.read(cache/n, meta['files'][n], meta['shape'][1:])
                 native = fit.read.ir.wb.select(buffer[None], np.arange(1), dev)[0]
                 val = (native.double() @ direction).cpu().numpy()[np.searchsorted(taps, T)]
+                pooled = fit.read.read(i, x, native)['local'].astype(float)
                 del native, buffer
                 action = x['action'][i]
                 q, geo = fit.read.weights(x['z'][i], x['k'][i], action)
@@ -163,11 +165,15 @@ def project(out, cache, train, x, fold, raw):
                 prior[:, 1] -= w['local_mean'] @ w_local
                 calc = prior.copy()
                 calc[:, 1] += (SIGN*q*val).sum((-1, -2))
-                error = float(np.max(np.abs(calc.reshape(len(action), 6)-raw[i, :, 1:])))
+                calc64[i, :, 1:] = calc.reshape(len(action), 6)
+                # M30 accumulated at the original FP32 precision before the FP64 linear readout.
+                exact = prior.copy()
+                exact[:, 1] += pooled @ w_local
+                error = float(np.max(np.abs(exact.reshape(len(action), 6)-raw[i, :, 1:])))
                 check(np.isfinite(error) and error < 1.e-5, 'replay '+str(error))
                 err = max(error, err)
                 rows[i] = q, val, prior
-    return *map(np.stack, zip(*rows)), err
+    return *map(np.stack, zip(*rows)), err, calc64
 
 
 def main(out, data, train, cache, site, root):
@@ -176,7 +182,7 @@ def main(out, data, train, cache, site, root):
         check(np.array_equal(ids, w['ids']) and np.array_equal(ids[:39], np.arange(39))
               and np.array_equal(w['action'], x['action'][ids]), 'input order')
         fold, raw = w['fold'][:39], w['joint_gh_conditional'][:39]
-    q, v, prior, error = project(out, cache, train, x, fold, raw)
+    q, v, prior, error, raw64 = project(out, cache, train, x, fold, raw)
     mask = actors(root, x)
     check(pinned(out, site) == SITE and digest(site/'sites.npz') ==
           json.loads((site/'done.json').read_bytes())['files']['sites.npz'], 'site manifest')
@@ -185,7 +191,7 @@ def main(out, data, train, cache, site, root):
         component = z['component'][h]
         label = classify(mask[h, 0, 0], z['lower_m'][h, a], z['upper_m'][h, a])
     arrays = dict(h=h, a=a, k=k, alt=alt, component=component, label=label, mask=mask,
-                  raw=raw, projection=v, prior=prior, fold=fold)
+                  raw=raw, raw64=raw64, projection=v, prior=prior, fold=fold)
     targets = zones(mask[h], mask[k], label)
     reports = {}
     for mode, use, acts in [('main', np.ones(len(h), bool), a), ('free', alt >= 0, alt)]:
@@ -196,10 +202,17 @@ def main(out, data, train, cache, site, root):
         ix, jx = (left, act), (right, act)
         effects = evaluate((q[ix], q[jx]), (v[left], v[right]), (raw[ix], raw[jx]),
                            {i: u[use] for i, u in targets.items()})
-        check(np.allclose((raw[ix]-raw[jx])[:, 4:], effects['content']+effects['allocation']
-                          +(prior[ix]-prior[jx])[:, 1], rtol=0., atol=2.e-5), 'total accounting')
+        check(np.allclose((raw64[ix]-raw64[jx])[:, 4:], effects['content']+effects['allocation']
+                          +(prior[ix]-prior[jx])[:, 1], rtol=0., atol=1.e-10), 'total accounting')
         arrays.update({mode+'_'+key: val for key, val in effects.items()})
         reports[mode] = stats(effects, component[use])
+        # Bound the effect of projected summation order on all reported signs.
+        check64 = evaluate((q[ix], q[jx]), (v[left], v[right]), (raw64[ix], raw64[jx]),
+                           {i: u[use] for i, u in targets.items()})
+        for key, report in reports[mode].items():
+            report['order_flips'] = ((effects[key] > 0) != (check64[key] > 0)).sum(0).tolist()
+        reports[mode]['all']['pre_flips'] = ((effects['pre'] > 0) !=
+                                             (check64['pre'] > 0)).sum(0).tolist()
     if (alt >= 0).any():
         keep = alt >= 0
         for name in reports['main']:
@@ -213,6 +226,7 @@ def main(out, data, train, cache, site, root):
     pin = save(out, 'cases.npz', **arrays)
     seal(out, script=digest(Path(__file__)), files={'cases.npz': pin}, model=TRAIN,
          site=SITE, cache=CACHE, f3=mt.MANIFEST, replay=error, effects=reports,
+         projection_roundoff=float(np.max(np.abs(raw64-raw))),
          scores=['all log odds', 'active vs none log odds'],
          max_allocated=torch.cuda.max_memory_allocated(),
          scope='Frozen readout swaps. Mask centre tags are offline only. No physical intervention.')
