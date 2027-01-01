@@ -24,6 +24,26 @@ def sha(blob):
     return hashlib.sha256(blob).hexdigest()
 
 
+def project_centres(z, k, pose):
+    """Transport observed centre returns to terminal cells, retaining nearest optical depth."""
+    require(z.shape == (49, 30, 52), 'native grid')
+    require(np.allclose(pose[24:, :3, 3], 0, atol=1e-8, rtol=0), 'translation')
+    aligned = z.copy()
+    y, x = np.divmod(np.arange(1560), 52)
+    rays = np.stack([x*12+6, y*12+6, np.ones(1560)],-1) @ np.linalg.inv(k).T
+    for i in range(24,49):
+        if np.allclose(pose[i], np.eye(4), atol=1e-8, rtol=0):
+            continue
+        points = rays*z[i].reshape(-1,1) @ pose[i,:3,:3].T
+        q = points[points[:,2]>0] @ k.T
+        u,v = np.floor(q[:,:2]/q[:,2:]/12).astype(int).T
+        ok = (u>=0)&(v>=0)&(u<52)&(v<30)
+        depth = np.full((30,52),np.inf)
+        np.minimum.at(depth,(v[ok],u[ok]),q[ok,2])
+        aligned[i] = np.where(np.isfinite(depth),depth,0.)
+    return aligned
+
+
 def check_input(x, movement):
     cam = x['camera']
     require(cam.shape == (49, 4, 4) and np.isfinite(cam).all(), 'camera')
@@ -32,7 +52,6 @@ def check_input(x, movement):
             np.allclose(rot.transpose(0, 2, 1) @ rot, np.eye(3), atol=1e-5, rtol=0)
             and np.allclose(np.linalg.det(rot), 1., atol=1e-5, rtol=0), 'camera frame')
     pose = np.linalg.inv(cam[-1]) @ cam
-    require(np.allclose(pose[24:], np.eye(4), atol=1e-8, rtol=0), 'nonstationary history')
     require(movement.shape == (25, 2) and np.allclose(
         movement, np.arange(25)[:, None]/24*movement[-1], atol=1e-8, rtol=0), 'motion clock')
     # World planar coordinates are X and negative Z. Use the inverse camera linear map.
@@ -44,7 +63,7 @@ def check_input(x, movement):
             and np.isfinite(depth).all() and (depth >= 0).all()
             and np.array_equal(x['valid'], depth > 0), 'RGB-D calibration')
     return dict(k=k, pose=pose, basis=plane, action=plane @ movement[-1],
-                z=depth[:, 6::12, 6::12].copy())
+                z=project_centres(depth[:, 6::12, 6::12], k, pose))
 
 
 def weights(out, jobs):
