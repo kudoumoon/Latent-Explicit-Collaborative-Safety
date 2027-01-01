@@ -93,7 +93,10 @@ def main(out, run):
     models, pins = d.load(root,args[6:])
     require(pins == prior['models'] and len(models)==36, 'training identity')
     meta = r.m.check(cache, r.serve.s.CACHE)
-    panel = r.m._npz(cache/'panel.npz',meta['panel'],('ids','base','low','gap','RGB'))
+    require(d.digest(cache/'panel.npz') == meta['panel'], 'panel digest')
+    with np.load(cache/'panel.npz', allow_pickle=False) as src:
+        require(set(src.files)==set('base ids wide old gap low H Z RGB c16 counts'.split()), 'panel fields')
+        panel = {k:src[k] for k in ('ids','base','low','gap','RGB')}
     base, ids = panel['base'],panel['ids']
     family = r.c.old.FOLD
     allow = base == 'PASS'
