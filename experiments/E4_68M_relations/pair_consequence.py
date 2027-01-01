@@ -124,7 +124,7 @@ def predict(name,g,h,q,fold,l,r,t,known,extra,save):
         save[f'{name}_scale_{f}']=np.stack(stats)
         print(f,name,diag,flush=True)
         def apply(x,y):
-            left,right,c=logits(coef,x,None if single else y,l[~paired],r[~paired])
+            left,right,c=logits(coef,x,None if single else restricted(y,~paired),l[~paired],r[~paired])
             z=law(left,right,c)
             return np.exp(z-logsumexp(z,axis=-1,keepdims=True))
         results[~paired]=apply(end,change)
@@ -132,7 +132,7 @@ def predict(name,g,h,q,fold,l,r,t,known,extra,save):
             for key in ('off','shuffle'):
                 dst=save.setdefault(key,np.full_like(results,np.nan))
                 if key=='off':
-                    x,y=logits(coef,end,change,l[~paired],r[~paired])[:2]
+                    x,y=logits(coef,end,restricted(change,~paired),l[~paired],r[~paired])[:2]
                     z=law(x,y,0.)
                     dst[~paired]=np.exp(z-logsumexp(z,axis=-1,keepdims=True))
                 else:

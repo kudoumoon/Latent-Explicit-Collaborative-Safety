@@ -47,3 +47,22 @@ class TestPairLaw(unittest.TestCase):
         i[-1]=35
         with self.assertRaises((ValueError,RuntimeError,AssertionError)):
             c.edges(h,i)
+
+    def test_fold_prediction(self):
+        rng=np.random.default_rng(77)
+        g,h=rng.normal(size=(24,7,2)),rng.normal(size=(24,3))
+        fold=np.repeat(np.arange(4),6)
+        q=rng.normal(size=(8,7,2)).repeat(3,0)
+        l=np.arange(24)
+        r=l-l%3+(l+1)%3
+        y=rng.integers(0,4,size=(24,7))
+        state={}
+        c.predict('joint',g,h,q,fold,l,r,y,np.ones_like(y,bool),h.copy(),state)
+        np.testing.assert_allclose(state['joint'],state['shuffle'])
+        for f in range(4):
+            coef=state[f'joint_{f}']
+            end,change,_=c.design(g,h,q,l,r,fold!=f)
+            a,b,d=c.logits(coef,end,change,l,r)
+            for k,z in [('joint',d),('off',0.)]:
+                ref=softmax(c.law(a,b,z),-1)
+                np.testing.assert_allclose(state[k][fold==f],ref[fold==f])
