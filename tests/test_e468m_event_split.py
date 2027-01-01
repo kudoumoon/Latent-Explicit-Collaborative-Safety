@@ -15,6 +15,10 @@ class SplitTest(unittest.TestCase):
         self.y = g.random((6, 9)) > .7
         self.valid = np.ones((6, 8), bool)
 
+    def test_archive_names(self):
+        names = [key+suffix for key in es.ALL for suffix in ('', '_gate', '_pi', '_top', '_drop', '_joint', '_mixed')]
+        self.assertEqual(len(names), len(set(names)))
+
     def test_gradient(self):
         x, take = es.packed(self.x, self.r)
         aux = es.et.targets(x, self.w, self.prior, self.labels, self.valid, 'local')

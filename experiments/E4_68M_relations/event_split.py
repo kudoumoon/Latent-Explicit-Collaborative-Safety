@@ -21,7 +21,7 @@ ARMS = {
     'geometry': ('geometry', 'geometry'),
     'shift': ('global_mean', 'shift'),
     'motion_route': ('global_mean', 'motion'),
-    'local_gate': ('full', 'motion'),
+    'local_motion_route': ('full', 'motion'),
 }
 TRAIN = {**ARMS, **{name+'_plain': ARMS[name] for name in ('full', 'reverse', 'local', 'global')}}
 ALL = (*TRAIN, 'roll')
