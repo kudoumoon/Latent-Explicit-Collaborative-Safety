@@ -66,3 +66,18 @@ class FieldTest(unittest.TestCase):
         self.assertEqual(report['geometry']['first'], 0)
         v = z['full_cells']
         np.testing.assert_allclose(v[:, 0], v[:, 1]+v[:, 2], atol=1.e-10)
+
+    def test_transfer_scorer(self):
+        n = 12
+        r = np.random.default_rng(7202)
+        group = np.arange(n)//3
+        y = r.random((n, 34)) < .2
+        no = np.zeros_like(y)
+        s = dict(group=group, ids=np.arange(n), fold=group, component=group,
+                 linked=np.zeros(n, bool), active_block=y, fixed_block=no, contact=no,
+                 y=y, base=no, pre=no, coverage=~no)
+        x = {k: r.normal(size=(n+39, 34)) for k in (*m.ARMS, 'roll')}
+        values = m.transfer_scores(x)
+        report = m.ig.evaluate(s, values, np.zeros((n, 34, 3)))
+        self.assertEqual(report['changed'], n*34)
+        self.assertIn('roll', report['panel'])

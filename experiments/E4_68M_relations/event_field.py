@@ -147,6 +147,10 @@ def learn(z, geo, index, rows, pools, mass, fields, native, mask4, good):
             print(f, name, diag, flush=True)
             scores = z.setdefault(name, np.full((n, 34), np.nan))
             scores[val] = x[val[active]]@coef
+            if name == 'full':
+                # Additional deployment intervention required by the common transfer scorer.
+                rolled = z.setdefault('roll', np.full((n, 34), np.nan))
+                rolled[val] = x[val[active], :, :12]@coef[:12]+pools[2][val]@coef[12:]/norm[-1]
             if name in ('geometry', 'broadcast'):
                 continue
             w = coef[1+g.shape[-1]:].reshape(3, -1).T/norm[-1]
@@ -216,6 +220,10 @@ def measure(z, native, fields, truth, shared, mask, good, o):
     return report, pairs
 
 
+def transfer_scores(z):
+    return {k: z[k][39:] for k in (*ARMS, 'roll')}
+
+
 def main(out, data, bank, owner, exposure, site, moment, train, taps, cap, *batches):
     torch.set_num_threads(3)
     check(pinned(out, exposure) == eh.EXPOSURE and pinned(out, train) == ir.PINS['fit']
@@ -269,7 +277,7 @@ def main(out, data, bank, owner, exposure, site, moment, train, taps, cap, *batc
     with ig.pp.artifact(out, moment, eh.M64, 'predictions.npz') as m64:
         state = {k: m64[k] for k in (*o, 'group', 'base', 'pre', 'coverage')}
         check(all(np.array_equal(state[k], o[k][aux]) for k in o), 'transfer rows')
-        scores = {k: z[k][39:] for k in ARMS}
+        scores = transfer_scores(z)
         scores.update({'m64_'+k: m64[k] for k in ('gate', 'motion', 'geometry')})
     transfer = ig.evaluate(state, scores, action[39:])
     for k in scores:
