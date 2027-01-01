@@ -45,3 +45,20 @@ class FrozenDeployment(unittest.TestCase):
         obs = dict(z=rng.integers(0,10,(39,49,1560),dtype=np.uint8),
                    rgb=rng.integers(0,255,(39,49,1560,3),dtype=np.uint8))
         np.testing.assert_array_equal(dt.features(obs),dt.w.ap.measured(obs))
+
+    def test_transfer_panel_tail(self):
+        for n in [34,39,89]:
+            a,f,t = np.zeros((3,n,34),bool)
+            a[-1,:2] = True
+            f[-1,1:3] = True
+            t[-1,3] = True
+            z = dict(active_block=a,fixed_block=f,contact=t,baseline=a,reference=a,component=np.arange(n))
+            yes = np.ones_like(a)
+            self.assertEqual(dt.categories(z,yes),[1,1,1,34*n-4,1])
+            sub = dt.evaluate(z,{'plain':yes.astype(float)},np.ones(n,bool))['plain']
+            self.assertEqual(sub['extra'],[0,0,1,34*n-4,1])
+            self.assertEqual(sub['original'],[1,0,0,n-1,0])
+            if n<=39:
+                self.assertEqual(dt.categories(z,yes),dt.sd.categories(z,yes))
+        with self.assertRaises((ValueError,RuntimeError,AssertionError)):
+            dt.categories(z,yes[:39])

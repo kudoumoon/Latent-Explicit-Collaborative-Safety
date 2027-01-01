@@ -8,7 +8,7 @@ from scipy.special import expit, logsumexp
 import torch
 
 from . import single_direction as sd
-from .single_direction import w, PINS, transport_basis, categories, check
+from .single_direction import w, PINS, transport_basis, check
 from .leverage import pinned, digest, seal
 
 PARENT = '5fe0f0a8de700f109d0be1eb2aa826b9dc1b9847e35fc2b040685fbd22ec3832'
@@ -94,6 +94,12 @@ def score_one(x, valid, q, alt, g, rgbd, selectors, readers, fold):
                 result[key+'_mean'] = apply(avg)
                 result[key+'_roll'] = apply(x[shift[top]])
     return result
+
+
+def categories(z, yes):
+    a,f,t = (z[k] for k in ('active_block','fixed_block','contact'))
+    check(a.shape==f.shape==t.shape==yes.shape and not ((a|f)&t).any(),'category layout')
+    return [int((yes&m).sum()) for m in (a&~f, a&f, ~a&f, ~(a|f|t), t)]
 
 
 def evaluate(z, scores, rows):
