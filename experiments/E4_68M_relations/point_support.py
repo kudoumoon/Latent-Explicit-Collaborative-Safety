@@ -92,7 +92,8 @@ def learn(x, n, hist, target, status, joint):
     scaled = (x[:, keep]-mu)/std
     args = (scaled, group, start, target, w, status, local)
     res = minimize(objective, np.zeros(1+scaled.shape[1]), args=args, method='L-BFGS-B',
-                   jac=True, options=dict(maxiter=200, ftol=1.e-13, gtol=1.e-9))
+                   jac=True, options=dict(maxcor=32, maxiter=200, ftol=1.e-13, gtol=1.e-9))
+    print('optimization', res.nit, res.nfev, res.fun, np.linalg.norm(res.jac), res.message, flush=True)
     check(res.success and np.isfinite(res.x).all() and np.linalg.norm(res.jac) < 1.e-5,
           'nonconvergence '+str(res.message))
     coef = np.zeros(x.shape[1])
@@ -100,7 +101,7 @@ def learn(x, n, hist, target, status, joint):
     theta = np.r_[res.x[0]-mu @ coef[keep], coef]
     check(np.allclose(x @ coef+theta[0], scaled @ res.x[1:]+res.x[0], atol=1.e-9, rtol=1.e-9),
           'standardization')
-    return theta, dict(it=int(res.nit), value=float(res.fun), grad=float(np.linalg.norm(res.jac)),
+    return theta, dict(it=int(res.nit), calls=int(res.nfev), value=float(res.fun), grad=float(np.linalg.norm(res.jac)),
                        points=len(group), groups=len(w), labels=int((local > 0).sum()))
 
 
@@ -168,6 +169,7 @@ def train(z, arrays, arm, x, table, sites, held, loc):
             sample = ok[group]
             test = k[group[use]] == f
             check((arrays['fold'][h[ok]] != f).all() and (status[sample] >= -1).all(), 'train rows')
+            print('fit', arm, mode, f, flush=True)
             theta, spec = learn(design_x[sample], n[ok], h[ok], label[ok],
                                 status[sample], mode not in ('size', 'group'))
             weights.append(theta)
@@ -331,7 +333,7 @@ def main(out, data, bank, fit, site, review, owner, model, swaps):
     audit = json.loads(json.dumps(audit, default=lambda x: x.item(), allow_nan=False))
     seal(out, files=files, script=digest(Path(__file__)), bank=gf.BANK, fit=ge.FIT, review=ge.PIN,
          site=gf.sc.al.c.SITE, owner=OWNER, swaps=gf.sc.SWAPS, model=ge.base.MODEL,
-         seed=SEED, repeats=N, fits=fits, panels=panels, audit=audit, locations=location,
+         seed=SEED, repeats=N, maxcor=32, fits=fits, panels=panels, audit=audit, locations=location,
          scope='Offline development. Edit order native/only certified/drop certified. '
                'Labels certified, clear active, uncertain, background. Local order rows '
                'history, group index, certified count, clear count, probability. '
