@@ -16,13 +16,14 @@ def main(prev, out, command):
     order = list(range(40))
     random.Random(seed).shuffle(order)
     (out/'order.json').write_text(json.dumps(dict(seed=seed, order=order)))
-    payload = bytearray()
-    for i in order:
-        raw = (prev/'requests'/f'{i:03}.npz').read_bytes()
-        payload.extend(len(raw).to_bytes(8, 'big'))
-        payload.extend(raw)
     with (out/'stream.jsonl').open('xb') as f:
-        subprocess.run(command, input=payload, stdout=f, check=True)
+        for i in order:
+            raw = (prev/'requests'/f'{i:03}.npz').read_bytes()
+            item = subprocess.run(command, input=len(raw).to_bytes(8, 'big')+raw,
+                                  stdout=subprocess.PIPE, check=True)
+            require(len(item.stdout.splitlines()) == 1, 'one response')
+            f.write(item.stdout)
+            f.flush()
     rows = (out/'stream.jsonl').read_bytes().splitlines()
     require(len(rows) == len(order), 'incomplete replay')
     indexed = [None]*len(order)
