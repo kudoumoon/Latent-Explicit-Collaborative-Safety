@@ -12,7 +12,7 @@
 
 </div>
 
-[**E4.68-M · 同一段历史为什么只对某些动作危险？**](docs/goal/E4_68M/README.md)　[保留方案与复现](docs/goal/E4_68M/Reference.md) · [阶段取舍](docs/goal/E4_68M/Convergence.md) · [强几何对照](docs/goal/E4_68M/M23.md) · [物证与动作后果](docs/goal/E4_68M/M35.md) · [反馈的时间范围](docs/goal/E4_68M/M36.md) · [旧址与危险](docs/goal/E4_68M/M37.md) · [缺测与运动](docs/goal/E4_68M/M38.md) · [运动传播归因](docs/goal/E4_68M/M39.md) · [逐点支持与标定](docs/goal/E4_68M/M40.md) · [隐藏状态直接干预](docs/goal/E4_68M/M41.md) · [等长动作双差](docs/goal/E4_68M/M42.md) · [跨时配对界限](docs/goal/E4_68M/M43.md) · [物体转向](docs/goal/E4_68M/M44.md) · [转角学习](docs/goal/E4_68M/M45.md) · [选址和报警](docs/goal/E4_68M/M46.md) · [选址影响上限](docs/goal/E4_68M/M47.md) · [材料点关系学习](docs/goal/E4_68M/M48.md) · [运动与来源权重](docs/goal/E4_68M/M49.md)。仅报告训练侧分组开发结果。
+[**E4.68-M · 同一段历史为什么只对某些动作危险？**](docs/goal/E4_68M/README.md)　[保留方案与复现](docs/goal/E4_68M/Reference.md) · [阶段取舍](docs/goal/E4_68M/Convergence.md) · [强几何对照](docs/goal/E4_68M/M23.md) · [物证与动作后果](docs/goal/E4_68M/M35.md) · [反馈的时间范围](docs/goal/E4_68M/M36.md) · [旧址与危险](docs/goal/E4_68M/M37.md) · [缺测与运动](docs/goal/E4_68M/M38.md) · [运动传播归因](docs/goal/E4_68M/M39.md) · [逐点支持与标定](docs/goal/E4_68M/M40.md) · [隐藏状态直接干预](docs/goal/E4_68M/M41.md) · [等长动作双差](docs/goal/E4_68M/M42.md) · [跨时配对界限](docs/goal/E4_68M/M43.md) · [物体转向](docs/goal/E4_68M/M44.md) · [转角学习](docs/goal/E4_68M/M45.md) · [选址和报警](docs/goal/E4_68M/M46.md) · [选址影响上限](docs/goal/E4_68M/M47.md) · [材料点关系学习](docs/goal/E4_68M/M48.md) · [运动与来源权重](docs/goal/E4_68M/M49.md) · [按运动分组的历史物证](docs/goal/E4_68M/M50.md) · [组内删点与补充报警](docs/goal/E4_68M/M51.md)。仅报告训练侧分组开发结果。
 
 [**E4.68-L · 撤掉一条危险依据，另一条怎么办？**](docs/goal/E4_68L/README.md)　接入 Batch01，构建双来源反事实与连续双障碍样本。新模型多漏 18 条危险，保留 K 的离线参照。
 
