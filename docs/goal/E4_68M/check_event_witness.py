@@ -96,6 +96,8 @@ def main():
             [54,42,249,977,4], 'population')
     for k,i in [('baseline',7),('reference',8)]:
         require(counts(p['roster'],lambda x:x[i]) == p['outcomes'][k], k)
+    missed = [row[:2]+row[7:9] for row in p['roster'] if row[4] and not all(row[7:9])]
+    require(missed == [[10,0,0,0],[10,16,1,0],[10,22,0,1]], 'M23 HY and geometry overlap')
     arms = []
     for block,sha in p['pins'].items():
         job = 'w'+block+'1'
