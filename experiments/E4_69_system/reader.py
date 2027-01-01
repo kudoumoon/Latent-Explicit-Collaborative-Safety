@@ -53,13 +53,17 @@ def read(r, weights):
     obs = edges(p, bank)
     valid = bank.valid & obs.visibility.any(-1).all(1)
     recent = valid & bank.available[:, :, 3]
-    require(valid.any(), 'empty support domain')
     result = []
     for f in range(4):
         with np.load(weights/'fixed.npz') as par:
             fixed = float(t.tb.score_fixed(features, par, f)[0, 0])
         prob = {key: [] for key in ('zero', 'recent', 'geometry')}
         supports, offsets = [], []
+        if not valid.any():
+            result.append(dict(fold=f, fixed=fixed, zero=None, recent=None, geometry=None,
+                               seeds=prob, nomination=None, centres=0, recent_centres=0,
+                               supported=None, unavailable='no_shared_site'))
+            continue
         for seed in (6801, 6802, 6803):
             ck = torch.load(weights/f'geometry_{seed}_{f}.pt', weights_only=True, map_location='cpu')
             net = t.sf.tb.Transport('geometry').eval()
