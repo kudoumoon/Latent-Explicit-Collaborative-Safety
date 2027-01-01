@@ -17,7 +17,7 @@ def sample(rgb):
     return hashlib.sha256(rgb[6::12,6::12].tobytes()).digest()
 
 
-def main(root, jobs, out):
+def main(root, jobs, out, prep):
     pinned(root/'bench.py','ceb19c363fd2b7a087733aeea1e330728013fd5dda9659ec9c2722f60582040a')
     pinned(root/'index.csv','1ee9ae2a924a29c997b978701dd2e082dda2275a34511c5c163e49dfc905e75d')
     pinned(root/'SHA256SUMS','b97b75374193344deef9cb6e13e2f077dbfdde078d7ab2886ed138959cf59380')
@@ -32,7 +32,9 @@ def main(root, jobs, out):
     require(grid.shape == (195,49,30,52,3) and grid.dtype==np.uint8, 'M train roster')
     frames = (48,0,24,36,42)
     banks = {i:[hashlib.sha256(v.tobytes()).digest() for v in grid[:,i]] for i in frames}
+    roster = json.loads(pinned(old/'data/sensors/index.json',info['index']))
     profiles, evidence = {}, []
+    n = 0
     for name,expected in [('core',20),('c20',28),('paired',48),('continuous',12),('round4',112)]:
         count = Counter()
         groups = defaultdict(set)
@@ -53,12 +55,33 @@ def main(root, jobs, out):
                 history = bench['read_request'](uid,h)['rgb'] if name=='core' else None
                 for i in frames:
                     img = history[i] if history is not None else bench['read_rgbd'](uid,i,h,branch)[0]
+                    require(img.dtype==np.uint8 and img.ndim==3 and img.shape[2]==3,'image domain')
+                    if i == 48:
+                        count[str(img.shape[1])+'x'+str(img.shape[0])] += 1
+                    if img.shape != (360,624,3):
+                        candidates = []
+                        count['different_resolution'] += 1
+                        break
                     key = sample(img)
                     candidates = [j for j in candidates if banks[i][j]==key]
                     count['through_'+str(i)] += int(bool(candidates))
                     if not candidates:
                         break
-                evidence.append([uid,branch,h,i,candidates])
+                full = []
+                if name == 'core':
+                    with np.load(prep/'sensors'/f'{n:03}.npz') as new:
+                        require(np.array_equal(new['rgb'],history), 'core roster')
+                        for j in candidates:
+                            path = old/'data/sensors'/f'{j:03}.npz'
+                            pinned(path,roster[f'{j:03}'])
+                            with np.load(path) as src:
+                                same = {k:bool(np.array_equal(src[k],new[k])) for k in new.files}
+                                count['rgb49'] += int(same['rgb'])
+                                if all(same.values()):
+                                    full.append(j)
+                    count['exact_sensor'] += int(bool(full))
+                    n += 1
+                evidence.append([uid,branch,h,i,candidates,full])
         require(count['histories']==expected,'dispatch '+name)
         profiles[name]=dict(count)
         print(name,count,flush=True)
