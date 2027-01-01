@@ -22,13 +22,19 @@ class CalibratedTurn(unittest.TestCase):
         with self.assertRaisesRegex(Exception, 'ambiguous rotation'):
             tf.rotation_vector(p, np.zeros((3,4,3)), np.ones((3,4)))
 
-    def test_calibration_axis_equivariance(self):
-        rng = np.random.default_rng(55)
-        x = rng.normal(size=(13,3,3))
-        y = x[:, :1]*np.array([1.,.5,.25])[None,:,None]
-        basis = Rotation.from_rotvec([.1,.2,.3]).as_matrix()
-        full, diagonal, fixed = tf.calibrate(x, y)
-        np.testing.assert_allclose(full, tf.calibrate(x@basis, y@basis)[0], atol=1.e-12)
-        np.testing.assert_allclose(full, fixed, atol=1.e-12)
-        self.assertLess(np.linalg.norm(full@x-y), np.linalg.norm(diagonal@x-y))
-        self.assertEqual(np.linalg.matrix_rank(fixed), 1)
+    def test_collinear_targets_and_zero_angle_gradient(self):
+        import torch
+        xyz = np.array([[[1.,0.,0.], [2.,0.,0.], [3.,0.,0.]]])
+        v = np.array([[[0.,0.,.5], [0.,0.,.3], [0.,0.,.1]]])
+        past = xyz[:, None] @ tf.matrices(v) + .7
+        q, p = tf.centred_targets(xyz, past, np.ones((1,3), bool), [0])
+        twist = Rotation.from_rotvec([1.,0.,0.]).as_matrix()
+        aligned = q @ tf.matrices(v).swapaxes(-1,-2)
+        np.testing.assert_allclose(aligned @ twist.T, np.broadcast_to(p, q.shape), atol=1.e-12)
+        full, info = tf.calibrate(v, (q,p), False)
+        self.assertGreater(info['trace'][0][2], .01)
+        self.assertLess(info['trace'][-1][1], .001)
+        np.testing.assert_allclose(tf.exp_rotation(torch.tensor(v)), tf.matrices(v), atol=1.e-12)
+        fixed, spectrum = tf.compress(full, v)
+        self.assertGreater(spectrum[-1], spectrum[-2])
+        np.testing.assert_allclose(full@v, fixed@v, atol=1.e-10)

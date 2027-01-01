@@ -1,7 +1,7 @@
 """M45 OUT DATA M35FIT TRANSFER DENSITY IDENTITY CLOCK SITE CAP B1 B2 B9 B10.
 
-Reconstruct each outer fold separately. Calibration targets are rotations
-estimated from training material coordinates only.
+Reconstruct each outer fold separately. Calibrate on observed, centred
+material relationships in training folds.
 """
 import json
 from pathlib import Path
@@ -46,27 +46,61 @@ def matrices(vectors):
     return Rotation.from_rotvec(vectors.reshape(-1, 3)).as_matrix().reshape(*vectors.shape, 3)
 
 
-def calibrate(x, y):
-    """Ridge per history and instant, sharing a time map across spatial axes."""
-    check(x.shape == y.shape == (len(x), 3, 3) and len(x) > 0 and np.isfinite([x,y]).all(),
-          'rotation targets')
-    xx = (x @ x.swapaxes(1, 2)).mean(0)/3.
-    yx = (y @ x.swapaxes(1, 2)).mean(0)/3.
-    matrix = np.linalg.solve(xx+RIDGE*np.eye(3), yx.T).T
-    diagonal = np.diag(np.diag(yx)/(np.diag(xx)+RIDGE))
-    # Best fixed temporal direction, estimated only from this outer training set.
-    _, axes = np.linalg.eigh((y @ y.swapaxes(1, 2)).sum(0))
-    rankone = np.outer(axes[:, -1], axes[:, -1]) @ matrix
-    return matrix, diagonal, rankone
-
-
-def teachers(point, past, mask, train):
-    result = []
-    for h in train:
+def centred_targets(point, past, mask, indices):
+    """Constrain identifiable directions without choosing an arbitrary twist."""
+    size = int(mask[indices].sum(-1).max())
+    q = np.zeros((len(indices), 3, size, 3))
+    p = np.zeros((len(indices), 1, size, 3))
+    for i, h in enumerate(indices):
         m = mask[h]
-        p = point[h, m]
-        result.append(rotation_vector(p, past[h][:, m]-p, np.ones((3, len(p)))))
-    return np.stack([v for v, _ in result]), min(q for _, q in result)
+        current = point[h, m]
+        history = past[h][:, m]
+        current = current-current.mean(0)
+        scale = np.linalg.norm(current)
+        check(np.isfinite(scale) and scale > 0., 'empty target spread')
+        p[i, 0, :len(current)] = current/scale
+        q[i, :, :len(current)] = (history-history.mean(1, keepdims=True))/scale
+    check(np.isfinite(q).all(), 'invalid observations')
+    return q, p
+
+
+def exp_rotation(v):
+    a, b, c = v.unbind(-1)
+    z = torch.zeros_like(a)
+    skew = torch.stack((z, -c, b, c, z, -a, -b, a, z), -1).unflatten(-1, (3,3))
+    return torch.matrix_exp(skew)
+
+
+def calibrate(x, targets, diagonal):
+    past, current = map(torch.from_numpy, targets)
+    source = torch.from_numpy(x)
+    beta = torch.nn.Parameter(source.new_zeros(3 if diagonal else (3, 3)))
+    optimiser = torch.optim.LBFGS([beta], max_iter=64, line_search_fn='strong_wolfe',
+                                  tolerance_grad=1.e-8, tolerance_change=1.e-11)
+    trace = []
+
+    def closure():
+        optimiser.zero_grad(set_to_none=True)
+        matrix = beta.diag() if diagonal else beta
+        r = exp_rotation(matrix @ source)
+        alignment = (past @ r.transpose(-1,-2)-current).square().sum((-1,-2)).mean()
+        loss = alignment+RIDGE*beta.square().sum()
+        loss.backward()
+        trace.append([loss.item(), alignment.item(), beta.grad.norm().item()])
+        return loss
+
+    optimiser.step(closure)
+    closure()
+    check(np.isfinite(trace).all() and trace[-1][0] <= trace[0][0]+1.e-11, 'calibration')
+    matrix = beta.diag() if diagonal else beta
+    return matrix.detach().numpy(), dict(trace=trace, iterations=optimiser.state[beta]['n_iter'])
+
+
+def compress(matrix, x):
+    predicted = matrix @ x
+    values, axes = np.linalg.eigh((predicted @ predicted.swapaxes(1, 2)).sum(0))
+    check(values[-1]-values[-2] > 1.e-10*values[-1], 'rank one projection not unique')
+    return np.outer(axes[:, -1], axes[:, -1]) @ matrix, values.tolist()
 
 
 def checkpoints(identity, density, fold, dev):
@@ -141,15 +175,17 @@ def fit(point, vectors, previous, weight, valid, fold, past, mask):
             train = np.flatnonzero(fold[:39] != k)
             test = np.flatnonzero(fold == k)
             x = vectors[arm, k][train]
-            y, ratio = teachers(point, past, mask, train)
-            full, diag, rankone = calibrate(x, y)
+            targets = centred_targets(point, past, mask, train)
+            full, record = calibrate(x, targets, False)
+            diag, simple = calibrate(x, targets, True)
+            rankone, spectrum = compress(full, x)
             corrected[test] = full @ raw[test]
             separate[test] = diag @ raw[test]
             single[test] = rankone @ raw[test]
             reports[f'{arm}_{k}'] = dict(train=train.tolist(), apply=test.tolist(),
                                          matrix=full.tolist(), diagonal=diag.tolist(),
                                          rankone=rankone.tolist(),
-                                         min_ratio=ratio, train_mse=float(np.mean((full@x-y)**2)))
+                                         full=record, separate=simple, spectrum=spectrum)
             auxiliary[f'{arm}_{k}_train'] = x
         for mode, v in [('mirror', np.zeros_like(raw)), ('raw', raw), ('uniform', np.stack(uniform)),
                         ('diagonal', separate), ('rankone', single),
@@ -185,6 +221,7 @@ def main(out, data, oldfit, reference, density, identity, clock, site, cap, *bat
     point = al.c.ray.estimate(dict(inputs, valid=inputs['z'] > 0)).point
     vectors, replay, minimum = reconstruct(public, point, (cap, *batches), nets, vote, params,
                                            valid, fold, previous, saved, dev)
+    torch.set_num_threads(2)
     results, reports, aux = fit(point, vectors, previous, saved, valid, fold, past, mask)
     files = {'cases.npz': save(out, 'cases.npz', ids=ids, fold=fold, valid=valid, **results),
              'training.npz': save(out, 'training.npz', **aux)}
