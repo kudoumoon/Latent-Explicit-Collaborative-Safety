@@ -249,7 +249,7 @@ def main(out, data, bank, owner, exposure, site, moment, train, taps, previous, 
     transfer = ig.evaluate(state, scores, action[39:])
     for k in scores:
         z['quota_'+k] = state['quota_'+k]
-    transfer['micron'] = es.equal_length(state, action[39:], scores)
+    transfer['micron'] = s.es.equal_length(state, action[39:], scores)
     curves = dict(f3=er.by_component(dict(family=z['family'][:39], active_block=z['active_block'][:39]),
                                      {k: z[k][:39] for k in ALL}),
                   transfer=er.by_component(dict(family=z['family'][39:], active_block=z['active_block'][39:]),

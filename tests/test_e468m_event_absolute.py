@@ -60,3 +60,12 @@ class AbsoluteTest(unittest.TestCase):
         np.testing.assert_allclose(z['static_cells'][:, :, 0], z['static_cells'][:, :, 1])
         np.testing.assert_array_equal(z['global_response'], 0.)
         np.testing.assert_array_equal(z['geometry_top'][fold[:39] == 0], -1)
+
+
+    def test_entry_globals(self):
+        import builtins
+        import dis
+        for op in dis.get_instructions(m.main):
+            if op.opname == 'LOAD_GLOBAL':
+                self.assertTrue(op.argval in vars(m) or hasattr(builtins, op.argval), op.argval)
+        self.assertTrue(callable(m.s.es.equal_length))
