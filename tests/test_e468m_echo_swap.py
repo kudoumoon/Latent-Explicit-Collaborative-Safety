@@ -31,3 +31,17 @@ class EchoTest(unittest.TestCase):
                               np.zeros((3, 1, 3)), np.zeros((3, 1)),
                               np.zeros((2, 1, 3)), np.zeros((2, 1, 3)))[0]
         np.testing.assert_array_equal(echo[:, 0], echo[:, 1])
+
+    def test_stable_projection(self):
+        k = np.array([[384., 0., 317.], [0., 350., 182.], [0., 0., 1.]])
+        uv = np.array([[6., 6., 1.], [618., 6., 1.], [18., 354., 1.]])
+        x = (uv@np.linalg.inv(k).T)*1.7
+        for step in (-np.inf, np.inf):
+            grid = es.cell(np.nextafter(x, step), k, np.array([52, 30]), True)
+            np.testing.assert_array_equal(grid, [[0, 0], [51, 0], [1, 29]])
+        z = np.full((30, 52), 1.7)
+        np.testing.assert_array_equal(es.response(x, grid, z), [1, 0, 0])
+        z[1, 1] = 0.
+        np.testing.assert_array_equal(es.response(x, grid, z), [0, 0, 0])
+        x[1, 0] -= 1e-8
+        self.assertEqual(es.cell(x, k, np.array([52, 30]), True)[1, 0], 50)

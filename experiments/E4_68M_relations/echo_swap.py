@@ -36,10 +36,106 @@ def bank_inputs(data, old, cache, loc, ch, pref):
     return table, hit, fields, truth, test, pointers
 
 
-def learn(table, hit, fields, truth, test, pointers, pref):
+def cell(points, k, width, stable):
+    uv = points @ k.T
+    coord = (uv[:, :2]/np.where(uv[:, 2:] > 0., uv[:, 2:], 1.)-6.)/12.
+    if stable:
+        centre = np.rint(coord)
+        coord = np.where(np.abs(coord-centre) <= 64*np.finfo(float).eps*width, centre, coord)
+    return np.floor(coord).astype(int)
+
+
+def response(points, uv, depth):
+    u, v = uv.T
+    valid = ((points[:, 2] > 0) & (u >= 0) & (u+1 < depth.shape[1])
+             & (v >= 0) & (v+1 < depth.shape[0]))
+    x = np.where(valid, u, 0)[:, None]+np.array([0, 1, 0, 1])
+    y = np.where(valid, v, 0)[:, None]+np.array([0, 0, 1, 1])
+    z = depth[y, x]
+    ok = valid & (z > 0).all(1)
+    d = z-points[:, 2:3]
+    return np.select([ok & (np.abs(d) <= .02).any(1), ok & (d > .02).all(1)], [1, -1], default=0)
+
+
+def stable_echo(table, fields, view, public, ids, cache, pointers, ch):
+    changes = np.zeros((2, 3), int)
+    result = np.empty_like(fields[0])
+    off = cache['hy_offset']
+    mismatches = 0
+    raw_count = 0
+    begin = 0
+    legacy, sites, fold = ch['replies'], ch['sites'], cache['fold']
+    reverse = np.r_[3:-1:-1, 7:3:-1, 17:7:-1]
+    held = np.empty_like(legacy)
+    for slot, (i, f) in enumerate(cache['index']):
+        where = np.where((table[:, 0] == i) & (table[:, 1] == f))[0]
+        if not len(where):
+            continue
+        loc = table[where, 2]
+        k = public['k'][ids[i]].astype(float)
+        depth = public['z'][ids[i]].astype(float)
+        check(np.array_equal(k[2], [0., 0., 1.]), 'axial depth')
+        path = hc.history(view.point[i, loc], off[slot][:, loc].astype(float))
+        clean = np.empty((2, 4, len(where), 18), np.int8)
+        index = 0
+        for j, (a, b) in enumerate(zip(hc.LAGS, hc.LAGS[1:])):
+            ticks = hc.times(a, b)
+            for lag, rev in zip(ticks, ticks[::-1]):
+                q = (lag-a)/(b-a)
+                lo, hi = path[:, j], path[:, j+1]
+                xyz = (lo+q*(hi-lo)).reshape(-1, 3)
+                uv = cell(xyz, k, np.array(depth.shape[:0:-1]), True)
+                stale = ((1.-q)*lo+q*hi).reshape(-1, 3)
+                grid = cell(stale, k, 52, False)
+                unsnapped = cell(xyz, k, 52, False)
+                vals = [response(z, g, depth[48-lag]) for z, g in
+                        ((stale, grid), (xyz, unsnapped), (xyz, uv))]
+                for pos, (l, r) in enumerate(((grid, unsnapped), (unsnapped, uv))):
+                    changes[pos] += [(l != r).any(1).sum(), ((vals[pos] == 0) !=
+                                     (vals[pos+1] == 0)).sum(), (vals[pos] != vals[pos+1]).sum()]
+                check(np.array_equal(uv.reshape(4, -1, 2)[1],
+                                     np.column_stack([loc % 52, loc//52])), 'camera index')
+                for t, when in enumerate((lag, rev)):
+                    clean[t, :, :, index] = response(xyz, uv, depth[48-when]).reshape(4, -1)
+                index += 1
+        check(np.array_equal(clean[0, 1], clean[1, 1][:, np.r_[3:-1:-1, 7:3:-1, 17:7:-1]]),
+              'static path clock')
+        result[where] = np.stack([(clean[..., a:b] == v).mean(-1)
+                                  for a, b in ((0, 4), (4, 8), (8, 18))
+                                  for v in (1, -1)], -1).transpose(2, 0, 1, 3).reshape(len(loc), 2, -1)
+        if fold[i] == f:
+            take = np.flatnonzero(sites[:, 0] == i)
+            held[:, :, take] = clean[:, :, np.searchsorted(loc, sites[take, 1])]
+            # Check every legacy static return against the unsnapped grid calculation.
+            x = view.point[i, sites[take, 1]].astype(float)
+            idx = 0
+            for a, b in zip(hc.LAGS, hc.LAGS[1:]):
+                ticks = hc.times(a, b)
+                for lag, rev in zip(ticks, ticks[::-1]):
+                    q = (lag-a)/(b-a)
+                    qr = (rev-a)/(b-a)
+                    p, r = (1-q)*x+q*x, (1-qr)*x+qr*x
+                    u, v = (cell(z, k, depth.shape[-1], False) for z in (p, r))
+                    first = response(p, u, depth[48-lag])
+                    other = response(r, v, depth[48-lag])
+                    check(np.array_equal(first, legacy[0, 1, take, idx]) and
+                          np.array_equal(other, legacy[1, 1, take, reverse[idx]]), 'raw static')
+                    raw_count += int((first != other).sum())
+                    mismatches += int(((first != other) & (u == v).all(1)).sum())
+                    idx += 1
+        begin += len(where)
+    check(begin == len(table) and np.array_equal(result[:, 0, 6:12], result[:, 1, 6:12]), 'invariant')
+    return result, held, dict(transition=changes.tolist(), raw_mismatch=raw_count, same_cell=mismatches,
+                              changed=(held != legacy).sum((2, 3)).tolist(),
+                              static_feature_rows=int((fields[0][:, 0, 6:12] !=
+                                                       fields[0][:, 1, 6:12]).any(1).sum()))
+
+
+def learn(table, hit, fields, truth, test, pointers, pref, stable):
     h, k, p = table.T
     echo = fields[0]
-    check(np.array_equal(echo[:, 0, 6:12], echo[:, 1, 6:12]), 'static echo invariant')
+    if stable:
+        check(np.array_equal(echo[:, 0, 6:12], echo[:, 1, 6:12]), 'static echo invariant')
     values = {m: np.full((len(h), 4), np.nan) for m in ('echo', 'clock', 'refit')}
     fits, out = [], {}
     for f in range(4):
@@ -51,14 +147,20 @@ def learn(table, hit, fields, truth, test, pointers, pref):
         fits.append(log)
         for tag, arr in zip(('center', 'scale', 'coef'), (c, s, w)):
             out[f'refit_{f}_{tag}'] = arr
+        if stable:
+            center, scale, coef, log = pp.fit(echo[train, 0], h[train], a, b)
+            fits.append(log)
+            for tag, arr in zip(('center', 'scale', 'coef'), (center, scale, coef)):
+                out[f'echo_{f}_{tag}'] = arr
         for m, scores in values.items():
             if m != 'refit':
-                c, s, w = (pref[f'echo_{f}_{t}'] for t in ('center', 'scale', 'coef'))
+                c, s, w = ((out if stable else pref)[f'echo_{f}_{t}'] for t in ('center', 'scale', 'coef'))
             else:
                 c, s, w = (out[f'refit_{f}_{t}'] for t in ('center', 'scale', 'coef'))
             x = echo[infer, int(m != 'echo')]
             scores[infer] = np.column_stack([np.ones(len(x)), (x-c)/s])@w.T
-    check(np.array_equal(values['echo'][test], pref['echo_scores']), 'M58 exact scores')
+    if not stable:
+        check(np.array_equal(values['echo'][test], pref['echo_scores']), 'M58 exact scores')
     scores = {m: a[pointers] for m, a in values.items()}
     shifted = scores['echo'].copy()
     for i in np.unique(h[pointers]):
@@ -119,13 +221,13 @@ def sparse_reader(ch, old, ctx):
     return read, source
 
 
-def experiments(scores, out, ch, pref, old, ctx):
+def experiments(scores, out, ch, pref, old, ctx, stable):
     pairs, sites, back = ch['pairs'], ch['sites'], ch['back']
     events = ch['segments'].any(1).T
     hist = pairs[:, 0]
     pool = (~events).any(1)
     read, source = sparse_reader(ch, old, ctx)
-    ref = pref['echo_raw_drop']
+    ref = preference(scores['echo'], back, events)[1] if stable else pref['echo_raw_drop']
     tie = np.random.default_rng(5901).permutation(len(hist))
     drops = dict(base=np.zeros_like(ref), pool=pool)
     for m, s in scores.items():
@@ -147,7 +249,7 @@ def experiments(scores, out, ch, pref, old, ctx):
         risk, alert = read(drop)
         out[m] = alert
         out[m+'_risk'] = risk
-        if m in ('echo', *pp.LAWS):
+        if m in pp.LAWS or (m == 'echo' and not stable):
             key = m+'_raw'
             check(np.array_equal(pref[key], alert) and np.array_equal(pref[key+'_risk'], risk),
                   'readout '+m)
@@ -216,14 +318,29 @@ def main(out, data, address, bank, transfer, density, owner, site, challenge, pr
           pp.artifact(out, challenge, pp.CHALLENGE, 'predictions.npz') as ch,
           pp.artifact(out, pref, PREF, 'predictions.npz') as prev):
         inputs = bank_inputs(data, old, cache, loc, ch, prev)
-        scores, fits, z = learn(*inputs, prev)
-        coverage = experiments(scores, z, ch, prev, old, hc.ae.ct.sc.sw.context(out, ref, density, old))
-    files = {'predictions.npz': save(out, 'predictions.npz', **z)}
+        ctx = hc.ae.ct.sc.sw.context(out, ref, density, old)
+        ids, public = hc.ae.ct.al.c.ir.public_inputs(data)
+        sub = {k: v[ids] for k, v in public.items()}
+        view = hc.ae.ct.al.c.ray.estimate(dict(sub, valid=sub['z'] > 0))
+        clean, held, audit = stable_echo(inputs[0], inputs[2], view, public, ids, cache,
+                                         inputs[-1], ch)
+        files, report, fits, coverage = {}, {}, {}, {}
+        for stable, tag in enumerate(('legacy', 'stable')):
+            if stable:
+                inputs[2][0] = clean
+            scores, fits[tag], z = learn(*inputs, prev, stable)
+            coverage[tag] = experiments(scores, z, ch, prev, old, ctx, stable)
+            if stable:
+                z.update(clean=clean, held=held, table=inputs[0])
+            name = tag+'.npz'
+            files[name] = save(out, name, **z)
     with load(out, owner, OWNER) as o:
-        report = assess(z, o)
+        for tag in ('legacy', 'stable'):
+            with np.load(out/(tag+'.npz')) as record:
+                report[tag] = assess(dict(record), o)
     seal(out, files=files, script=digest(Path(__file__)), address=hc.ADDRESS, bank=hc.sc.gf.BANK,
          owner=OWNER, transfer=hc.ae.ct.PINS['fit'], density=hc.ae.ct.al.transfer.PINS['density'],
-         site=pp.SITE, challenge=pp.CHALLENGE, pref=PREF, fits=fits, coverage=coverage, **report,
+         site=pp.SITE, challenge=pp.CHALLENGE, pref=PREF, fits=fits, coverage=coverage, audit=audit, **report,
          scope='Development only. Random rows: danger/free/contact removed, symmetric edit difference. '
          'Cases: id, action, support, changed inputs/picks/mask, removals, random and strata counts.')
 
