@@ -1,0 +1,55 @@
+"""Decision at a certified deadline. One stream of paid, causal measurements."""
+from time import perf_counter_ns
+
+import numpy as np
+
+from . import arc
+from .renewal import c,d,renew,require,seg
+
+
+def adaptive(job,state,read,fail=0):
+    q,length,axis,past,order,cover = state
+    require(fail in (0,2,3) and (q<.675 or q==.75),'dispatch')
+    scans,trace = [(0.,past)],[]
+    t = q-.125
+    for j in (1,2,3):
+        count = (64 if q==.75 else 16) if j==1 else 24
+        cols = order[:count]
+        obs = read(t,q,cols)
+        begin = perf_counter_ns()
+        budget = 1000*(q-t)
+        expired = dict(state='UNKNOWN',contact=False,more=False)
+        next_q = None
+        if fail==j:
+            out = expired.copy()
+        else:
+            angle = d.THETA[cols]
+            scans.append((t,renew.CAMERA+obs[:,None]*np.c_[np.sin(angle),np.cos(angle)]))
+            if j==1:
+                base = c.infer(job,cols,obs)
+                state1,tag = arc.update(base,arc.revisit(base,job,cols,obs),'gentle')
+                out = dict(state=state1,contact=bool(tag),more=False)
+                if state1=='UNKNOWN' and q<.675:
+                    # Both tests use only the first measurement and precomputed departure grids.
+                    for target in (.735,.70):
+                        out = renew.certify(scans,axis,length,q,target,*cover[q,target],seg.expiry.HALF)
+                        if out['more'] or out['state']!='UNKNOWN':
+                            if out['more']:
+                                next_q = target
+                            break
+            else:
+                target = .75 if j==2 else None
+                out = renew.certify(scans,axis,length,q,target,*cover[q,target],seg.expiry.HALF)
+                if out['more']:
+                    next_q = target
+        ms = (perf_counter_ns()-begin)*1e-6
+        if ms>budget or j==fail:
+            out,next_q = expired.copy(),None
+        trace.append(dict(**out,t=t,q=q,count=count,ms=ms,forced=j==fail,next_q=next_q))
+        if next_q is None:
+            return trace
+        if j==1:
+            lag = .010 if next_q==.735 else .025
+        require(next_q-lag>q,'must book after current decision')
+        t,q = next_q-lag,next_q
+    raise RuntimeError('unfinished schedule')
