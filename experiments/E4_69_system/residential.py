@@ -67,7 +67,7 @@ def build(x):
 
 
 def worker(folder, entry='reader.learn_profile'):
-    require(entry in ('reader.learn_profile', 'reader.time_pair'), 'entry')
+    require(entry in ('reader.learn_profile', 'reader.time_pair', 'reader.uniform'), 'entry')
     env = Path(sys.executable).parents[1]
     package = Path(__file__).resolve().parent
     require((env/'bin/python').exists(), 'environment')
