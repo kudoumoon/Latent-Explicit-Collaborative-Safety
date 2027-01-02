@@ -66,7 +66,7 @@ def forecast(keys, early, grams, scores, y):
         for name,v in result.items():
             models.setdefault(name,np.full(len(keys),np.nan))[te] = v
         support.append(dict(held=te.tolist(),train=tr.tolist(),by_length=[
-            dict(n=int((keys[tr,2]==j).sum()),target=float(level[np.where(keys[:,2]==j)[0]]))
+            dict(n=int((keys[tr,2]==j).sum()),target=float(y[tr[keys[tr,2]==j]].mean()))
             for j in range(3)]))
     return models,support
 
