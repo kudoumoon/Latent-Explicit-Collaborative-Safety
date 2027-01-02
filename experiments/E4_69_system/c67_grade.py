@@ -17,7 +17,7 @@ def world(k, pose, pixel, z):
     return pose[:3, :3] @ (np.linalg.solve(k, pixel)*z) + pose[:3, 3]
 
 
-def receipt(row, pack, meta, note, key):
+def receipt(row, pack, meta, note, key, *, audit=False):
     i = row['i']
     require((i//4, i//2%2, i%2, note['label']) ==
             (key['group'], key['history'], key['action'], key['truth']), 'case')
@@ -80,10 +80,16 @@ def receipt(row, pack, meta, note, key):
                        all_nearest=float(distance.min()),
                        owner_nearest=float(distance[mask].min()) if mask.any() else None,
                        nominations={a: evaluate(sites) for a,sites in addresses.items()})
+        if audit:
+            same = [int(q) for q in patch if mask[q]]
+            summary['scope'] = dict(best_patch=float(distance[patch].min()),
+                                    best_on_part=min((float(distance[j]) for j in same), default=None),
+                                    best_id=int(patch[int(distance[patch].argmin())]),
+                                    visible_first_index=int(distance.argmin()))
         return summary
 
 
-def main(out, bank, root, sealed):
+def main(out, bank, root, sealed, *, audit=False):
     require((sealed/'exit').read_text().strip()=='0', 'unsealed')
     hashes = {x[66:]:x[:64] for x in (sealed/'payload.sha256').read_text().splitlines()}
     blob = checked((sealed/'questions.json').read_bytes(), hashes['questions.json'])
@@ -109,13 +115,27 @@ def main(out, bank, root, sealed):
                 i = row['i']
                 if i//4==g:
                     require(notes[i%4]['i']==i%4, 'order')
-                    grades.append(receipt(row, pack, proof, notes[i%4], keys[i]))
+                    grades.append(receipt(row, pack, proof, notes[i%4], keys[i], audit=audit))
                     print(i, 'verified', flush=True)
     require(len(grades)==16, 'coverage')
+    if audit:
+        ledger = Path('docs/goal/E4_69/results/c67/labels.json')
+        original = json.loads(checked(ledger.read_bytes(),
+            '114df3d50c09399e4164cec21872a7b47b5229c0f749ab93e788b59aa4685a0c'))
+        scope = {row['i']:row.pop('scope') for row in grades if 'scope' in row}
+        require(grades==original['rows'] and len(scope)==8, 'audit discrepancy')
+        with (out/'scope.json').open('x') as f:
+            json.dump(scope, f, allow_nan=False)
+        return
     with (out/'labels.json').open('x') as f:
         json.dump(dict(sha256=hashlib.sha256(blob).hexdigest(), rows=grades),
                   f, allow_nan=False, separators=(',', ':'))
 
 
 if __name__ == '__main__':
-    main(*map(Path, sys.argv[1:]))
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument('paths', nargs=4, type=Path)
+    parser.add_argument('--audit', action='store_true')
+    args = parser.parse_args()
+    main(*args.paths, audit=args.audit)
