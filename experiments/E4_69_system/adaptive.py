@@ -7,7 +7,7 @@ from . import arc
 from .renewal import c,d,renew,require,seg
 
 
-def adaptive(job,state,read,fail=0,*,bounded_stop=False,simple=False):
+def adaptive(job,state,read,fail=0,*,bounded_stop=False,simple=False,first_cols=None):
     q,length,axis,past,order,cover = state
     require(fail in (0,2,3) and (q<.675 or q==.75),'dispatch')
     scans,trace = [(0.,past)],[]
@@ -15,6 +15,13 @@ def adaptive(job,state,read,fail=0,*,bounded_stop=False,simple=False):
     for j in (1,2,3):
         count = (64 if q==.75 else 16) if j==1 else 24
         cols = order[:count]
+        if j == 1 and first_cols is not None:
+            cols = first_cols
+            count = len(cols)
+            require(cols.ndim == 1 and cols.dtype.kind in 'iu'
+                    and count in ((64,) if q == .75 else (4, 16))
+                    and len(np.unique(cols)) == count
+                    and np.all((cols >= 0) & (cols < len(d.THETA))), 'first scan')
         obs = read(t,q,cols)
         begin = perf_counter_ns()
         budget = 1000*(q-t)
