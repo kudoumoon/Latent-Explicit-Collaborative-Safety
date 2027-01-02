@@ -13,6 +13,16 @@ class StaticPrefix:
     start: float
     pixel: int | None
 
+    def __post_init__(self):
+        if (not isinstance(self.scope, str) or not self.scope
+                or type(self.start) not in (float, int)):
+            raise ValueError("invalid prefix")
+        if self.pixel is None:
+            if self.start != np.inf:
+                raise ValueError("missing witness")
+        elif type(self.pixel) is not int or self.pixel < 0 or not np.isfinite(self.start):
+            raise ValueError("invalid witness")
+
     def supports(self, scope, length, *, applicable):
         if (self.scope != scope or type(applicable) is not bool
                 or not np.isfinite(length) or length <= 0):
