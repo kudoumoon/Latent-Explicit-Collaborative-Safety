@@ -36,3 +36,16 @@ class Coordination(unittest.TestCase):
                 choose(True, h)
         with self.assertRaises(ValueError):
             choose(False, None, 99)
+
+    def test_combination_does_not_displace_short_lists(self):
+        from wms.coordination import combine
+        g = list(range(64))
+        h = g[:32] + list(range(61, 93))
+        prev = Feedback('a', 1, 'possible', (0., 1., 1.))
+        for alert, n in ((True, 48), (False, 64)):
+            out = combine('a', 2, g, h, prev, alert=alert)
+            self.assertEqual(len(set(out)), n)
+            self.assertTrue(set(g[:40] + h[:40]) <= set(out))
+        self.assertEqual(combine('a', 2, g, g, None, alert=False), g[:40])
+        with self.assertRaises(ValueError):
+            combine('b', 2, g, h, prev, alert=False)

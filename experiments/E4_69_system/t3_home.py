@@ -7,7 +7,7 @@ import sys
 
 import numpy as np
 
-from wms.coordination import Feedback, decide, order
+from wms.coordination import Feedback, combine, decide, order
 from wms.v4 import Movement, Proof, SpatialMemoryV4
 from . import corridor as c, v2_sources
 from .window import require, checked, write
@@ -22,6 +22,17 @@ ARMS = {
     'core': (None, 'G', False, 32), 'small_H': (None, 'H', False, 40),
     'small_G': (None, 'G', False, 40), 'full_H': (None, 'H', False, 64),
     'full_G': (None, 'G', False, 64), 'full_S': (None, 'S', False, 64),
+}
+
+
+UNION = {
+    'both': ('hy', 'H', True, 'conflict'), 'geo_gate': ('geometry', 'H', True, 'conflict'),
+    'union': (None, 'H', True, 'union'), 'expand': (None, 'H', True, 'possible'),
+    'geo': ('geometry', 'G', True, 'conflict'), 'wrong': ('shifted', 'X', True, 'conflict'),
+    'spatial': ('geometry', 'S', True, 'conflict'), 'mixed48': (None, 'H', True, 'fixed48'),
+    'G48': (None, 'G', True, 'fixed48'), 'H48': (None, 'onlyH', True, 'fixed48'),
+    'S48': (None, 'onlyS', True, 'fixed48'),
+    **{k:ARMS[k] for k in ('full_G','full_H','full_S','small_H','small_G')},
 }
 
 
@@ -94,11 +105,16 @@ def replay(key, risk, source, feedback, fixed, k, origin, motion, sensor):
     rows = []
     for tick in range(1, 18):
         pose, plans, capture = sensor(tick)
-        frame = plans[source]
+        frame = plans[source.removeprefix("only")]
         priority = hint if feedback else None
         target = reproject(priority, pose, k)
-        cols = order(key, tick, frame[:32], frame[32:], alert=risk, previous=priority,
-                     revisit=target, fixed=fixed)
+        if isinstance(fixed, str):
+            target = None
+            geo = frame if source.startswith("only") else plans["G"]
+            cols = combine(key, tick, geo, frame, priority, alert=risk, mode=fixed)
+        else:
+            cols = order(key, tick, frame[:32], frame[32:], alert=risk, previous=priority,
+                         revisit=target, fixed=fixed)
         z = capture(cols)
         prev, hint, answer, arrivals, ref = observe(
             bank, key, tick, z, cols, pose, k, origin, motion, prev)
@@ -110,7 +126,7 @@ def replay(key, risk, source, feedback, fixed, k, origin, motion, sensor):
     return rows
 
 
-def predict(out, root, bank, sealed):
+def predict(out, root, bank, sealed, arms=ARMS):
     # Only C53 orders and signal values are passed on. No scoring labels.
     bookings = c.bookings(bank)
     jobs = json.loads(Path('docs/goal/E4_69/results/c53/jobs.json').read_bytes())['runs']
@@ -139,14 +155,17 @@ def predict(out, root, bank, sealed):
                 plans.update(S=windows['spread'][t-1], X=windows['multi_shifted'][t-1])
                 cached[t] = plans
             return poses[t], cached[t], lambda cols: zs[t][:, cols]
-        for arm, (gate, site, fb, fixed) in ARMS.items():
+        for arm, (gate, site, fb, fixed) in arms.items():
             risk = gate is not None and scores[gate]['alert']
             rows.append(dict(i=i, arm=arm, alert=risk, steps=replay(
                 f'{i}/{arm}', risk, site, fb, fixed, k, poses[0,:3,3], motion, sensor)))
         print('processed', i, flush=True)
-    require(len(rows) == 16*len(ARMS), 'complete panel')
+    require(len(rows) == 16*len(arms), 'complete panel')
     write(out/'orders.json', rows)
 
 
 if __name__ == '__main__':
-    predict(*map(Path, sys.argv[1:]))
+    if sys.argv[1] == 'union':
+        predict(*map(Path, sys.argv[2:]), arms=UNION)
+    else:
+        predict(*map(Path, sys.argv[1:]))

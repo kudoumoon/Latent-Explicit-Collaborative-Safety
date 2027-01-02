@@ -71,3 +71,23 @@ def order(request, tick, core, extra, *, alert, previous, revisit, fixed=None):
         chosen.append(revisit)
     chosen.extend(x for x in extra if x != revisit)
     return chosen[:limit]
+
+
+def combine(request, tick, geometry, partner, previous, *, alert, mode="conflict"):
+    """Preserve both short lists. Duplicate proposals incur no extra charge."""
+    if mode not in ("conflict", "possible", "union", "fixed48"):
+        raise ValueError("policy")
+    if len(geometry) != 64 or len(partner) != 64 or geometry[:32] != partner[:32]:
+        raise ValueError("common strip")
+    for plan in (geometry, partner):
+        order(request, tick, plan[:32], plan[32:], previous=previous,
+              revisit=None, alert=alert)
+    uncertain = previous is not None and previous.strength == "possible"
+    expand = uncertain and (mode == "possible" or (mode == "conflict" and not alert))
+    width = 32 if expand or mode == "fixed48" else 8
+    cols = list(geometry[:32])
+    for a, b in zip(geometry[32:32+width], partner[32:32+width], strict=True):
+        for x in (a, b):
+            if x not in cols:
+                cols.append(x)
+    return cols[:48 if mode == "fixed48" else 64]
