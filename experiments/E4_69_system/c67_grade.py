@@ -36,8 +36,15 @@ def receipt(row, pack, meta, note, key):
             return summary
         owner = note['owner']
         require(type(owner) is int and owner >= 0 and note['witness'], 'responsibility')
-        instance = meta['links'][owner]['render_id']
+        link = meta['links'][owner]
         lab = post['instance']
+        # Verify the same identity in every annotated observation, even on new packs.
+        ids = {int(lab[w['t'], w['y'], w['x']]) for w in note['witness']}
+        require(len(ids)==1 and 0 not in ids, 'inconsistent witness masks')
+        instance, = ids
+        require(instance==50000+link['link'], 'link identity disagreement')
+        if 'render_id' in link:
+            require(instance==link['render_id'], 'declared identity disagreement')
         w = min(note['witness'], key=lambda q: q['t'])
         tick, u, v = w['t'], w['x'], w['y']
         require(post['tick'][tick]==tick and abs(post['t_s'][tick]-tick/24)<1e-6
@@ -66,6 +73,7 @@ def receipt(row, pack, meta, note, key):
         addresses.update(C53=row['old']['sites'], nearest=row['question']['nearest'])
         patch = row['question']['sites']
         summary.update(owner=owner, instance=instance, witness_tick=tick,
+                       declared='render_id' in link, link=link['link'], observations=len(note['witness']),
                        local_residual=float(np.linalg.norm(local[:3]-w['local'])),
                        in_view=bool(visible), reprojected_owner=same, axial_residual=error,
                        count=int(mask.sum()), patch_count=int(mask[patch].sum()),
