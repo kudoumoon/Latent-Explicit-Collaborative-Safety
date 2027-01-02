@@ -2,6 +2,8 @@
 
 ## 核心机制版本
 
+[T3　风险排序与历史物证找回](C65.md) · [C65 公开核算](check_c65.py)
+
 [T3　动作风险与历史物证引导](C64.md) · [C64 公开核算](check_c64.py)
 
 [T3　选址、物证适用范围与单请求反例](T3_relations.md) · [C58–C63 公开核算](check_t3_relations.py)
