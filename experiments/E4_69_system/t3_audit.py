@@ -91,6 +91,20 @@ def posts(out, run, folder, fresh):
                     require(late==step['forced'] and step['state']==('UNKNOWN' if late else physical['state'])
                             and step['contact']==(not late and physical['contact'])
                             and step['next_q']==(None if late else target), 'late or mismatched reply')
+                    expected = ('STOP' if late else 'BASE_SCAN' if stage==0 and physical['state']=='UNKNOWN'
+                                else 'REVIEW' if target is not None else
+                                'COMPLETE' if physical['state']=='PASS' else 'STOP')
+                    ns = item['committed']-token[3]
+                    require(step['action']==expected and step['more']==(step['next_q'] is not None)
+                            and item['q']==t+window/1000 and item['past_brake']==(ns>=round((q-t)*1e9))
+                            and ns/p.NS == step['ms'], 'receipt timing and action')
+                    count.update(past_window=int(ns>=window*p.NS))
+                    if stage==0 and not late:
+                        base = p.c.infer(early[i], cols, np.asarray(z))
+                        route = ('carry' if base['carry']!='UNKNOWN' else
+                                 'single' if p.arc.f.combine(base, 'gentle')[0]!='UNKNOWN'
+                                 else 'paired' if physical['state']!='UNKNOWN' else 'open')
+                        count.update([route])
                     closing = late or physical['state']!='UNKNOWN' or (stage>0 and target is None)
                     count.update(calls=1, columns=n, expired=int(late), past_brake=int(item['past_brake']))
                     if stage==1:
