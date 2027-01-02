@@ -1,0 +1,592 @@
+{
+  "c38": {
+    "C24": {
+      "initial": {
+        "calls": 1134,
+        "late": [],
+        "max_ms": 3.712503,
+        "paid": 21504
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 2.346888,
+        "paid": 9912
+      }
+    },
+    "C33": {
+      "initial": {
+        "calls": 1134,
+        "late": [],
+        "max_ms": 3.8904419999999997,
+        "paid": 21504
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 1.4060759999999999,
+        "paid": 3304
+      }
+    },
+    "E": {
+      "initial": {
+        "calls": 1134,
+        "late": [],
+        "max_ms": 4.453812999999999,
+        "paid": 21504
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 2.162169,
+        "paid": 2596
+      }
+    },
+    "H": {
+      "initial": {
+        "calls": 1134,
+        "late": [],
+        "max_ms": 4.0593069999999996,
+        "paid": 21504
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 1.791629,
+        "paid": 2596
+      }
+    },
+    "RGB": {
+      "initial": {
+        "calls": 1134,
+        "late": [],
+        "max_ms": 4.420654,
+        "paid": 21504
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 1.960264,
+        "paid": 2596
+      }
+    },
+    "arc": {
+      "initial": {
+        "calls": 1134,
+        "late": [],
+        "max_ms": 4.106458,
+        "paid": 21504
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 2.238925,
+        "paid": 2596
+      }
+    },
+    "constant": {
+      "initial": {
+        "calls": 1134,
+        "late": [],
+        "max_ms": 4.333301,
+        "paid": 21504
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 2.631008,
+        "paid": 2596
+      }
+    },
+    "front": {
+      "initial": {
+        "calls": 1134,
+        "late": [],
+        "max_ms": 3.8258539999999996,
+        "paid": 21504
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 2.6243469999999998,
+        "paid": 2596
+      }
+    },
+    "gate_E_arc": {
+      "initial": {
+        "calls": 589,
+        "late": [],
+        "max_ms": 102.96209499999999,
+        "paid": 17144
+      },
+      "probe": {
+        "calls": 564,
+        "late": [],
+        "max_ms": 2.76483,
+        "paid": 2256
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 1.199353,
+        "paid": 2596
+      }
+    },
+    "gate_E_full": {
+      "initial": {
+        "calls": 589,
+        "late": [],
+        "max_ms": 2.8685069999999997,
+        "paid": 17144
+      },
+      "probe": {
+        "calls": 564,
+        "late": [
+          [
+            "reverse",
+            94,
+            0.47,
+            0.495,
+            159.292161,
+            0.625,
+            true
+          ]
+        ],
+        "max_ms": 159.292161,
+        "paid": 2256
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 2.436814,
+        "paid": 3304
+      }
+    },
+    "gate_H_arc": {
+      "initial": {
+        "calls": 591,
+        "late": [],
+        "max_ms": 3.4021329999999996,
+        "paid": 17160
+      },
+      "probe": {
+        "calls": 558,
+        "late": [],
+        "max_ms": 3.330535,
+        "paid": 2232
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 2.104892,
+        "paid": 2596
+      }
+    },
+    "gate_H_full": {
+      "initial": {
+        "calls": 591,
+        "late": [],
+        "max_ms": 3.550448,
+        "paid": 17160
+      },
+      "probe": {
+        "calls": 558,
+        "late": [],
+        "max_ms": 3.119656,
+        "paid": 2232
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 1.639829,
+        "paid": 3304
+      }
+    },
+    "joint_E": {
+      "initial": {
+        "calls": 589,
+        "late": [],
+        "max_ms": 4.6255939999999995,
+        "paid": 17144
+      },
+      "probe": {
+        "calls": 564,
+        "late": [],
+        "max_ms": 4.620665,
+        "paid": 2256
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 2.017671,
+        "paid": 2596
+      }
+    },
+    "joint_H": {
+      "initial": {
+        "calls": 591,
+        "late": [],
+        "max_ms": 4.00174,
+        "paid": 17160
+      },
+      "probe": {
+        "calls": 558,
+        "late": [],
+        "max_ms": 2.541041,
+        "paid": 2232
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 1.768363,
+        "paid": 2596
+      }
+    },
+    "joint_always": {
+      "initial": {
+        "calls": 477,
+        "late": [],
+        "max_ms": 3.386339,
+        "paid": 16248
+      },
+      "probe": {
+        "calls": 912,
+        "late": [],
+        "max_ms": 2.885462,
+        "paid": 3648
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 2.3663879999999997,
+        "paid": 2596
+      }
+    },
+    "joint_opposite_H": {
+      "initial": {
+        "calls": 589,
+        "late": [],
+        "max_ms": 3.844122,
+        "paid": 17144
+      },
+      "probe": {
+        "calls": 564,
+        "late": [
+          [
+            "approach",
+            88,
+            0.47,
+            0.495,
+            117.878464,
+            0.625,
+            false
+          ]
+        ],
+        "max_ms": 117.878464,
+        "paid": 2256
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 1.978251,
+        "paid": 2596
+      }
+    },
+    "joint_physical": {
+      "initial": {
+        "calls": 541,
+        "late": [],
+        "max_ms": 3.298748,
+        "paid": 16760
+      },
+      "probe": {
+        "calls": 768,
+        "late": [],
+        "max_ms": 3.205276,
+        "paid": 3072
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 1.9462929999999998,
+        "paid": 2596
+      }
+    },
+    "joint_raw_E": {
+      "initial": {
+        "calls": 607,
+        "late": [],
+        "max_ms": 3.236804,
+        "paid": 17288
+      },
+      "probe": {
+        "calls": 528,
+        "late": [],
+        "max_ms": 3.728677,
+        "paid": 2112
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 2.054286,
+        "paid": 2596
+      }
+    },
+    "joint_raw_H": {
+      "initial": {
+        "calls": 600,
+        "late": [],
+        "max_ms": 3.132005,
+        "paid": 17232
+      },
+      "probe": {
+        "calls": 540,
+        "late": [],
+        "max_ms": 2.492078,
+        "paid": 2160
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 1.2866849999999999,
+        "paid": 2596
+      }
+    },
+    "opposite_H": {
+      "initial": {
+        "calls": 1134,
+        "late": [],
+        "max_ms": 3.417116,
+        "paid": 21504
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 2.466929,
+        "paid": 2596
+      }
+    },
+    "physical": {
+      "initial": {
+        "calls": 1134,
+        "late": [],
+        "max_ms": 6.41555,
+        "paid": 21504
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 2.9070449999999997,
+        "paid": 2596
+      }
+    },
+    "span": {
+      "initial": {
+        "calls": 1134,
+        "late": [],
+        "max_ms": 4.166499,
+        "paid": 21504
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 1.806802,
+        "paid": 2596
+      }
+    }
+  },
+  "c40": {
+    "both": {
+      "initial": {
+        "calls": 607,
+        "late": [],
+        "max_ms": 3.689317,
+        "paid": 17288
+      },
+      "probe": {
+        "calls": 528,
+        "late": [],
+        "max_ms": 2.22933,
+        "paid": 2112
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 2.171542,
+        "paid": 2596
+      }
+    },
+    "either": {
+      "initial": {
+        "calls": 600,
+        "late": [],
+        "max_ms": 2.580841,
+        "paid": 17232
+      },
+      "probe": {
+        "calls": 540,
+        "late": [],
+        "max_ms": 2.8630579999999997,
+        "paid": 2160
+      },
+      "renew": {
+        "calls": 412,
+        "late": [
+          [
+            "approach",
+            139,
+            0.725,
+            0.735,
+            137.753623,
+            0.735,
+            true
+          ]
+        ],
+        "max_ms": 137.753623,
+        "paid": 2592
+      }
+    },
+    "first_arc": {
+      "initial": {
+        "calls": 1134,
+        "late": [],
+        "max_ms": 3.248871,
+        "paid": 21504
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 1.184741,
+        "paid": 2596
+      }
+    },
+    "fixed0246": {
+      "initial": {
+        "calls": 1134,
+        "late": [],
+        "max_ms": 3.9295,
+        "paid": 21504
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 3.195039,
+        "paid": 2596
+      }
+    },
+    "length": {
+      "initial": {
+        "calls": 639,
+        "late": [],
+        "max_ms": 2.80523,
+        "paid": 17544
+      },
+      "probe": {
+        "calls": 750,
+        "late": [],
+        "max_ms": 4.755989,
+        "paid": 3000
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 1.027774,
+        "paid": 2596
+      }
+    },
+    "near_span": {
+      "initial": {
+        "calls": 1134,
+        "late": [],
+        "max_ms": 2.604286,
+        "paid": 21504
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 2.0107999999999997,
+        "paid": 2596
+      }
+    },
+    "physical": {
+      "initial": {
+        "calls": 541,
+        "late": [],
+        "max_ms": 3.693683,
+        "paid": 16760
+      },
+      "probe": {
+        "calls": 768,
+        "late": [],
+        "max_ms": 3.685901,
+        "paid": 3072
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 4.219478,
+        "paid": 2596
+      }
+    },
+    "raw_E": {
+      "initial": {
+        "calls": 607,
+        "late": [],
+        "max_ms": 5.175472999999999,
+        "paid": 17288
+      },
+      "probe": {
+        "calls": 528,
+        "late": [],
+        "max_ms": 3.5378979999999998,
+        "paid": 2112
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 1.0121799999999999,
+        "paid": 2596
+      }
+    },
+    "raw_H": {
+      "initial": {
+        "calls": 600,
+        "late": [],
+        "max_ms": 2.594652,
+        "paid": 17232
+      },
+      "probe": {
+        "calls": 540,
+        "late": [],
+        "max_ms": 3.464928,
+        "paid": 2160
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 1.747321,
+        "paid": 2596
+      }
+    },
+    "wrong": {
+      "initial": {
+        "calls": 613,
+        "late": [],
+        "max_ms": 3.706502,
+        "paid": 17336
+      },
+      "probe": {
+        "calls": 522,
+        "late": [],
+        "max_ms": 2.267247,
+        "paid": 2088
+      },
+      "renew": {
+        "calls": 413,
+        "late": [],
+        "max_ms": 1.7721689999999999,
+        "paid": 2596
+      }
+    }
+  }
+}
