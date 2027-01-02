@@ -49,3 +49,42 @@ class Coordination(unittest.TestCase):
         self.assertEqual(combine('a', 2, g, g, None, alert=False), g[:40])
         with self.assertRaises(ValueError):
             combine('b', 2, g, h, prev, alert=False)
+
+
+class ProbeControl(unittest.TestCase):
+    def _trial(self, commit, stages):
+        from unittest.mock import patch
+        import numpy as np
+        from experiments.E4_69_system import t3_posts
+
+        class Port:
+            def send(self, message):
+                self.token = message[0]
+                stages.append(self.token[2])
+                self.n = len(message[-1])
+
+            def poll(self, timeout):
+                return True
+
+            def recv(self):
+                state = 'UNKNOWN' if stages[-1] == 0 else 'REJECT'
+                return self.token, dict(state=state, more=False, contact=False), None, [1.]*self.n
+
+        readings = iter([0, 1, 2, commit, commit+1, commit+2, commit+3, commit+4])
+        with patch.object(t3_posts, 'monotonic_ns', side_effect=readings):
+            return t3_posts.control(Port(), 1, 'fixed', 0, 0,
+                                    (.625, None, None, None, np.arange(64)), 2)
+
+    def test_expiry_inclusive(self):
+        stages = []
+        result = self._trial(23000001, stages)
+        self.assertEqual(stages, [0])
+        self.assertEqual(result['trace'][0]['action'], 'STOP')
+        self.assertTrue(result['trace'][0]['forced'])
+
+    def test_timely_unknown_preserves_prefix(self):
+        stages = []
+        result = self._trial(23000000, stages)
+        self.assertEqual(stages, [0, 1])
+        self.assertEqual([s['action'] for s in result['trace']], ['BASE_SCAN', 'STOP'])
+        self.assertEqual([s['count'] for s in result['trace']], [2, 8])
