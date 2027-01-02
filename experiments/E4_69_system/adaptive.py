@@ -7,13 +7,18 @@ from . import arc
 from .renewal import c,d,renew,require,seg
 
 
-def adaptive(job,state,read,fail=0,*,bounded_stop=False,simple=False,first_cols=None):
+def adaptive(job,state,read,fail=0,*,bounded_stop=False,simple=False,first_cols=None,
+             renewal=(24,24), latest=False):
     q,length,axis,past,order,cover = state
     require(fail in (0,2,3) and (q<.675 or q==.75),'dispatch')
+    require(renewal in ((24,24),(24,8),(8,8)), 'renewal cost')
+    if latest or renewal != (24,24):
+        require(np.array_equal(first_cols,order[:64 if q==.75 else 8])
+                and len(set(order[:24]))==24, 'same ordered ray prefixes')
     scans,trace = [(0.,past)],[]
     t = q-.125
     for j in (1,2,3):
-        count = (64 if q==.75 else 16) if j==1 else 24
+        count = (64 if q==.75 else 16) if j==1 else renewal[j-2]
         cols = order[:count]
         if j == 1 and first_cols is not None:
             cols = first_cols
@@ -51,6 +56,9 @@ def adaptive(job,state,read,fail=0,*,bounded_stop=False,simple=False,first_cols=
                                             bounded_stop=bounded_stop)
                 if out['more']:
                     next_q = target
+        if j == 2 and next_q is not None and latest:
+            # Retain departure plus the eight recent rays only after authorization.
+            scans = [scans[0], (t,scans[-1][1][:8].copy())]
         ms = (perf_counter_ns()-begin)*1e-6
         if ms>budget or j==fail:
             out,next_q = expired.copy(),None
