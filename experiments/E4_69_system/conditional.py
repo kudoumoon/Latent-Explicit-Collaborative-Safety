@@ -31,10 +31,15 @@ def fit(x, y, query, monotone=False):
         return value, grad
     bounds = [(None,None)]+[(0 if monotone else None,None)]*x.shape[1]
     res = minimize(loss, np.zeros(a.shape[1]), jac=True, method='L-BFGS-B',
-                   bounds=bounds, options={'ftol':1e-13, 'gtol':1e-9})
-    require(res.success and np.isfinite(res.x).all(), str(res.message))
+                   bounds=bounds, options={'ftol':1e-13, 'gtol':1e-9, 'maxls':100})
+    grad = loss(res.x)[1]
+    if monotone:
+        grad[1:] = np.where(res.x[1:] == 0, np.minimum(grad[1:], 0.), grad[1:])
+    norm = float(np.max(np.abs(grad)))
+    require(res.success and np.isfinite(res.x).all() and norm < 1.e-5,
+            f'{res.message} after {res.nit} steps, projected gradient {norm}')
     return expit(matrix(query) @ res.x), dict(mu=mu.tolist(), scale=scale.tolist(),
-            weights=res.x.tolist(), iterations=int(res.nit), loss=float(res.fun))
+            weights=res.x.tolist(), projected_gradient=norm, iterations=int(res.nit), loss=float(res.fun))
 
 
 def design(schedule, path):
