@@ -1,0 +1,166 @@
+{
+  "primary": {
+    "uniform_single": {
+      "danger": {
+        "add": 0,
+        "lose": 1
+      },
+      "free": {
+        "add": 0,
+        "lose": 0
+      },
+      "pairs": 10,
+      "both_correct": 1,
+      "bias": 0.18345667490492928,
+      "midpoint_mae": 0.18572138471967536,
+      "midpoint_rms": 0.2080976924864627,
+      "max_gap_change": 0.33964981703509245
+    },
+    "uniform_pair": {
+      "danger": {
+        "add": 0,
+        "lose": 0
+      },
+      "free": {
+        "add": 0,
+        "lose": 0
+      },
+      "pairs": 10,
+      "both_correct": 1,
+      "bias": 0.4376856037903787,
+      "midpoint_mae": 0.5042476579589061,
+      "midpoint_rms": 0.5488257979139722,
+      "max_gap_change": 0.0
+    },
+    "stationary": {
+      "danger": {
+        "add": 1,
+        "lose": 0
+      },
+      "free": {
+        "add": 0,
+        "lose": 0
+      },
+      "pairs": 10,
+      "both_correct": 1,
+      "bias": 0.7901035016686757,
+      "midpoint_mae": 0.7901035016686757,
+      "midpoint_rms": 0.8566823285440544,
+      "max_gap_change": 1.1102230246251565e-16
+    },
+    "anchored": {
+      "danger": {
+        "add": 0,
+        "lose": 0
+      },
+      "free": {
+        "add": 0,
+        "lose": 0
+      },
+      "pairs": 10,
+      "both_correct": 1,
+      "bias": 0.5944172397411952,
+      "midpoint_mae": 0.6170047168603295,
+      "midpoint_rms": 0.6804211369380742,
+      "max_gap_change": 1.1102230246251565e-16
+    },
+    "shuffled": {
+      "danger": {
+        "add": 0,
+        "lose": 0
+      },
+      "free": {
+        "add": 0,
+        "lose": 0
+      },
+      "pairs": 10,
+      "both_correct": 1,
+      "bias": 0.6049567079784846,
+      "midpoint_mae": 0.625436291450161,
+      "midpoint_rms": 0.6896475093978991,
+      "max_gap_change": 1.1102230246251565e-16
+    }
+  },
+  "reverse": {
+    "uniform_single": {
+      "danger": {
+        "add": 13,
+        "lose": 4
+      },
+      "free": {
+        "add": 19,
+        "lose": 3
+      },
+      "pairs": 326,
+      "both_correct": 56,
+      "bias": -0.02563302997826273,
+      "midpoint_mae": 0.05907451532813698,
+      "midpoint_rms": 0.07465756418170524,
+      "max_gap_change": 0.3346884945663886
+    },
+    "uniform_pair": {
+      "danger": {
+        "add": 0,
+        "lose": 0
+      },
+      "free": {
+        "add": 0,
+        "lose": 0
+      },
+      "pairs": 326,
+      "both_correct": 52,
+      "bias": -0.0750659827127154,
+      "midpoint_mae": 0.14757446341383365,
+      "midpoint_rms": 0.18649219725525037,
+      "max_gap_change": 0.0
+    },
+    "stationary": {
+      "danger": {
+        "add": 131,
+        "lose": 0
+      },
+      "free": {
+        "add": 117,
+        "lose": 0
+      },
+      "pairs": 326,
+      "both_correct": 46,
+      "bias": 0.1878379070740703,
+      "midpoint_mae": 0.21465109159417706,
+      "midpoint_rms": 0.25621097606916626,
+      "max_gap_change": 5.551115123125783e-17
+    },
+    "anchored": {
+      "danger": {
+        "add": 0,
+        "lose": 0
+      },
+      "free": {
+        "add": 0,
+        "lose": 0
+      },
+      "pairs": 326,
+      "both_correct": 52,
+      "bias": -0.07506598271271545,
+      "midpoint_mae": 0.14757446341383365,
+      "midpoint_rms": 0.18649219725525037,
+      "max_gap_change": 5.551115123125783e-17
+    },
+    "shuffled": {
+      "danger": {
+        "add": 0,
+        "lose": 0
+      },
+      "free": {
+        "add": 0,
+        "lose": 0
+      },
+      "pairs": 326,
+      "both_correct": 52,
+      "bias": -0.07506598271271545,
+      "midpoint_mae": 0.14757446341383365,
+      "midpoint_rms": 0.1864921972552504,
+      "max_gap_change": 1.1102230246251565e-16
+    }
+  }
+}

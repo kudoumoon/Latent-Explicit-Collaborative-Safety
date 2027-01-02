@@ -1,0 +1,6414 @@
+{
+  "limits": {
+    "departure": {
+      "conflicting_keys": 188,
+      "forced_errors": 247
+    },
+    "final": {
+      "conflicting_keys": 0,
+      "forced_errors": 0
+    },
+    "first": {
+      "conflicting_keys": 59,
+      "forced_errors": 59
+    }
+  },
+  "panels": {
+    "approach": {
+      "all": {
+        "E": {
+          "departure": {
+            "brier": 0.08936986527490519,
+            "comparisons": {
+              "direction": {
+                "both": 65,
+                "n": 114,
+                "tie": 0,
+                "win": 114
+              },
+              "history": {
+                "both": 384,
+                "n": 562,
+                "tie": 6,
+                "win": 556
+              },
+              "length": {
+                "both": 290,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 60
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 114,
+                "n": 114,
+                "tie": 0,
+                "win": 114
+              },
+              "history": {
+                "both": 562,
+                "n": 562,
+                "tie": 0,
+                "win": 562
+              },
+              "length": {
+                "both": 350,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.08208473850626134,
+            "comparisons": {
+              "direction": {
+                "both": 68,
+                "n": 114,
+                "tie": 0,
+                "win": 114
+              },
+              "history": {
+                "both": 406,
+                "n": 562,
+                "tie": 0,
+                "win": 562
+              },
+              "length": {
+                "both": 292,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 59
+          },
+          "raw": {
+            "brier": 0.1023827482765866,
+            "comparisons": {
+              "direction": {
+                "both": 55,
+                "n": 114,
+                "tie": 0,
+                "win": 114
+              },
+              "history": {
+                "both": 308,
+                "n": 562,
+                "tie": 194,
+                "win": 368
+              },
+              "length": {
+                "both": 286,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 12,
+            "miss": 64
+          }
+        },
+        "H": {
+          "departure": {
+            "brier": 0.09049451953081111,
+            "comparisons": {
+              "direction": {
+                "both": 64,
+                "n": 114,
+                "tie": 0,
+                "win": 113
+              },
+              "history": {
+                "both": 379,
+                "n": 562,
+                "tie": 0,
+                "win": 561
+              },
+              "length": {
+                "both": 294,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 4,
+            "miss": 58
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 114,
+                "n": 114,
+                "tie": 0,
+                "win": 114
+              },
+              "history": {
+                "both": 562,
+                "n": 562,
+                "tie": 0,
+                "win": 562
+              },
+              "length": {
+                "both": 350,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.08438180630318703,
+            "comparisons": {
+              "direction": {
+                "both": 68,
+                "n": 114,
+                "tie": 0,
+                "win": 114
+              },
+              "history": {
+                "both": 407,
+                "n": 562,
+                "tie": 0,
+                "win": 562
+              },
+              "length": {
+                "both": 294,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 58
+          },
+          "raw": {
+            "brier": 0.10449167362453399,
+            "comparisons": {
+              "direction": {
+                "both": 52,
+                "n": 114,
+                "tie": 0,
+                "win": 88
+              },
+              "history": {
+                "both": 292,
+                "n": 562,
+                "tie": 0,
+                "win": 461
+              },
+              "length": {
+                "both": 292,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 15,
+            "miss": 60
+          }
+        },
+        "RGB": {
+          "departure": {
+            "brier": 0.08916289351140352,
+            "comparisons": {
+              "direction": {
+                "both": 65,
+                "n": 114,
+                "tie": 0,
+                "win": 113
+              },
+              "history": {
+                "both": 381,
+                "n": 562,
+                "tie": 0,
+                "win": 561
+              },
+              "length": {
+                "both": 286,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 62
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 114,
+                "n": 114,
+                "tie": 0,
+                "win": 114
+              },
+              "history": {
+                "both": 562,
+                "n": 562,
+                "tie": 0,
+                "win": 562
+              },
+              "length": {
+                "both": 350,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.08481281633135353,
+            "comparisons": {
+              "direction": {
+                "both": 68,
+                "n": 114,
+                "tie": 0,
+                "win": 114
+              },
+              "history": {
+                "both": 406,
+                "n": 562,
+                "tie": 0,
+                "win": 562
+              },
+              "length": {
+                "both": 292,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 59
+          },
+          "raw": {
+            "brier": 0.1005620028846222,
+            "comparisons": {
+              "direction": {
+                "both": 59,
+                "n": 114,
+                "tie": 0,
+                "win": 96
+              },
+              "history": {
+                "both": 336,
+                "n": 562,
+                "tie": 2,
+                "win": 461
+              },
+              "length": {
+                "both": 282,
+                "n": 350,
+                "tie": 1,
+                "win": 349
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 8,
+            "miss": 66
+          }
+        },
+        "constant": {
+          "departure": {
+            "brier": 0.07291666666666667,
+            "comparisons": {
+              "direction": {
+                "both": 89,
+                "n": 114,
+                "tie": 13,
+                "win": 101
+              },
+              "history": {
+                "both": 475,
+                "n": 562,
+                "tie": 54,
+                "win": 508
+              },
+              "length": {
+                "both": 310,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 41,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 114,
+                "n": 114,
+                "tie": 0,
+                "win": 114
+              },
+              "history": {
+                "both": 562,
+                "n": 562,
+                "tie": 0,
+                "win": 562
+              },
+              "length": {
+                "both": 350,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.022762345679012346,
+            "comparisons": {
+              "direction": {
+                "both": 114,
+                "n": 114,
+                "tie": 0,
+                "win": 114
+              },
+              "history": {
+                "both": 562,
+                "n": 562,
+                "tie": 0,
+                "win": 562
+              },
+              "length": {
+                "both": 350,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.25,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 114,
+                "tie": 114,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 562,
+                "tie": 562,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 350,
+                "tie": 350,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 366,
+            "miss": 0
+          }
+        },
+        "opposite_H": {
+          "departure": {
+            "brier": 0.08822543615736149,
+            "comparisons": {
+              "direction": {
+                "both": 63,
+                "n": 114,
+                "tie": 0,
+                "win": 114
+              },
+              "history": {
+                "both": 368,
+                "n": 562,
+                "tie": 0,
+                "win": 562
+              },
+              "length": {
+                "both": 288,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 5,
+            "miss": 61
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 114,
+                "n": 114,
+                "tie": 0,
+                "win": 114
+              },
+              "history": {
+                "both": 562,
+                "n": 562,
+                "tie": 0,
+                "win": 562
+              },
+              "length": {
+                "both": 350,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.08126526387463728,
+            "comparisons": {
+              "direction": {
+                "both": 68,
+                "n": 114,
+                "tie": 0,
+                "win": 114
+              },
+              "history": {
+                "both": 406,
+                "n": 562,
+                "tie": 0,
+                "win": 562
+              },
+              "length": {
+                "both": 292,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 59
+          },
+          "raw": {
+            "brier": 0.10322974269270378,
+            "comparisons": {
+              "direction": {
+                "both": 49,
+                "n": 114,
+                "tie": 0,
+                "win": 99
+              },
+              "history": {
+                "both": 265,
+                "n": 562,
+                "tie": 0,
+                "win": 457
+              },
+              "length": {
+                "both": 285,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 18,
+            "miss": 64
+          }
+        }
+      },
+      "unresolved": {
+        "E": {
+          "departure": {
+            "brier": 0.30641096665681783,
+            "comparisons": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 60
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 13,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.2814333891643246,
+            "comparisons": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 59
+          },
+          "raw": {
+            "brier": 0.30641096665681783,
+            "comparisons": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 60
+          }
+        },
+        "H": {
+          "departure": {
+            "brier": 0.3102669241056381,
+            "comparisons": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 12
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 4,
+            "miss": 58
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 13,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.28930905018235553,
+            "comparisons": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 58
+          },
+          "raw": {
+            "brier": 0.3102669241056381,
+            "comparisons": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 12
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 4,
+            "miss": 58
+          }
+        },
+        "RGB": {
+          "departure": {
+            "brier": 0.3057013491819549,
+            "comparisons": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 12
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 62
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 13,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.2907867988503549,
+            "comparisons": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 59
+          },
+          "raw": {
+            "brier": 0.3057013491819549,
+            "comparisons": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 12
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 62
+          }
+        },
+        "constant": {
+          "departure": {
+            "brier": 0.25,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 13,
+                "tie": 13,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 54,
+                "tie": 54,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 41,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 13,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.07804232804232804,
+            "comparisons": {
+              "direction": {
+                "both": 13,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.25,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 13,
+                "tie": 13,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 54,
+                "tie": 54,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 41,
+            "miss": 0
+          }
+        },
+        "opposite_H": {
+          "departure": {
+            "brier": 0.30248720968238224,
+            "comparisons": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 5,
+            "miss": 61
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 13,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.27862376185589927,
+            "comparisons": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 59
+          },
+          "raw": {
+            "brier": 0.30248720968238224,
+            "comparisons": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 5,
+            "miss": 61
+          }
+        }
+      }
+    },
+    "depart": {
+      "all": {
+        "E": {
+          "departure": {
+            "brier": 0.008198689828385581,
+            "comparisons": {
+              "direction": {
+                "both": 74,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 460,
+                "n": 482,
+                "tie": 6,
+                "win": 476
+              },
+              "length": {
+                "both": 350,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 1
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0009135630597417218,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.021211572830066968,
+            "comparisons": {
+              "direction": {
+                "both": 64,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 378,
+                "n": 482,
+                "tie": 44,
+                "win": 438
+              },
+              "length": {
+                "both": 346,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 12,
+            "miss": 5
+          }
+        },
+        "H": {
+          "departure": {
+            "brier": 0.00691803598998113,
+            "comparisons": {
+              "direction": {
+                "both": 72,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 447,
+                "n": 482,
+                "tie": 0,
+                "win": 481
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 5,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.000805322762357042,
+            "comparisons": {
+              "direction": {
+                "both": 76,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 475,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 1,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.020915190083703992,
+            "comparisons": {
+              "direction": {
+                "both": 60,
+                "n": 77,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 354,
+                "n": 482,
+                "tie": 0,
+                "win": 467
+              },
+              "length": {
+                "both": 350,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 16,
+            "miss": 2
+          }
+        },
+        "RGB": {
+          "departure": {
+            "brier": 0.004556045505182366,
+            "comparisons": {
+              "direction": {
+                "both": 74,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 457,
+                "n": 482,
+                "tie": 0,
+                "win": 481
+              },
+              "length": {
+                "both": 346,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 3
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.00020596832513236605,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.01595515487840104,
+            "comparisons": {
+              "direction": {
+                "both": 68,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 406,
+                "n": 482,
+                "tie": 0,
+                "win": 474
+              },
+              "length": {
+                "both": 342,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 8,
+            "miss": 7
+          }
+        },
+        "constant": {
+          "departure": {
+            "brier": 0.07291666666666667,
+            "comparisons": {
+              "direction": {
+                "both": 44,
+                "n": 77,
+                "tie": 20,
+                "win": 57
+              },
+              "history": {
+                "both": 319,
+                "n": 482,
+                "tie": 54,
+                "win": 428
+              },
+              "length": {
+                "both": 252,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 100,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.022762345679012346,
+            "comparisons": {
+              "direction": {
+                "both": 68,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 406,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 292,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 59,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.25,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 77,
+                "tie": 77,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 482,
+                "tie": 482,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 352,
+                "tie": 352,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 425,
+            "miss": 0
+          }
+        },
+        "opposite_H": {
+          "departure": {
+            "brier": 0.008216940781246563,
+            "comparisons": {
+              "direction": {
+                "both": 72,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 444,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 348,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 5,
+            "miss": 2
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0012567684985223752,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.023221247316588863,
+            "comparisons": {
+              "direction": {
+                "both": 58,
+                "n": 77,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 335,
+                "n": 482,
+                "tie": 0,
+                "win": 464
+              },
+              "length": {
+                "both": 345,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 18,
+            "miss": 5
+          }
+        }
+      },
+      "unresolved": {
+        "E": {
+          "departure": {
+            "brier": 0.028109793697321993,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 1
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.003132216204828761,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.028109793697321993,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 1
+          }
+        },
+        "H": {
+          "departure": {
+            "brier": 0.02371898053707816,
+            "comparisons": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 5,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0027611066137955727,
+            "comparisons": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 1,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.02371898053707816,
+            "comparisons": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 5,
+            "miss": 0
+          }
+        },
+        "RGB": {
+          "departure": {
+            "brier": 0.015620727446339543,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 3
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0007061771147395406,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.015620727446339543,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 3
+          }
+        },
+        "constant": {
+          "departure": {
+            "brier": 0.25,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 20,
+                "tie": 20,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 54,
+                "tie": 54,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 100,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.07804232804232804,
+            "comparisons": {
+              "direction": {
+                "both": 12,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 59,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.25,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 20,
+                "tie": 20,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 54,
+                "tie": 54,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 100,
+            "miss": 0
+          }
+        },
+        "opposite_H": {
+          "departure": {
+            "brier": 0.028172368392845357,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 5,
+            "miss": 2
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.004308920566362429,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.028172368392845357,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 5,
+            "miss": 2
+          }
+        }
+      }
+    },
+    "fixed": {
+      "all": {
+        "E": {
+          "departure": {
+            "brier": 0.008198689828385581,
+            "comparisons": {
+              "direction": {
+                "both": 74,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 460,
+                "n": 482,
+                "tie": 6,
+                "win": 476
+              },
+              "length": {
+                "both": 350,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 1
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0009135630597417218,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.021211572830066968,
+            "comparisons": {
+              "direction": {
+                "both": 64,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 378,
+                "n": 482,
+                "tie": 44,
+                "win": 438
+              },
+              "length": {
+                "both": 346,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 12,
+            "miss": 5
+          }
+        },
+        "H": {
+          "departure": {
+            "brier": 0.00691803598998113,
+            "comparisons": {
+              "direction": {
+                "both": 72,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 447,
+                "n": 482,
+                "tie": 0,
+                "win": 481
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 4,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.000805322762357042,
+            "comparisons": {
+              "direction": {
+                "both": 76,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 475,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.020915190083703992,
+            "comparisons": {
+              "direction": {
+                "both": 60,
+                "n": 77,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 354,
+                "n": 482,
+                "tie": 0,
+                "win": 467
+              },
+              "length": {
+                "both": 350,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 15,
+            "miss": 2
+          }
+        },
+        "RGB": {
+          "departure": {
+            "brier": 0.004556045505182366,
+            "comparisons": {
+              "direction": {
+                "both": 74,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 457,
+                "n": 482,
+                "tie": 0,
+                "win": 481
+              },
+              "length": {
+                "both": 346,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 3
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.00020596832513236605,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.01595515487840104,
+            "comparisons": {
+              "direction": {
+                "both": 68,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 406,
+                "n": 482,
+                "tie": 0,
+                "win": 474
+              },
+              "length": {
+                "both": 342,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 8,
+            "miss": 7
+          }
+        },
+        "constant": {
+          "departure": {
+            "brier": 0.07291666666666667,
+            "comparisons": {
+              "direction": {
+                "both": 44,
+                "n": 77,
+                "tie": 20,
+                "win": 57
+              },
+              "history": {
+                "both": 319,
+                "n": 482,
+                "tie": 54,
+                "win": 428
+              },
+              "length": {
+                "both": 252,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 59,
+            "free_fp": 41,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.022762345679012346,
+            "comparisons": {
+              "direction": {
+                "both": 68,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 406,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 292,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 59,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.25,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 77,
+                "tie": 77,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 482,
+                "tie": 482,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 352,
+                "tie": 352,
+                "win": 0
+              }
+            },
+            "contact_fp": 59,
+            "free_fp": 366,
+            "miss": 0
+          }
+        },
+        "opposite_H": {
+          "departure": {
+            "brier": 0.008216940781246563,
+            "comparisons": {
+              "direction": {
+                "both": 72,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 444,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 348,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 5,
+            "miss": 2
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0012567684985223752,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.023221247316588863,
+            "comparisons": {
+              "direction": {
+                "both": 58,
+                "n": 77,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 335,
+                "n": 482,
+                "tie": 0,
+                "win": 464
+              },
+              "length": {
+                "both": 345,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 18,
+            "miss": 5
+          }
+        }
+      },
+      "unresolved": {
+        "E": {
+          "departure": {
+            "brier": 0.028109793697321993,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 1
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.003132216204828761,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.028109793697321993,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 1
+          }
+        },
+        "H": {
+          "departure": {
+            "brier": 0.02371898053707816,
+            "comparisons": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 4,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0027611066137955727,
+            "comparisons": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.02371898053707816,
+            "comparisons": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 4,
+            "miss": 0
+          }
+        },
+        "RGB": {
+          "departure": {
+            "brier": 0.015620727446339543,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 3
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0007061771147395406,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.015620727446339543,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 3
+          }
+        },
+        "constant": {
+          "departure": {
+            "brier": 0.25,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 20,
+                "tie": 20,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 54,
+                "tie": 54,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 59,
+            "free_fp": 41,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.07804232804232804,
+            "comparisons": {
+              "direction": {
+                "both": 12,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 59,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.25,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 20,
+                "tie": 20,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 54,
+                "tie": 54,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 59,
+            "free_fp": 41,
+            "miss": 0
+          }
+        },
+        "opposite_H": {
+          "departure": {
+            "brier": 0.028172368392845357,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 5,
+            "miss": 2
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.004308920566362429,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.028172368392845357,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 5,
+            "miss": 2
+          }
+        }
+      }
+    },
+    "inward": {
+      "all": {
+        "E": {
+          "departure": {
+            "brier": 0.1373774229398988,
+            "comparisons": {
+              "direction": {
+                "both": 44,
+                "n": 104,
+                "tie": 0,
+                "win": 104
+              },
+              "history": {
+                "both": 320,
+                "n": 602,
+                "tie": 0,
+                "win": 602
+              },
+              "length": {
+                "both": 254,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 0,
+            "miss": 98
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 104,
+                "n": 104,
+                "tie": 0,
+                "win": 104
+              },
+              "history": {
+                "both": 602,
+                "n": 602,
+                "tie": 0,
+                "win": 602
+              },
+              "length": {
+                "both": 350,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 104,
+                "n": 104,
+                "tie": 0,
+                "win": 104
+              },
+              "history": {
+                "both": 602,
+                "n": 602,
+                "tie": 0,
+                "win": 602
+              },
+              "length": {
+                "both": 350,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.1503903059415802,
+            "comparisons": {
+              "direction": {
+                "both": 34,
+                "n": 104,
+                "tie": 0,
+                "win": 96
+              },
+              "history": {
+                "both": 249,
+                "n": 602,
+                "tie": 301,
+                "win": 301
+              },
+              "length": {
+                "both": 254,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 9,
+            "miss": 102
+          }
+        },
+        "H": {
+          "departure": {
+            "brier": 0.13998142321106202,
+            "comparisons": {
+              "direction": {
+                "both": 45,
+                "n": 104,
+                "tie": 0,
+                "win": 104
+              },
+              "history": {
+                "both": 331,
+                "n": 602,
+                "tie": 0,
+                "win": 602
+              },
+              "length": {
+                "both": 262,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 94
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 104,
+                "n": 104,
+                "tie": 0,
+                "win": 104
+              },
+              "history": {
+                "both": 602,
+                "n": 602,
+                "tie": 0,
+                "win": 602
+              },
+              "length": {
+                "both": 350,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 104,
+                "n": 104,
+                "tie": 0,
+                "win": 104
+              },
+              "history": {
+                "both": 602,
+                "n": 602,
+                "tie": 0,
+                "win": 602
+              },
+              "length": {
+                "both": 350,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.15397857730478484,
+            "comparisons": {
+              "direction": {
+                "both": 33,
+                "n": 104,
+                "tie": 0,
+                "win": 70
+              },
+              "history": {
+                "both": 246,
+                "n": 602,
+                "tie": 0,
+                "win": 407
+              },
+              "length": {
+                "both": 262,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 11,
+            "miss": 96
+          }
+        },
+        "RGB": {
+          "departure": {
+            "brier": 0.14105834079901758,
+            "comparisons": {
+              "direction": {
+                "both": 45,
+                "n": 104,
+                "tie": 0,
+                "win": 104
+              },
+              "history": {
+                "both": 325,
+                "n": 602,
+                "tie": 0,
+                "win": 602
+              },
+              "length": {
+                "both": 252,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 99
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 104,
+                "n": 104,
+                "tie": 0,
+                "win": 104
+              },
+              "history": {
+                "both": 602,
+                "n": 602,
+                "tie": 0,
+                "win": 602
+              },
+              "length": {
+                "both": 350,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 104,
+                "n": 104,
+                "tie": 0,
+                "win": 104
+              },
+              "history": {
+                "both": 602,
+                "n": 602,
+                "tie": 0,
+                "win": 602
+              },
+              "length": {
+                "both": 350,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.15245745017223622,
+            "comparisons": {
+              "direction": {
+                "both": 39,
+                "n": 104,
+                "tie": 0,
+                "win": 82
+              },
+              "history": {
+                "both": 286,
+                "n": 602,
+                "tie": 5,
+                "win": 450
+              },
+              "length": {
+                "both": 252,
+                "n": 350,
+                "tie": 1,
+                "win": 349
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 5,
+            "miss": 103
+          }
+        },
+        "constant": {
+          "departure": {
+            "brier": 0.07291666666666667,
+            "comparisons": {
+              "direction": {
+                "both": 103,
+                "n": 104,
+                "tie": 0,
+                "win": 104
+              },
+              "history": {
+                "both": 595,
+                "n": 602,
+                "tie": 6,
+                "win": 596
+              },
+              "length": {
+                "both": 350,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 104,
+                "n": 104,
+                "tie": 0,
+                "win": 104
+              },
+              "history": {
+                "both": 602,
+                "n": 602,
+                "tie": 0,
+                "win": 602
+              },
+              "length": {
+                "both": 350,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 104,
+                "n": 104,
+                "tie": 0,
+                "win": 104
+              },
+              "history": {
+                "both": 602,
+                "n": 602,
+                "tie": 0,
+                "win": 602
+              },
+              "length": {
+                "both": 350,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.25,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 104,
+                "tie": 104,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 602,
+                "tie": 602,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 350,
+                "tie": 350,
+                "win": 0
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 325,
+            "miss": 0
+          }
+        },
+        "opposite_H": {
+          "departure": {
+            "brier": 0.13567188182560846,
+            "comparisons": {
+              "direction": {
+                "both": 44,
+                "n": 104,
+                "tie": 0,
+                "win": 104
+              },
+              "history": {
+                "both": 320,
+                "n": 602,
+                "tie": 0,
+                "win": 602
+              },
+              "length": {
+                "both": 256,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 0,
+            "miss": 97
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 104,
+                "n": 104,
+                "tie": 0,
+                "win": 104
+              },
+              "history": {
+                "both": 602,
+                "n": 602,
+                "tie": 0,
+                "win": 602
+              },
+              "length": {
+                "both": 350,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 104,
+                "n": 104,
+                "tie": 0,
+                "win": 104
+              },
+              "history": {
+                "both": 602,
+                "n": 602,
+                "tie": 0,
+                "win": 602
+              },
+              "length": {
+                "both": 350,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.15067618836095079,
+            "comparisons": {
+              "direction": {
+                "both": 30,
+                "n": 104,
+                "tie": 0,
+                "win": 79
+              },
+              "history": {
+                "both": 220,
+                "n": 602,
+                "tie": 0,
+                "win": 427
+              },
+              "length": {
+                "both": 256,
+                "n": 350,
+                "tie": 0,
+                "win": 350
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 13,
+            "miss": 100
+          }
+        }
+      },
+      "unresolved": {
+        "E": {
+          "departure": {
+            "brier": 0.4710083072225102,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 0,
+            "miss": 98
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.4710083072225102,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 0,
+            "miss": 98
+          }
+        },
+        "H": {
+          "departure": {
+            "brier": 0.47993630815221255,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 94
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.47993630815221255,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 94
+          }
+        },
+        "RGB": {
+          "departure": {
+            "brier": 0.483628597025203,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 99
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.483628597025203,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 99
+          }
+        },
+        "constant": {
+          "departure": {
+            "brier": 0.25,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 6,
+                "tie": 6,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.25,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 6,
+                "tie": 6,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 0,
+            "miss": 0
+          }
+        },
+        "opposite_H": {
+          "departure": {
+            "brier": 0.4651607376878004,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 0,
+            "miss": 97
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.4651607376878004,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 0,
+            "miss": 97
+          }
+        }
+      }
+    },
+    "outward": {
+      "all": {
+        "E": {
+          "departure": {
+            "brier": 0.12639493270304816,
+            "comparisons": {
+              "direction": {
+                "both": 37,
+                "n": 76,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 262,
+                "n": 386,
+                "tie": 0,
+                "win": 386
+              },
+              "length": {
+                "both": 208,
+                "n": 242,
+                "tie": 0,
+                "win": 242
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 91,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 76,
+                "n": 76,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 386,
+                "n": 386,
+                "tie": 0,
+                "win": 386
+              },
+              "length": {
+                "both": 242,
+                "n": 242,
+                "tie": 0,
+                "win": 242
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 76,
+                "n": 76,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 386,
+                "n": 386,
+                "tie": 0,
+                "win": 386
+              },
+              "length": {
+                "both": 242,
+                "n": 242,
+                "tie": 0,
+                "win": 242
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.13940781570472954,
+            "comparisons": {
+              "direction": {
+                "both": 27,
+                "n": 76,
+                "tie": 0,
+                "win": 51
+              },
+              "history": {
+                "both": 233,
+                "n": 386,
+                "tie": 50,
+                "win": 336
+              },
+              "length": {
+                "both": 204,
+                "n": 242,
+                "tie": 0,
+                "win": 242
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 100,
+            "miss": 4
+          }
+        },
+        "H": {
+          "departure": {
+            "brier": 0.12810442751498963,
+            "comparisons": {
+              "direction": {
+                "both": 36,
+                "n": 76,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 235,
+                "n": 386,
+                "tie": 0,
+                "win": 386
+              },
+              "length": {
+                "both": 208,
+                "n": 242,
+                "tie": 0,
+                "win": 242
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 94,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 76,
+                "n": 76,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 386,
+                "n": 386,
+                "tie": 0,
+                "win": 386
+              },
+              "length": {
+                "both": 242,
+                "n": 242,
+                "tie": 0,
+                "win": 242
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 76,
+                "n": 76,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 386,
+                "n": 386,
+                "tie": 0,
+                "win": 386
+              },
+              "length": {
+                "both": 242,
+                "n": 242,
+                "tie": 0,
+                "win": 242
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.14210158160871247,
+            "comparisons": {
+              "direction": {
+                "both": 24,
+                "n": 76,
+                "tie": 0,
+                "win": 53
+              },
+              "history": {
+                "both": 196,
+                "n": 386,
+                "tie": 0,
+                "win": 344
+              },
+              "length": {
+                "both": 206,
+                "n": 242,
+                "tie": 0,
+                "win": 242
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 105,
+            "miss": 2
+          }
+        },
+        "RGB": {
+          "departure": {
+            "brier": 0.1291645650991163,
+            "comparisons": {
+              "direction": {
+                "both": 39,
+                "n": 76,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 264,
+                "n": 386,
+                "tie": 0,
+                "win": 386
+              },
+              "length": {
+                "both": 208,
+                "n": 242,
+                "tie": 0,
+                "win": 242
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 89,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 76,
+                "n": 76,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 386,
+                "n": 386,
+                "tie": 0,
+                "win": 386
+              },
+              "length": {
+                "both": 242,
+                "n": 242,
+                "tie": 0,
+                "win": 242
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 76,
+                "n": 76,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 386,
+                "n": 386,
+                "tie": 0,
+                "win": 386
+              },
+              "length": {
+                "both": 242,
+                "n": 242,
+                "tie": 0,
+                "win": 242
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.14056367447233498,
+            "comparisons": {
+              "direction": {
+                "both": 33,
+                "n": 76,
+                "tie": 0,
+                "win": 56
+              },
+              "history": {
+                "both": 239,
+                "n": 386,
+                "tie": 0,
+                "win": 328
+              },
+              "length": {
+                "both": 204,
+                "n": 242,
+                "tie": 1,
+                "win": 241
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 94,
+            "miss": 4
+          }
+        },
+        "constant": {
+          "departure": {
+            "brier": 0.07291666666666667,
+            "comparisons": {
+              "direction": {
+                "both": 27,
+                "n": 76,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 149,
+                "n": 386,
+                "tie": 0,
+                "win": 386
+              },
+              "length": {
+                "both": 108,
+                "n": 242,
+                "tie": 0,
+                "win": 242
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 189,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 76,
+                "n": 76,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 386,
+                "n": 386,
+                "tie": 0,
+                "win": 386
+              },
+              "length": {
+                "both": 242,
+                "n": 242,
+                "tie": 0,
+                "win": 242
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 76,
+                "n": 76,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 386,
+                "n": 386,
+                "tie": 0,
+                "win": 386
+              },
+              "length": {
+                "both": 242,
+                "n": 242,
+                "tie": 0,
+                "win": 242
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.25,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 76,
+                "tie": 76,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 386,
+                "tie": 386,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 242,
+                "tie": 242,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 514,
+            "miss": 0
+          }
+        },
+        "opposite_H": {
+          "departure": {
+            "brier": 0.1280421328088592,
+            "comparisons": {
+              "direction": {
+                "both": 36,
+                "n": 76,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 255,
+                "n": 386,
+                "tie": 0,
+                "win": 386
+              },
+              "length": {
+                "both": 208,
+                "n": 242,
+                "tie": 0,
+                "win": 242
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 92,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 76,
+                "n": 76,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 386,
+                "n": 386,
+                "tie": 0,
+                "win": 386
+              },
+              "length": {
+                "both": 242,
+                "n": 242,
+                "tie": 0,
+                "win": 242
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 76,
+                "n": 76,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 386,
+                "n": 386,
+                "tie": 0,
+                "win": 386
+              },
+              "length": {
+                "both": 242,
+                "n": 242,
+                "tie": 0,
+                "win": 242
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.1430464393442015,
+            "comparisons": {
+              "direction": {
+                "both": 24,
+                "n": 76,
+                "tie": 0,
+                "win": 50
+              },
+              "history": {
+                "both": 206,
+                "n": 386,
+                "tie": 0,
+                "win": 359
+              },
+              "length": {
+                "both": 205,
+                "n": 242,
+                "tie": 0,
+                "win": 242
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 105,
+            "miss": 3
+          }
+        }
+      },
+      "unresolved": {
+        "E": {
+          "departure": {
+            "brier": 0.4333540549818795,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 91,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.4333540549818795,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 91,
+            "miss": 0
+          }
+        },
+        "H": {
+          "departure": {
+            "brier": 0.43921518005139304,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 94,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.43921518005139304,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 94,
+            "miss": 0
+          }
+        },
+        "RGB": {
+          "departure": {
+            "brier": 0.44284993748268453,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 89,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.44284993748268453,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 89,
+            "miss": 0
+          }
+        },
+        "constant": {
+          "departure": {
+            "brier": 0.25,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 189,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.25,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 189,
+            "miss": 0
+          }
+        },
+        "opposite_H": {
+          "departure": {
+            "brier": 0.43900159820180296,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 92,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.43900159820180296,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 92,
+            "miss": 0
+          }
+        }
+      }
+    },
+    "reverse": {
+      "all": {
+        "E": {
+          "departure": {
+            "brier": 0.008198689828385581,
+            "comparisons": {
+              "direction": {
+                "both": 74,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 460,
+                "n": 482,
+                "tie": 6,
+                "win": 476
+              },
+              "length": {
+                "both": 350,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 1
+          },
+          "final": {
+            "brier": 0.0009135630597417218,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0009135630597417218,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.021211572830066968,
+            "comparisons": {
+              "direction": {
+                "both": 64,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 378,
+                "n": 482,
+                "tie": 44,
+                "win": 438
+              },
+              "length": {
+                "both": 346,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 12,
+            "miss": 5
+          }
+        },
+        "H": {
+          "departure": {
+            "brier": 0.00691803598998113,
+            "comparisons": {
+              "direction": {
+                "both": 72,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 447,
+                "n": 482,
+                "tie": 0,
+                "win": 481
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 4,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.000805322762357042,
+            "comparisons": {
+              "direction": {
+                "both": 76,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 475,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.000805322762357042,
+            "comparisons": {
+              "direction": {
+                "both": 76,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 475,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.020915190083703992,
+            "comparisons": {
+              "direction": {
+                "both": 60,
+                "n": 77,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 354,
+                "n": 482,
+                "tie": 0,
+                "win": 467
+              },
+              "length": {
+                "both": 350,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 15,
+            "miss": 2
+          }
+        },
+        "RGB": {
+          "departure": {
+            "brier": 0.004556045505182366,
+            "comparisons": {
+              "direction": {
+                "both": 74,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 457,
+                "n": 482,
+                "tie": 0,
+                "win": 481
+              },
+              "length": {
+                "both": 346,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 3
+          },
+          "final": {
+            "brier": 0.00020596832513236605,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.00020596832513236605,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.01595515487840104,
+            "comparisons": {
+              "direction": {
+                "both": 68,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 406,
+                "n": 482,
+                "tie": 0,
+                "win": 474
+              },
+              "length": {
+                "both": 342,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 8,
+            "miss": 7
+          }
+        },
+        "constant": {
+          "departure": {
+            "brier": 0.07291666666666667,
+            "comparisons": {
+              "direction": {
+                "both": 44,
+                "n": 77,
+                "tie": 20,
+                "win": 57
+              },
+              "history": {
+                "both": 319,
+                "n": 482,
+                "tie": 54,
+                "win": 428
+              },
+              "length": {
+                "both": 252,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 59,
+            "free_fp": 41,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.022762345679012346,
+            "comparisons": {
+              "direction": {
+                "both": 68,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 406,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 292,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 59,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.022762345679012346,
+            "comparisons": {
+              "direction": {
+                "both": 68,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 406,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 292,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 59,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.25,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 77,
+                "tie": 77,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 482,
+                "tie": 482,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 352,
+                "tie": 352,
+                "win": 0
+              }
+            },
+            "contact_fp": 59,
+            "free_fp": 366,
+            "miss": 0
+          }
+        },
+        "opposite_H": {
+          "departure": {
+            "brier": 0.008216940781246563,
+            "comparisons": {
+              "direction": {
+                "both": 72,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 444,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 348,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 5,
+            "miss": 2
+          },
+          "final": {
+            "brier": 0.0012567684985223752,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0012567684985223752,
+            "comparisons": {
+              "direction": {
+                "both": 77,
+                "n": 77,
+                "tie": 0,
+                "win": 77
+              },
+              "history": {
+                "both": 482,
+                "n": 482,
+                "tie": 0,
+                "win": 482
+              },
+              "length": {
+                "both": 352,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.023221247316588863,
+            "comparisons": {
+              "direction": {
+                "both": 58,
+                "n": 77,
+                "tie": 0,
+                "win": 76
+              },
+              "history": {
+                "both": 335,
+                "n": 482,
+                "tie": 0,
+                "win": 464
+              },
+              "length": {
+                "both": 345,
+                "n": 352,
+                "tie": 0,
+                "win": 352
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 18,
+            "miss": 5
+          }
+        }
+      },
+      "unresolved": {
+        "E": {
+          "departure": {
+            "brier": 0.028109793697321993,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 1
+          },
+          "final": {
+            "brier": 0.003132216204828761,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.003132216204828761,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.028109793697321993,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 1
+          }
+        },
+        "H": {
+          "departure": {
+            "brier": 0.02371898053707816,
+            "comparisons": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 4,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.0027611066137955727,
+            "comparisons": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0027611066137955727,
+            "comparisons": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.02371898053707816,
+            "comparisons": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 1,
+            "free_fp": 4,
+            "miss": 0
+          }
+        },
+        "RGB": {
+          "departure": {
+            "brier": 0.015620727446339543,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 3
+          },
+          "final": {
+            "brier": 0.0007061771147395406,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.0007061771147395406,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.015620727446339543,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 3,
+            "miss": 3
+          }
+        },
+        "constant": {
+          "departure": {
+            "brier": 0.25,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 20,
+                "tie": 20,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 54,
+                "tie": 54,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 59,
+            "free_fp": 41,
+            "miss": 0
+          },
+          "final": {
+            "brier": 0.07804232804232804,
+            "comparisons": {
+              "direction": {
+                "both": 12,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 59,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.07804232804232804,
+            "comparisons": {
+              "direction": {
+                "both": 12,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 59,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.25,
+            "comparisons": {
+              "direction": {
+                "both": 0,
+                "n": 20,
+                "tie": 20,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 54,
+                "tie": 54,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 59,
+            "free_fp": 41,
+            "miss": 0
+          }
+        },
+        "opposite_H": {
+          "departure": {
+            "brier": 0.028172368392845357,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 5,
+            "miss": 2
+          },
+          "final": {
+            "brier": 0.004308920566362429,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "first": {
+            "brier": 0.004308920566362429,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 0,
+            "miss": 0
+          },
+          "raw": {
+            "brier": 0.028172368392845357,
+            "comparisons": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            },
+            "contact_fp": 0,
+            "free_fp": 5,
+            "miss": 2
+          }
+        }
+      }
+    }
+  }
+}

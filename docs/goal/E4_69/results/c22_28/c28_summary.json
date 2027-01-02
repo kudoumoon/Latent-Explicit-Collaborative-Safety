@@ -1,0 +1,3850 @@
+{
+  "transfer": {
+    "floor": 0.06937095825984715,
+    "min_errors": 59,
+    "models": {
+      "constant": {
+        "brier": 0.25161591468809785,
+        "folds": [
+          0.25240754738109233,
+          0.25021511111111105,
+          0.252257504515009
+        ],
+        "residual": 0.1822449564282507,
+        "scenes": {
+          "approach": {
+            "brier": 0.25583118201836463,
+            "broken": 88,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 0,
+            "miss": 148,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 13,
+                "tie": 13,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 54,
+                "tie": 54,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.24950828102296438,
+            "broken": 88,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 0,
+            "miss": 89,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 20,
+                "tie": 20,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 54,
+                "tie": 54,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.24950828102296438,
+            "broken": 88,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 0,
+            "miss": 89,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 20,
+                "tie": 20,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 54,
+                "tie": 54,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "joint_E": {
+        "brier": 0.14761480634796756,
+        "folds": [
+          0.1861798897794592,
+          0.09385421737242594,
+          0.16392250696491412
+        ],
+        "residual": 0.0782438480881204,
+        "scenes": {
+          "approach": {
+            "brier": 0.2016222918261778,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 59,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.12061106360886242,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.12061106360886242,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "joint_H": {
+        "brier": 0.14628742631804956,
+        "folds": [
+          0.18185241638668156,
+          0.09402078319440554,
+          0.16410147124691082
+        ],
+        "residual": 0.0769164680582024,
+        "scenes": {
+          "approach": {
+            "brier": 0.20146271218172287,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 2,
+            "free_fp": 0,
+            "miss": 58,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.11869978338621288,
+            "broken": 1,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 1,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.11869978338621288,
+            "broken": 1,
+            "contact_fp": 1,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "joint_RGB": {
+        "brier": 0.14576701468452838,
+        "folds": [
+          0.1799626022081582,
+          0.09597117105633783,
+          0.16242204659123016
+        ],
+        "residual": 0.07639605642468122,
+        "scenes": {
+          "approach": {
+            "brier": 0.20400687215682373,
+            "broken": 1,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 60,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.11664708594838068,
+            "broken": 1,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 1,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.11664708594838068,
+            "broken": 1,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 1,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "joint_opposite_H": {
+        "brier": 0.14744197924624297,
+        "folds": [
+          0.1849697443593674,
+          0.09349010484848157,
+          0.1650011850418864
+        ],
+        "residual": 0.07807102098639582,
+        "scenes": {
+          "approach": {
+            "brier": 0.20143706484279977,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 59,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.12044443644796456,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.12044443644796456,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "mono_E": {
+        "brier": 0.16240241162083494,
+        "folds": [
+          0.1968901552008512,
+          0.1254890473906813,
+          0.1654625320271061
+        ],
+        "residual": 0.09303145336098778,
+        "scenes": {
+          "approach": {
+            "brier": 0.22811259703713738,
+            "broken": 4,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 60,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.12954731891268373,
+            "broken": 4,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 1,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.12954731891268373,
+            "broken": 4,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 1,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "mono_H": {
+        "brier": 0.16035313232352863,
+        "folds": [
+          0.19217279600730258,
+          0.12363492955908444,
+          0.16592290917589422
+        ],
+        "residual": 0.09098217406368148,
+        "scenes": {
+          "approach": {
+            "brier": 0.22693817808694228,
+            "broken": 4,
+            "contact_fp": 0,
+            "fixed": 2,
+            "free_fp": 4,
+            "miss": 58,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 12
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.12706060944182176,
+            "broken": 5,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 5,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.12706060944182176,
+            "broken": 5,
+            "contact_fp": 1,
+            "fixed": 1,
+            "free_fp": 4,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "mono_RGB": {
+        "brier": 0.15566521867358793,
+        "folds": [
+          0.18543506924464226,
+          0.12004463319104901,
+          0.1621848458494923
+        ],
+        "residual": 0.08629426041374078,
+        "scenes": {
+          "approach": {
+            "brier": 0.223050845695255,
+            "broken": 5,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 2,
+            "miss": 62,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 12
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.12197240516275444,
+            "broken": 5,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 2,
+            "miss": 3,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.12197240516275444,
+            "broken": 5,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 2,
+            "miss": 3,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "mono_opposite_H": {
+        "brier": 0.16235507875071822,
+        "folds": [
+          0.1950874750404858,
+          0.12625371062733184,
+          0.1663606689707404
+        ],
+        "residual": 0.09298412049087107,
+        "scenes": {
+          "approach": {
+            "brier": 0.22789529485418453,
+            "broken": 10,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 66,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 31,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.12958497069898506,
+            "broken": 10,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 7,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 31,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.12958497069898506,
+            "broken": 10,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 7,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 31,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "physical": {
+        "brier": 0.16270144355634664,
+        "folds": [
+          0.1634860886778738,
+          0.1382518880168004,
+          0.18714239374787486
+        ],
+        "residual": 0.09333048529649948,
+        "scenes": {
+          "approach": {
+            "brier": 0.17760881646344473,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 0,
+            "miss": 60,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.1552477571027976,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 0,
+            "miss": 1,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.1552477571027976,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 0,
+            "miss": 1,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "raw_E": {
+        "brier": 0.12087685135048727,
+        "folds": [
+          0.19064350939127175,
+          0.025279354730662094,
+          0.1486662114649935
+        ],
+        "residual": 0.05150589309064012,
+        "scenes": {
+          "approach": {
+            "brier": 0.30641096665681783,
+            "broken": 4,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 60,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.028109793697321993,
+            "broken": 4,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 1,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.028109793697321993,
+            "broken": 4,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 1,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "raw_H": {
+        "brier": 0.11923496172659814,
+        "folds": [
+          0.1816956987599304,
+          0.02441083853944707,
+          0.1536497593214003
+        ],
+        "residual": 0.04986400346675099,
+        "scenes": {
+          "approach": {
+            "brier": 0.3102669241056381,
+            "broken": 4,
+            "contact_fp": 0,
+            "fixed": 2,
+            "free_fp": 4,
+            "miss": 58,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 12
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.02371898053707816,
+            "broken": 5,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 5,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.02371898053707816,
+            "broken": 5,
+            "contact_fp": 1,
+            "fixed": 1,
+            "free_fp": 4,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "raw_RGB": {
+        "brier": 0.11231426802487801,
+        "folds": [
+          0.17994803568460807,
+          0.016599805131127635,
+          0.14239165935773326
+        ],
+        "residual": 0.04294330976503086,
+        "scenes": {
+          "approach": {
+            "brier": 0.3057013491819549,
+            "broken": 6,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 62,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 12
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.015620727446339543,
+            "broken": 6,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 3,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.015620727446339543,
+            "broken": 6,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 3,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "raw_opposite_H": {
+        "brier": 0.11961064882269098,
+        "folds": [
+          0.18875318164791058,
+          0.025034319717520053,
+          0.14698009228627332
+        ],
+        "residual": 0.05023969056284383,
+        "scenes": {
+          "approach": {
+            "brier": 0.30248720968238224,
+            "broken": 7,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 5,
+            "miss": 61,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.028172368392845357,
+            "broken": 7,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 5,
+            "miss": 2,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.028172368392845357,
+            "broken": 7,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 5,
+            "miss": 2,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "uniform": {
+    "floor": 0.16416813639035857,
+    "min_errors": 247,
+    "models": {
+      "constant": {
+        "brier": 0.2497599331557121,
+        "folds": [
+          0.2482993197278911,
+          0.25269072222222216,
+          0.24821877421532626
+        ],
+        "residual": 0.08559179676535353,
+        "scenes": {
+          "approach": {
+            "brier": 0.23756936967455997,
+            "broken": 41,
+            "contact_fp": 0,
+            "fixed": 58,
+            "free_fp": 41,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 13,
+                "tie": 13,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 54,
+                "tie": 54,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.2528004657875458,
+            "broken": 99,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 100,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 20,
+                "tie": 20,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 54,
+                "tie": 54,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "fixed": {
+            "brier": 0.2528004657875458,
+            "broken": 99,
+            "contact_fp": 59,
+            "fixed": 0,
+            "free_fp": 41,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 20,
+                "tie": 20,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 54,
+                "tie": 54,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "inward": {
+            "brier": 0.21945195181211033,
+            "broken": 1,
+            "contact_fp": 1,
+            "fixed": 98,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 6,
+                "tie": 6,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "outward": {
+            "brier": 0.2831368800849648,
+            "broken": 99,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 189,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.2528004657875458,
+            "broken": 99,
+            "contact_fp": 59,
+            "fixed": 0,
+            "free_fp": 41,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 20,
+                "tie": 20,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 54,
+                "tie": 54,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "joint_E": {
+        "brier": 0.16739460543733103,
+        "folds": [
+          0.179469403999118,
+          0.1470106513129473,
+          0.17616655309165327
+        ],
+        "residual": 0.0032264690469724633,
+        "scenes": {
+          "approach": {
+            "brier": 0.15819799079371166,
+            "broken": 1,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 0,
+            "miss": 59,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.06380008937561964,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "fixed": {
+            "brier": 0.06380008937561964,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "inward": {
+            "brier": 0.30778721631143824,
+            "broken": 1,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 0,
+            "miss": 99,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "outward": {
+            "brier": 0.34698215739197735,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 89,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.06380008937561964,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "joint_H": {
+        "brier": 0.1671475835894927,
+        "folds": [
+          0.17856127797205437,
+          0.14677218787416693,
+          0.17658246390690346
+        ],
+        "residual": 0.002979447199134122,
+        "scenes": {
+          "approach": {
+            "brier": 0.15844467379576782,
+            "broken": 1,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 58,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.06268440375422869,
+            "broken": 1,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 1,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "fixed": {
+            "brier": 0.06268440375422869,
+            "broken": 1,
+            "contact_fp": 1,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "inward": {
+            "brier": 0.30729161746215217,
+            "broken": 1,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 98,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "outward": {
+            "brier": 0.34909599901635013,
+            "broken": 1,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 90,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.06268440375422869,
+            "broken": 1,
+            "contact_fp": 1,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "joint_RGB": {
+        "brier": 0.16725534224944724,
+        "folds": [
+          0.18031847708176582,
+          0.14660235455685874,
+          0.17530072479605366
+        ],
+        "residual": 0.003087205859088671,
+        "scenes": {
+          "approach": {
+            "brier": 0.16130510764420986,
+            "broken": 1,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 0,
+            "miss": 59,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.061755148995537974,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "fixed": {
+            "brier": 0.061755148995537974,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "inward": {
+            "brier": 0.3073838804895948,
+            "broken": 1,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 0,
+            "miss": 99,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "outward": {
+            "brier": 0.349577618376265,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 89,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.061755148995537974,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "joint_opposite_H": {
+        "brier": 0.1676020434231709,
+        "folds": [
+          0.1797342325947615,
+          0.14711268773686229,
+          0.1764244764250022
+        ],
+        "residual": 0.0034339070328123222,
+        "scenes": {
+          "approach": {
+            "brier": 0.15831797612152515,
+            "broken": 1,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 0,
+            "miss": 59,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.06412843332306359,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "fixed": {
+            "brier": 0.06412843332306359,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "inward": {
+            "brier": 0.30808787734975857,
+            "broken": 1,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 0,
+            "miss": 99,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "outward": {
+            "brier": 0.3468211070985511,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 89,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.06412843332306359,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "mono_E": {
+        "brier": 0.18311073875463207,
+        "folds": [
+          0.20191791221548192,
+          0.1615002224835108,
+          0.18630785348557116
+        ],
+        "residual": 0.018942602364273503,
+        "scenes": {
+          "approach": {
+            "brier": 0.22537933059848636,
+            "broken": 10,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 8,
+            "miss": 59,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 24,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.07916428088336018,
+            "broken": 10,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 9,
+            "miss": 1,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 24,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "fixed": {
+            "brier": 0.07916428088336018,
+            "broken": 10,
+            "contact_fp": 1,
+            "fixed": 1,
+            "free_fp": 8,
+            "miss": 1,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 24,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "inward": {
+            "brier": 0.2885224895724854,
+            "broken": 3,
+            "contact_fp": 1,
+            "fixed": 8,
+            "free_fp": 0,
+            "miss": 92,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "outward": {
+            "brier": 0.3472697697067403,
+            "broken": 9,
+            "contact_fp": 0,
+            "fixed": 2,
+            "free_fp": 97,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.07916428088336018,
+            "broken": 10,
+            "contact_fp": 1,
+            "fixed": 1,
+            "free_fp": 8,
+            "miss": 1,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 24,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "mono_H": {
+        "brier": 0.18134343394571084,
+        "folds": [
+          0.1967299272887908,
+          0.16022972589245246,
+          0.18750356676497698
+        ],
+        "residual": 0.01717529755535227,
+        "scenes": {
+          "approach": {
+            "brier": 0.2236069533236535,
+            "broken": 6,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 5,
+            "miss": 58,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 12
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.07553373166286229,
+            "broken": 6,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 6,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "fixed": {
+            "brier": 0.07553373166286229,
+            "broken": 6,
+            "contact_fp": 1,
+            "fixed": 1,
+            "free_fp": 5,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "inward": {
+            "brier": 0.2889089200369814,
+            "broken": 2,
+            "contact_fp": 1,
+            "fixed": 5,
+            "free_fp": 0,
+            "miss": 94,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "outward": {
+            "brier": 0.34894353532504346,
+            "broken": 6,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 95,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.07553373166286229,
+            "broken": 6,
+            "contact_fp": 1,
+            "fixed": 1,
+            "free_fp": 5,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "mono_RGB": {
+        "brier": 0.17689822057202684,
+        "folds": [
+          0.19674218469069987,
+          0.15498127286883012,
+          0.17935813853215885
+        ],
+        "residual": 0.012730084181668266,
+        "scenes": {
+          "approach": {
+            "brier": 0.2176413973951105,
+            "broken": 5,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 3,
+            "miss": 60,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 12
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.06790826757084407,
+            "broken": 4,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 1,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "fixed": {
+            "brier": 0.06790826757084407,
+            "broken": 4,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 1,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "inward": {
+            "brier": 0.2880128855560985,
+            "broken": 2,
+            "contact_fp": 0,
+            "fixed": 3,
+            "free_fp": 0,
+            "miss": 97,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "outward": {
+            "brier": 0.35201023776841955,
+            "broken": 3,
+            "contact_fp": 0,
+            "fixed": 2,
+            "free_fp": 91,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.06790826757084407,
+            "broken": 4,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 1,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "mono_opposite_H": {
+        "brier": 0.18300691829948065,
+        "folds": [
+          0.20168183410769147,
+          0.1611267066299168,
+          0.18661681912100986
+        ],
+        "residual": 0.018838781909122082,
+        "scenes": {
+          "approach": {
+            "brier": 0.22477918790819443,
+            "broken": 8,
+            "contact_fp": 0,
+            "fixed": 3,
+            "free_fp": 7,
+            "miss": 56,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.07925434690456683,
+            "broken": 10,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 10,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 18,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "fixed": {
+            "brier": 0.07925434690456683,
+            "broken": 10,
+            "contact_fp": 3,
+            "fixed": 1,
+            "free_fp": 7,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 18,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "inward": {
+            "brier": 0.28817984381518924,
+            "broken": 2,
+            "contact_fp": 1,
+            "fixed": 9,
+            "free_fp": 0,
+            "miss": 90,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "outward": {
+            "brier": 0.3473194373597999,
+            "broken": 10,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 99,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.07925434690456683,
+            "broken": 10,
+            "contact_fp": 3,
+            "fixed": 1,
+            "free_fp": 7,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 18,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "physical": {
+        "brier": 0.18055565582907157,
+        "folds": [
+          0.18764939681844617,
+          0.1670182008097533,
+          0.1873216467791647
+        ],
+        "residual": 0.016387519438713,
+        "scenes": {
+          "approach": {
+            "brier": 0.12482833569247599,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 0,
+            "miss": 58,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.10749092240922908,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 1,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "fixed": {
+            "brier": 0.10749092240922908,
+            "broken": 0,
+            "contact_fp": 1,
+            "fixed": 0,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "inward": {
+            "brier": 0.28745162648012607,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 0,
+            "miss": 98,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "outward": {
+            "brier": 0.3485812055741402,
+            "broken": 0,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 90,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.10749092240922908,
+            "broken": 0,
+            "contact_fp": 1,
+            "fixed": 0,
+            "free_fp": 0,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 54,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "raw_E": {
+        "brier": 0.21585045165886224,
+        "folds": [
+          0.2444284651909696,
+          0.17034448216536838,
+          0.23378540641790804
+        ],
+        "residual": 0.05168231526850367,
+        "scenes": {
+          "approach": {
+            "brier": 0.30641096665681783,
+            "broken": 5,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 3,
+            "miss": 60,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.028109793697321993,
+            "broken": 4,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 1,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "fixed": {
+            "brier": 0.028109793697321993,
+            "broken": 4,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 1,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "inward": {
+            "brier": 0.4710083072225102,
+            "broken": 3,
+            "contact_fp": 1,
+            "fixed": 2,
+            "free_fp": 0,
+            "miss": 98,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "outward": {
+            "brier": 0.4333540549818795,
+            "broken": 3,
+            "contact_fp": 0,
+            "fixed": 2,
+            "free_fp": 91,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.028109793697321993,
+            "broken": 4,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 1,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 6,
+                "win": 48
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "raw_H": {
+        "brier": 0.21676255898674635,
+        "folds": [
+          0.2405055367891934,
+          0.17244928033595452,
+          0.2383793691818514
+        ],
+        "residual": 0.052594422596387774,
+        "scenes": {
+          "approach": {
+            "brier": 0.3102669241056381,
+            "broken": 5,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 4,
+            "miss": 58,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 12
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.02371898053707816,
+            "broken": 5,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 5,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "fixed": {
+            "brier": 0.02371898053707816,
+            "broken": 5,
+            "contact_fp": 1,
+            "fixed": 1,
+            "free_fp": 4,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "inward": {
+            "brier": 0.47993630815221255,
+            "broken": 1,
+            "contact_fp": 0,
+            "fixed": 5,
+            "free_fp": 0,
+            "miss": 94,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "outward": {
+            "brier": 0.43921518005139304,
+            "broken": 5,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 94,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.02371898053707816,
+            "broken": 5,
+            "contact_fp": 1,
+            "fixed": 1,
+            "free_fp": 4,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 19,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 42,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "raw_RGB": {
+        "brier": 0.21317367767147682,
+        "folds": [
+          0.24377561933930367,
+          0.1671675718949918,
+          0.22956833000408897
+        ],
+        "residual": 0.04900554128111825,
+        "scenes": {
+          "approach": {
+            "brier": 0.3057013491819549,
+            "broken": 7,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 3,
+            "miss": 62,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 12
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.015620727446339543,
+            "broken": 6,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 3,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "fixed": {
+            "brier": 0.015620727446339543,
+            "broken": 6,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 3,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "inward": {
+            "brier": 0.483628597025203,
+            "broken": 4,
+            "contact_fp": 0,
+            "fixed": 3,
+            "free_fp": 0,
+            "miss": 99,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 6,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "outward": {
+            "brier": 0.44284993748268453,
+            "broken": 3,
+            "contact_fp": 0,
+            "fixed": 4,
+            "free_fp": 89,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.015620727446339543,
+            "broken": 6,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 3,
+            "miss": 3,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 36,
+                "n": 54,
+                "tie": 0,
+                "win": 53
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      },
+      "raw_opposite_H": {
+        "brier": 0.21519444179175365,
+        "folds": [
+          0.24494674953062875,
+          0.1694882977065062,
+          0.23214279395153914
+        ],
+        "residual": 0.05102630540139508,
+        "scenes": {
+          "approach": {
+            "brier": 0.30248720968238224,
+            "broken": 8,
+            "contact_fp": 0,
+            "fixed": 0,
+            "free_fp": 5,
+            "miss": 61,
+            "pairs": {
+              "direction": {
+                "both": 12,
+                "n": 13,
+                "tie": 0,
+                "win": 13
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "depart": {
+            "brier": 0.028172368392845357,
+            "broken": 7,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 5,
+            "miss": 2,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "fixed": {
+            "brier": 0.028172368392845357,
+            "broken": 7,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 5,
+            "miss": 2,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "inward": {
+            "brier": 0.4651607376878004,
+            "broken": 4,
+            "contact_fp": 1,
+            "fixed": 4,
+            "free_fp": 0,
+            "miss": 97,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 6,
+                "tie": 0,
+                "win": 6
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "outward": {
+            "brier": 0.43900159820180296,
+            "broken": 5,
+            "contact_fp": 0,
+            "fixed": 3,
+            "free_fp": 92,
+            "miss": 0,
+            "pairs": {
+              "direction": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "history": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          },
+          "reverse": {
+            "brier": 0.028172368392845357,
+            "broken": 7,
+            "contact_fp": 0,
+            "fixed": 1,
+            "free_fp": 5,
+            "miss": 2,
+            "pairs": {
+              "direction": {
+                "both": 20,
+                "n": 20,
+                "tie": 0,
+                "win": 20
+              },
+              "history": {
+                "both": 30,
+                "n": 54,
+                "tie": 0,
+                "win": 54
+              },
+              "length": {
+                "both": 0,
+                "n": 0,
+                "tie": 0,
+                "win": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
