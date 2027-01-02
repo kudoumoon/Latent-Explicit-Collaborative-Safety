@@ -8,13 +8,15 @@ from .renewal import c,d,renew,require,seg
 
 
 def adaptive(job,state,read,fail=0,*,bounded_stop=False,simple=False,first_cols=None,
-             renewal=(24,24), latest=False):
+             renewal=(24,24), latest=False, subset=None):
     q,length,axis,past,order,cover = state
     require(fail in (0,2,3) and (q<.675 or q==.75),'dispatch')
     require(renewal in ((24,24),(24,8),(8,8)), 'renewal cost')
     if latest or renewal != (24,24):
         require(np.array_equal(first_cols,order[:64 if q==.75 else 8])
                 and len(set(order[:24]))==24, 'same ordered ray prefixes')
+    require(subset is None or (latest and renewal==(8,8)), 'terminal selection')
+    final_cols = None
     scans,trace = [(0.,past)],[]
     t = q-.125
     for j in (1,2,3):
@@ -27,6 +29,9 @@ def adaptive(job,state,read,fail=0,*,bounded_stop=False,simple=False,first_cols=
                     and count in ((64,) if q == .75 else (4, 8, 16))
                     and len(np.unique(cols)) == count
                     and np.all((cols >= 0) & (cols < len(d.THETA))), 'first scan')
+        if j==3 and final_cols is not None:
+            cols = final_cols
+            count = len(cols)
         obs = read(t,q,cols)
         begin = perf_counter_ns()
         budget = 1000*(q-t)
@@ -58,7 +63,15 @@ def adaptive(job,state,read,fail=0,*,bounded_stop=False,simple=False,first_cols=
                     next_q = target
         if j == 2 and next_q is not None and latest:
             # Retain departure plus the eight recent rays only after authorization.
-            scans = [scans[0], (t,scans[-1][1][:8].copy())]
+            kept = np.arange(8)
+            if subset is not None:
+                # Selection and copying are charged inside the second response window.
+                kept = np.asarray(subset())
+                require(kept.shape==(4,) and kept.dtype.kind in 'iu'
+                        and np.all(kept[1:]>kept[:-1]) and 0<=kept[0] and kept[-1]<8,
+                        'unaligned final subset')
+                final_cols = cols[kept]
+            scans = [scans[0], (t,scans[-1][1][kept].copy())]
         ms = (perf_counter_ns()-begin)*1e-6
         if ms>budget or j==fail:
             out,next_q = expired.copy(),None

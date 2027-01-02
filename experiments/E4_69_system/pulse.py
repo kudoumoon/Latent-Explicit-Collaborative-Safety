@@ -41,14 +41,23 @@ def permit(paid,t,q,cols):
             and sum(len(p['cols']) for p in paid)+len(cols)<=64, 'receipt')
 
 
-def run(job,state,pre,arm,observe):
+def run(job,state,pre,arm,observe,*,selector=None):
     n,again,counts,latest = ARMS[arm]
     q,_,_,_,order,_ = state
     paid = []
 
+    chosen = None
+
+    def allocate():
+        nonlocal chosen
+        require(len(paid)>=2 and paid[-2]['q']==q and paid[-1]['q']<.75,'authorized suffix')
+        chosen = np.asarray(selector(paid[-2],paid[-1]))
+        return chosen
+
     def read(t,deadline,cols):
         permit(paid,t,deadline,cols)
-        require(np.array_equal(cols,order[:len(cols)]),'ray order')
+        target = order[:len(cols)] if chosen is None else order[chosen]
+        require(np.array_equal(cols,target),'ray order')
         z = d.ranges(observe(t,cols)[:,:2])
         paid.append(dict(t=t,q=deadline,cols=cols.tolist(),z=z.tolist()))
         return z
@@ -69,7 +78,8 @@ def run(job,state,pre,arm,observe):
         if v!='UNKNOWN' or late or not again:
             return dict(probe=probe,paid=paid,trace=[probe])
     trace = adaptive(job,state,read,bounded_stop=True,first_cols=order[:64 if q==.75 else 8],
-                     renewal=counts,latest=latest)
+                     renewal=counts,latest=latest,
+                     subset=allocate if selector is not None else None)
     if probe:
         trace[0]['count'] += n
     require(sum(x['count'] for x in trace)==sum(len(p['cols']) for p in paid)
