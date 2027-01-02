@@ -169,3 +169,50 @@ class TestSpatialV4(unittest.TestCase):
         for args in (("UNKNOWN", True, None), ("REJECT", False, .3), ("PASS", False, 0.)):
             with self.assertRaises(ValueError):
                 Proof("request", args[0], "test", args[1], args[2])
+
+    def test_quarantine_survives_point_eviction_and_refutation(self):
+        for speed, persists in ((None, True), (0., False)):
+            for reverse in (False, True):
+                m = SpatialMemoryV4(surfaces=1)
+                if reverse:
+                    point(m, speed=speed, persistent=persists)
+                    ball(m)
+                else:
+                    ball(m)
+                    point(m, t=.1, speed=speed, persistent=persists)
+                a = query(m, t=.1)
+                self.assertEqual(a.proof.state, "UNKNOWN")
+                self.assertEqual(a.conflicts[0][:2], ("X", "cam"))
+                self.assertIsNone(a.supports[-1].free)
+                point(m, key="other", x=4., t=.2)
+                self.assertEqual(query(m, t=.2).proof.reason, "contradiction")
+                ball(m, t=.3)
+                self.assertEqual(query(m, t=.3).proof.state, "PASS")
+
+    def test_old_persisting_point_and_locality(self):
+        m = SpatialMemoryV4()
+        point(m, x=.95, speed=.1)
+        ball(m, x=1., radius=.65, t=.2)
+        self.assertEqual(query(m, t=.2).proof.reason, "contradiction")
+        self.assertFalse(query(m, UP, t=.2).conflicts)
+        m.refute("A", previous_source="cam", previous_time=0., source="new",
+                 sampled=.3, available=.3)
+        self.assertEqual(query(m, t=.3).proof.reason, "contradiction")
+
+    def test_disappearing_surface_can_be_replaced_by_later_volume(self):
+        m = SpatialMemoryV4()
+        point(m, persistent=False)
+        ball(m, t=.1)
+        self.assertEqual(query(m, t=.1).proof.state, "PASS")
+
+    def test_camera_observation_quarantines_volume(self):
+        m = SpatialMemoryV4(surfaces=1)
+        packet = next(packets())
+        obs = observe(packet["frame"], **packet["sensor"])
+        ball(m, x=.9)
+        m.observe(obs, [1., 0., 0.], available=0., speed=None, persistent=False, world_error=.01)
+        action = Movement((-.6, 0., 1.), (1., 0., 1.), 1.)
+        self.assertTrue(query(m, action).conflicts)
+        m.commit(**packet["actual"])
+        with self.assertRaises(ValueError):
+            query(m, GO, t=0.)
