@@ -19,7 +19,7 @@ def adaptive(job,state,read,fail=0,*,bounded_stop=False,simple=False,first_cols=
             cols = first_cols
             count = len(cols)
             require(cols.ndim == 1 and cols.dtype.kind in 'iu'
-                    and count in ((64,) if q == .75 else (4, 16))
+                    and count in ((64,) if q == .75 else (4, 8, 16))
                     and len(np.unique(cols)) == count
                     and np.all((cols >= 0) & (cols < len(d.THETA))), 'first scan')
         obs = read(t,q,cols)

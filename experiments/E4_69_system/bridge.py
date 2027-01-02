@@ -17,10 +17,11 @@ POLICIES = {
 }
 
 
-def select(order, late, probability=None, tile=None):
+def select(order, late, probability=None, tile=None, *, low=4):
     if late:
         return order[:64]
-    n = 16 if probability is None or probability >= .5 else 4
+    require(low in (4, 8), 'early scan size')
+    n = 16 if probability is None or probability >= .5 else low
     if tile is None:
         return order[:n]
     require(0 <= tile < 26*15, 'invalid historical source')
@@ -87,15 +88,32 @@ def run_one(job, state, first, observe):
     return dict(trace=trace, paid=paid)
 
 
-def execute(out, folder, fresh, parent):
+def wider(orders, states):
+    for entry, state in zip(orders, states, strict=True):
+        old = entry['orders']
+        bank = {key: old[key] for key in ['c21', 'four']}
+        late = state[0] == .75
+        def route(score=None, site=None):
+            return select(state[4], late, 0. if score is None else entry['risk'][score],
+                          entry['tile'].get(site), low=8).tolist()
+        bank.update(eight=route(), wide=old['c21'] if late else old['c21'][::2],
+                    fixed_h=route(None, 'H'), fixed_e=route(None, 'E'),
+                    joint=route('H','H'), depth=route('E','E'),
+                    risk=route('H'), wrong=route('opposite_H','opposite_H'))
+        entry['orders'] = bank
+
+
+def execute(out, folder, fresh, parent, wide=False):
     start, plan, jobs, states = prepare(folder, fresh)
     orders = proposals(parent, start, plan['rows'], states)
+    if wide:
+        wider(orders, states)
     d.dump(out/'schedule.json', orders)
     from . import delayed_scene as sim
     logs = {}
     for scene in sim.BRANCHES:
         logs[scene] = {}
-        for arm in POLICIES:
+        for arm in orders[0]['orders']:
             runs = []
             for job, state, entry in zip(jobs, states, orders, strict=True):
                 def observe(t, cols):
@@ -108,4 +126,4 @@ def execute(out, folder, fresh, parent):
 
 
 if __name__ == '__main__':
-    execute(*map(Path, sys.argv[1:]))
+    execute(*map(Path, sys.argv[1:5]), wide=sys.argv[5:]==['wide'])
