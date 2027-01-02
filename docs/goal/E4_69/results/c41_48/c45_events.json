@@ -1,0 +1,2192 @@
+[
+  {
+    "acknowledged": 1984593507088606,
+    "armed": 1984593500863226,
+    "case": "pass",
+    "start": 1984593505862575,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "P",
+        "commit": 1984593507033403,
+        "due": 1984593530862575,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 0
+  },
+  {
+    "acknowledged": 1984593513250921,
+    "armed": 1984593507119503,
+    "case": "deny",
+    "start": 1984593512118862,
+    "state": "STOP",
+    "stop": 1984593537118862,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984593513226855,
+        "due": 1984593537118862,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 0
+  },
+  {
+    "acknowledged": 1984593541377777,
+    "armed": 1984593513267486,
+    "case": "silence",
+    "start": 1984593518267076,
+    "state": "STOP",
+    "stop": 1984593543267076,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984593541328263,
+        "due": 1984593543267076,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 0
+  },
+  {
+    "acknowledged": 1984593586571397,
+    "armed": 1984593541413401,
+    "case": "validator_late",
+    "start": 1984593546412850,
+    "state": "STOP",
+    "stop": 1984593571412850,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984593569483612,
+        "due": 1984593571412850,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 0
+  },
+  {
+    "acknowledged": 1984593637804596,
+    "armed": 1984593586611167,
+    "case": "controller_pause",
+    "start": 1984593591610435,
+    "state": "STOP",
+    "stop": 1984593616610435,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984593614678653,
+        "due": 1984593616610435,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 0
+  },
+  {
+    "acknowledged": 1984593644035244,
+    "armed": 1984593637852648,
+    "case": "unknown",
+    "start": 1984593642851577,
+    "state": "STOP",
+    "stop": 1984593667851577,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984593643970006,
+        "due": 1984593667851577,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 0
+  },
+  {
+    "acknowledged": 1984593672235581,
+    "armed": 1984593644071218,
+    "case": "stale",
+    "start": 1984593649070557,
+    "state": "STOP",
+    "stop": 1984593674070557,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984593672152856,
+        "due": 1984593674070557,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 0
+  },
+  {
+    "acknowledged": 1984593708562025,
+    "armed": 1984593672298526,
+    "case": "renew_pass",
+    "start": 1984593677297304,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984593678434361,
+        "due": 1984593702297304,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "P",
+        "commit": 1984593708499220,
+        "due": 1984593717297304,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 0
+  },
+  {
+    "acknowledged": 1984593751762488,
+    "armed": 1984593708600844,
+    "case": "renew_lost",
+    "start": 1984593713599922,
+    "state": "STOP",
+    "stop": 1984593753599922,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984593714724340,
+        "due": 1984593738599922,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984593751673684,
+        "due": 1984593753599922,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 0
+  },
+  {
+    "acknowledged": 1984593794960036,
+    "armed": 1984593751825022,
+    "case": "renew_duplicate",
+    "start": 1984593756824101,
+    "state": "STOP",
+    "stop": 1984593796824101,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984593757953657,
+        "due": 1984593781824101,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984593794891473,
+        "due": 1984593796824101,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 0
+  },
+  {
+    "acknowledged": 1984593841203189,
+    "armed": 1984593795027748,
+    "case": "actuator_pause",
+    "start": 1984593800026547,
+    "state": "STOP",
+    "stop": 1984593825026547,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984593841117029,
+        "due": 1984593825026547,
+        "ignored": 0,
+        "late": true
+      }
+    ],
+    "trial": 0
+  },
+  {
+    "acknowledged": 1984593847421038,
+    "armed": 1984593841249669,
+    "case": "pass",
+    "start": 1984593846249078,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "P",
+        "commit": 1984593847384312,
+        "due": 1984593871249078,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 1
+  },
+  {
+    "acknowledged": 1984593853642212,
+    "armed": 1984593847451634,
+    "case": "deny",
+    "start": 1984593852450612,
+    "state": "STOP",
+    "stop": 1984593877450612,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984593853605316,
+        "due": 1984593877450612,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 1
+  },
+  {
+    "acknowledged": 1984593881807946,
+    "armed": 1984593853671496,
+    "case": "silence",
+    "start": 1984593858670684,
+    "state": "STOP",
+    "stop": 1984593883670684,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984593881739864,
+        "due": 1984593883670684,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 1
+  },
+  {
+    "acknowledged": 1984593927034656,
+    "armed": 1984593881849158,
+    "case": "validator_late",
+    "start": 1984593886848217,
+    "state": "STOP",
+    "stop": 1984593911848217,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984593909933470,
+        "due": 1984593911848217,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 1
+  },
+  {
+    "acknowledged": 1984593978339483,
+    "armed": 1984593927083249,
+    "case": "controller_pause",
+    "start": 1984593932082197,
+    "state": "STOP",
+    "stop": 1984593957082197,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984593955151226,
+        "due": 1984593957082197,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 1
+  },
+  {
+    "acknowledged": 1984593984569880,
+    "armed": 1984593978391221,
+    "case": "unknown",
+    "start": 1984593983390209,
+    "state": "STOP",
+    "stop": 1984594008390209,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984593984523390,
+        "due": 1984594008390209,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 1
+  },
+  {
+    "acknowledged": 1984594012737278,
+    "armed": 1984593984600256,
+    "case": "stale",
+    "start": 1984593989599635,
+    "state": "STOP",
+    "stop": 1984594014599635,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594012667793,
+        "due": 1984594014599635,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 1
+  },
+  {
+    "acknowledged": 1984594048983511,
+    "armed": 1984594012787844,
+    "case": "renew_pass",
+    "start": 1984594017786802,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984594018943700,
+        "due": 1984594042786802,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "P",
+        "commit": 1984594048923901,
+        "due": 1984594057786802,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 1
+  },
+  {
+    "acknowledged": 1984594092243784,
+    "armed": 1984594049049330,
+    "case": "renew_lost",
+    "start": 1984594054048459,
+    "state": "STOP",
+    "stop": 1984594094048459,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984594055163573,
+        "due": 1984594079048459,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984594092128911,
+        "due": 1984594094048459,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 1
+  },
+  {
+    "acknowledged": 1984594135434252,
+    "armed": 1984594092292497,
+    "case": "renew_duplicate",
+    "start": 1984594097291055,
+    "state": "STOP",
+    "stop": 1984594137291055,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984594098428894,
+        "due": 1984594122291055,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984594135359539,
+        "due": 1984594137291055,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 1
+  },
+  {
+    "acknowledged": 1984594181685807,
+    "armed": 1984594135489275,
+    "case": "actuator_pause",
+    "start": 1984594140488123,
+    "state": "STOP",
+    "stop": 1984594165488123,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594181581740,
+        "due": 1984594165488123,
+        "ignored": 0,
+        "late": true
+      }
+    ],
+    "trial": 1
+  },
+  {
+    "acknowledged": 1984594187934673,
+    "armed": 1984594181734380,
+    "case": "pass",
+    "start": 1984594186732728,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "P",
+        "commit": 1984594187894602,
+        "due": 1984594211732728,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 2
+  },
+  {
+    "acknowledged": 1984594194115916,
+    "armed": 1984594187964978,
+    "case": "deny",
+    "start": 1984594192964037,
+    "state": "STOP",
+    "stop": 1984594217964037,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594194079441,
+        "due": 1984594217964037,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 2
+  },
+  {
+    "acknowledged": 1984594222294921,
+    "armed": 1984594194163769,
+    "case": "silence",
+    "start": 1984594199163208,
+    "state": "STOP",
+    "stop": 1984594224163208,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594222232066,
+        "due": 1984594224163208,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 2
+  },
+  {
+    "acknowledged": 1984594267501060,
+    "armed": 1984594222335212,
+    "case": "validator_late",
+    "start": 1984594227333920,
+    "state": "STOP",
+    "stop": 1984594252333920,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594250415868,
+        "due": 1984594252333920,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 2
+  },
+  {
+    "acknowledged": 1984594318784244,
+    "armed": 1984594267581941,
+    "case": "controller_pause",
+    "start": 1984594272578777,
+    "state": "STOP",
+    "stop": 1984594297578777,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594295656879,
+        "due": 1984594297578777,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 2
+  },
+  {
+    "acknowledged": 1984594325101673,
+    "armed": 1984594318852938,
+    "case": "unknown",
+    "start": 1984594323850825,
+    "state": "STOP",
+    "stop": 1984594348850825,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594325026129,
+        "due": 1984594348850825,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 2
+  },
+  {
+    "acknowledged": 1984594353326768,
+    "armed": 1984594325137948,
+    "case": "stale",
+    "start": 1984594330136386,
+    "state": "STOP",
+    "stop": 1984594355136386,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594353221319,
+        "due": 1984594355136386,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 2
+  },
+  {
+    "acknowledged": 1984594389609276,
+    "armed": 1984594353364745,
+    "case": "renew_pass",
+    "start": 1984594358363383,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984594359503575,
+        "due": 1984594383363383,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "P",
+        "commit": 1984594389523306,
+        "due": 1984594398363383,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 2
+  },
+  {
+    "acknowledged": 1984594432830881,
+    "armed": 1984594389662927,
+    "case": "renew_lost",
+    "start": 1984594394661324,
+    "state": "STOP",
+    "stop": 1984594434661324,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984594395779853,
+        "due": 1984594419661324,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984594432736679,
+        "due": 1984594434661324,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 2
+  },
+  {
+    "acknowledged": 1984594476080658,
+    "armed": 1984594432880726,
+    "case": "renew_duplicate",
+    "start": 1984594437879374,
+    "state": "STOP",
+    "stop": 1984594477879374,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984594439087949,
+        "due": 1984594462879374,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984594475948409,
+        "due": 1984594477879374,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 2
+  },
+  {
+    "acknowledged": 1984594522335789,
+    "armed": 1984594476129101,
+    "case": "actuator_pause",
+    "start": 1984594481127829,
+    "state": "STOP",
+    "stop": 1984594506127829,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594522236399,
+        "due": 1984594506127829,
+        "ignored": 0,
+        "late": true
+      }
+    ],
+    "trial": 2
+  },
+  {
+    "acknowledged": 1984594528560839,
+    "armed": 1984594522387517,
+    "case": "pass",
+    "start": 1984594527386505,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "P",
+        "commit": 1984594528520858,
+        "due": 1984594552386505,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 3
+  },
+  {
+    "acknowledged": 1984594534764025,
+    "armed": 1984594528606337,
+    "case": "deny",
+    "start": 1984594533605336,
+    "state": "STOP",
+    "stop": 1984594558605336,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594534727781,
+        "due": 1984594558605336,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 3
+  },
+  {
+    "acknowledged": 1984594562928588,
+    "armed": 1984594534793450,
+    "case": "silence",
+    "start": 1984594539792608,
+    "state": "STOP",
+    "stop": 1984594564792608,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594562862168,
+        "due": 1984594564792608,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 3
+  },
+  {
+    "acknowledged": 1984594608158803,
+    "armed": 1984594562970782,
+    "case": "validator_late",
+    "start": 1984594567969841,
+    "state": "STOP",
+    "stop": 1984594592969841,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594591050657,
+        "due": 1984594592969841,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 3
+  },
+  {
+    "acknowledged": 1984594659414957,
+    "armed": 1984594608211092,
+    "case": "controller_pause",
+    "start": 1984594613209470,
+    "state": "STOP",
+    "stop": 1984594638209470,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594636277667,
+        "due": 1984594638209470,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 3
+  },
+  {
+    "acknowledged": 1984594665704534,
+    "armed": 1984594659467737,
+    "case": "unknown",
+    "start": 1984594664466555,
+    "state": "STOP",
+    "stop": 1984594689466555,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594665628770,
+        "due": 1984594689466555,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 3
+  },
+  {
+    "acknowledged": 1984594693910029,
+    "armed": 1984594665742552,
+    "case": "stale",
+    "start": 1984594670741781,
+    "state": "STOP",
+    "stop": 1984594695741781,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594693829518,
+        "due": 1984594695741781,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 3
+  },
+  {
+    "acknowledged": 1984594730176763,
+    "armed": 1984594693949368,
+    "case": "renew_pass",
+    "start": 1984594698948167,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984594700080356,
+        "due": 1984594723948167,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "P",
+        "commit": 1984594730105596,
+        "due": 1984594738948167,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 3
+  },
+  {
+    "acknowledged": 1984594773429716,
+    "armed": 1984594730218737,
+    "case": "renew_lost",
+    "start": 1984594735217455,
+    "state": "STOP",
+    "stop": 1984594775217455,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984594736340391,
+        "due": 1984594760217455,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984594773294792,
+        "due": 1984594775217455,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 3
+  },
+  {
+    "acknowledged": 1984594816671030,
+    "armed": 1984594773495815,
+    "case": "renew_duplicate",
+    "start": 1984594778494493,
+    "state": "STOP",
+    "stop": 1984594818494493,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984594779637539,
+        "due": 1984594803494493,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984594816561024,
+        "due": 1984594818494493,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 3
+  },
+  {
+    "acknowledged": 1984594863079011,
+    "armed": 1984594816732002,
+    "case": "actuator_pause",
+    "start": 1984594821731071,
+    "state": "STOP",
+    "stop": 1984594846731071,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594862848343,
+        "due": 1984594846731071,
+        "ignored": 0,
+        "late": true
+      }
+    ],
+    "trial": 3
+  },
+  {
+    "acknowledged": 1984594869465344,
+    "armed": 1984594863171060,
+    "case": "pass",
+    "start": 1984594868169347,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "P",
+        "commit": 1984594869371292,
+        "due": 1984594893169347,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 4
+  },
+  {
+    "acknowledged": 1984594875797626,
+    "armed": 1984594869520918,
+    "case": "deny",
+    "start": 1984594874519446,
+    "state": "STOP",
+    "stop": 1984594899519446,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594875703674,
+        "due": 1984594899519446,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 4
+  },
+  {
+    "acknowledged": 1984594904182511,
+    "armed": 1984594875870295,
+    "case": "silence",
+    "start": 1984594880868112,
+    "state": "STOP",
+    "stop": 1984594905868112,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594903963100,
+        "due": 1984594905868112,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 4
+  },
+  {
+    "acknowledged": 1984594949513658,
+    "armed": 1984594904274760,
+    "case": "validator_late",
+    "start": 1984594909272747,
+    "state": "STOP",
+    "stop": 1984594934272747,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594932354686,
+        "due": 1984594934272747,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 4
+  },
+  {
+    "acknowledged": 1984595000821640,
+    "armed": 1984594949571936,
+    "case": "controller_pause",
+    "start": 1984594954570784,
+    "state": "STOP",
+    "stop": 1984594979570784,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984594977641646,
+        "due": 1984594979570784,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 4
+  },
+  {
+    "acknowledged": 1984595007077667,
+    "armed": 1984595000881250,
+    "case": "unknown",
+    "start": 1984595005879738,
+    "state": "STOP",
+    "stop": 1984595030879738,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595007036915,
+        "due": 1984595030879738,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 4
+  },
+  {
+    "acknowledged": 1984595035258645,
+    "armed": 1984595007110657,
+    "case": "stale",
+    "start": 1984595012109695,
+    "state": "STOP",
+    "stop": 1984595037109695,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595035185865,
+        "due": 1984595037109695,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 4
+  },
+  {
+    "acknowledged": 1984595071506751,
+    "armed": 1984595035298966,
+    "case": "renew_pass",
+    "start": 1984595040298064,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984595041424235,
+        "due": 1984595065298064,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "P",
+        "commit": 1984595071443085,
+        "due": 1984595080298064,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 4
+  },
+  {
+    "acknowledged": 1984595114739843,
+    "armed": 1984595071550427,
+    "case": "renew_lost",
+    "start": 1984595076549255,
+    "state": "STOP",
+    "stop": 1984595116549255,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984595077671970,
+        "due": 1984595101549255,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984595114638630,
+        "due": 1984595116549255,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 4
+  },
+  {
+    "acknowledged": 1984595157946475,
+    "armed": 1984595114789618,
+    "case": "renew_duplicate",
+    "start": 1984595119788516,
+    "state": "STOP",
+    "stop": 1984595159788516,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984595120934687,
+        "due": 1984595144788516,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984595157857511,
+        "due": 1984595159788516,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 4
+  },
+  {
+    "acknowledged": 1984595204185592,
+    "armed": 1984595157991353,
+    "case": "actuator_pause",
+    "start": 1984595162990902,
+    "state": "STOP",
+    "stop": 1984595187990902,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595204097249,
+        "due": 1984595187990902,
+        "ignored": 0,
+        "late": true
+      }
+    ],
+    "trial": 4
+  },
+  {
+    "acknowledged": 1984595210402149,
+    "armed": 1984595204231041,
+    "case": "pass",
+    "start": 1984595209230229,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "P",
+        "commit": 1984595210363931,
+        "due": 1984595234230229,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 5
+  },
+  {
+    "acknowledged": 1984595216584174,
+    "armed": 1984595210431323,
+    "case": "deny",
+    "start": 1984595215430542,
+    "state": "STOP",
+    "stop": 1984595240430542,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595216545656,
+        "due": 1984595240430542,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 5
+  },
+  {
+    "acknowledged": 1984595244745993,
+    "armed": 1984595216616122,
+    "case": "silence",
+    "start": 1984595221615271,
+    "state": "STOP",
+    "stop": 1984595246615271,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595244683318,
+        "due": 1984595246615271,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 5
+  },
+  {
+    "acknowledged": 1984595289965632,
+    "armed": 1984595244786654,
+    "case": "validator_late",
+    "start": 1984595249785773,
+    "state": "STOP",
+    "stop": 1984595274785773,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595272857867,
+        "due": 1984595274785773,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 5
+  },
+  {
+    "acknowledged": 1984595341258131,
+    "armed": 1984595290034866,
+    "case": "controller_pause",
+    "start": 1984595295033875,
+    "state": "STOP",
+    "stop": 1984595320033875,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595318103415,
+        "due": 1984595320033875,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 5
+  },
+  {
+    "acknowledged": 1984595347497232,
+    "armed": 1984595341326865,
+    "case": "unknown",
+    "start": 1984595346325943,
+    "state": "STOP",
+    "stop": 1984595371325943,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595347452585,
+        "due": 1984595371325943,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 5
+  },
+  {
+    "acknowledged": 1984595375676548,
+    "armed": 1984595347527758,
+    "case": "stale",
+    "start": 1984595352527087,
+    "state": "STOP",
+    "stop": 1984595377527087,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595375606231,
+        "due": 1984595377527087,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 5
+  },
+  {
+    "acknowledged": 1984595411907298,
+    "armed": 1984595375712732,
+    "case": "renew_pass",
+    "start": 1984595380711801,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984595381837671,
+        "due": 1984595405711801,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "P",
+        "commit": 1984595411853146,
+        "due": 1984595420711801,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 5
+  },
+  {
+    "acknowledged": 1984595455109333,
+    "armed": 1984595411945766,
+    "case": "renew_lost",
+    "start": 1984595416944954,
+    "state": "STOP",
+    "stop": 1984595456944954,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984595418095882,
+        "due": 1984595441944954,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984595455023694,
+        "due": 1984595456944954,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 5
+  },
+  {
+    "acknowledged": 1984595498283076,
+    "armed": 1984595455152088,
+    "case": "renew_duplicate",
+    "start": 1984595460151206,
+    "state": "STOP",
+    "stop": 1984595500151206,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984595461282515,
+        "due": 1984595485151206,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984595498220201,
+        "due": 1984595500151206,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 5
+  },
+  {
+    "acknowledged": 1984595544487050,
+    "armed": 1984595498326642,
+    "case": "actuator_pause",
+    "start": 1984595503325790,
+    "state": "STOP",
+    "stop": 1984595528325790,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595544411466,
+        "due": 1984595528325790,
+        "ignored": 0,
+        "late": true
+      }
+    ],
+    "trial": 5
+  },
+  {
+    "acknowledged": 1984595550691648,
+    "armed": 1984595544527360,
+    "case": "pass",
+    "start": 1984595549526499,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "P",
+        "commit": 1984595550655133,
+        "due": 1984595574526499,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 6
+  },
+  {
+    "acknowledged": 1984595556891610,
+    "armed": 1984595550722445,
+    "case": "deny",
+    "start": 1984595555721624,
+    "state": "STOP",
+    "stop": 1984595580721624,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595556840563,
+        "due": 1984595580721624,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 6
+  },
+  {
+    "acknowledged": 1984595585087641,
+    "armed": 1984595556919963,
+    "case": "silence",
+    "start": 1984595561919452,
+    "state": "STOP",
+    "stop": 1984595586919452,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595584996985,
+        "due": 1984595586919452,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 6
+  },
+  {
+    "acknowledged": 1984595630289774,
+    "armed": 1984595585125749,
+    "case": "validator_late",
+    "start": 1984595590125028,
+    "state": "STOP",
+    "stop": 1984595615125028,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595613200977,
+        "due": 1984595615125028,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 6
+  },
+  {
+    "acknowledged": 1984595681552738,
+    "armed": 1984595630331677,
+    "case": "controller_pause",
+    "start": 1984595635330655,
+    "state": "STOP",
+    "stop": 1984595660330655,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595658398463,
+        "due": 1984595660330655,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 6
+  },
+  {
+    "acknowledged": 1984595687768644,
+    "armed": 1984595681605157,
+    "case": "unknown",
+    "start": 1984595686604026,
+    "state": "STOP",
+    "stop": 1984595711604026,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595687731468,
+        "due": 1984595711604026,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 6
+  },
+  {
+    "acknowledged": 1984595715931615,
+    "armed": 1984595687796116,
+    "case": "stale",
+    "start": 1984595692795695,
+    "state": "STOP",
+    "stop": 1984595717795695,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595715865185,
+        "due": 1984595717795695,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 6
+  },
+  {
+    "acknowledged": 1984595752168244,
+    "armed": 1984595715968090,
+    "case": "renew_pass",
+    "start": 1984595720967269,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984595722093950,
+        "due": 1984595745967269,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "P",
+        "commit": 1984595752113241,
+        "due": 1984595760967269,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 6
+  },
+  {
+    "acknowledged": 1984595795376118,
+    "armed": 1984595752226662,
+    "case": "renew_lost",
+    "start": 1984595757225921,
+    "state": "STOP",
+    "stop": 1984595797225921,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984595758360655,
+        "due": 1984595782225921,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984595795297850,
+        "due": 1984595797225921,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 6
+  },
+  {
+    "acknowledged": 1984595838566006,
+    "armed": 1984595795418422,
+    "case": "renew_duplicate",
+    "start": 1984595800417501,
+    "state": "STOP",
+    "stop": 1984595840417501,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984595801541849,
+        "due": 1984595825417501,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984595838495429,
+        "due": 1984595840417501,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 6
+  },
+  {
+    "acknowledged": 1984595884796038,
+    "armed": 1984595838607528,
+    "case": "actuator_pause",
+    "start": 1984595843606687,
+    "state": "STOP",
+    "stop": 1984595868606687,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595884698071,
+        "due": 1984595868606687,
+        "ignored": 0,
+        "late": true
+      }
+    ],
+    "trial": 6
+  },
+  {
+    "acknowledged": 1984595891023232,
+    "armed": 1984595884842388,
+    "case": "pass",
+    "start": 1984595889841467,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "P",
+        "commit": 1984595890966706,
+        "due": 1984595914841467,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 7
+  },
+  {
+    "acknowledged": 1984595897432379,
+    "armed": 1984595891260930,
+    "case": "deny",
+    "start": 1984595896260269,
+    "state": "STOP",
+    "stop": 1984595921260269,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595897395363,
+        "due": 1984595921260269,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 7
+  },
+  {
+    "acknowledged": 1984595925617503,
+    "armed": 1984595897464137,
+    "case": "silence",
+    "start": 1984595902463456,
+    "state": "STOP",
+    "stop": 1984595927463456,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595925545394,
+        "due": 1984595927463456,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 7
+  },
+  {
+    "acknowledged": 1984595970834518,
+    "armed": 1984595925654509,
+    "case": "validator_late",
+    "start": 1984595930653968,
+    "state": "STOP",
+    "stop": 1984595955653968,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595953734214,
+        "due": 1984595955653968,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 7
+  },
+  {
+    "acknowledged": 1984596022106096,
+    "armed": 1984595970879726,
+    "case": "controller_pause",
+    "start": 1984595975878915,
+    "state": "STOP",
+    "stop": 1984596000878915,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984595998945451,
+        "due": 1984596000878915,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 7
+  },
+  {
+    "acknowledged": 1984596028316674,
+    "armed": 1984596022156612,
+    "case": "unknown",
+    "start": 1984596027155690,
+    "state": "STOP",
+    "stop": 1984596052155690,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984596028280509,
+        "due": 1984596052155690,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 7
+  },
+  {
+    "acknowledged": 1984596056484362,
+    "armed": 1984596028345036,
+    "case": "stale",
+    "start": 1984596033344416,
+    "state": "STOP",
+    "stop": 1984596058344416,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984596056410881,
+        "due": 1984596058344416,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 7
+  },
+  {
+    "acknowledged": 1984596092810175,
+    "armed": 1984596056518854,
+    "case": "renew_pass",
+    "start": 1984596061517892,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984596062653697,
+        "due": 1984596086517892,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "P",
+        "commit": 1984596092725597,
+        "due": 1984596101517892,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 7
+  },
+  {
+    "acknowledged": 1984596136049086,
+    "armed": 1984596092866320,
+    "case": "renew_lost",
+    "start": 1984596097865108,
+    "state": "STOP",
+    "stop": 1984596137865108,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984596098998099,
+        "due": 1984596122865108,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984596135945029,
+        "due": 1984596137865108,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 7
+  },
+  {
+    "acknowledged": 1984596179253626,
+    "armed": 1984596136103589,
+    "case": "renew_duplicate",
+    "start": 1984596141102307,
+    "state": "STOP",
+    "stop": 1984596181102307,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984596142238472,
+        "due": 1984596166102307,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984596179175127,
+        "due": 1984596181102307,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 7
+  },
+  {
+    "acknowledged": 1984596225499132,
+    "armed": 1984596179327497,
+    "case": "actuator_pause",
+    "start": 1984596184326716,
+    "state": "STOP",
+    "stop": 1984596209326716,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984596225413763,
+        "due": 1984596209326716,
+        "ignored": 0,
+        "late": true
+      }
+    ],
+    "trial": 7
+  },
+  {
+    "acknowledged": 1984596231712154,
+    "armed": 1984596225544521,
+    "case": "pass",
+    "start": 1984596230543058,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "P",
+        "commit": 1984596231673956,
+        "due": 1984596255543058,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 8
+  },
+  {
+    "acknowledged": 1984596237892987,
+    "armed": 1984596231745124,
+    "case": "deny",
+    "start": 1984596236744453,
+    "state": "STOP",
+    "stop": 1984596261744453,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984596237857503,
+        "due": 1984596261744453,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 8
+  },
+  {
+    "acknowledged": 1984596266102418,
+    "armed": 1984596237924875,
+    "case": "silence",
+    "start": 1984596242924214,
+    "state": "STOP",
+    "stop": 1984596267924214,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984596266023519,
+        "due": 1984596267924214,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 8
+  },
+  {
+    "acknowledged": 1984596311325572,
+    "armed": 1984596266161647,
+    "case": "validator_late",
+    "start": 1984596271160786,
+    "state": "STOP",
+    "stop": 1984596296160786,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984596294233781,
+        "due": 1984596296160786,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 8
+  },
+  {
+    "acknowledged": 1984596362590210,
+    "armed": 1984596311369799,
+    "case": "controller_pause",
+    "start": 1984596316368808,
+    "state": "STOP",
+    "stop": 1984596341368808,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984596339437516,
+        "due": 1984596341368808,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 8
+  },
+  {
+    "acknowledged": 1984596368829681,
+    "armed": 1984596362644071,
+    "case": "unknown",
+    "start": 1984596367643150,
+    "state": "STOP",
+    "stop": 1984596392643150,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984596368793857,
+        "due": 1984596392643150,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 8
+  },
+  {
+    "acknowledged": 1984596397028076,
+    "armed": 1984596368859677,
+    "case": "stale",
+    "start": 1984596373858665,
+    "state": "STOP",
+    "stop": 1984596398858665,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984596396927003,
+        "due": 1984596398858665,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 8
+  },
+  {
+    "acknowledged": 1984596433273468,
+    "armed": 1984596397067936,
+    "case": "renew_pass",
+    "start": 1984596402067135,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984596403190170,
+        "due": 1984596427067135,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "P",
+        "commit": 1984596433216552,
+        "due": 1984596442067135,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 8
+  },
+  {
+    "acknowledged": 1984596476467051,
+    "armed": 1984596433313358,
+    "case": "renew_lost",
+    "start": 1984596438312707,
+    "state": "STOP",
+    "stop": 1984596478312707,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984596439431316,
+        "due": 1984596463312707,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984596476384797,
+        "due": 1984596478312707,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 8
+  },
+  {
+    "acknowledged": 1984596519645241,
+    "armed": 1984596476510386,
+    "case": "renew_duplicate",
+    "start": 1984596481509174,
+    "state": "STOP",
+    "stop": 1984596521509174,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984596482634945,
+        "due": 1984596506509174,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984596519578450,
+        "due": 1984596521509174,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 8
+  },
+  {
+    "acknowledged": 1984596565855844,
+    "armed": 1984596519688225,
+    "case": "actuator_pause",
+    "start": 1984596524686753,
+    "state": "STOP",
+    "stop": 1984596549686753,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984596565773440,
+        "due": 1984596549686753,
+        "ignored": 0,
+        "late": true
+      }
+    ],
+    "trial": 8
+  },
+  {
+    "acknowledged": 1984596572082767,
+    "armed": 1984596565900071,
+    "case": "pass",
+    "start": 1984596570899230,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "P",
+        "commit": 1984596572046202,
+        "due": 1984596595899230,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 9
+  },
+  {
+    "acknowledged": 1984596578282378,
+    "armed": 1984596572131370,
+    "case": "deny",
+    "start": 1984596577130659,
+    "state": "STOP",
+    "stop": 1984596602130659,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984596578243510,
+        "due": 1984596602130659,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 9
+  },
+  {
+    "acknowledged": 1984596606459351,
+    "armed": 1984596578312294,
+    "case": "silence",
+    "start": 1984596583311813,
+    "state": "STOP",
+    "stop": 1984596608311813,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984596606386501,
+        "due": 1984596608311813,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 9
+  },
+  {
+    "acknowledged": 1984596651659691,
+    "armed": 1984596606498900,
+    "case": "validator_late",
+    "start": 1984596611498049,
+    "state": "STOP",
+    "stop": 1984596636498049,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984596634567799,
+        "due": 1984596636498049,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 9
+  },
+  {
+    "acknowledged": 1984596702915134,
+    "armed": 1984596651703587,
+    "case": "controller_pause",
+    "start": 1984596656702615,
+    "state": "STOP",
+    "stop": 1984596681702615,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984596679781760,
+        "due": 1984596681702615,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 9
+  },
+  {
+    "acknowledged": 1984596709156789,
+    "armed": 1984596702964078,
+    "case": "unknown",
+    "start": 1984596707962816,
+    "state": "STOP",
+    "stop": 1984596732962816,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984596709119012,
+        "due": 1984596732962816,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 9
+  },
+  {
+    "acknowledged": 1984596737314692,
+    "armed": 1984596709185021,
+    "case": "stale",
+    "start": 1984596714184641,
+    "state": "STOP",
+    "stop": 1984596739184641,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984596737254972,
+        "due": 1984596739184641,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 9
+  },
+  {
+    "acknowledged": 1984596773653856,
+    "armed": 1984596737354552,
+    "case": "renew_pass",
+    "start": 1984596742353671,
+    "state": "PASS",
+    "stop": null,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984596743473672,
+        "due": 1984596767353671,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "P",
+        "commit": 1984596773564611,
+        "due": 1984596782353671,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 9
+  },
+  {
+    "acknowledged": 1984596816885626,
+    "armed": 1984596773713856,
+    "case": "renew_lost",
+    "start": 1984596778712414,
+    "state": "STOP",
+    "stop": 1984596818712414,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984596779842401,
+        "due": 1984596803712414,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984596816785225,
+        "due": 1984596818712414,
+        "ignored": 0,
+        "late": false
+      }
+    ],
+    "trial": 9
+  },
+  {
+    "acknowledged": 1984596860102805,
+    "armed": 1984596816936794,
+    "case": "renew_duplicate",
+    "start": 1984596821935682,
+    "state": "STOP",
+    "stop": 1984596861935682,
+    "trace": [
+      {
+        "command": "R",
+        "commit": 1984596823077917,
+        "due": 1984596846935682,
+        "ignored": 0,
+        "late": false
+      },
+      {
+        "command": "S",
+        "commit": 1984596860023125,
+        "due": 1984596861935682,
+        "ignored": 1,
+        "late": false
+      }
+    ],
+    "trial": 9
+  },
+  {
+    "acknowledged": 1984596906317585,
+    "armed": 1984596860154843,
+    "case": "actuator_pause",
+    "start": 1984596865153752,
+    "state": "STOP",
+    "stop": 1984596890153752,
+    "trace": [
+      {
+        "command": "S",
+        "commit": 1984596906238896,
+        "due": 1984596890153752,
+        "ignored": 0,
+        "late": true
+      }
+    ],
+    "trial": 9
+  }
+]
