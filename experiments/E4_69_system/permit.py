@@ -30,7 +30,7 @@ def slot(stage, q, lag):
 
 def targets(stage, q):
     if stage == 1 and q < .675:
-        return (.735,) if q == .625 else (.735, .70)
+        return (.735, .70)
     if stage == 2:
         return (.75,)
     return ()
