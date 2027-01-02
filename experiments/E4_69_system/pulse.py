@@ -94,6 +94,8 @@ def execute(out,folder,fresh):
             logs[scene][mode] = batch
         print(scene, flush=True)
     d.dump(out/'replay.json',logs)
+    from .receipts import summarize
+    d.dump(out/'timing.json',summarize(logs))
     bridge.ext.evaluate(out,start,plan,logs,sim)
 
 
