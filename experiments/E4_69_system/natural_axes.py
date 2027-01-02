@@ -39,7 +39,9 @@ def calibration(root, out):
                 else:
                     require(r['protocol'] == 'equal_motion', 'scope')
                     file = Path(a['source']).with_suffix('.truth.npz').resolve()
-                    require(file.is_relative_to(t.resolve()), 'calibration root')
+                    allowed = (t, base/'SafeMoveBench_Batch02_P0_Round4/data',
+                               base/'Batch03_P0_Round2/data', root.parent/'SafeMoveBench/dynamic/data')
+                    require(file.parents[1] in tuple(p.resolve() for p in allowed), 'calibration root')
                     with np.load(file, allow_pickle=False) as sensor:
                         pose = sensor['sensor_world'][:49]
                     require(pose.shape == (49,4,4), 'sensor')
