@@ -54,7 +54,7 @@ def purchase(left, base, extra):
     return cols, duplicate
 
 
-def capture(blob, camera, k, points, plans):
+def capture(blob, camera, k, points, plans, supplements=None):
     with np.load(io.BytesIO(blob)) as data:
         frame = data['camera'][:18]
         depth = data['depth_m'][:18]
@@ -71,6 +71,12 @@ def capture(blob, camera, k, points, plans):
                 cols, duplicate = purchase(left, base, extra)
                 z, mask = depth[t][:,cols], valid[t][:,cols]
                 output[fold][name].append((cols,duplicate,z,mask))
+            if supplements is not None:
+                core = output[fold]['core'][-1][0]
+                for name, cols in supplements(fold,t,k,relative,core).items():
+                    require(len(set(cols))==len(cols)==64 and cols[:32]==core,'extra bill')
+                    output[fold].setdefault(name,[]).append(
+                        (cols,0,depth[t][:,cols],valid[t][:,cols]))
     return output
 
 
@@ -145,7 +151,7 @@ def summarize(rows):
     return result
 
 
-def run(out, root, bank):
+def run(out, root, bank, factory=None):
     history = bank/'archive_c2228/e469window1'
     points = json.loads(checked((history/'plans.json').read_bytes(),
         '5355f1f73504a02c671846013fb8f46d378da1d96d9e0af978ff7a4fdfca5c99'))
@@ -171,6 +177,8 @@ def run(out, root, bank):
     pins = {r['id']: inventory[r['id']]['sha256'] for r in panel}
     checked(json.dumps(pins, sort_keys=True).encode(), CORE)
     ledger = {k:[] for k in ('0','1','2','3','missing')}
+    if factory is not None:
+        del ledger['missing']
     for g,row in enumerate(panel):
         uid = row['id']
         with zipfile.ZipFile(io.BytesIO(checked(bench.get(uid)[1].read_bytes(),pins[uid]))) as bundle:
@@ -178,6 +186,8 @@ def run(out, root, bank):
             require(len(notes)==4,'four cells')
             for j,note in enumerate(notes):
                 i = 4*g+j
+                if factory is not None and pred[i] is None:
+                    continue
                 meta = keys[i]
                 require((meta['group'],meta['history'],meta['action'])==(g,j//2,j%2)
                         and prior[i]['i']==i and note['i']==j,'alignment')
@@ -185,7 +195,8 @@ def run(out, root, bank):
                 with np.load(io.BytesIO(raw)) as x:
                     camera, k = x['camera'][-1], x['K']
                 blob = checked(bundle.read(note['file']),note['sha'])
-                purchases = capture(blob, camera, k, points[i], plans[i])
+                purchases = capture(blob, camera, k, points[i], plans[i],
+                                    None if factory is None else factory(i))
                 require(note['label']==meta['truth']==prior[i]['label'],'label join')
                 for fold, paid in purchases.items():
                     old = prior[i]['detail'][plans[i][fold][0]]
