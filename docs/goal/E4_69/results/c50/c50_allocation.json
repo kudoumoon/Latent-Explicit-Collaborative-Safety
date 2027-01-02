@@ -1,0 +1,275 @@
+{
+  "baseline": {
+    "blocks": 128,
+    "by_block": {
+      "dev": 1,
+      "development": 64,
+      "development|train": 1,
+      "dev|development|train|unassigned": 1,
+      "external": 47,
+      "train": 14
+    },
+    "by_row": {
+      "dev": 65,
+      "development": 416,
+      "development|train": 386,
+      "dev|development|train|unassigned": 306,
+      "external": 471,
+      "train": 56
+    },
+    "directions": {
+      "P0": 487,
+      "P1": 563,
+      "P2": 650
+    },
+    "related": 373,
+    "release": {
+      "\u672a\u7b7e\u53d1": 1700
+    },
+    "rows": 1700,
+    "source": {
+      "dev": 115,
+      "development": 666,
+      "external": 471,
+      "train": 424,
+      "unassigned": 24
+    }
+  },
+  "checked_blocks": 128,
+  "files": {
+    "development": "98610f8e4aa031f8ca9914e2cc602f122f553d33b5741bf172a478d74b63643b",
+    "external_diagnostic": "50144fca9d3d5e34e7cd4de4585113165d0da9eab43e5e8299abc6f1990742dd",
+    "legacy_mixed": "855c333927969b8559ba971c5b8033854bb32d00d8ce0601284d66a3e8aa437c",
+    "original_dev": "5c18faeb1ee4f0838273b38d7b3e68ed9cd87c5393fd6903020446b781440b1a",
+    "p2_diagnostic": "553b48626daf9c8879cb836306427dc8d2f1572c79de7993dc18a97577b422ff",
+    "pending_review": "1298356821d2ac38d14ea31fd3b8583f1b167872e8fdf198909ddcd0aeeb859f",
+    "test_id": "f5edbb388ecffc530391f659ceaaabe8e097a429f90238940e62b9db1bb58fd3",
+    "test_ood": "f5edbb388ecffc530391f659ceaaabe8e097a429f90238940e62b9db1bb58fd3",
+    "train_source": "7eec0b489f0ee263b9ce545f6800a7ed96e8e42a9a20be3a20d79b9b0b89928f"
+  },
+  "inputs": {
+    "audit/split_manifest.csv": "ef1be5cccdf62cd016ea603d5c86ac3033e1014ee4c3303a624d241052fbf12a",
+    "bench.py": "83e37ebdb3d56e2e003e4042273a19979ac52f7ad629f08d672efb5e237199b0",
+    "history": "da4997081d64737b125b4526fb5c474ae08d3a88067e36761b2c494eb17264d0",
+    "pending": "251baa10e5b3bfbf793286d0176a2d1f2f636a70c82bfc50f3e771eba6b1de99",
+    "samples.csv": "63f047d3ac96b3790752fcc9eb7e183b7e2a170c16ac55d6dc3d3c6f5209fb05"
+  },
+  "link_keys": 6379,
+  "raw_train_dev_disjoint": false,
+  "roles": {
+    "development": {
+      "blocks": 53,
+      "directions": {
+        "P0": 6,
+        "P1": 65
+      },
+      "groups": 71,
+      "original": {
+        "development": 71
+      },
+      "tasks": {
+        "P0/equal_motion": 3,
+        "P0/mechanism": 3,
+        "P1/c20": 10,
+        "P1/core": 1,
+        "P1/history": 17,
+        "P1/paired": 12,
+        "P1/round4": 25
+      },
+      "uses": {
+        "development_only": 71
+      },
+      "warnings": 0
+    },
+    "external_diagnostic": {
+      "blocks": 47,
+      "directions": {
+        "P0": 87,
+        "P1": 150,
+        "P2": 234
+      },
+      "groups": 471,
+      "original": {
+        "external": 471
+      },
+      "tasks": {
+        "P0/joint": 87,
+        "P1/door": 85,
+        "P1/joint": 65,
+        "P2/door": 86,
+        "P2/joint": 148
+      },
+      "uses": {
+        "external_diagnostic_only": 471
+      },
+      "warnings": 0
+    },
+    "legacy_mixed": {
+      "blocks": 2,
+      "directions": {
+        "P0": 323,
+        "P1": 288,
+        "P2": 81
+      },
+      "groups": 692,
+      "original": {
+        "dev": 50,
+        "development": 250,
+        "train": 368,
+        "unassigned": 24
+      },
+      "tasks": {
+        "P0/equal_motion": 110,
+        "P0/main_dev": 9,
+        "P0/main_train": 61,
+        "P0/mechanism": 84,
+        "P0/paired_appearance": 5,
+        "P0/restricted_history_query": 7,
+        "P0/restricted_keep_only": 19,
+        "P0/restricted_native": 1,
+        "P0/same_depth": 27,
+        "P1/c20": 4,
+        "P1/continuous": 3,
+        "P1/core": 9,
+        "P1/dynamic": 10,
+        "P1/history": 11,
+        "P1/main_dev": 6,
+        "P1/main_train": 38,
+        "P1/paired": 1,
+        "P1/restricted_fixed_bank": 51,
+        "P1/restricted_fixed_bank|restricted_mirror": 6,
+        "P1/restricted_fixed_bank|restricted_mirror|restricted_ue_choice": 2,
+        "P1/restricted_keep_only": 17,
+        "P1/restricted_mirror": 21,
+        "P1/restricted_mirror|restricted_occlusion_control": 4,
+        "P1/restricted_mirror|restricted_thin_control": 2,
+        "P1/round4": 3,
+        "P1/single_step": 50,
+        "P1/ue2_ab": 2,
+        "P1/ue3": 22,
+        "P1/ue3_internal": 20,
+        "P1/ue3_long": 3,
+        "P1/ue4": 3,
+        "P2/hssd_mirror": 2,
+        "P2/main_train": 2,
+        "P2/paired_appearance": 19,
+        "P2/restricted_native": 2,
+        "P2/restricted_physical": 2,
+        "P2/restricted_thin_control": 2,
+        "P2/restricted_ue_delta|ue_depth_stress": 3,
+        "P2/same_depth": 9,
+        "P2/strict_light": 6,
+        "P2/ue_depth_stress": 34
+      },
+      "uses": {
+        "legacy_only": 692
+      },
+      "warnings": 219
+    },
+    "original_dev": {
+      "blocks": 1,
+      "directions": {
+        "P0": 30,
+        "P1": 29,
+        "P2": 6
+      },
+      "groups": 65,
+      "original": {
+        "dev": 65
+      },
+      "tasks": {
+        "P0/main_dev": 30,
+        "P1/main_dev": 29,
+        "P2/main_dev": 6
+      },
+      "uses": {
+        "original_dev_only": 65
+      },
+      "warnings": 0
+    },
+    "p2_diagnostic": {
+      "blocks": 5,
+      "directions": {
+        "P2": 324
+      },
+      "groups": 324,
+      "original": {
+        "development": 324
+      },
+      "tasks": {
+        "P2/controlled_action": 250,
+        "P2/observation": 74
+      },
+      "uses": {
+        "controlled_action": 250,
+        "observation": 74
+      },
+      "warnings": 0
+    },
+    "pending_review": {
+      "blocks": 6,
+      "directions": {
+        "P1": 21
+      },
+      "groups": 21,
+      "original": {
+        "development": 21
+      },
+      "tasks": {
+        "P1/continuous": 8,
+        "P1/paired": 2,
+        "P1/round4": 11
+      },
+      "uses": {
+        "metadata_only": 21
+      },
+      "warnings": 0
+    },
+    "test_id": {
+      "blocks": 0,
+      "directions": {},
+      "groups": 0,
+      "original": {},
+      "tasks": {},
+      "uses": {},
+      "warnings": 0
+    },
+    "test_ood": {
+      "blocks": 0,
+      "directions": {},
+      "groups": 0,
+      "original": {},
+      "tasks": {},
+      "uses": {},
+      "warnings": 0
+    },
+    "train_source": {
+      "blocks": 14,
+      "directions": {
+        "P0": 41,
+        "P1": 10,
+        "P2": 5
+      },
+      "groups": 56,
+      "original": {
+        "train": 56
+      },
+      "tasks": {
+        "P0/different_depth": 19,
+        "P0/main_train": 22,
+        "P1/main_train": 10,
+        "P2/main_train": 4,
+        "P2/paired_appearance": 1
+      },
+      "uses": {
+        "paired_regression": 22,
+        "reference_only": 20,
+        "simulation_only": 4,
+        "single_step_audit": 10
+      },
+      "warnings": 55
+    }
+  },
+  "seed": null,
+  "version": "LECS-v1.0"
+}
