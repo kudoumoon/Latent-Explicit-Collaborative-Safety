@@ -3,7 +3,7 @@ from dataclasses import dataclass
 from math import isfinite
 
 from .coordination import decide
-from .v4 import Proof
+from .v4 import SpatialMemoryV4
 
 
 @dataclass(frozen=True)
@@ -66,11 +66,44 @@ class Interaction:
             self.result = choice
         return choice
 
-    def commit(self, memory, request, executed):
-        """Trusted actuator acknowledgement, never a predicted path or a proposal."""
-        if (request != self.request or self.committed or self.advisory
-                or self.result is None or self.result.action != "COMPLETE"):
+
+class ExecutionStream:
+    """Own a single V4 instance. Bind one chosen request before issuing any orders.
+
+    The external consumer must attest the actual path. Replay-only transactions
+    cannot be attached retroactively, even when all public identifiers match.
+    """
+    def __init__(self, episode):
+        if not isinstance(episode, str) or not episode.strip() or '/' in episode:
+            raise ValueError("invalid episode")
+        self._memory = SpatialMemoryV4()
+        self._episode = episode
+        self._snapshot = self._selected = None
+
+    def observe(self, obs, heading, **bounds):
+        if self._snapshot is not None:
+            raise ValueError("missing execution receipt")
+        self._memory.observe(obs, heading, **bounds)
+        self._snapshot = f"{self._episode}:{obs.tick}"
+        return self._snapshot
+
+    def query(self, request, motion, *, decision_s):
+        if request.snapshot != self._snapshot:
+            raise ValueError("stale frame")
+        return self._memory.query(request.key, motion, decision_s=decision_s)
+
+    def begin(self, request, *, limit):
+        if self._selected is not None or request.snapshot != self._snapshot:
+            raise ValueError("invalid execution frame")
+        self._selected = Interaction(request, advisory=False, limit=limit)
+        return self._selected
+
+    def commit(self, tx, request, executed):
+        if (tx is not self._selected or tx is None or request != tx.request
+                or request.snapshot != self._snapshot or tx.advisory or tx.committed
+                or tx.result is None or tx.result.action != "COMPLETE"):
             raise ValueError("no outstanding completed Movement")
-        record = memory.commit(request.action, executed)
-        self.committed = True
+        record = self._memory.commit(request.action, executed)
+        tx.committed = True
+        self._snapshot = self._selected = None
         return record

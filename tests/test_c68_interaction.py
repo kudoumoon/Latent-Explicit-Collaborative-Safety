@@ -1,9 +1,9 @@
 import unittest
 
 from scripts.memory_replay import packets
-from wms.interaction import Interaction, Request
+from wms.interaction import ExecutionStream, Interaction, Request
 from wms.spatial import observe
-from wms.v4 import Proof, Movement, SpatialMemoryV4
+from wms.v4 import Proof, Movement
 
 
 class TestMovement(unittest.TestCase):
@@ -34,7 +34,7 @@ class TestMovement(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.tx.settle(self.order, self.clear, timely=True)
         with self.assertRaises(ValueError):
-            self.tx.commit(None, self.key, [])
+            ExecutionStream("test").commit(self.tx, self.key, [])
 
     def test_advice(self):
         tx = Interaction(self.key, advisory=True, limit=2)
@@ -44,30 +44,48 @@ class TestMovement(unittest.TestCase):
         self.assertEqual(tx.settle(a, Proof(self.key.key, 'UNKNOWN', 'test'),
                                    timely=True, warning=True).action, 'WARN')
         with self.assertRaises(ValueError):
-            tx.commit(None, self.key, [])
+            ExecutionStream("test").commit(tx, self.key, [])
 
     def test_observed_only(self):
-        memory = SpatialMemoryV4()
+        stream = ExecutionStream("demo")
+        other = ExecutionStream("demo")
+        streams = (stream, other)
         for packet in packets():
             obs = observe(packet["frame"], **packet["sensor"])
-            memory.observe(obs, [1., 0., 0.], available=obs.seconds, speed=0.,
-                           persistent=True, world_error=1.e-6)
+            for owner in streams:
+                snapshot = owner.observe(obs, [1., 0., 0.], available=obs.seconds, speed=0.,
+                                         persistent=True, world_error=1.e-6)
+
             def read(items):
-                return {k: memory.query(k, Movement(*path, 1.), decision_s=obs.seconds)
-                        for k, path in items}
+                return {k: stream.query(Request(snapshot, k, 0), Movement(*path, 1.),
+                                        decision_s=obs.seconds) for k, path in items}
+
             items = packet["candidates"].items()
             self.assertEqual(read(items), read(reversed(list(items))))
-            if packet["actual"]:
-                actual = packet["actual"]["executed"]
+            if not packet["actual"]:
                 with self.assertRaises(ValueError):
-                    self.tx.commit(memory, self.key, actual)
-                self.tx.settle(self.order, self.clear, timely=True)
-                for wrong in (Request('old', 'observed_0', 1), Request('zero', 'other', 1),
-                              Request('zero', 'observed_0', 2)):
-                    with self.assertRaises(ValueError):
-                        self.tx.commit(memory, wrong, actual)
-                self.assertFalse(self.tx.committed)
-                self.tx.commit(memory, self.key, actual)
+                    stream.begin(key, limit=4)
                 with self.assertRaises(ValueError):
-                    self.tx.commit(memory, self.key, actual)
-        self.assertTrue(self.tx.committed)
+                    stream.commit(tx, key, actual)
+                continue
+            actual = packet["actual"]["executed"]
+            key = Request(snapshot, packet["actual"]["action_id"], 1)
+            tx, twin = [s.begin(key, limit=4) for s in streams]
+            with self.assertRaises(ValueError):
+                stream.commit(tx, key, actual)
+            for trial in (tx, twin):
+                ticket = trial.issue(0., [1])
+                trial.settle(ticket, Proof(key.key, "PASS", "fixture"), timely=True)
+            with self.assertRaises(ValueError):
+                other.commit(tx, key, actual)
+            for wrong in (Request("old", key.action, 1), Request(snapshot, "other", 1),
+                          Request(snapshot, key.action, 2)):
+                with self.assertRaises(ValueError):
+                    stream.commit(tx, wrong, actual)
+            for owner, trial in zip(streams, (tx, twin)):
+                self.assertFalse(trial.committed)
+                record = owner.commit(trial, key, actual)
+                self.assertEqual(record["executed"], actual)
+                self.assertTrue(trial.committed)
+                with self.assertRaises(ValueError):
+                    owner.commit(trial, key, actual)
