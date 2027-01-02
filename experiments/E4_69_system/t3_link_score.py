@@ -38,16 +38,25 @@ def run(out, root, bank, paid):
             metrics = {}
             for arm, steps in plans.items():
                 previous, ticks = set(), []
-                active = reversed_count = changes = 0
+                active = reversed_count = changes = diverged = 0
                 for t, step in enumerate(steps, 1):
                     cols = step['cols']
                     require(len(set(cols)) == len(cols) == width, 'cost')
+                    require(min(cols) >= 0 and max(cols) < 624, 'column domain')
+                    if width == 40:
+                        require(cols[:32] == plans['G_raw'][t-1]['cols'][:32], 'core')
                     window = set(range(t+4, 25))
                     a = previous & window
+                    if arm.endswith(('_raw', '_all')):
+                        require(set(step['target']) == window, 'open search')
+                    flipped = {28+t-j for j in a}
+                    if arm.endswith('_reverse'):
+                        require(set(step['target']) == (flipped or window), 'mirror')
                     if arm.endswith('_pair'):
                         require(set(step['target']) == (a or window), 'demand')
                         active += int(bool(a) and a != window)
-                        reversed_count += int(step['target'] != plans[arm[0]+'_reverse'][t-1]['target'])
+                        reversed_count += int(a != flipped)
+                        diverged += int(step['target'] != plans[arm[0]+'_reverse'][t-1]['target'])
                         changes += int(set(cols) != set(plans[arm[0]+'_all'][t-1]['cols']))
                     curr, digest = support(t, cols)
                     require(sorted(curr) == step['support'] and step['digest'] == digest,
@@ -60,9 +69,11 @@ def run(out, root, bank, paid):
                 first = ticks[0] if ticks else None
                 if width == 40 and arm in ('G_raw','H_raw'):
                     require(prior['arms']['small_'+arm[0]]['tick'] == first, 'reference')
+                require((first in prior['full_timely']) ==
+                        (first is not None and first+4 in note['issue']), 'deadline')
                 metrics[arm] = dict(tick=first, timely=first in prior['full_timely'],
                                     opportunities=ticks, active=active,
-                                    reversed=reversed_count, changed=changes)
+                                    reversed=reversed_count, diverged=diverged, changed=changes)
             swaps = {}
             t = metrics['H_pair']['tick']
             if t:
