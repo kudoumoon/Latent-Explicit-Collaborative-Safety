@@ -79,11 +79,13 @@ def control(port, seq, scene, i, r, state, width):
     raise RuntimeError('unclosed request')
 
 
-def run(out, folder, fresh, archive):
+def run(out, folder, fresh, archive, source):
     start, plan, _, states = p.bridge.prepare(folder, fresh)
     keys = plan['rows'].tolist()
     old = v4_replay.load(archive, 'schedule.json')
-    gates = p.schedule(p.bridge.proposals(folder, start, keys, states))
+    original, _, signals = p.gain.bank(source)
+    require(original.tolist() == keys, 'C47 association')
+    gates = p.schedule(signals)
     require(keys == old['keys'] and gates == old['gates'], 'C47 gates')
     widths = sizes(gates)
     write(out/'sizes.json', dict(keys=keys, widths=widths))
