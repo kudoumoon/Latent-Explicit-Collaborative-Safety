@@ -1,7 +1,7 @@
 import unittest
 
 from scripts.memory_replay import packets
-from wms.interaction import ExecutionStream, Interaction, Request
+from wms.interaction import ExecutionReceipt, ExecutionStream, Interaction, Request
 from wms.spatial import observe
 from wms.v4 import Proof, Movement
 
@@ -34,7 +34,7 @@ class TestMovement(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.tx.settle(self.order, self.clear, timely=True)
         with self.assertRaises(ValueError):
-            ExecutionStream("test").commit(self.tx, self.key, [])
+            ExecutionStream("test").commit(self.tx, None)
 
     def test_advice(self):
         tx = Interaction(self.key, advisory=True, limit=2)
@@ -44,48 +44,71 @@ class TestMovement(unittest.TestCase):
         self.assertEqual(tx.settle(a, Proof(self.key.key, 'UNKNOWN', 'test'),
                                    timely=True, warning=True).action, 'WARN')
         with self.assertRaises(ValueError):
-            ExecutionStream("test").commit(tx, self.key, [])
+            ExecutionStream("test").commit(tx, None)
 
     def test_observed_only(self):
-        stream = ExecutionStream("demo")
-        other = ExecutionStream("demo")
-        streams = (stream, other)
+        streams = [ExecutionStream("demo") for _ in range(2)]
         for packet in packets():
             obs = observe(packet["frame"], **packet["sensor"])
-            for owner in streams:
-                snapshot = owner.observe(obs, [1., 0., 0.], available=obs.seconds, speed=0.,
-                                         persistent=True, world_error=1.e-6)
+            frames = [s.observe(obs, [1., 0., 0.], available=obs.seconds, speed=0.,
+                                persistent=True, world_error=1.e-6) for s in streams]
+            self.assertNotEqual(*frames)
 
             def read(items):
-                return {k: stream.query(Request(snapshot, k, 0), Movement(*path, 1.),
-                                        decision_s=obs.seconds) for k, path in items}
+                return {k: streams[0].query(Request(frames[0], k, 0), Movement(*path, 1.),
+                                            decision_s=obs.seconds) for k, path in items}
 
             items = packet["candidates"].items()
             self.assertEqual(read(items), read(reversed(list(items))))
             if not packet["actual"]:
                 with self.assertRaises(ValueError):
-                    stream.begin(key, limit=4)
+                    streams[0].begin(keys[0], limit=4)
                 with self.assertRaises(ValueError):
-                    stream.commit(tx, key, actual)
+                    streams[0].commit(txs[0], receipts[0])
                 continue
             actual = packet["actual"]["executed"]
-            key = Request(snapshot, packet["actual"]["action_id"], 1)
-            tx, twin = [s.begin(key, limit=4) for s in streams]
+            keys = [Request(frame, packet["actual"]["action_id"], 1) for frame in frames]
+            txs = [s.begin(k, limit=4) for s, k in zip(streams, keys)]
+            receipts = [ExecutionReceipt(k, "COMPLETE", actual) for k in keys]
+            tickets = [tx.issue(0., [1]) for tx in txs]
+            proofs = [Proof(k.key, "PASS", "fixture") for k in keys]
             with self.assertRaises(ValueError):
-                stream.commit(tx, key, actual)
-            for trial in (tx, twin):
-                ticket = trial.issue(0., [1])
-                trial.settle(ticket, Proof(key.key, "PASS", "fixture"), timely=True)
-            with self.assertRaises(ValueError):
-                other.commit(tx, key, actual)
-            for wrong in (Request("old", key.action, 1), Request(snapshot, "other", 1),
-                          Request(snapshot, key.action, 2)):
+                streams[0].commit(txs[0], receipts[0])
+            for a, p in [(1, 0), (0, 1), (1, 1)]:
                 with self.assertRaises(ValueError):
-                    stream.commit(tx, wrong, actual)
-            for owner, trial in zip(streams, (tx, twin)):
+                    txs[0].settle(tickets[a], proofs[p], timely=True)
+            for i, trial in enumerate(txs):
+                trial.settle(tickets[i], proofs[i], timely=True)
+            with self.assertRaises(ValueError):
+                streams[0].commit(txs[1], receipts[1])
+            with self.assertRaises(ValueError):
+                streams[0].commit(txs[0], receipts[1])
+            for wrong in (Request("old", keys[0].action, 1), Request(frames[0], "other", 1),
+                          Request(frames[0], keys[0].action, 2)):
+                with self.assertRaises(ValueError):
+                    streams[0].commit(txs[0], ExecutionReceipt(wrong, "COMPLETE", actual))
+            for owner, trial, receipt in zip(streams, txs, receipts):
                 self.assertFalse(trial.committed)
-                record = owner.commit(trial, key, actual)
+                record = owner.commit(trial, receipt)
                 self.assertEqual(record["executed"], actual)
                 self.assertTrue(trial.committed)
                 with self.assertRaises(ValueError):
-                    owner.commit(trial, key, actual)
+                    owner.commit(trial, receipt)
+
+    def test_stop_requires_measured_path(self):
+        for timely in (True, False):
+            owner = ExecutionStream("demo")
+            for packet in packets():
+                obs = observe(packet["frame"], **packet["sensor"])
+                snapshot = owner.observe(obs, [1., 0., 0.], available=obs.seconds, speed=0.,
+                                         persistent=True, world_error=1.e-6)
+                if packet["actual"]:
+                    key = Request(snapshot, "stop", 0)
+                    tx = owner.begin(key, limit=1)
+                    ticket = tx.issue(0., [4])
+                    state = "REJECT" if timely else "PASS"
+                    tx.settle(ticket, Proof(key.key, state, "fixture"), timely=timely)
+                    actual = packet["actual"]["executed"]
+                    with self.assertRaises(ValueError):
+                        owner.commit(tx, ExecutionReceipt(key, "COMPLETE", actual))
+                    owner.commit(tx, ExecutionReceipt(key, "STOP", actual))

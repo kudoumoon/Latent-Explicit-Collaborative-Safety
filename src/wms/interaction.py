@@ -1,6 +1,7 @@
 """Single-owner Movement transaction. Only a verified execution can advance V4."""
 from dataclasses import dataclass
 from math import isfinite
+from uuid import uuid4
 
 from .coordination import decide
 from .v4 import SpatialMemoryV4
@@ -67,6 +68,14 @@ class Interaction:
         return choice
 
 
+@dataclass(frozen=True)
+class ExecutionReceipt:
+    """Trusted consumer reports the measured path after completing or stopping."""
+    request: Request
+    outcome: str
+    executed: tuple
+
+
 class ExecutionStream:
     """Own a single V4 instance. Bind one chosen request before issuing any orders.
 
@@ -78,13 +87,14 @@ class ExecutionStream:
             raise ValueError("invalid episode")
         self._memory = SpatialMemoryV4()
         self._episode = episode
+        self._stream_id = uuid4().hex
         self._snapshot = self._selected = None
 
     def observe(self, obs, heading, **bounds):
         if self._snapshot is not None:
             raise ValueError("missing execution receipt")
         self._memory.observe(obs, heading, **bounds)
-        self._snapshot = f"{self._episode}:{obs.tick}"
+        self._snapshot = f"{self._episode}:{obs.tick}:{self._stream_id}"
         return self._snapshot
 
     def query(self, request, motion, *, decision_s):
@@ -98,12 +108,14 @@ class ExecutionStream:
         self._selected = Interaction(request, advisory=False, limit=limit)
         return self._selected
 
-    def commit(self, tx, request, executed):
-        if (tx is not self._selected or tx is None or request != tx.request
-                or request.snapshot != self._snapshot or tx.advisory or tx.committed
-                or tx.result is None or tx.result.action != "COMPLETE"):
-            raise ValueError("no outstanding completed Movement")
-        record = self._memory.commit(request.action, executed)
+    def commit(self, tx, receipt):
+        if (tx is not self._selected or tx is None or not isinstance(receipt, ExecutionReceipt)
+                or receipt.request != tx.request or tx.request.snapshot != self._snapshot
+                or tx.advisory or tx.committed or tx.result is None
+                or receipt.outcome not in ("COMPLETE", "STOP")
+                or receipt.outcome != tx.result.action):
+            raise ValueError("no matching execution")
+        record = self._memory.commit(tx.request.action, receipt.executed)
         tx.committed = True
         self._snapshot = self._selected = None
         return record
