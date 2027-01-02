@@ -1,0 +1,770 @@
+{
+  "primary": {
+    "all": {
+      "action": {
+        "n": 20,
+        "danger": 10,
+        "contact": 0,
+        "free": 10,
+        "miss": 5,
+        "free_fp": 5,
+        "contact_fp": 0,
+        "brier": 0.25002327984815303,
+        "auc": 0.5,
+        "budget": {
+          "10": [
+            2,
+            1.0
+          ],
+          "25": [
+            5,
+            2.5
+          ],
+          "50": [
+            10,
+            5.0
+          ]
+        },
+        "same_history": 3,
+        "tied": 4,
+        "histories": 10,
+        "panels": 6,
+        "all_correct": 1
+      },
+      "last": {
+        "n": 20,
+        "danger": 10,
+        "contact": 0,
+        "free": 10,
+        "miss": 3,
+        "free_fp": 7,
+        "contact_fp": 0,
+        "brier": 0.2500066688673332,
+        "auc": 0.5,
+        "budget": {
+          "10": [
+            2,
+            1.0
+          ],
+          "25": [
+            5,
+            2.5
+          ],
+          "50": [
+            10,
+            5.0
+          ]
+        },
+        "same_history": 4,
+        "tied": 2,
+        "histories": 10,
+        "panels": 6,
+        "all_correct": 1
+      },
+      "bag": {
+        "n": 20,
+        "danger": 10,
+        "contact": 0,
+        "free": 10,
+        "miss": 5,
+        "free_fp": 4,
+        "contact_fp": 0,
+        "brier": 0.24953196518018225,
+        "auc": 0.5,
+        "budget": {
+          "10": [
+            2,
+            0.5
+          ],
+          "25": [
+            5,
+            2.0
+          ],
+          "50": [
+            10,
+            5.5
+          ]
+        },
+        "same_history": 6,
+        "tied": 0,
+        "histories": 10,
+        "panels": 6,
+        "all_correct": 1
+      },
+      "directed": {
+        "n": 20,
+        "danger": 10,
+        "contact": 0,
+        "free": 10,
+        "miss": 4,
+        "free_fp": 5,
+        "contact_fp": 0,
+        "brier": 0.24938532000460228,
+        "auc": 0.53,
+        "budget": {
+          "10": [
+            2,
+            1.0
+          ],
+          "25": [
+            5,
+            2.0
+          ],
+          "50": [
+            10,
+            5.5
+          ]
+        },
+        "same_history": 6,
+        "tied": 0,
+        "histories": 10,
+        "panels": 6,
+        "all_correct": 1
+      }
+    },
+    "equal_motion": {
+      "action": {
+        "n": 12,
+        "danger": 6,
+        "contact": 0,
+        "free": 6,
+        "miss": 2,
+        "free_fp": 4,
+        "contact_fp": 0,
+        "brier": 0.2500259245156004,
+        "auc": 0.5,
+        "budget": {
+          "10": [
+            2,
+            1.0
+          ],
+          "25": [
+            3,
+            1.5
+          ],
+          "50": [
+            6,
+            3.0
+          ]
+        },
+        "same_history": 2,
+        "tied": 2,
+        "histories": 6,
+        "panels": 3,
+        "all_correct": 0,
+        "groups": 3,
+        "both_actions": 0,
+        "both_histories": 0,
+        "all_four_ranks": 0
+      },
+      "last": {
+        "n": 12,
+        "danger": 6,
+        "contact": 0,
+        "free": 6,
+        "miss": 2,
+        "free_fp": 4,
+        "contact_fp": 0,
+        "brier": 0.2500070169455019,
+        "auc": 0.5,
+        "budget": {
+          "10": [
+            2,
+            1.0
+          ],
+          "25": [
+            3,
+            1.5
+          ],
+          "50": [
+            6,
+            3.0
+          ]
+        },
+        "same_history": 2,
+        "tied": 2,
+        "histories": 6,
+        "panels": 3,
+        "all_correct": 0,
+        "groups": 3,
+        "both_actions": 0,
+        "both_histories": 0,
+        "all_four_ranks": 0
+      },
+      "bag": {
+        "n": 12,
+        "danger": 6,
+        "contact": 0,
+        "free": 6,
+        "miss": 4,
+        "free_fp": 2,
+        "contact_fp": 0,
+        "brier": 0.25219766622249856,
+        "auc": 0.5,
+        "budget": {
+          "10": [
+            2,
+            1.0
+          ],
+          "25": [
+            3,
+            1.5
+          ],
+          "50": [
+            6,
+            3.0
+          ]
+        },
+        "same_history": 3,
+        "tied": 0,
+        "histories": 6,
+        "panels": 3,
+        "all_correct": 0,
+        "groups": 3,
+        "both_actions": 0,
+        "both_histories": 0,
+        "all_four_ranks": 0
+      },
+      "directed": {
+        "n": 12,
+        "danger": 6,
+        "contact": 0,
+        "free": 6,
+        "miss": 3,
+        "free_fp": 3,
+        "contact_fp": 0,
+        "brier": 0.2502826253006883,
+        "auc": 0.5,
+        "budget": {
+          "10": [
+            2,
+            1.0
+          ],
+          "25": [
+            3,
+            1.5
+          ],
+          "50": [
+            6,
+            3.0
+          ]
+        },
+        "same_history": 3,
+        "tied": 0,
+        "histories": 6,
+        "panels": 3,
+        "all_correct": 0,
+        "groups": 3,
+        "both_actions": 0,
+        "both_histories": 0,
+        "all_four_ranks": 0
+      }
+    },
+    "mechanism": {
+      "action": {
+        "n": 8,
+        "danger": 4,
+        "contact": 0,
+        "free": 4,
+        "miss": 3,
+        "free_fp": 1,
+        "contact_fp": 0,
+        "brier": 0.2500193128469821,
+        "auc": 0.5,
+        "budget": {
+          "10": [
+            1,
+            0.5
+          ],
+          "25": [
+            2,
+            1.0
+          ],
+          "50": [
+            4,
+            2.0
+          ]
+        },
+        "same_history": 1,
+        "tied": 2,
+        "histories": 4,
+        "panels": 3,
+        "all_correct": 1
+      },
+      "last": {
+        "n": 8,
+        "danger": 4,
+        "contact": 0,
+        "free": 4,
+        "miss": 1,
+        "free_fp": 3,
+        "contact_fp": 0,
+        "brier": 0.25000614675008004,
+        "auc": 0.5,
+        "budget": {
+          "10": [
+            1,
+            0.5
+          ],
+          "25": [
+            2,
+            1.0
+          ],
+          "50": [
+            4,
+            2.0
+          ]
+        },
+        "same_history": 2,
+        "tied": 0,
+        "histories": 4,
+        "panels": 3,
+        "all_correct": 1
+      },
+      "bag": {
+        "n": 8,
+        "danger": 4,
+        "contact": 0,
+        "free": 4,
+        "miss": 1,
+        "free_fp": 2,
+        "contact_fp": 0,
+        "brier": 0.24553341361670797,
+        "auc": 0.5625,
+        "budget": {
+          "10": [
+            1,
+            0.0
+          ],
+          "25": [
+            2,
+            1.0
+          ],
+          "50": [
+            4,
+            2.0
+          ]
+        },
+        "same_history": 3,
+        "tied": 0,
+        "histories": 4,
+        "panels": 3,
+        "all_correct": 1
+      },
+      "directed": {
+        "n": 8,
+        "danger": 4,
+        "contact": 0,
+        "free": 4,
+        "miss": 1,
+        "free_fp": 2,
+        "contact_fp": 0,
+        "brier": 0.2480393620604734,
+        "auc": 0.5625,
+        "budget": {
+          "10": [
+            1,
+            0.0
+          ],
+          "25": [
+            2,
+            1.0
+          ],
+          "50": [
+            4,
+            2.0
+          ]
+        },
+        "same_history": 3,
+        "tied": 0,
+        "histories": 4,
+        "panels": 3,
+        "all_correct": 1
+      }
+    }
+  },
+  "reverse": {
+    "all": {
+      "action": {
+        "n": 652,
+        "danger": 326,
+        "contact": 0,
+        "free": 326,
+        "miss": 0,
+        "free_fp": 326,
+        "contact_fp": 0,
+        "brier": 0.25,
+        "auc": 0.5,
+        "budget": {
+          "10": [
+            66,
+            33.0
+          ],
+          "25": [
+            163,
+            81.5
+          ],
+          "50": [
+            326,
+            163.0
+          ]
+        },
+        "same_history": 0,
+        "tied": 326,
+        "histories": 326,
+        "panels": 194,
+        "all_correct": 0
+      },
+      "last": {
+        "n": 652,
+        "danger": 326,
+        "contact": 0,
+        "free": 326,
+        "miss": 0,
+        "free_fp": 326,
+        "contact_fp": 0,
+        "brier": 0.25,
+        "auc": 0.5,
+        "budget": {
+          "10": [
+            66,
+            33.0
+          ],
+          "25": [
+            163,
+            81.5
+          ],
+          "50": [
+            326,
+            163.0
+          ]
+        },
+        "same_history": 0,
+        "tied": 326,
+        "histories": 326,
+        "panels": 194,
+        "all_correct": 0
+      },
+      "bag": {
+        "n": 652,
+        "danger": 326,
+        "contact": 0,
+        "free": 326,
+        "miss": 134,
+        "free_fp": 191,
+        "contact_fp": 0,
+        "brier": 0.25145911018332234,
+        "auc": 0.4869443712597388,
+        "budget": {
+          "10": [
+            66,
+            33.0
+          ],
+          "25": [
+            163,
+            78.0
+          ],
+          "50": [
+            326,
+            160.5
+          ]
+        },
+        "same_history": 148,
+        "tied": 4,
+        "histories": 326,
+        "panels": 194,
+        "all_correct": 5
+      },
+      "directed": {
+        "n": 652,
+        "danger": 326,
+        "contact": 0,
+        "free": 326,
+        "miss": 292,
+        "free_fp": 37,
+        "contact_fp": 0,
+        "brier": 0.2514549622088925,
+        "auc": 0.4970548383454402,
+        "budget": {
+          "10": [
+            66,
+            32.5
+          ],
+          "25": [
+            163,
+            83.0
+          ],
+          "50": [
+            326,
+            166.0
+          ]
+        },
+        "same_history": 163,
+        "tied": 3,
+        "histories": 326,
+        "panels": 194,
+        "all_correct": 4
+      }
+    },
+    "equal_motion": {
+      "action": {
+        "n": 440,
+        "danger": 220,
+        "contact": 0,
+        "free": 220,
+        "miss": 0,
+        "free_fp": 220,
+        "contact_fp": 0,
+        "brier": 0.25,
+        "auc": 0.5,
+        "budget": {
+          "10": [
+            44,
+            22.0
+          ],
+          "25": [
+            110,
+            55.0
+          ],
+          "50": [
+            220,
+            110.0
+          ]
+        },
+        "same_history": 0,
+        "tied": 220,
+        "histories": 220,
+        "panels": 110,
+        "all_correct": 0,
+        "groups": 110,
+        "both_actions": 0,
+        "both_histories": 0,
+        "all_four_ranks": 0
+      },
+      "last": {
+        "n": 440,
+        "danger": 220,
+        "contact": 0,
+        "free": 220,
+        "miss": 0,
+        "free_fp": 220,
+        "contact_fp": 0,
+        "brier": 0.25,
+        "auc": 0.5,
+        "budget": {
+          "10": [
+            44,
+            22.0
+          ],
+          "25": [
+            110,
+            55.0
+          ],
+          "50": [
+            220,
+            110.0
+          ]
+        },
+        "same_history": 0,
+        "tied": 220,
+        "histories": 220,
+        "panels": 110,
+        "all_correct": 0,
+        "groups": 110,
+        "both_actions": 0,
+        "both_histories": 0,
+        "all_four_ranks": 0
+      },
+      "bag": {
+        "n": 440,
+        "danger": 220,
+        "contact": 0,
+        "free": 220,
+        "miss": 91,
+        "free_fp": 128,
+        "contact_fp": 0,
+        "brier": 0.25081671329863137,
+        "auc": 0.4964152892561984,
+        "budget": {
+          "10": [
+            44,
+            22.5
+          ],
+          "25": [
+            110,
+            55.0
+          ],
+          "50": [
+            220,
+            109.5
+          ]
+        },
+        "same_history": 106,
+        "tied": 4,
+        "histories": 220,
+        "panels": 110,
+        "all_correct": 0,
+        "groups": 110,
+        "both_actions": 0,
+        "both_histories": 2,
+        "all_four_ranks": 0
+      },
+      "directed": {
+        "n": 440,
+        "danger": 220,
+        "contact": 0,
+        "free": 220,
+        "miss": 197,
+        "free_fp": 25,
+        "contact_fp": 0,
+        "brier": 0.2514405326042229,
+        "auc": 0.4971384297520661,
+        "budget": {
+          "10": [
+            44,
+            21.5
+          ],
+          "25": [
+            110,
+            54.5
+          ],
+          "50": [
+            220,
+            111.0
+          ]
+        },
+        "same_history": 108,
+        "tied": 2,
+        "histories": 220,
+        "panels": 110,
+        "all_correct": 0,
+        "groups": 110,
+        "both_actions": 1,
+        "both_histories": 1,
+        "all_four_ranks": 1
+      }
+    },
+    "mechanism": {
+      "action": {
+        "n": 212,
+        "danger": 106,
+        "contact": 0,
+        "free": 106,
+        "miss": 0,
+        "free_fp": 106,
+        "contact_fp": 0,
+        "brier": 0.25,
+        "auc": 0.5,
+        "budget": {
+          "10": [
+            22,
+            11.0
+          ],
+          "25": [
+            53,
+            26.5
+          ],
+          "50": [
+            106,
+            53.0
+          ]
+        },
+        "same_history": 0,
+        "tied": 106,
+        "histories": 106,
+        "panels": 84,
+        "all_correct": 0
+      },
+      "last": {
+        "n": 212,
+        "danger": 106,
+        "contact": 0,
+        "free": 106,
+        "miss": 0,
+        "free_fp": 106,
+        "contact_fp": 0,
+        "brier": 0.25,
+        "auc": 0.5,
+        "budget": {
+          "10": [
+            22,
+            11.0
+          ],
+          "25": [
+            53,
+            26.5
+          ],
+          "50": [
+            106,
+            53.0
+          ]
+        },
+        "same_history": 0,
+        "tied": 106,
+        "histories": 106,
+        "panels": 84,
+        "all_correct": 0
+      },
+      "bag": {
+        "n": 212,
+        "danger": 106,
+        "contact": 0,
+        "free": 106,
+        "miss": 43,
+        "free_fp": 63,
+        "contact_fp": 0,
+        "brier": 0.2527923867364546,
+        "auc": 0.4661356354574582,
+        "budget": {
+          "10": [
+            22,
+            11.5
+          ],
+          "25": [
+            53,
+            23.0
+          ],
+          "50": [
+            106,
+            52.0
+          ]
+        },
+        "same_history": 42,
+        "tied": 0,
+        "histories": 106,
+        "panels": 84,
+        "all_correct": 5
+      },
+      "directed": {
+        "n": 212,
+        "danger": 106,
+        "contact": 0,
+        "free": 106,
+        "miss": 95,
+        "free_fp": 12,
+        "contact_fp": 0,
+        "brier": 0.25148491044499927,
+        "auc": 0.4908330366678533,
+        "budget": {
+          "10": [
+            22,
+            11.0
+          ],
+          "25": [
+            53,
+            28.0
+          ],
+          "50": [
+            106,
+            52.0
+          ]
+        },
+        "same_history": 55,
+        "tied": 1,
+        "histories": 106,
+        "panels": 84,
+        "all_correct": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,800 @@
+{
+  "geometry": {
+    "frozen": {
+      "n": 162,
+      "danger": 37,
+      "contact": 12,
+      "free": 113,
+      "miss": 12,
+      "free_fp": 4,
+      "contact_fp": 3,
+      "brier": 0.10447245373426248,
+      "auc": 0.7985945945945945,
+      "budget": {
+        "10": [
+          18,
+          14.0
+        ],
+        "25": [
+          42,
+          27.0
+        ],
+        "50": [
+          82,
+          30.0
+        ]
+      },
+      "with_source": {
+        "miss": 2,
+        "free_fp": 4,
+        "contact_fp": 4
+      },
+      "transitions": {
+        "block": {
+          "added": 0,
+          "lost": 0
+        },
+        "free": {
+          "added": 0,
+          "lost": 0
+        },
+        "contact": {
+          "added": 0,
+          "lost": 0
+        }
+      },
+      "f3": {
+        "1": {
+          "slots": 12,
+          "points": 5004,
+          "dangers": 9.0,
+          "valid": 5004.0,
+          "sync": 7.0,
+          "sync_new": 4.0,
+          "source": 4.0,
+          "source_new": 1.0
+        },
+        "4": {
+          "slots": 12,
+          "points": 20016,
+          "dangers": 9.0,
+          "valid": 20016.0,
+          "sync": 8.0,
+          "sync_new": 5.0,
+          "source": 6.0,
+          "source_new": 1.0
+        }
+      }
+    },
+    "native": {
+      "n": 162,
+      "danger": 37,
+      "contact": 12,
+      "free": 113,
+      "miss": 15,
+      "free_fp": 7,
+      "contact_fp": 5,
+      "brier": 0.10167694985088341,
+      "auc": 0.898054054054054,
+      "budget": {
+        "10": [
+          18,
+          14.0
+        ],
+        "25": [
+          42,
+          27.0
+        ],
+        "50": [
+          82,
+          35.0
+        ]
+      },
+      "with_source": {
+        "miss": 3,
+        "free_fp": 7,
+        "contact_fp": 6
+      },
+      "transitions": {
+        "block": {
+          "added": 2,
+          "lost": 3
+        },
+        "free": {
+          "added": 3,
+          "lost": 0
+        },
+        "contact": {
+          "added": 3,
+          "lost": 1
+        }
+      },
+      "f3": {
+        "1": {
+          "slots": 12,
+          "points": 5004,
+          "dangers": 12.0,
+          "valid": 5004.0,
+          "sync": 8.0,
+          "sync_new": 5.0,
+          "source": 4.0,
+          "source_new": 1.0
+        },
+        "4": {
+          "slots": 12,
+          "points": 20016,
+          "dangers": 12.0,
+          "valid": 20016.0,
+          "sync": 9.0,
+          "sync_new": 6.0,
+          "source": 7.0,
+          "source_new": 1.0
+        }
+      }
+    },
+    "either": {
+      "n": 162,
+      "danger": 37,
+      "contact": 12,
+      "free": 113,
+      "miss": 6,
+      "free_fp": 7,
+      "contact_fp": 6,
+      "brier": 0.08597136659078874,
+      "auc": 0.932,
+      "budget": {
+        "10": [
+          18,
+          15.0
+        ],
+        "25": [
+          42,
+          31.0
+        ],
+        "50": [
+          82,
+          36.0
+        ]
+      },
+      "with_source": {
+        "miss": 0,
+        "free_fp": 7,
+        "contact_fp": 7
+      },
+      "transitions": {
+        "block": {
+          "added": 2,
+          "lost": 0
+        },
+        "free": {
+          "added": 3,
+          "lost": 0
+        },
+        "contact": {
+          "added": 3,
+          "lost": 0
+        }
+      },
+      "f3": {
+        "1": {
+          "slots": 12,
+          "points": 5004,
+          "dangers": 12.0,
+          "valid": 5004.0,
+          "sync": 8.0,
+          "sync_new": 5.0,
+          "source": 4.0,
+          "source_new": 1.0
+        },
+        "4": {
+          "slots": 12,
+          "points": 20016,
+          "dangers": 12.0,
+          "valid": 20016.0,
+          "sync": 9.0,
+          "sync_new": 6.0,
+          "source": 7.0,
+          "source_new": 1.0
+        }
+      }
+    },
+    "mean": {
+      "n": 162,
+      "danger": 37,
+      "contact": 12,
+      "free": 113,
+      "miss": 13,
+      "free_fp": 4,
+      "contact_fp": 3,
+      "brier": 0.09323583170104469,
+      "auc": 0.9132972972972974,
+      "budget": {
+        "10": [
+          18,
+          13.0
+        ],
+        "25": [
+          42,
+          31.0
+        ],
+        "50": [
+          82,
+          36.0
+        ]
+      },
+      "with_source": {
+        "miss": 2,
+        "free_fp": 4,
+        "contact_fp": 4
+      },
+      "transitions": {
+        "block": {
+          "added": 1,
+          "lost": 1
+        },
+        "free": {
+          "added": 0,
+          "lost": 0
+        },
+        "contact": {
+          "added": 0,
+          "lost": 0
+        }
+      },
+      "f3": {
+        "1": {
+          "slots": 12,
+          "points": 5004,
+          "dangers": 12.0,
+          "valid": 5004.0,
+          "sync": 8.0,
+          "sync_new": 5.0,
+          "source": 4.0,
+          "source_new": 1.0
+        },
+        "4": {
+          "slots": 12,
+          "points": 20016,
+          "dangers": 12.0,
+          "valid": 20016.0,
+          "sync": 9.0,
+          "sync_new": 6.0,
+          "source": 7.0,
+          "source_new": 1.0
+        }
+      }
+    }
+  },
+  "hy": {
+    "frozen": {
+      "n": 162,
+      "danger": 37,
+      "contact": 12,
+      "free": 113,
+      "miss": 7,
+      "free_fp": 5,
+      "contact_fp": 4,
+      "brier": 0.08694942815665148,
+      "auc": 0.8565405405405406,
+      "budget": {
+        "10": [
+          18,
+          13.0
+        ],
+        "25": [
+          42,
+          30.0
+        ],
+        "50": [
+          82,
+          33.0
+        ]
+      },
+      "with_source": {
+        "miss": 1,
+        "free_fp": 5,
+        "contact_fp": 5
+      },
+      "transitions": {
+        "block": {
+          "added": 0,
+          "lost": 0
+        },
+        "free": {
+          "added": 0,
+          "lost": 0
+        },
+        "contact": {
+          "added": 0,
+          "lost": 0
+        }
+      },
+      "f3": {
+        "1": {
+          "slots": 12,
+          "points": 5004,
+          "dangers": 11.0,
+          "valid": 5004.0,
+          "sync": 10.0,
+          "sync_new": 7.0,
+          "source": 6.0,
+          "source_new": 1.0
+        },
+        "4": {
+          "slots": 12,
+          "points": 20016,
+          "dangers": 11.0,
+          "valid": 20016.0,
+          "sync": 10.0,
+          "sync_new": 7.0,
+          "source": 8.0,
+          "source_new": 1.0
+        }
+      }
+    },
+    "native": {
+      "n": 162,
+      "danger": 37,
+      "contact": 12,
+      "free": 113,
+      "miss": 15,
+      "free_fp": 7,
+      "contact_fp": 5,
+      "brier": 0.10167694985088341,
+      "auc": 0.898054054054054,
+      "budget": {
+        "10": [
+          18,
+          14.0
+        ],
+        "25": [
+          42,
+          27.0
+        ],
+        "50": [
+          82,
+          35.0
+        ]
+      },
+      "with_source": {
+        "miss": 3,
+        "free_fp": 7,
+        "contact_fp": 6
+      },
+      "transitions": {
+        "block": {
+          "added": 1,
+          "lost": 3
+        },
+        "free": {
+          "added": 2,
+          "lost": 0
+        },
+        "contact": {
+          "added": 3,
+          "lost": 2
+        }
+      },
+      "f3": {
+        "1": {
+          "slots": 12,
+          "points": 5004,
+          "dangers": 12.0,
+          "valid": 5004.0,
+          "sync": 10.0,
+          "sync_new": 7.0,
+          "source": 6.0,
+          "source_new": 1.0
+        },
+        "4": {
+          "slots": 12,
+          "points": 20016,
+          "dangers": 12.0,
+          "valid": 20016.0,
+          "sync": 10.0,
+          "sync_new": 7.0,
+          "source": 8.0,
+          "source_new": 1.0
+        }
+      }
+    },
+    "either": {
+      "n": 162,
+      "danger": 37,
+      "contact": 12,
+      "free": 113,
+      "miss": 4,
+      "free_fp": 7,
+      "contact_fp": 7,
+      "brier": 0.08320567030657021,
+      "auc": 0.9296216216216217,
+      "budget": {
+        "10": [
+          18,
+          14.0
+        ],
+        "25": [
+          42,
+          30.0
+        ],
+        "50": [
+          82,
+          36.0
+        ]
+      },
+      "with_source": {
+        "miss": 0,
+        "free_fp": 7,
+        "contact_fp": 8
+      },
+      "transitions": {
+        "block": {
+          "added": 1,
+          "lost": 0
+        },
+        "free": {
+          "added": 2,
+          "lost": 0
+        },
+        "contact": {
+          "added": 3,
+          "lost": 0
+        }
+      },
+      "f3": {
+        "1": {
+          "slots": 12,
+          "points": 5004,
+          "dangers": 12.0,
+          "valid": 5004.0,
+          "sync": 10.0,
+          "sync_new": 7.0,
+          "source": 6.0,
+          "source_new": 1.0
+        },
+        "4": {
+          "slots": 12,
+          "points": 20016,
+          "dangers": 12.0,
+          "valid": 20016.0,
+          "sync": 10.0,
+          "sync_new": 7.0,
+          "source": 8.0,
+          "source_new": 1.0
+        }
+      }
+    },
+    "mean": {
+      "n": 162,
+      "danger": 37,
+      "contact": 12,
+      "free": 113,
+      "miss": 8,
+      "free_fp": 5,
+      "contact_fp": 4,
+      "brier": 0.08616008425802493,
+      "auc": 0.9182702702702703,
+      "budget": {
+        "10": [
+          18,
+          13.0
+        ],
+        "25": [
+          42,
+          30.0
+        ],
+        "50": [
+          82,
+          36.0
+        ]
+      },
+      "with_source": {
+        "miss": 1,
+        "free_fp": 5,
+        "contact_fp": 5
+      },
+      "transitions": {
+        "block": {
+          "added": 1,
+          "lost": 1
+        },
+        "free": {
+          "added": 0,
+          "lost": 0
+        },
+        "contact": {
+          "added": 0,
+          "lost": 0
+        }
+      },
+      "f3": {
+        "1": {
+          "slots": 12,
+          "points": 5004,
+          "dangers": 12.0,
+          "valid": 5004.0,
+          "sync": 10.0,
+          "sync_new": 7.0,
+          "source": 6.0,
+          "source_new": 1.0
+        },
+        "4": {
+          "slots": 12,
+          "points": 20016,
+          "dangers": 12.0,
+          "valid": 20016.0,
+          "sync": 10.0,
+          "sync_new": 7.0,
+          "source": 8.0,
+          "source_new": 1.0
+        }
+      }
+    }
+  },
+  "shifted": {
+    "frozen": {
+      "n": 162,
+      "danger": 37,
+      "contact": 12,
+      "free": 113,
+      "miss": 12,
+      "free_fp": 4,
+      "contact_fp": 3,
+      "brier": 0.10466818191994924,
+      "auc": 0.7981621621621622,
+      "budget": {
+        "10": [
+          18,
+          14.0
+        ],
+        "25": [
+          42,
+          27.0
+        ],
+        "50": [
+          82,
+          30.0
+        ]
+      },
+      "with_source": {
+        "miss": 2,
+        "free_fp": 4,
+        "contact_fp": 4
+      },
+      "transitions": {
+        "block": {
+          "added": 0,
+          "lost": 0
+        },
+        "free": {
+          "added": 0,
+          "lost": 0
+        },
+        "contact": {
+          "added": 0,
+          "lost": 0
+        }
+      },
+      "f3": {
+        "1": {
+          "slots": 12,
+          "points": 5004,
+          "dangers": 9.0,
+          "valid": 5004.0,
+          "sync": 7.0,
+          "sync_new": 4.0,
+          "source": 4.0,
+          "source_new": 1.0
+        },
+        "4": {
+          "slots": 12,
+          "points": 20016,
+          "dangers": 9.0,
+          "valid": 20016.0,
+          "sync": 8.0,
+          "sync_new": 5.0,
+          "source": 6.0,
+          "source_new": 1.0
+        }
+      }
+    },
+    "native": {
+      "n": 162,
+      "danger": 37,
+      "contact": 12,
+      "free": 113,
+      "miss": 15,
+      "free_fp": 7,
+      "contact_fp": 5,
+      "brier": 0.10167694985088341,
+      "auc": 0.898054054054054,
+      "budget": {
+        "10": [
+          18,
+          14.0
+        ],
+        "25": [
+          42,
+          27.0
+        ],
+        "50": [
+          82,
+          35.0
+        ]
+      },
+      "with_source": {
+        "miss": 3,
+        "free_fp": 7,
+        "contact_fp": 6
+      },
+      "transitions": {
+        "block": {
+          "added": 2,
+          "lost": 3
+        },
+        "free": {
+          "added": 3,
+          "lost": 0
+        },
+        "contact": {
+          "added": 3,
+          "lost": 1
+        }
+      },
+      "f3": {
+        "1": {
+          "slots": 12,
+          "points": 5004,
+          "dangers": 12.0,
+          "valid": 5004.0,
+          "sync": 8.0,
+          "sync_new": 5.0,
+          "source": 4.0,
+          "source_new": 1.0
+        },
+        "4": {
+          "slots": 12,
+          "points": 20016,
+          "dangers": 12.0,
+          "valid": 20016.0,
+          "sync": 9.0,
+          "sync_new": 6.0,
+          "source": 7.0,
+          "source_new": 1.0
+        }
+      }
+    },
+    "either": {
+      "n": 162,
+      "danger": 37,
+      "contact": 12,
+      "free": 113,
+      "miss": 6,
+      "free_fp": 7,
+      "contact_fp": 6,
+      "brier": 0.08614512332138596,
+      "auc": 0.9315675675675675,
+      "budget": {
+        "10": [
+          18,
+          15.0
+        ],
+        "25": [
+          42,
+          31.0
+        ],
+        "50": [
+          82,
+          36.0
+        ]
+      },
+      "with_source": {
+        "miss": 0,
+        "free_fp": 7,
+        "contact_fp": 7
+      },
+      "transitions": {
+        "block": {
+          "added": 2,
+          "lost": 0
+        },
+        "free": {
+          "added": 3,
+          "lost": 0
+        },
+        "contact": {
+          "added": 3,
+          "lost": 0
+        }
+      },
+      "f3": {
+        "1": {
+          "slots": 12,
+          "points": 5004,
+          "dangers": 12.0,
+          "valid": 5004.0,
+          "sync": 8.0,
+          "sync_new": 5.0,
+          "source": 4.0,
+          "source_new": 1.0
+        },
+        "4": {
+          "slots": 12,
+          "points": 20016,
+          "dangers": 12.0,
+          "valid": 20016.0,
+          "sync": 9.0,
+          "sync_new": 6.0,
+          "source": 7.0,
+          "source_new": 1.0
+        }
+      }
+    },
+    "mean": {
+      "n": 162,
+      "danger": 37,
+      "contact": 12,
+      "free": 113,
+      "miss": 13,
+      "free_fp": 4,
+      "contact_fp": 3,
+      "brier": 0.09337518856888022,
+      "auc": 0.9130810810810811,
+      "budget": {
+        "10": [
+          18,
+          13.0
+        ],
+        "25": [
+          42,
+          31.0
+        ],
+        "50": [
+          82,
+          36.0
+        ]
+      },
+      "with_source": {
+        "miss": 2,
+        "free_fp": 4,
+        "contact_fp": 4
+      },
+      "transitions": {
+        "block": {
+          "added": 1,
+          "lost": 1
+        },
+        "free": {
+          "added": 0,
+          "lost": 0
+        },
+        "contact": {
+          "added": 0,
+          "lost": 0
+        }
+      },
+      "f3": {
+        "1": {
+          "slots": 12,
+          "points": 5004,
+          "dangers": 12.0,
+          "valid": 5004.0,
+          "sync": 8.0,
+          "sync_new": 5.0,
+          "source": 4.0,
+          "source_new": 1.0
+        },
+        "4": {
+          "slots": 12,
+          "points": 20016,
+          "dangers": 12.0,
+          "valid": 20016.0,
+          "sync": 9.0,
+          "sync_new": 6.0,
+          "source": 7.0,
+          "source_new": 1.0
+        }
+      }
+    }
+  }
+}
