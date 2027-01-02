@@ -70,5 +70,25 @@ def run(out,folder,fresh,source,parent,path,sha,weights,digest):
     bridge.ext.evaluate(out,start,plan,logs,sim)
 
 
+def rescore(out,folder,fresh,parent):
+    from . import delayed_scene as sim
+    start,plan,_,_ = bridge.prepare(folder,fresh)
+    pins = {'replay.json':'71d214b16ad27d7d4fb8ff1bab20d1e2791ec89222870360b66d110d13912672',
+            'schedule.json':'d47553b83f6e56b6876af474067f78072520d88df9578fbc7c330c6efdb60632'}
+    for filename,digest in pins.items():
+        with (out/filename).open('xb') as stream:
+            stream.write(checked((parent/filename).read_bytes(),digest))
+    schedule = json.loads((out/'schedule.json').read_bytes())
+    logs = json.loads((out/'replay.json').read_bytes())
+    require(np.array_equal(plan['rows'],schedule['keys']) and
+            set(logs)==set(sim.BRANCHES) and
+            all(set(g)==set(schedule['arms']) for g in logs.values()),'replay coverage')
+    write(out/'timing.json',receipts.summarize(logs))
+    bridge.ext.evaluate(out,start,plan,logs,sim)
+
+
 if __name__=='__main__':
-    run(*map(Path,sys.argv[1:7]),sys.argv[7],Path(sys.argv[8]),sys.argv[9])
+    if sys.argv[1]=='rescore':
+        rescore(*map(Path,sys.argv[2:]))
+    else:
+        run(*map(Path,sys.argv[1:7]),sys.argv[7],Path(sys.argv[8]),sys.argv[9])

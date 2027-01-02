@@ -31,7 +31,7 @@ def summarize(logs):
                 if selected:
                     totals[kind] = dict(calls=len(selected),paid=sum(x[1] for x in selected),
                         ms=np.percentile([x[2] for x in selected],[50,95,100]).tolist(),
-                        overdue=sum(x[3] for x in selected))
+                        overdue=sum(int(x[3]) for x in selected))
             report[scene][arm] = totals
     return report
 

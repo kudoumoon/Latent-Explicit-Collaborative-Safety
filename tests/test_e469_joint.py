@@ -14,3 +14,12 @@ class Dispatch(unittest.TestCase):
         self.assertEqual(plans['joint_raw_H'][0],['combo','H'])
         self.assertEqual(plans['gate_E_full'][0],['combo',None])
         self.assertTrue(all(p[1][0]!='combo' for p in plans.values()))
+
+    def test_export_numpy_clock(self):
+        import json
+        import numpy as np
+        t = np.float64(.5)
+        record = dict(probe=None,trace=[dict(t=t,q=.625,ms=.5,count=1)],
+                      paid=[dict(t=t,q=.625,cols=[3])])
+        result = joint.receipts.summarize({'scene':{'arm':[record]}})
+        self.assertEqual(json.loads(json.dumps(result))['scene']['arm']['all']['overdue'],0)
