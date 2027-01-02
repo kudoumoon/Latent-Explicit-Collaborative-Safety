@@ -2,6 +2,8 @@
 
 ## 核心机制版本
 
+[T3　动作风险与历史物证引导](C64.md) · [C64 公开核算](check_c64.py)
+
 [T3　选址、物证适用范围与单请求反例](T3_relations.md) · [C58–C63 公开核算](check_t3_relations.py)
 
 [T3　显隐协同决策器与跨帧配对消融](T3.md) · [C54–C57 公开核算](check_t3.py)
