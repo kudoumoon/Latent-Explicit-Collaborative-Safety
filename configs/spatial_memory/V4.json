@@ -1,0 +1,38 @@
+{
+  "version": "4.0.0-rc1",
+  "status": "research",
+  "baseline": "V3",
+  "base_revision": "f19acc0ec4f73c127362bc0dcaa19a40ce758f85",
+  "implementation": "wms.v4.SpatialMemoryV4",
+  "defaults": {
+    "surfaces": 256,
+    "volumes": 256,
+    "archive": 64
+  },
+  "body": {
+    "radius_m": 0.2,
+    "half_m": 0.3,
+    "tolerance_m": 0.001
+  },
+  "sensor": "optional DirectedMemory(pose) surface input",
+  "controlled_adapter": "experiments.E4_69_system.v4_posts.PostBank",
+  "evidence": "docs/goal/E4_69/C52.md",
+  "sha256": {
+    "configs/spatial_memory/V3.json": "bb7abdf57b7a899fe14c4cb26709f87dc14dde57c48ff5527844fc96e2cbec3d",
+    "src/wms/v4.py": "c75189918b0b119177919e5e2f267280d59b7a340f2c3965e699e564e733c62f",
+    "src/wms/evidence_lifetime.py": "a9483ac547618a8c011c6a7b938822e69e9038b87677a86af6ef1c2dcdbdf416",
+    "src/wms/renew.py": "793639bd8c713dc1afc5713a740558555ed9812b76d61438c8ae986bf43e228f",
+    "src/wms/track_certificate.py": "925a873fd650aaa3704a47aa4f6e39689e041c3280fdd8775bc7e5cf4fe97010",
+    "src/wms/paired_arc.py": "5a9326b8f0779753464df5a848c64ede8436340972dcb3dd082690933c757bdc",
+    "src/wms/segment_certificate.py": "1467fc9fbb87176e5850c51dc0acc12e2fe1180df60b60070cc8ff233bd22817",
+    "experiments/E4_69_system/v4_posts.py": "58426d824f772cfaef36c36e0b2f7c81c14771fbe1fc2bcc962cb08ee1b2f99d",
+    "experiments/E4_69_system/v4_replay.py": "d2f698cac11161a957d5dbd20d42de6878a6c844b435089facd83d02cf7fa81c",
+    "experiments/E4_69_system/permit.py": "d4ac5f4625c04d8e82b262f8be2d58b84816e4a36be0a5d02290658b0d3a1d01",
+    "experiments/E4_69_system/bridge.py": "982e45d2e1a69632fa818d3f59d1643fc7e9ee15dff7d3a05a3e46a9da77cc4a",
+    "experiments/E4_69_system/pulse.py": "2b9602e6470ff78ccb81f1fe1f26957c2eb3123d8d4e36d97c8d51b97ee70d48",
+    "experiments/E4_69_system/renewal.py": "477a856a97f78319b67a84659cf5eed0c6bf4ea33d8284793b942c7f76b04f08",
+    "experiments/E4_69_system/late.py": "39cfcc0575e87d6e166a49d8218ce7452ff455021c579f8d8da49f6a7e25bde0",
+    "experiments/E4_69_system/arc.py": "1275d57a58053dd1c23c61a2d66271aa84f242046a9d5aeb681f8568f2a2f5c3",
+    "experiments/E4_69_system/track.py": "027ba298eede45f5ea0210a27b0a12927b71ac1c33fb858548ed78bda4a07cdd"
+  }
+}
