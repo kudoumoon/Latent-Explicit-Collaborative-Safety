@@ -12,7 +12,7 @@ from .renewal import prepare, seg, c, d, require, renew, EPS
 MODES = ('once','short','rolling')
 
 
-def control(job,state,mode,read):
+def control(job,state,mode,read,late=False):
     q,length,axis,past,cols,cover = state
     require(mode in MODES and q<=.75 and (q<.675 or q==.75),'schedule')
     count = 64 if q==.75 or mode=='once' else 16
@@ -24,7 +24,9 @@ def control(job,state,mode,read):
     result,contact = arc.update(base,rec,'gentle')
     scans = [(0.,past)]
     trace = []
-    for t,v,nxt in [(first,q,.70 if q<.675 else None),(.675,.70,.75),(.725,.75,None)]:
+    second,delay = (.735,.010) if late else (.70,.025)
+    for t,v,nxt in [(first,q,second if q<.675 else None),
+                    (second-delay,second,.75),(.75-delay,.75,None)]:
         if v!=q:
             count = 24
             scan = read(t,v,cols[:count])
@@ -57,7 +59,7 @@ def execute(out,folder,fresh):
     states = [prepare(job) for job in jobs]
     seg.d.seal(out/'orders.npz',dict(rows=plan['rows'],cols=np.stack([s[4] for s in states])))
     logs = {}
-    for scene in sim.BRANCHES:
+    for scene in sim.BRANCHES[:5]:
         logs[scene] = {}
         for mode in MODES:
             runs = []

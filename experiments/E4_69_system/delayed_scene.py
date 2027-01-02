@@ -3,15 +3,16 @@ import numpy as np
 from .core import require
 from experiments.E4_67C22_segment import sensor
 
-BRANCHES = ('inward','fixed','outward','approach','depart')
+BRANCHES = ('inward','fixed','outward','approach','depart','reverse')
 
 
 def read(history,scene,t,cols):
     require(scene in BRANCHES and 0 <= t <= 1,'scene')
-    if scene in ('approach','depart'):
-        scene = 'inward' if scene=='approach' else 'outward'
+    if scene in ('approach','depart','reverse'):
+        reverse = scene=='reverse'
+        scene = 'inward' if scene!='depart' else 'outward'
         # Rendering is position only. d = 0.5 * .02 * (t-.5)^2 = .1 * phase.
-        t = .1*max(0.,t-.5)**2
+        t = .1*max(0.,t-.5)**2-(.2*max(0.,t-.725)**2 if reverse else 0.)
     return sensor.observe(history,scene,t,cols)
 
 
@@ -27,17 +28,23 @@ def gap(i,scene,s,j,q=None):
     world,sides = sensor._history(i)
     step = sensor.LENGTHS[j]*world.axes[s]
     knots = sorted({0.,.5,1.} if q is None else {0.,.5,q,q+.25,1.})
+    if scene=='reverse':
+        knots = sorted(set(knots+[.725]))
     answer = np.inf
     for left,right in zip(knots,knots[1:]):
         for center,radius,side in zip(world.centers,world.radii,sides,strict=True):
             unit = world.axes[side]
-            b = dict(inward=-.1,outward=.1,fixed=0.,approach=0.,depart=0.)[scene]*unit
+            b = dict(inward=-.1,outward=.1,fixed=0.,approach=0.,depart=0.,reverse=0.)[scene]*unit
             a = np.zeros(2)
             c = center.copy()
-            if left>=.5 and scene in ('approach','depart'):
-                a = (-.01 if scene=='approach' else .01)*unit
+            if left>=.5 and scene in ('approach','depart','reverse'):
+                a = (-.01 if scene!='depart' else .01)*unit
                 c += .25*a
                 b -= a
+            if scene=='reverse' and left>=.725:
+                a += .02*unit
+                b -= 2*.725*.02*unit
+                c += .725**2*.02*unit
             if q is None or left<q:
                 b -= step
             elif left < q+.25:
