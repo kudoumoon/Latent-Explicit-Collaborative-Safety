@@ -112,7 +112,7 @@ def evaluate(out,start,plan,logs,sim):
                 paid=sum(fees),total=416*y.size+sum(fees),minimum_brake=min(stops),
                 unresolved=sum(v for k,v in counts.items() if k.endswith('_UNKNOWN')),
                 ms=np.percentile(cpu,[50,95,100]).tolist(),
-                overdue=sum(a['ms']>1000*(a['q']-a['t']) for r in actions for a in r['trace']))
+                overdue=int(sum(a['ms']>1000*(a['q']-a['t']) for r in actions for a in r['trace'])))
     d.dump(out/'summary.json',summary)
     d.save_csv(out/'cases.csv',rows)
     require(all(not any(x['counts'][key] for key in
@@ -121,4 +121,18 @@ def evaluate(out,start,plan,logs,sim):
 
 
 if __name__=='__main__':
-    execute(*map(Path,sys.argv[1:]))
+    if sys.argv[1]=='rescore':
+        from . import delayed_scene as sim
+        out,folder,parent = map(Path,sys.argv[2:])
+        require(d.digest(parent/'replay.json')==
+                '034c4010281646179521cb593b7deef71b9cd7dc5e3e1a065fc8a05cb5a928c3'
+                and d.digest(parent/'orders.npz')==
+                '133b5a678a47cf081a2ee35492c007e90190d8f0b148e06e4ba9a5283a4b52e3',
+                'C17 original')
+        start = seg.replay.load(folder,d.B1,'start',('initial','axes'))
+        with np.load(parent/'orders.npz') as f:
+            plan = dict(rows=f['rows'])
+        require(np.array_equal(np.argwhere(start['initial']=='UNKNOWN'),plan['rows']),'order')
+        evaluate(out,start,plan,json.loads((parent/'replay.json').read_bytes()),sim)
+    else:
+        execute(*map(Path,sys.argv[1:]))
