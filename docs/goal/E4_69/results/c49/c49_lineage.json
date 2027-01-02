@@ -1,0 +1,468 @@
+{
+  "digests": {
+    "braking": "cd7d949e2a8f2272fee4c64eea31cfd98d7cbb41eaa9597454f4c27cf7665bdb",
+    "compat": "7c6257253f3be9f14e158d10e73e6d46cf4f52ba3f12bc87c82c6b171cc4eb6e",
+    "coverage": "09834091d1801b39a540fb9f04f6f51d478bbd05c42fffa838c79cfc4ae6b104",
+    "diverse": "9e41f983bc1943bcc3e9dffda0a01b61f412a0da8ec8fd0964be0915cd9668c8",
+    "manager": "1c8b00d62e5c0378fd27b77d602974fd7760e3b7dea831a2dca54d03ae8e4f51",
+    "samples": "63f047d3ac96b3790752fcc9eb7e183b7e2a170c16ac55d6dc3d3c6f5209fb05",
+    "splits": "ef1be5cccdf62cd016ea603d5c86ac3033e1014ee4c3303a624d241052fbf12a",
+    "tier": "a1e299b3e92860da9e65ab58d84e87d8f0610c518844877f6d3d93ae6b800272"
+  },
+  "original": {
+    "all_ids": {
+      "blocks": 128,
+      "n": 1700,
+      "protocols": {
+        "c20": 14,
+        "continuous": 11,
+        "controlled_action": 250,
+        "core": 10,
+        "different_depth": 19,
+        "door": 171,
+        "dynamic": 10,
+        "equal_motion": 113,
+        "history": 28,
+        "hssd_mirror": 2,
+        "joint": 300,
+        "main_dev": 80,
+        "main_train": 137,
+        "mechanism": 87,
+        "observation": 74,
+        "paired": 15,
+        "paired_appearance": 25,
+        "restricted_fixed_bank": 51,
+        "restricted_fixed_bank|restricted_mirror": 6,
+        "restricted_fixed_bank|restricted_mirror|restricted_ue_choice": 2,
+        "restricted_history_query": 7,
+        "restricted_keep_only": 36,
+        "restricted_mirror": 21,
+        "restricted_mirror|restricted_occlusion_control": 4,
+        "restricted_mirror|restricted_thin_control": 2,
+        "restricted_native": 3,
+        "restricted_physical": 2,
+        "restricted_thin_control": 2,
+        "restricted_ue_delta|ue_depth_stress": 3,
+        "round4": 39,
+        "same_depth": 36,
+        "single_step": 50,
+        "strict_light": 6,
+        "ue2_ab": 2,
+        "ue3": 22,
+        "ue3_internal": 20,
+        "ue3_long": 3,
+        "ue4": 3,
+        "ue_depth_stress": 34
+      },
+      "sources": {
+        "HSSD": 460,
+        "OmniFun4D": 63,
+        "ProcTHOR": 558,
+        "RealFun4D": 261,
+        "UE": 306,
+        "iTHOR": 52
+      }
+    },
+    "eleven": {
+      "blocks": 47,
+      "n": 80,
+      "protocols": {
+        "c20": 14,
+        "continuous": 3,
+        "core": 10,
+        "history": 13,
+        "paired": 12,
+        "round4": 28
+      },
+      "sources": {
+        "HSSD": 24,
+        "ProcTHOR": 56
+      }
+    },
+    "p1_main": {
+      "blocks": 61,
+      "n": 192,
+      "protocols": {
+        "c20": 14,
+        "continuous": 11,
+        "core": 10,
+        "history": 28,
+        "paired": 15,
+        "round4": 39,
+        "single_step": 50,
+        "ue3": 22,
+        "ue4": 3
+      },
+      "sources": {
+        "HSSD": 83,
+        "ProcTHOR": 84,
+        "UE": 25
+      }
+    }
+  },
+  "scene_count": 40,
+  "stages": [
+    {
+      "blocks": 2,
+      "linked_ids": 210,
+      "matched": {
+        "blocks": 2,
+        "n": 210,
+        "protocols": {
+          "core": 10,
+          "equal_motion": 113,
+          "mechanism": 87
+        },
+        "sources": {
+          "HSSD": 210
+        }
+      },
+      "name": "development",
+      "remaining": {
+        "all_ids": {
+          "blocks": 126,
+          "n": 1306,
+          "protocols": {
+            "c20": 10,
+            "continuous": 8,
+            "controlled_action": 250,
+            "different_depth": 19,
+            "door": 171,
+            "history": 17,
+            "joint": 300,
+            "main_dev": 80,
+            "main_train": 102,
+            "observation": 74,
+            "paired": 14,
+            "paired_appearance": 1,
+            "restricted_fixed_bank": 51,
+            "restricted_fixed_bank|restricted_mirror": 6,
+            "restricted_fixed_bank|restricted_mirror|restricted_ue_choice": 2,
+            "restricted_history_query": 7,
+            "restricted_keep_only": 36,
+            "restricted_mirror": 21,
+            "restricted_mirror|restricted_occlusion_control": 4,
+            "restricted_mirror|restricted_thin_control": 2,
+            "restricted_native": 1,
+            "restricted_thin_control": 2,
+            "restricted_ue_delta|ue_depth_stress": 3,
+            "round4": 35,
+            "strict_light": 6,
+            "ue2_ab": 2,
+            "ue3": 22,
+            "ue3_internal": 20,
+            "ue3_long": 3,
+            "ue4": 3,
+            "ue_depth_stress": 34
+          },
+          "sources": {
+            "HSSD": 66,
+            "OmniFun4D": 63,
+            "ProcTHOR": 558,
+            "RealFun4D": 261,
+            "UE": 306,
+            "iTHOR": 52
+          }
+        },
+        "eleven": {
+          "blocks": 45,
+          "n": 56,
+          "protocols": {
+            "c20": 10,
+            "history": 10,
+            "paired": 12,
+            "round4": 24
+          },
+          "sources": {
+            "ProcTHOR": 56
+          }
+        },
+        "p1_main": {
+          "blocks": 59,
+          "n": 109,
+          "protocols": {
+            "c20": 10,
+            "continuous": 8,
+            "history": 17,
+            "paired": 14,
+            "round4": 35,
+            "ue3": 22,
+            "ue4": 3
+          },
+          "sources": {
+            "ProcTHOR": 84,
+            "UE": 25
+          }
+        }
+      }
+    },
+    {
+      "blocks": 37,
+      "linked_ids": 267,
+      "matched": {
+        "blocks": 37,
+        "n": 57,
+        "protocols": {
+          "c20": 14,
+          "continuous": 3,
+          "paired": 12,
+          "round4": 28
+        },
+        "sources": {
+          "HSSD": 11,
+          "ProcTHOR": 46
+        }
+      },
+      "name": "compatibility",
+      "remaining": {
+        "all_ids": {
+          "blocks": 91,
+          "n": 1260,
+          "protocols": {
+            "continuous": 8,
+            "controlled_action": 250,
+            "different_depth": 19,
+            "door": 171,
+            "history": 17,
+            "joint": 300,
+            "main_dev": 80,
+            "main_train": 102,
+            "observation": 74,
+            "paired": 2,
+            "paired_appearance": 1,
+            "restricted_fixed_bank": 51,
+            "restricted_fixed_bank|restricted_mirror": 6,
+            "restricted_fixed_bank|restricted_mirror|restricted_ue_choice": 2,
+            "restricted_history_query": 7,
+            "restricted_keep_only": 36,
+            "restricted_mirror": 21,
+            "restricted_mirror|restricted_occlusion_control": 4,
+            "restricted_mirror|restricted_thin_control": 2,
+            "restricted_native": 1,
+            "restricted_thin_control": 2,
+            "restricted_ue_delta|ue_depth_stress": 3,
+            "round4": 11,
+            "strict_light": 6,
+            "ue2_ab": 2,
+            "ue3": 22,
+            "ue3_internal": 20,
+            "ue3_long": 3,
+            "ue4": 3,
+            "ue_depth_stress": 34
+          },
+          "sources": {
+            "HSSD": 66,
+            "OmniFun4D": 63,
+            "ProcTHOR": 512,
+            "RealFun4D": 261,
+            "UE": 306,
+            "iTHOR": 52
+          }
+        },
+        "eleven": {
+          "blocks": 10,
+          "n": 10,
+          "protocols": {
+            "history": 10
+          },
+          "sources": {
+            "ProcTHOR": 10
+          }
+        },
+        "p1_main": {
+          "blocks": 24,
+          "n": 63,
+          "protocols": {
+            "continuous": 8,
+            "history": 17,
+            "paired": 2,
+            "round4": 11,
+            "ue3": 22,
+            "ue4": 3
+          },
+          "sources": {
+            "ProcTHOR": 38,
+            "UE": 25
+          }
+        }
+      }
+    },
+    {
+      "blocks": 54,
+      "linked_ids": 295,
+      "matched": {
+        "blocks": 28,
+        "n": 42,
+        "protocols": {
+          "c20": 14,
+          "history": 28
+        },
+        "sources": {
+          "HSSD": 15,
+          "ProcTHOR": 27
+        }
+      },
+      "name": "braking",
+      "remaining": {
+        "all_ids": {
+          "blocks": 74,
+          "n": 1243,
+          "protocols": {
+            "continuous": 8,
+            "controlled_action": 250,
+            "different_depth": 19,
+            "door": 171,
+            "joint": 300,
+            "main_dev": 80,
+            "main_train": 102,
+            "observation": 74,
+            "paired": 2,
+            "paired_appearance": 1,
+            "restricted_fixed_bank": 51,
+            "restricted_fixed_bank|restricted_mirror": 6,
+            "restricted_fixed_bank|restricted_mirror|restricted_ue_choice": 2,
+            "restricted_history_query": 7,
+            "restricted_keep_only": 36,
+            "restricted_mirror": 21,
+            "restricted_mirror|restricted_occlusion_control": 4,
+            "restricted_mirror|restricted_thin_control": 2,
+            "restricted_native": 1,
+            "restricted_thin_control": 2,
+            "restricted_ue_delta|ue_depth_stress": 3,
+            "round4": 11,
+            "strict_light": 6,
+            "ue2_ab": 2,
+            "ue3": 22,
+            "ue3_internal": 20,
+            "ue3_long": 3,
+            "ue4": 3,
+            "ue_depth_stress": 34
+          },
+          "sources": {
+            "HSSD": 66,
+            "OmniFun4D": 63,
+            "ProcTHOR": 495,
+            "RealFun4D": 261,
+            "UE": 306,
+            "iTHOR": 52
+          }
+        },
+        "eleven": {
+          "blocks": 0,
+          "n": 0,
+          "protocols": {},
+          "sources": {}
+        },
+        "p1_main": {
+          "blocks": 7,
+          "n": 46,
+          "protocols": {
+            "continuous": 8,
+            "paired": 2,
+            "round4": 11,
+            "ue3": 22,
+            "ue4": 3
+          },
+          "sources": {
+            "ProcTHOR": 21,
+            "UE": 25
+          }
+        }
+      }
+    },
+    {
+      "blocks": 54,
+      "linked_ids": 366,
+      "matched": {
+        "blocks": 2,
+        "n": 273,
+        "protocols": {
+          "c20": 1,
+          "core": 10,
+          "dynamic": 9,
+          "equal_motion": 97,
+          "history": 6,
+          "hssd_mirror": 1,
+          "main_train": 17,
+          "mechanism": 87,
+          "paired": 1,
+          "paired_appearance": 6,
+          "restricted_physical": 1,
+          "round4": 1,
+          "same_depth": 10,
+          "single_step": 26
+        },
+        "sources": {
+          "HSSD": 273
+        }
+      },
+      "name": "scene_only",
+      "remaining": {
+        "all_ids": {
+          "blocks": 74,
+          "n": 1243,
+          "protocols": {
+            "continuous": 8,
+            "controlled_action": 250,
+            "different_depth": 19,
+            "door": 171,
+            "joint": 300,
+            "main_dev": 80,
+            "main_train": 102,
+            "observation": 74,
+            "paired": 2,
+            "paired_appearance": 1,
+            "restricted_fixed_bank": 51,
+            "restricted_fixed_bank|restricted_mirror": 6,
+            "restricted_fixed_bank|restricted_mirror|restricted_ue_choice": 2,
+            "restricted_history_query": 7,
+            "restricted_keep_only": 36,
+            "restricted_mirror": 21,
+            "restricted_mirror|restricted_occlusion_control": 4,
+            "restricted_mirror|restricted_thin_control": 2,
+            "restricted_native": 1,
+            "restricted_thin_control": 2,
+            "restricted_ue_delta|ue_depth_stress": 3,
+            "round4": 11,
+            "strict_light": 6,
+            "ue2_ab": 2,
+            "ue3": 22,
+            "ue3_internal": 20,
+            "ue3_long": 3,
+            "ue4": 3,
+            "ue_depth_stress": 34
+          },
+          "sources": {
+            "HSSD": 66,
+            "OmniFun4D": 63,
+            "ProcTHOR": 495,
+            "RealFun4D": 261,
+            "UE": 306,
+            "iTHOR": 52
+          }
+        },
+        "eleven": {
+          "blocks": 0,
+          "n": 0,
+          "protocols": {},
+          "sources": {}
+        },
+        "p1_main": {
+          "blocks": 7,
+          "n": 46,
+          "protocols": {
+            "continuous": 8,
+            "paired": 2,
+            "round4": 11,
+            "ue3": 22,
+            "ue4": 3
+          },
+          "sources": {
+            "ProcTHOR": 21,
+            "UE": 25
+          }
+        }
+      }
+    }
+  ]
+}
