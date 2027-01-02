@@ -70,7 +70,7 @@ def setup(jobs, dest):
 
 
 @torch.no_grad()
-def worker():
+def worker(collect=None):
     torch.manual_seed(0)
     with np.load('/request.npz') as f:
         require(t.eligible(f['pose'][None]).item(), 'rotation')
@@ -97,7 +97,9 @@ def worker():
             for arm in ARMS:
                 ck = geo if arm == 'geometry' else torch.load(
                     '/extra/'+arm+suffix, weights_only=True, map_location='cpu')
-                motion, _ = t.density.Density(arm, **ck['density']).weights(obs, source, bank.xyz, rows)
+                motion, vote = t.density.Density(arm, **ck['density']).weights(obs, source, bank.xyz, rows)
+                if collect is not None:
+                    collect(fold,seed,arm,bank,source,motion,vote,valid)
                 q = t.rf.support(bank, source, motion, valid)[:, 0]
                 peak = t.calibrated(q.amax(-1), ck['law']).item()
                 scores[arm].append(fixed+(1.-fixed)*peak)
@@ -108,6 +110,8 @@ def worker():
             result[arm] = dict(prob=float(np.mean(scores[arm])), seeds=scores[arm],
                                site=int(support.argmax()) if support.max()>0 else None)
         output.append(result)
+    if collect is not None:
+        return output
     print(json.dumps(output, allow_nan=False))
 
 
@@ -141,7 +145,7 @@ def grade(prep, pred, sealed, assoc):
     return report
 
 
-def main(jobs, prep, cache, pred, out, command):
+def infer_all(jobs, prep, cache, out, command, *, tracks=False):
     require(command[0]=='bwrap' and '--unshare-net' in command, 'isolation')
     index = json.loads(pinned(cache/'private.json',
                               '7c6257253f3be9f14e158d10e73e6d46cf4f52ba3f12bc87c82c6b171cc4eb6e'))
@@ -172,10 +176,23 @@ def main(jobs, prep, cache, pred, out, command):
                            '--ro-bind', str(out/'extra'), '/extra',
                            '--ro-bind', str(item), '/item',
                            '--ro-bind', str(request), '/request.npz',
-                           '/env/bin/python','-B','-m','experiments.E4_69_system.hycore']
-            result[i] = json.loads(subprocess.check_output(cmd))
+                           '/env/bin/python','-B','-m', 'experiments.E4_69_system.trails' if tracks
+                           else 'experiments.E4_69_system.hycore']
+            payload = subprocess.check_output(cmd)
+            if tracks:
+                with (out/f'trails{i}.npz').open('xb') as f:
+                    f.write(payload)
+                with np.load(io.BytesIO(payload)) as record:
+                    result[i] = json.loads(record['original'].item())
+            else:
+                result[i] = json.loads(payload)
             print('completed', i, flush=True)
     require(len(assoc)==8 and all(assoc[s^1]==f for s,f in assoc.items()), 'pairs')
+    return result, assoc
+
+
+def main(jobs, prep, cache, pred, out, command):
+    result, assoc = infer_all(jobs, prep, cache, out, command)
     with (out/'sealed.json').open('x') as f:
         json.dump(result,f,allow_nan=False)
     report = grade(prep,pred,result,assoc)
