@@ -104,4 +104,3 @@ def run(out, root, bank, sealed):
 
 if __name__ == '__main__':
     run(*map(Path, sys.argv[1:]))
-

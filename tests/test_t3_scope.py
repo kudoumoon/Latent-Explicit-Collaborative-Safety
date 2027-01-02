@@ -20,4 +20,3 @@ class ReviewScope(unittest.TestCase):
         for key, tile in [('r', 8), ('different', 7)]:
             with self.assertRaises(ValueError):
                 authorize_update(scope, key, tile, hit, yes)
-

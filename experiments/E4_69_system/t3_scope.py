@@ -107,4 +107,3 @@ def run(out, src, bank):
 
 if __name__ == '__main__':
     run(*map(Path, sys.argv[1:]))
-

@@ -93,4 +93,3 @@ if __name__ == '__main__':
         grade(*map(Path, sys.argv[2:]))
     else:
         run(*map(Path, sys.argv[1:]))
-

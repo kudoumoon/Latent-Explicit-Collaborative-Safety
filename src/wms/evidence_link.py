@@ -53,4 +53,3 @@ def proximity(nodes, rotation, motion):
     y = np.maximum(np.abs(xyz[..., 1])-.30, 0.)
     z = xyz[..., 2]+tick[:, None]*motion[1]/24
     return 1./(1.+(x*x+y*y+z*z)/.2**2)
-

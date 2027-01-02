@@ -39,4 +39,3 @@ def authorize_update(scope, request, tile, hits, applicable):
             or hits.dtype.kind != 'b' or applicable.dtype.kind != 'b'):
         raise ValueError("receipt binding")
     return hits & applicable & np.array(scope.passed)
-

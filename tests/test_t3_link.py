@@ -24,4 +24,3 @@ class TestLink(unittest.TestCase):
         np.testing.assert_allclose(d[:, 0], 1.)
         self.assertEqual(d[:, 1].argmax(), 11)
         self.assertLess(d[-1, 1], .2)
-
