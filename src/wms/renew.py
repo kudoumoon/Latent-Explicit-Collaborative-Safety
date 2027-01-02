@@ -47,6 +47,13 @@ def motion_gap(a,b,x,y,u,t,q,action):
     return float(gap-width),float(gap+width)
 
 
+def displacement_rate(a,b,u,t):
+    """For t <= s <= 1, displacement from t is no larger than rate * (s-t)."""
+    require(0<=u<t<=1, 'observation time')
+    dist = np.linalg.norm(b.center-a.center)+a.error+b.error+tc.GUARD
+    return min(tc.SPEED,dist/(t-u)+.5*ACCEL*(1-u)+tc.GUARD)
+
+
 def fits(scans,action,q):
     # A candidate source may be evidenced by several different time pairs.
     for (u,x),(t,y) in combinations(scans,2):
@@ -54,20 +61,21 @@ def fits(scans,action,q):
         for b in now:
             a = tc.partner(b,old,t-u)
             if a is not None:
-                yield b,t,motion_gap(a,b,x,y,u,t,q,action)
+                yield b,t,motion_gap(a,b,x,y,u,t,q,action),displacement_rate(a,b,u,t)
 
 
 CAMERA = np.array([0.,-.3])
 
 
-def can_wait(disk,t,axis,length,q,nxt):
+def can_wait(disk,t,axis,length,q,nxt,rate=tc.SPEED):
     x = disk.center@axis
     y = disk.center@np.array([-axis[1],axis[0]])
-    gap = brake_bound(x,y,length,nxt,tc.SPEED,start=q)+tc.SPEED*t
+    require(0 <= rate <= tc.SPEED and t<q<nxt, "stop envelope")
+    gap = brake_bound(x,y,length,nxt,rate,start=q)+rate*t
     return gap-Body.radius-disk.radius-2*disk.error-tc.ERROR-tc.GUARD >= -EPS
 
 
-def certify(scans,axis,length,q,nxt,live,stop,half):
+def certify(scans,axis,length,q,nxt,live,stop,half,*,bounded_stop=False):
     """live and stop are separate departure-time sets of possible inscribed disk centers."""
     require(scans[0][0]==0 and all(u<t for (u,_),(t,_) in zip(scans,scans[1:]))
             and scans[-1][0]<q<=.75 and (nxt is None or q<nxt<=.75), 'causality')
@@ -75,7 +83,7 @@ def certify(scans,axis,length,q,nxt,live,stop,half):
     unsafe_stop = np.ones(len(stop),bool)
     hit = contact = False
     intervals = []
-    for disk,t,(lo,hi) in fits(scans,axis*length,q):
+    for disk,t,(lo,hi),rate in fits(scans,axis*length,q):
         # Every departure cell in this ball belongs to this post or is empty.
         limit = tc.ISOLATION-half-disk.error-t*tc.SPEED-tc.GUARD
         intervals.append([t,lo,hi])
@@ -83,7 +91,8 @@ def certify(scans,axis,length,q,nxt,live,stop,half):
         contact |= hi <= EPS
         if lo >= -EPS:
             left &= np.linalg.norm(live-disk.center,axis=1) >= limit
-        if nxt is not None and can_wait(disk,t,axis,length,q,nxt):
+        if nxt is not None and can_wait(disk,t,axis,length,q,nxt,
+                                        rate if bounded_stop else tc.SPEED):
             unsafe_stop &= np.linalg.norm(stop-disk.center,axis=1) >= limit
     require(not (hit and not left.any()), 'opposing certificates')
     status = 'REJECT' if hit else 'UNKNOWN' if left.any() else 'PASS'

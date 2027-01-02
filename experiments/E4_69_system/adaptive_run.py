@@ -5,7 +5,7 @@ import numpy as np
 from .adaptive import adaptive
 from .late import ready,deadlines,seg,d,require,ext
 
-def execute(out,folder,fresh):
+def execute(out,folder,fresh,compare=False):
     from . import delayed_scene as sim
     start = seg.replay.load(folder,d.B1,'start',('initial','axes','grant','cols'))
     fields = ('q','sampled','columns','rows')
@@ -19,7 +19,9 @@ def execute(out,folder,fresh):
     logs = {}
     for scene in sim.BRANCHES:
         logs[scene] = {}
-        for mode in ('regular','late','adaptive','late_second','late_third'):
+        modes = (('regular','adaptive','simple','bounded','lost2','lost3') if compare else
+                 ('regular','late','adaptive','late_second','late_third'))
+        for mode in modes:
             runs,guarded = [],[]
             for job,state,(i,s,j) in zip(jobs,states,plan['rows'],strict=True):
                 paid = []
@@ -31,6 +33,10 @@ def execute(out,folder,fresh):
                     return z
                 if mode in ('regular','late'):
                     trace = ext.control(job,state,'rolling',read,late=mode=='late')
+                elif compare:
+                    trace = adaptive(job,state,read,fail={'lost2':2,'lost3':3}.get(mode,0),
+                                     bounded_stop=mode in ('bounded','lost2','lost3'),
+                                     simple=mode=='simple')
                 else:
                     trace = adaptive(job,state,read,fail={'adaptive':0,'late_second':2,'late_third':3}[mode])
                 require(not trace[-1]['more'] and len(trace)==len(paid),'decision')
@@ -48,4 +54,4 @@ def execute(out,folder,fresh):
 
 
 if __name__=='__main__':
-    execute(*map(Path,sys.argv[1:]))
+    execute(*map(Path,sys.argv[1:4]),compare=sys.argv[4:]==['compare'])

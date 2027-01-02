@@ -7,7 +7,7 @@ from . import arc
 from .renewal import c,d,renew,require,seg
 
 
-def adaptive(job,state,read,fail=0):
+def adaptive(job,state,read,fail=0,*,bounded_stop=False,simple=False):
     q,length,axis,past,order,cover = state
     require(fail in (0,2,3) and (q<.675 or q==.75),'dispatch')
     scans,trace = [(0.,past)],[]
@@ -31,15 +31,17 @@ def adaptive(job,state,read,fail=0):
                 out = dict(state=state1,contact=bool(tag),more=False)
                 if state1=='UNKNOWN' and q<.675:
                     # Both tests use only the first measurement and precomputed departure grids.
-                    for target in (.735,.70):
-                        out = renew.certify(scans,axis,length,q,target,*cover[q,target],seg.expiry.HALF)
+                    for target in ((.70,) if simple and q!=.625 else (.735,.70)):
+                        out = renew.certify(scans,axis,length,q,target,*cover[q,target],seg.expiry.HALF,
+                                            bounded_stop=bounded_stop)
                         if out['more'] or out['state']!='UNKNOWN':
                             if out['more']:
                                 next_q = target
                             break
             else:
                 target = .75 if j==2 else None
-                out = renew.certify(scans,axis,length,q,target,*cover[q,target],seg.expiry.HALF)
+                out = renew.certify(scans,axis,length,q,target,*cover[q,target],seg.expiry.HALF,
+                                            bounded_stop=bounded_stop)
                 if out['more']:
                     next_q = target
         ms = (perf_counter_ns()-begin)*1e-6
