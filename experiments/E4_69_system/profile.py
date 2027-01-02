@@ -19,9 +19,10 @@ def basis(up):
 
 class Profile:
     """Cache the sensor-only part. No path is ever written to the cache."""
-    def __init__(self, z, k, pose, up, times):
+    def __init__(self, z, k, pose, up, times, frames=FRAMES):
         self.b = basis(up)
-        self.age = times[-1]-times[FRAMES]
+        self.standard = np.array_equal(frames, FRAMES)
+        self.age = times[-1]-times[frames]
         require(z.shape in ((49, 30, 52), (49, 60, 104)) and
                 np.isfinite(z).all() and np.all(z >= 0) and
                 pose.shape == (49, 4, 4) and np.allclose(pose[-1], np.eye(4), atol=1e-5)
@@ -31,7 +32,7 @@ class Profile:
         v, u = np.indices(z.shape[1:]).reshape(2, -1)*step+step//2
         dirs = np.stack((u, v, np.ones_like(u)), -1) @ np.linalg.inv(k).T
         self.trees = []
-        for t in FRAMES:
+        for t in frames:
             depth = z[t].ravel()
             good = depth > 0
             p = dirs[good]*depth[good, None]
@@ -42,6 +43,7 @@ class Profile:
             self.trees.append(cKDTree(p))
 
     def read(self, path, clock):
+        require(self.standard, "read requires default samples")
         require(path.shape == (13, 3) and np.linalg.norm(path[0]) < 1e-5 and
                 np.isfinite(path).all() and np.max(abs(path@self.b[:, 2])) < 1e-5
                 and clock.shape == (13,) and clock[0] == 0. and np.all(np.diff(clock) > 0),

@@ -66,7 +66,8 @@ def build(x):
             for mode in MODES}, np.array([[row[1][:, 0].min() for row in hist] for hist in parts])
 
 
-def worker(folder):
+def worker(folder, entry='reader.learn_profile'):
+    require(entry in ('reader.learn_profile', 'reader.time_pair'), 'entry')
     env = Path(sys.executable).parents[1]
     package = Path(__file__).resolve().parent
     require((env/'bin/python').exists(), 'environment')
@@ -79,7 +80,7 @@ def worker(folder):
             '--setenv', 'PYTHONPATH', '/', '--setenv', 'HOME', '/tmp',
             '--setenv', 'OPENBLAS_NUM_THREADS', '1', '--setenv', 'OMP_NUM_THREADS', '1',
             '--setenv', 'MKL_NUM_THREADS', '1', '--setenv', 'PYTHONHASHSEED', '0',
-            '--', '/env/bin/python', '-B', '-m', 'reader.learn_profile', '/data.npz', '/out']
+            '--', '/env/bin/python', '-B', '-m', entry, '/data.npz', '/out']
     subprocess.run(args, check=True)
 
 

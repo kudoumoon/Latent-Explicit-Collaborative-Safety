@@ -40,7 +40,7 @@ def reversal(scores, labels, cells):
                 all_four_ranks=int((a & b & c & d).sum()))
 
 
-def run(out, raw, train):
+def run(out, raw, train, modes=MODES):
     rows = json.loads((raw/'manager.json').read_bytes())
     with np.load(raw/'samples.npz') as x:
         cells = grids(rows,x['path'],x['clock'])
@@ -51,7 +51,7 @@ def run(out, raw, train):
     keys = locks(rows)
     with np.load(train/'sealed.npz') as f:
         require(np.array_equal(keys,f['fold']), 'fold order')
-        scores = {m:f[m] for m in MODES}
+        scores = {m:f[m] for m in modes}
     report = {}
     for v, key in enumerate(('primary','reverse')):
         report[key] = {}
