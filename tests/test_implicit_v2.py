@@ -12,6 +12,8 @@ class ImplicitV2Test(unittest.TestCase):
         self.r = dict(action=np.array([1., 0., 0.]), basis=np.eye(3)[:, :2],
                       pose=np.tile(np.eye(4), (49, 1, 1)), k=np.eye(3), z=np.ones((49, 30, 52)))
 
+        self.r["k"][:2, 2] = [311.5, 179.5]
+
     def test_rotation_rejected_before_conversion(self):
         validate_request(self.r)
         self.r['pose'][24, 0, 0] = -1
@@ -19,7 +21,7 @@ class ImplicitV2Test(unittest.TestCase):
             validate_request(self.r)
 
     def test_unsafe_fields(self):
-        for change in (dict(truth='BLOCK'), dict(k=np.zeros((3, 3))), dict(z=self.r['z'][:-1]),
+        for change in (dict(action=np.array([0., 0., 1.])), dict(truth='BLOCK'), dict(k=np.zeros((3, 3))), dict(z=self.r['z'][:-1]),
                        dict(action=np.full(3, np.nan)), dict(basis=np.zeros((3, 2)))):
             with self.assertRaises(ValueError):
                 validate_request(dict(self.r, **change))

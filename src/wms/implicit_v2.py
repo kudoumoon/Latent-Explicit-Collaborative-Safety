@@ -24,7 +24,12 @@ def validate_request(request):
     k = request['k']
     _check(k[0, 0] > 0 and k[1, 1] > 0 and np.array_equal(k[2], [0, 0, 1])
            and np.linalg.matrix_rank(k) == 3, 'camera')
-    _check(np.linalg.matrix_rank(request['basis']) == 2, 'motion plane')
+    plane = request['basis']
+    _check(np.allclose(plane.T @ plane, np.eye(2), rtol=0, atol=1e-5), 'motion plane')
+    unit = np.linalg.qr(plane)[0]
+    action = request['action']
+    _check(np.allclose(action, unit @ (unit.T @ action), atol=1.e-8, rtol=0), 'off plane')
+    _check(np.allclose(k[:2, 2], [311.5, 179.5]), 'native camera grid')
     _check((request['z'] >= 0).all(), 'depth')
 
 

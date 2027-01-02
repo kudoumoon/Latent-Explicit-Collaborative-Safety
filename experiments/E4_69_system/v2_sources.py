@@ -20,10 +20,15 @@ class Projection:
 def project(fields, fold, tick, k, relative, core, *, motion='hy', vote='hy'):
     """Reproduce C35, separating zero-mass geometric fill from learned suggestions."""
     require(motion in ('hy', 'geometry') and vote in ('hy', 'geometry'), 'source pair')
-    require(len(core) == len(set(core)) == 32 and all(0 <= i < 624 for i in core), 'core')
+    require(len(core) == len(set(core)) == 32 and all(
+        isinstance(i, (int, np.integer)) and not isinstance(i, bool) and 0 <= i < 624 for i in core), 'core')
     require(type(tick) is int and 1 <= tick <= 17 and k.shape == (3, 3)
             and relative.shape == (4, 4) and np.isfinite(k).all() and np.isfinite(relative).all(),
             'camera query')
+    rot = relative[:3, :3]
+    require(np.allclose(relative[3], [0, 0, 0, 1], atol=1e-8, rtol=0)
+            and np.allclose(rot.T @ rot, np.eye(3), atol=2e-5, rtol=0)
+            and abs(np.linalg.det(rot) - 1.) <= 2e-5, 'camera transform')
     scores = np.zeros(624)
     for seed in SEEDS:
         base = f'{fold}_{seed}_{motion}'
